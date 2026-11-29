@@ -1,7 +1,46 @@
 # 书屿
 
-面向长篇非虚构读物的中日双语个人数字图书馆。当前发布内容是公开示例。
+[打开书屿](https://thr1345833940-bot.github.io/personal-reading-library/) · [GitHub 仓库](https://github.com/thr1345833940-bot/personal-reading-library) · [发布记录](https://github.com/thr1345833940-bot/personal-reading-library/actions/workflows/pages.yml)
 
-使用 Node 24 和 pnpm 11。先运行 `pnpm install --frozen-lockfile`，再运行 `pnpm content:build` 构建书籍数据。
+书屿是一座面向长篇非虚构读物的中日双语数字图书馆。示例书库收录海底通信、城市热岛和标准时间三本书，共四章，每章均有完整中日文正文和资料来源。
 
-[内容规范](content/README.md) · [开发进度](PROGRESS.md) · [下一步](NEXT_TASK.md)
+## 阅读
+
+从书库进入书籍及章节目录。阅读器可切换中文、日语、段落对照、桌面并排和日文附展开译文。选中文字可高亮、记笔记或启动朗读。书签、进度、收藏、阅读设置和查词记录保存在当前浏览器的 IndexedDB，可从「我的标注」导出或合并导入完整备份。
+
+朗读依赖当前浏览器能调用的设备本地中日语音，阅读显示和朗读语言可分别设置。设备兼容情况见 [已知问题](KNOWN_ISSUES.md)。
+
+## 运行与验证
+
+需要 Node.js 24 和 pnpm 11。
+
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
+pnpm test
+pnpm build
+pnpm exec playwright install chromium webkit
+pnpm test:e2e
+```
+
+`pnpm dev` 构建内容后启动开发服务器。改动书稿或媒体后运行 `pnpm content:build` 并刷新页面。`pnpm build` 写出 `dist/`。Linux 首次安装浏览器依赖时可用 `pnpm exec playwright install --with-deps chromium webkit`。
+
+## 添加一本书
+
+1. 复制一个 [已有书籍目录](content/books/subsea-networks)，重命名文件夹并匹配 `book.json` 中的 `id`。
+2. 在 `book.json` 更新封面、简介、分类、标签、资料来源和章节清单。将图片放到该书的 `media/`。
+3. 在各章的 `zh.md` 写中文母版，每个区块以 `<!-- block: unique-id -->` 开始。沿用已有区块 ID 以便恢复旧标注。
+4. 用相同区块 ID 添加可选的 `ja.md`，核对后运行 `pnpm content:stamp <书籍ID>/<章节ID> [区块ID...]`。
+5. 运行 `pnpm content:build` 与 `pnpm test`。提交内容变更，推送或合入 `main` 后，GitHub Actions 会测试和发布。
+
+格式、图注、注音覆盖及引用写法见 [内容规范](content/README.md) 与 [写作研究规范](content/EDITORIAL.md)。
+
+## 部署与权限
+
+示例仓库与 GitHub Pages 站点均为公开。开通私人馆藏前，先按 [部署决策](DECISIONS.md) 验证正文、图片、搜索数据及备用入口的访问控制。个人标注和备份留在浏览器或持有者自己的存储中。
+
+在专用 GitHub 账号的仓库设置中选择 **Pages → Source → GitHub Actions**。`main` 的内容推送会执行 [发布工作流](.github/workflows/pages.yml)。当前公开仓库使用标准 GitHub 托管 runner。
+
+## 维护入口
+
+[AI 操作说明](AGENTS.md) · [产品](PRODUCT.md) · [架构](ARCHITECTURE.md) · [路线图](ROADMAP.md) · [进度](PROGRESS.md) · [下一项任务](NEXT_TASK.md)

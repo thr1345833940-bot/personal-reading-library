@@ -1,6 +1,7 @@
 import { mkdir, mkdtemp, readFile, readdir, realpath, rename, rm, stat, writeFile } from 'node:fs/promises'
 import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { createRequire } from 'node:module'
 import sharp from 'sharp'
 import { contentHash, splitBlocks } from './blocks'
 import { createCompiler } from './markdown'
@@ -101,6 +102,7 @@ async function safeAsset(dir: string, file: string) {
 }
 
 async function optimizeAssets(stage: string, dir: string, input: BookSpec) {
+  unique(input.assets, (entry) => entry.id, input.id + '/media')
   const group = `library/media/${input.id}`
   const target = join(stage, 'public', group)
   await mkdir(target, { recursive: true })
@@ -122,6 +124,21 @@ async function optimizeAssets(stage: string, dir: string, input: BookSpec) {
 async function writeJson(file: string, value: unknown) {
   await mkdir(dirname(file), { recursive: true })
   await writeFile(file, JSON.stringify(value) + '\n')
+}
+
+async function writeNotices(stage: string) {
+  const require = createRequire(import.meta.url)
+  const reactDom = createRequire(require.resolve('react-dom'))
+  const direct = ['react', 'react-dom', 'lucide-react', 'idb', 'zod', 'katex']
+    .map((name) => [name, join(root, 'node_modules', name, 'LICENSE')] as const)
+  const entries = [
+    ...direct,
+    ['scheduler', join(dirname(reactDom.resolve('scheduler/package.json')), 'LICENSE')],
+    ['Kuromoji.js (build only)', join(root, 'node_modules/kuromoji/LICENSE-2.0.txt')],
+    ['IPADIC (build only)', join(root, 'node_modules/kuromoji/NOTICE.md')],
+  ] as const
+  const licenses = await Promise.all(entries.map(async ([name, file]) => name + '\n\n' + await readFile(file, 'utf8')))
+  await writeFile(join(stage, 'public/third-party-notices.txt'), licenses.join('\n\n--------------------\n\n'))
 }
 
 async function loadInputs() {
@@ -200,6 +217,7 @@ async function build() {
       writeJson(join(stage, 'public/library/search.json'), search),
       writeJson(join(stage, 'public/library/glossary.json'), japanese.glossary),
     ])
+    await writeNotices(stage)
     await rm(output, { recursive: true, force: true })
     await rename(stage, output)
     console.log(`书库构建完成：${books.length} 本书，${chaptersMap.size} 章，${search.length} 个语种区块。`)

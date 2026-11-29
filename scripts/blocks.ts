@@ -59,5 +59,5 @@ export function splitBlocks(markdown: string, file: string) {
 }
 
 export function contentHash(markdown: string) {
-  return createHash('sha256').update(markdown.replace(/\r\n?/g, '\n').trim()).digest('hex')
+  return createHash('sha256').update(markdown.replace(/\r\n?/g, '\n').replace(/^(?:[ \t]*\n)+|(?:\n[ \t]*)+$/g, '')).digest('hex')
 }

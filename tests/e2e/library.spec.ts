@@ -1,0 +1,202 @@
+import { expect, test } from '@playwright/test'
+import type { Page } from '@playwright/test'
+
+const home = './'
+const chapter = './#/read/subsea-networks/light-underwater'
+const toc = './#/book/subsea-networks'
+
+async function read(page: Page) {
+  await page.goto(chapter)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('海面之下，一束光')
+  await expect(page.locator('#message [data-passage] p').first()).toBeVisible()
+}
+
+async function selectText(page: Page, start: number, end: number) {
+  await page.locator('#message [data-passage] p').first().evaluate((paragraph, bounds) => {
+    const node = paragraph.firstChild!
+    const range = document.createRange()
+    range.setStart(node, bounds.start)
+    range.setEnd(node, bounds.end)
+    const selection = document.getSelection()!
+    selection.removeAllRanges()
+    selection.addRange(range)
+    document.dispatchEvent(new Event('selectionchange'))
+  }, { start, end })
+}
+
+async function jump(page: Page, label: string) {
+  await page.getByRole('button', { name: '章节目录' }).click()
+  await page.getByRole('dialog').getByRole('link', { name: label, exact: true }).click()
+}
+
+test('书库、分类、收藏与语义搜索落点', async ({ page }) => {
+  await page.goto(home)
+  await expect(page.getByRole('heading', { name: '我的书库' })).toBeVisible()
+  await expect(page.locator('.book-card')).toHaveCount(3)
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
+  expect(overflow).toBeLessThanOrEqual(1)
+  await page.getByRole('button', { name: '技术', exact: true }).click()
+  await expect(page.locator('.book-card')).toHaveCount(1)
+  await page.getByRole('button', { name: '收藏《海底的互联网》', exact: true }).click()
+  await page.getByRole('navigation', { name: '书库导航' }).getByRole('link', { name: '收藏', exact: true }).click()
+  await expect(page.locator('.book-card')).toHaveCount(1)
+  await expect(page.getByRole('heading', { name: '我的收藏' })).toBeVisible()
+  const mobileSearch = page.getByRole('button', { name: '展开搜索' })
+  if (await mobileSearch.isVisible()) await mobileSearch.click()
+  const search = page.getByRole('searchbox', { name: '搜索书籍与正文' })
+  await search.fill('二十万千米')
+  await search.press('Enter')
+  const result = page.getByRole('link', { name: /一次往返究竟有多远/ })
+  await expect(result).toBeVisible()
+  await result.click()
+  await expect(page).toHaveURL(/time-of-flight/)
+  await expect(page.locator('#time-of-flight').getByRole('heading')).toBeVisible()
+})
+
+test('阅读进度、语种位置、Ruby 与双语布局', async ({ page }) => {
+  await read(page)
+  await jump(page, '玻璃怎样传递消息')
+  await expect(page).toHaveURL(/\/glass$/)
+  await page.evaluate(() => window.history.replaceState(null, '', '#/read/subsea-networks/light-underwater'))
+  await page.reload()
+  await expect.poll(() => page.locator('#glass').evaluate((element) => element.getBoundingClientRect().top)).toBeLessThan(120)
+  await page.getByLabel('显示语言').selectOption('ja')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('海面の下を走る光')
+  await expect(page.locator('#glass ruby rt').first()).toBeVisible()
+  await expect.poll(() => page.locator('#glass').evaluate((element) => Math.abs(element.getBoundingClientRect().top - 85))).toBeLessThan(65)
+  await page.getByRole('button', { name: '阅读设置' }).click()
+  const dialog = page.getByRole('dialog')
+  await dialog.getByRole('button', { name: '深色' }).click()
+  await dialog.getByLabel('日语振假名').uncheck()
+  await dialog.getByRole('button', { name: '关闭' }).click()
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  await expect(page.locator('#glass ruby rt').first()).toBeHidden()
+  await page.locator('#glass').getByRole('button', { name: '查询 ケーブル' }).first().click()
+  await expect(page.getByRole('dialog').getByText('英语 · cable')).toBeVisible()
+  await expect(page.getByRole('dialog').getByText(/讨论海缆的实体构造/)).toBeVisible()
+  await page.getByRole('dialog').getByRole('button', { name: '关闭' }).click()
+  await page.getByLabel('显示语言').selectOption('columns')
+  await expect(page.locator('#glass [data-passage]')).toHaveCount(2)
+  await expect(page.locator('#glass [data-lang="zh"]')).toBeVisible()
+  await page.getByLabel('显示语言').selectOption('with-zh')
+  await page.locator('#glass').getByText('展开中文译文', { exact: true }).click()
+  await expect(page.locator('#glass [data-lang="zh"]')).toBeVisible()
+  await page.getByRole('link', { name: '返回书籍' }).click()
+  await expect(page).toHaveURL(/\/book\/subsea-networks/)
+  await expect(page.getByRole('link', { name: '继续阅读', exact: true })).toBeVisible()
+})
+
+test('图片、公式、脚注与目录跳转', async ({ page }) => {
+  await page.goto(toc)
+  await page.getByRole('link', { name: '开始阅读' }).click()
+  await jump(page, '地图上那条线的形状')
+  await page.getByRole('button', { name: '放大图片' }).click()
+  await expect(page.getByRole('dialog').getByText('书屿 · ImageGen 场景示意')).toBeVisible()
+  await page.getByRole('dialog').getByRole('button', { name: '关闭' }).click()
+  await expect(page.locator('#time-of-flight .katex')).toHaveCount(1)
+  await expect(page.locator('#time-of-flight table')).toHaveCount(1)
+  await page.locator('#glass .footnote-ref a').click()
+  await expect(page).toHaveURL(/\/route$/)
+  await page.getByRole('button', { name: '章节目录' }).click()
+  await page.getByRole('dialog').getByRole('link', { name: '断线之后，网络如何绕路' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('断线之后，网络如何绕路')
+  await page.getByRole('link', { name: /延伸阅读/ }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('为什么火车站的钟要一致')
+  await page.getByRole('link', { name: '返回原阅读位置' }).click()
+  await expect(page).toHaveURL(/network-resilience\/redundancy/)
+})
+
+test('选区高亮、笔记、书签与新浏览器备份恢复', async ({ page, browser }, info) => {
+  await read(page)
+  await selectText(page, 0, 4)
+  await page.getByRole('button', { name: '高亮', exact: true }).click()
+  await expect(page.getByRole('status').filter({ hasText: '高亮已保存' })).toBeVisible()
+  await selectText(page, 6, 12)
+  await page.getByRole('button', { name: '笔记', exact: true }).click()
+  const editor = page.getByRole('dialog')
+  await editor.getByLabel('笔记分类').selectOption('fact')
+  await editor.getByLabel('笔记内容').fill('核对光纤通信的资料来源')
+  await editor.getByRole('button', { name: '保存标注' }).click()
+  await expect(page.getByRole('status').filter({ hasText: '笔记已保存' })).toBeVisible()
+  await page.getByRole('button', { name: '添加书签' }).click()
+  await expect(page.getByRole('status').filter({ hasText: '书签已保存' })).toBeVisible()
+  await page.goto('./#/notes')
+  await expect(page.locator('.note-card')).toHaveCount(3)
+  await page.getByLabel('类型').selectOption('fact')
+  await expect(page.locator('.note-card')).toHaveCount(1)
+  await page.getByRole('button', { name: '编辑', exact: true }).click()
+  await page.getByRole('dialog').getByLabel('笔记内容').fill('核对光纤通信的资料与单位')
+  await page.getByRole('button', { name: '保存标注' }).click()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page.locator('.note-card').getByText('核对光纤通信的资料与单位')).toBeVisible()
+  const downloadPromise = page.waitForEvent('download')
+  await page.getByRole('button', { name: '导出备份' }).click()
+  const download = await downloadPromise
+  const file = info.outputPath('demo.library-backup.json')
+  await download.saveAs(file)
+  const newContext = await browser.newContext({ baseURL: info.project.use.baseURL })
+  try {
+    const imported = await newContext.newPage()
+    await imported.goto('./#/notes')
+    await imported.getByLabel('选择备份文件').setInputFiles(file)
+    await expect(imported.locator('.note-card')).toHaveCount(3)
+    await expect(imported.getByText('核对光纤通信的资料与单位')).toBeVisible()
+    await imported.locator('.note-card').filter({ hasText: '核对光纤通信的资料与单位' }).getByRole('link', { name: '查看原文' }).click()
+    await expect(imported).toHaveURL(/\/message\?note=/)
+    await expect(imported.locator('#message .block-note-count')).toHaveText('3')
+    const highlight = await imported.evaluate(() => CSS.highlights?.get('library-focused-note')?.size ?? null)
+    if (highlight !== null) expect(highlight).toBe(1)
+  } finally {
+    await newContext.close()
+  }
+})
+
+test('语音控制通过引擎契约，并按语言独立记录断点', async ({ page }) => {
+  await page.addInitScript(() => {
+    const voices = [
+      { lang: 'zh-CN', localService: true, name: 'Test Chinese', voiceURI: 'test-zh', default: false },
+      { lang: 'ja-JP', localService: true, name: 'Test Japanese', voiceURI: 'test-ja', default: false },
+    ]
+    let active: { lang: string; rate: number; text: string; onstart?: () => void; onend?: () => void; onboundary?: (value: { charIndex: number }) => void } | undefined
+    const requests: { lang: string; rate: number; text: string }[] = []
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', { configurable: true, value: class {
+      constructor(public text: string) {}
+    } })
+    Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
+      getVoices: () => voices,
+      speak: (request: NonNullable<typeof active>) => {
+        active = request
+        requests.push({ lang: request.lang, rate: request.rate, text: request.text })
+        queueMicrotask(() => request.onstart?.())
+      },
+      cancel: () => { active = undefined },
+    } })
+    Object.defineProperty(window, '__testSpeech', { value: {
+      requests,
+      boundary: () => active?.onboundary?.({ charIndex: 6 }),
+      end: () => active?.onend?.(),
+    } })
+  })
+  await read(page)
+  await page.getByRole('button', { name: '语音朗读', exact: true }).click()
+  await page.getByLabel('朗读语言').selectOption('ja')
+  await page.getByLabel('朗读倍速').selectOption('1.3')
+  await page.getByRole('button', { name: '开始朗读', exact: true }).click()
+  const player = page.getByRole('region', { name: '语音播放器' })
+  await expect(player).toHaveAttribute('data-speech-state', 'playing')
+  await expect(page.locator('#message')).toHaveClass(/speaking/)
+  const requests = await page.evaluate(() => (window as unknown as { __testSpeech: { requests: unknown[] } }).__testSpeech.requests)
+  expect(requests[0]).toMatchObject({ lang: 'ja-JP', rate: 1.3, text: expect.stringContaining('東京') })
+  await page.evaluate(() => (window as unknown as { __testSpeech: { boundary(): void } }).__testSpeech.boundary())
+  await page.getByRole('button', { name: '暂停朗读' }).click()
+  await expect(player).toHaveAttribute('data-speech-state', 'paused')
+  await page.getByRole('button', { name: '继续朗读' }).click()
+  await expect(player).toHaveAttribute('data-speech-state', 'playing')
+  await page.evaluate(() => (window as unknown as { __testSpeech: { end(): void } }).__testSpeech.end())
+  await expect.poll(() => page.evaluate(() => (window as unknown as { __testSpeech: { requests: unknown[] } }).__testSpeech.requests.length)).toBeGreaterThanOrEqual(3)
+  await page.getByRole('button', { name: '下一段', exact: true }).click()
+  await expect(page.locator('#glass')).toHaveClass(/speaking/)
+  await page.getByRole('button', { name: '停止朗读' }).click()
+  await expect(player).toHaveAttribute('data-speech-state', 'idle')
+  await expect(page.getByLabel('显示语言')).toHaveValue('zh')
+})

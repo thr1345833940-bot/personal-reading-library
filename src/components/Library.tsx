@@ -1,0 +1,255 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { BookOpen, Bookmark, ChevronDown, Clock3, Search, SlidersHorizontal, X } from 'lucide-react'
+import { Brand, Cover, Empty, IconButton, ProgressBar } from './common'
+import type { Book, SearchPassage } from '../lib/content-types'
+import { bookIndex, bookMatches, catalog, searchExcerpt, searchPassages } from '../lib/resources'
+import { bookProgress, updateBookState } from '../lib/personal'
+import { bookLink, libraryLink, notesLink, readerLink } from '../lib/routes'
+import type { Route } from '../lib/routes'
+import { normalizeSearch } from '../lib/text'
+import { usePersonal } from '../lib/use-personal'
+
+export type LibraryRoute = Extract<Route, { name: 'library' }>
+
+const categories = [...new Set(catalog.books.map((book) => book.category))].sort((a, b) => a.localeCompare(b, 'zh-CN'))
+const tags = [...new Set(catalog.books.flatMap((book) => book.tags))].sort((a, b) => a.localeCompare(b, 'zh-CN'))
+const series = [...new Set(catalog.books.flatMap((book) => book.series ? [book.series] : []))]
+const ordered = [...catalog.books].sort((a, b) => b.published.localeCompare(a.published))
+const featured = ordered.find((book) => book.featured) ?? ordered[0]
+const totalChapters = catalog.books.reduce((sum, book) => sum + book.chapters.length, 0)
+const statusText = { auto: '自动', unread: '未读', later: '想读', reading: '阅读中', finished: '已读完' }
+
+export function MainHeader({ route }: { route: Route }) {
+  const active = route.name === 'library' ? route.view : route.name
+  const query = route.name === 'library' ? route.query : ''
+  const [draft, setDraft] = useState(query)
+  const [showSearch, setShowSearch] = useState(false)
+  const input = useRef<HTMLInputElement>(null)
+  useEffect(() => { setDraft(query); setShowSearch(Boolean(query)) }, [query])
+
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault()
+        setShowSearch(true)
+        requestAnimationFrame(() => input.current?.focus())
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [])
+  return <header className="main-header">
+    <div className="header-content">
+      <Brand />
+      <nav aria-label="书库导航" className="main-nav">
+        <a href={libraryLink()} aria-current={active === 'all' || active === 'book' ? 'page' : undefined}>书库</a>
+        <a href={libraryLink('recent')} aria-current={active === 'recent' ? 'page' : undefined}>最近阅读</a>
+        <a href={libraryLink('saved')} aria-current={active === 'saved' ? 'page' : undefined}>收藏</a>
+        <a href={notesLink()} aria-current={active === 'notes' ? 'page' : undefined}>我的标注</a>
+      </nav>
+      <IconButton label={showSearch ? '收起搜索' : '展开搜索'} className="mobile-search"
+        aria-expanded={showSearch} onClick={() => {
+          setShowSearch(!showSearch)
+          if (!showSearch) requestAnimationFrame(() => input.current?.focus())
+        }}>{showSearch ? <X size={20} /> : <Search size={20} />}</IconButton>
+      <form className={'search-form' + (showSearch ? ' visible' : '')} onSubmit={(event) => {
+        event.preventDefault()
+        window.location.hash = libraryLink('all', draft)
+        input.current?.blur()
+      }}>
+        <button className="search-icon" aria-label="提交搜索"><Search size={17} /></button>
+        <input type="search" value={draft} onChange={(event) => setDraft(event.target.value)}
+          ref={input} aria-label="搜索书籍与正文" placeholder="搜索书籍与正文" />
+        <kbd>{/Mac/i.test(navigator.platform) ? '⌘' : 'Ctrl'} K</kbd>
+      </form>
+    </div>
+  </header>
+}
+
+export function BookCard({ book }: { book: Book }) {
+  const data = usePersonal()
+  const progress = bookProgress(data, book)
+  return <article className="book-card">
+    <div className="book-card-cover">
+      <a href={bookLink(book.id)} aria-label={`查看《${book.title.zh}》目录`}><Cover media={book.cover} /></a>
+      <IconButton label={progress.favorite ? `取消收藏《${book.title.zh}》` : `收藏《${book.title.zh}》`}
+        className="favorite-button" aria-pressed={progress.favorite}
+        onClick={() => void updateBookState(book.id, { favorite: !progress.favorite })}>
+        <Bookmark size={18} fill={progress.favorite ? 'currentColor' : 'none'} />
+      </IconButton>
+    </div>
+    <div className="book-card-body">
+      <div className="card-meta"><span className="category">{book.category}</span><span>{book.chapters.length} 篇</span></div>
+      <h3><a href={bookLink(book.id)}>{book.title.zh}</a></h3>
+      {book.title.ja && <p className="jp-title" lang="ja">{book.title.ja}</p>}
+      <p className="book-description">{book.description.zh}</p>
+      {progress.latest && <div className="card-progress">
+        <ProgressBar percent={progress.percent} />
+        <a href={readerLink(book.id, progress.latest.chapterId)}>继续阅读 {Math.round(progress.percent * 100)}%</a>
+      </div>}
+      {!progress.latest && progress.status !== 'unread' && <p className="card-status">{statusText[progress.status]}</p>}
+    </div>
+  </article>
+}
+
+function Featured({ book }: { book: Book }) {
+  const data = usePersonal()
+  const { latest } = bookProgress(data, book)
+  return <section className="featured" aria-label="馆藏推荐">
+    <div className="featured-copy">
+      <p className="featured-label"><span /> 馆藏推荐 <span className="small-dot">·</span> {book.category}</p>
+      <h2>{book.title.zh}</h2>
+      {book.title.ja && <p className="featured-ja" lang="ja">{book.title.ja}</p>}
+      <p className="featured-description">{book.description.zh}</p>
+      <div className="featured-actions">
+        <a className="button primary" href={readerLink(book.id, latest?.chapterId ?? book.chapters[0]!.id)}>
+          <BookOpen size={18} />{latest ? '继续阅读' : '开始阅读'}
+        </a>
+        <a className="button subtle" href={bookLink(book.id)}>查看目录</a>
+      </div>
+    </div>
+    <a className="featured-image" href={bookLink(book.id)} aria-label={`查看《${book.title.zh}》目录`}>
+      <Cover media={book.cover} large eager />
+    </a>
+  </section>
+}
+
+export function Library({ route }: { route: LibraryRoute }) {
+  const personal = usePersonal()
+  const [category, setCategory] = useState('')
+  const [tag, setTag] = useState('')
+  const [selectedSeries, setSeries] = useState('')
+  const [sort, setSort] = useState(route.view === 'recent' ? 'recent' : 'published')
+  const [status, setStatus] = useState('')
+  const [more, setMore] = useState(false)
+  const terms = useMemo(() => normalizeSearch(route.query).split(' ').filter(Boolean), [route.query])
+  const [matches, setMatches] = useState<{
+    query: string; results: SearchPassage[]; error?: string
+  }>({ query: '', results: [] })
+  useEffect(() => {
+    if (!terms.length) return
+    let active = true
+    void searchPassages(terms).then(
+      (results) => { if (active) setMatches({ query: route.query, results }) },
+      (error: Error) => { if (active) setMatches({ query: route.query, results: [], error: error.message }) },
+    )
+    return () => { active = false }
+  }, [terms, route.query])
+
+  const inView = (book: Book) => {
+    const info = bookProgress(personal, book)
+    return (route.view !== 'saved' || info.favorite) && (route.view !== 'recent' || info.latest)
+      && (!category || book.category === category) && (!tag || book.tags.includes(tag))
+      && (!selectedSeries || book.series === selectedSeries) && (!status || info.status === status)
+  }
+  const filtered = ordered.filter((book) => inView(book) && (!terms.length || bookMatches(book, terms)))
+  if (sort === 'title') filtered.sort((a, b) => a.title.zh.localeCompare(b.title.zh, 'zh-CN'))
+  if (sort === 'recent') filtered.sort((a, b) =>
+    (bookProgress(personal, b).latest?.updatedAt ?? 0) - (bookProgress(personal, a).latest?.updatedAt ?? 0))
+  const results = matches.query === route.query ? matches.results.filter((passage) => {
+    const book = bookIndex.get(passage.book)
+    return book && inView(book)
+  }) : []
+
+  const centerTitle = route.query ? '搜索结果' : route.view === 'saved' ? '我的收藏' : route.view === 'recent' ? '最近阅读' : '我的书库'
+  return <main id="main" className="library-page container">
+    <div className="page-heading">
+      <div><h1>{centerTitle}</h1>
+        <p>{route.query ? `“${route.query}”` : route.view === 'all' ? `${catalog.books.length} 本书 · ${totalChapters} 篇专题` : `${filtered.length} 本书`}</p>
+      </div>
+    </div>
+    {route.view === 'all' && !terms.length && featured && <Featured book={featured} />}
+    <section className="collection">
+      <div className="collection-heading">
+        <h2>{terms.length ? '书籍' : route.view === 'all' ? '全部馆藏' : route.view === 'recent' ? '阅读记录' : '已收藏书籍'}</h2>
+        <div className="collection-controls">
+          <button type="button" className="button subtle filter-button" aria-expanded={more} onClick={() => setMore(!more)}>
+            <SlidersHorizontal size={16} />筛选{(tag || selectedSeries || status) && <span className="small-dot">●</span>}
+          </button>
+          <label className="select-control sort-select">
+            <span className="sr-only">书籍排序</span>
+            <select value={sort} onChange={(event) => setSort(event.target.value)}>
+              <option value="published">最近上架</option><option value="recent">最近阅读</option><option value="title">书名排序</option>
+            </select><ChevronDown size={16} />
+          </label>
+        </div>
+      </div>
+      <div className="category-tabs" aria-label="书籍分类">
+        {['', ...categories].map((value) => <button type="button" key={value} onClick={() => setCategory(value)}
+          aria-pressed={category === value}>{value || '全部'}</button>)}
+      </div>
+      {more && <div className="filter-panel">
+        <label>标签 <select value={tag} onChange={(event) => setTag(event.target.value)}>
+          <option value="">全部标签</option>{tags.map((value) => <option key={value}>{value}</option>)}
+        </select></label>
+        <label>系列 <select value={selectedSeries} onChange={(event) => setSeries(event.target.value)}>
+          <option value="">全部系列与独立专题</option>{series.map((value) => <option key={value}>{value}</option>)}
+        </select></label>
+        <label>状态 <select value={status} onChange={(event) => setStatus(event.target.value)}>
+          <option value="">全部状态</option>{(['unread', 'later', 'reading', 'finished'] as const).map((value) =>
+            <option key={value} value={value}>{statusText[value]}</option>)}
+        </select></label>
+      </div>}
+      {filtered.length ? <div className="book-grid">{filtered.map((book) => <BookCard book={book} key={book.id} />)}</div>
+        : <Empty title={route.view === 'recent' && !category ? '还没有阅读记录' : route.view === 'saved' && !category ? '还没有收藏' : '没有匹配的书籍'}>
+          {route.view === 'recent' ? '开始读一本书后，可从这里继续。' : route.view === 'saved' ? '点击封面上的书签图标收藏书籍。' : undefined}
+        </Empty>}
+    </section>
+    {terms.length > 0 && <section className="search-results">
+      <h2>正文</h2>
+      {matches.query !== route.query ? <p role="status">正在查找正文…</p> : matches.error ? <p role="alert">{matches.error}</p>
+        : results.length ? <ul className="result-list">{results.map((entry) => <li key={[entry.book, entry.chapter, entry.block, entry.language].join('/')}>
+          <a href={readerLink(entry.book, entry.chapter, entry.block, { language: entry.language })}><strong lang={entry.language}>{entry.heading}</strong>
+            <span>{bookIndex.get(entry.book)?.title.zh} · {entry.language === 'ja' ? '日本語' : '中文'}</span>
+            <p lang={entry.language}>{searchExcerpt(entry.text, terms)}</p>
+          </a>
+        </li>)}</ul> : <p>没有匹配的正文。</p>}
+    </section>}
+  </main>
+}
+
+export function BookOverview({ book }: { book: Book }) {
+  const personal = usePersonal()
+  const progress = bookProgress(personal, book)
+  const start = progress.latest && book.chapters.some((chapter) => chapter.id === progress.latest?.chapterId)
+    ? progress.latest.chapterId : book.chapters[0]!.id
+  return <main id="main" className="book-page container">
+    <div className="breadcrumb"><a href={libraryLink()}>书库</a><span> / </span>{book.title.zh}</div>
+    <section className="book-intro">
+      <div className="book-intro-image"><Cover media={book.cover} large eager /></div>
+      <div className="book-intro-text">
+        <div className="card-meta"><span className="category">{book.category}</span>{book.series && <span>{book.series}</span>}</div>
+        <h1>{book.title.zh}</h1>
+        {book.title.ja && <p className="featured-ja" lang="ja">{book.title.ja}</p>}
+        <p>{book.description.zh}</p>
+        <ul className="tag-list" aria-label="书籍标签">{book.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul>
+        <div className="featured-actions">
+          <a className="button primary" href={readerLink(book.id, start)}><BookOpen size={18} />{progress.latest ? '继续阅读' : '开始阅读'}</a>
+          <button type="button" className="button outline" aria-pressed={progress.favorite}
+            onClick={() => void updateBookState(book.id, { favorite: !progress.favorite })}>
+            <Bookmark size={17} fill={progress.favorite ? 'currentColor' : 'none'} />{progress.favorite ? '已收藏' : '收藏'}
+          </button>
+        </div>
+        <div className="book-state">
+          <label>阅读状态 <select value={progress.state?.status ?? 'auto'} onChange={(event) =>
+            void updateBookState(book.id, { status: event.target.value as 'auto' | 'later' | 'reading' | 'finished' })}>
+            <option value="auto">自动 · {statusText[progress.status]}</option>
+            <option value="later">想读</option><option value="reading">阅读中</option><option value="finished">已读完</option>
+          </select></label>
+          {progress.latest && <span>{Math.round(progress.percent * 100)}%</span>}
+        </div>
+        {progress.latest && <ProgressBar percent={progress.percent} />}
+      </div>
+    </section>
+    <section className="book-chapters">
+      <div className="collection-heading"><h2>章节目录</h2><p>{book.chapters.length} 篇专题</p></div>
+      <ol>{book.chapters.map((chapter, i) => <li key={chapter.id}>
+        <a href={readerLink(book.id, chapter.id)}>
+          <span className="chapter-number">{i + 1}</span>
+          <span><strong>{chapter.title.zh}</strong><span className="chapter-desc">{chapter.description}</span></span>
+          <span className="chapter-meta"><Clock3 size={15} /> {chapter.minutes} 分钟{chapter.hasJapanese && <span>中 / 日</span>}</span>
+        </a>
+      </li>)}</ol>
+    </section>
+  </main>
+}

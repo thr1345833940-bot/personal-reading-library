@@ -1,8 +1,18 @@
 # 书屿项目操作规范
 
-进入项目时读 [开发进度](PROGRESS.md) 与 [下一项任务](NEXT_TASK.md)，查看当前分支、工作区、最近提交及远程状态。从最近通过验证的节点继续。完成独立节点后运行相关检查，记录结果和下一步，再提交并推送。
+## 续作
 
-- 用 Node 24 和 pnpm 11。依赖锁定在 `pnpm-lock.yaml`。
-- [内容规范](content/README.md) 说明如何新增书、修改正文、登记配图、翻译和维护语义区块 ID。
-- 用 `pnpm content:build` 验证内容，用 `pnpm test` 跑单元测试。构建产物在 `.generated/`，可随时重建。
-- 演示发布只使用适合公开的样例资料。私人正文、标注备份和凭据留在公开仓库之外。
+查看 `git status --short --branch`、当前提交和远程状态，再读 [开发进度](PROGRESS.md) 与 [下一项任务](NEXT_TASK.md)。从最近通过验证的节点继续。目标与状态写入进度，在各独立节点完成相关检查、更新记录、提交和推送。失败和未完成工作写清分支、重现方式及待处理事项。
+
+## 内容操作
+
+按 [内容规范](content/README.md) 新增书、修改正文、登记配图、翻译及维护语义区块 ID。用 [写作研究规范](content/EDITORIAL.md) 校对长篇非虚构内容。中文为母版，日语按区块保持对应。核对译文后才登记该区块的中文版本。预览时重建 `.generated/`，无需为每篇书稿编写程序。
+
+## 检查与发布
+
+- 使用 Node 24 和 pnpm 11，运行 `pnpm install --frozen-lockfile`。
+- 运行 `pnpm test`、`pnpm build`。涉及界面及内容发布的改动也执行 `pnpm test:e2e`，首次执行需要安装 Playwright 的 Chromium 和 WebKit。
+- `main` 会经 [GitHub Actions](.github/workflows/pages.yml) 自动部署。推送后查最新工作流和实际站点，直接打开至少一个章节深链接。
+- 演示发布只使用适合公开的资料。私人正文、个人备份和凭据留在公开仓库之外。仅使用已确认的专用账号操作此仓库。
+
+[产品](PRODUCT.md) · [架构](ARCHITECTURE.md) · [路线图](ROADMAP.md) · [决策](DECISIONS.md) · [已知问题](KNOWN_ISSUES.md)

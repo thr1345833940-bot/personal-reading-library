@@ -1,0 +1,88 @@
+import { useEffect, useId, useRef } from 'react'
+import type { ButtonHTMLAttributes, ReactNode } from 'react'
+import { BookOpen, X } from 'lucide-react'
+import { resourceUrl } from '../lib/resources'
+import type { Language, Media } from '../lib/content-types'
+
+export function Brand() {
+  return <a className="brand" href="#/library" aria-label="书屿书库">
+    <span className="brand-icon"><BookOpen size={21} strokeWidth={1.8} /></span>
+    <span>书屿</span>
+  </a>
+}
+
+export function IconButton({ label, children, className = '', ...props }: ButtonHTMLAttributes<HTMLButtonElement> & {
+  label: string
+  children: ReactNode
+}) {
+  return <button type="button" className={'icon-button ' + className} title={label} aria-label={label} {...props}>
+    {children}
+  </button>
+}
+
+export function Cover({ media, large, eager }: { media: Media; large?: boolean; eager?: boolean }) {
+  return <img
+    className="cover-image"
+    src={resourceUrl(large ? media.src : media.small)}
+    srcSet={large ? `${resourceUrl(media.small)} 540w, ${resourceUrl(media.src)} ${media.width}w` : undefined}
+    sizes={large ? '(max-width: 720px) 92vw, 660px' : undefined}
+    style={{ objectPosition: media.position }}
+    width={media.width}
+    height={media.height}
+    loading={eager ? 'eager' : 'lazy'}
+    alt={media.alt.zh}
+  />
+}
+
+export function ProgressBar({ percent, label = '阅读进度' }: { percent: number; label?: string }) {
+  return <span className="progress-bar" role="progressbar" aria-label={label}
+    aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(percent * 100)}>
+    <span style={{ width: `${percent * 100}%` }} />
+  </span>
+}
+
+export function Empty({ title, children }: { title: string; children?: ReactNode }) {
+  return <div className="empty"><BookOpen size={25} /><h2>{title}</h2>{children && <p>{children}</p>}</div>
+}
+
+export function Modal({ title, onClose, children, className = '' }: {
+  title: string
+  onClose: () => void
+  children: ReactNode
+  className?: string
+}) {
+  const id = useId()
+  const dialog = useRef<HTMLDialogElement>(null)
+  const close = useRef(onClose)
+  close.current = onClose
+  useEffect(() => {
+    const instance = dialog.current
+    const previous = document.activeElement
+    instance?.showModal()
+    return () => {
+      instance?.close()
+      if (previous instanceof HTMLElement && previous.isConnected) previous.focus({ preventScroll: true })
+    }
+  }, [])
+  return <dialog ref={dialog} aria-labelledby={id} className={'dialog ' + className}
+    onCancel={(event) => { event.preventDefault(); close.current() }}
+    onClick={(event) => { if (event.target === event.currentTarget) close.current() }}>
+    <div className="dialog-inner">
+      <header><h2 id={id}>{title}</h2><IconButton label="关闭" onClick={onClose}><X size={20} /></IconButton></header>
+      {children}
+    </div>
+  </dialog>
+}
+
+export function Figure({ media, lang, onOpen }: { media: Media; lang: Language; onOpen: () => void }) {
+  return <figure className="figure">
+    <button type="button" onClick={onOpen} className="figure-image" aria-label="放大图片">
+      <img src={resourceUrl(media.src)} width={media.width} height={media.height} loading="lazy"
+        alt={media.alt[lang] ?? media.alt.zh} />
+    </button>
+    <figcaption>
+      {media.caption[lang] ?? media.caption.zh}
+      <span>{media.sourceUrl ? <a href={media.sourceUrl} target="_blank" rel="noreferrer">{media.credit}</a> : media.credit}</span>
+    </figcaption>
+  </figure>
+}
