@@ -37,6 +37,11 @@ export interface ChapterSummary {
   hasJapanese: boolean
 }
 
+export interface EpubPaths {
+  zh: string
+  ja?: string
+}
+
 export interface Book {
   id: string
   title: LocalizedText
@@ -48,6 +53,7 @@ export interface Book {
   cover: Media
   featured: boolean
   chapters: ChapterSummary[]
+  epubs?: EpubPaths
 }
 
 export interface Catalog {

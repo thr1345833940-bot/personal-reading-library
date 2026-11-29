@@ -216,6 +216,7 @@ select { cursor: pointer; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; padding: 0; margin: 15px 0 19px; }
 .tag-list li { color: var(--muted); background: var(--soft); border-radius: 4px; padding: 3px 8px; font-size: 0.85rem; }
 .book-state { display: flex; align-items: center; gap: 12px; margin: 12px 0 7px; color: var(--muted); font-size: 0.87rem; }
+.book-epubs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .book-chapters { margin: 45px 0 56px; }
 .book-chapters ol { list-style: none; padding: 0; border-top: 1px solid var(--line); }
 .book-chapters li > a {

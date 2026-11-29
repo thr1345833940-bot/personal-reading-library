@@ -10,6 +10,12 @@
 
 朗读依赖当前浏览器能调用的设备本地中日语音，阅读显示和朗读语言可分别设置。设备兼容情况见 [已知问题](KNOWN_ISSUES.md)。
 
+## 下载 EPUB
+
+打开书籍页，选择 **中文 EPUB** 或 **日文 EPUB**。每份文件含整本书的目录、正文、配图、图注、脚注和资料来源。日文版在各章齐备后提供，待核对的译文会在相应区块提示。
+
+本地运行 `pnpm content:build` 可从书稿生成 `.generated/public/library/epub/` 下的文件。`pnpm build` 同时把下载放入 `dist/library/epub/`。新书与修订均沿用这套流程。
+
 ## 运行与验证
 
 需要 Node.js 24 和 pnpm 11。

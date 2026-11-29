@@ -1,5 +1,13 @@
 # 开发进度
 
+## P2 电子书导出
+
+- 书籍页提供按语种下载的 EPUB 3，沿用站点的 Markdown、章节、图片、脚注及参考文献。本轮三本示例共生成六份文件。新版中文触发的待复核译文会在日文 EPUB 保留提示。
+- 本地通过 9 项单元测试和 24 项浏览器端到端测试。下载测试覆盖桌面 Chromium、手机 Chromium、iPhone 尺寸 WebKit 和 iPad 尺寸 WebKit。
+- 六份 EPUB 均通过 EPUBCheck 5.4.0，零错误和警告。发布工作流现在自动复验每份文件。[部署工作流](https://github.com/thr1345833940-bot/personal-reading-library/actions/workflows/pages.yml)
+- 用独立的 Foliate JS 阅读器打开《海底的互联网》中日两份文件，在桌面 Chromium 和 iPhone 尺寸 WebKit 中检查两个章节的目录跳转、图片解码、脚注往返链接、MathML 和日文 Ruby。[Foliate JS](https://github.com/johnfactotum/foliate-js)
+- 当前环境仍缺少真机，iOS Safari、Android Chrome 的朗读和微信读书导入继续待验收。私人托管验证范围已补充 EPUB 下载及字节范围请求。
+
 ## 第一阶段已发布
 
 - [公开示例站](https://thr1345833940-bot.github.io/personal-reading-library/) · [GitHub 仓库](https://github.com/thr1345833940-bot/personal-reading-library)

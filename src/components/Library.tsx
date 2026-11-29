@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { BookOpen, Bookmark, ChevronDown, Clock3, Search, SlidersHorizontal, X } from 'lucide-react'
+import { BookOpen, Bookmark, ChevronDown, Clock3, Download, Search, SlidersHorizontal, X } from 'lucide-react'
 import { Brand, Cover, Empty, IconButton, ProgressBar } from './common'
 import type { Book, SearchPassage } from '../lib/content-types'
-import { bookIndex, bookMatches, catalog, searchExcerpt, searchPassages } from '../lib/resources'
+import { bookIndex, bookMatches, catalog, resourceUrl, searchExcerpt, searchPassages } from '../lib/resources'
 import { bookProgress, updateBookState } from '../lib/personal'
 import { bookLink, libraryLink, notesLink, readerLink } from '../lib/routes'
 import type { Route } from '../lib/routes'
@@ -239,6 +239,10 @@ export function BookOverview({ book }: { book: Book }) {
           {progress.latest && <span>{Math.round(progress.percent * 100)}%</span>}
         </div>
         {progress.latest && <ProgressBar percent={progress.percent} />}
+        {book.epubs && <nav className="book-epubs" aria-label="下载 EPUB">
+          <a className="button outline" download href={resourceUrl(book.epubs.zh)}><Download size={16} />中文 EPUB</a>
+          {book.epubs.ja && <a className="button outline" download href={resourceUrl(book.epubs.ja)}><Download size={16} />日文 EPUB</a>}
+        </nav>}
       </div>
     </section>
     <section className="book-chapters">

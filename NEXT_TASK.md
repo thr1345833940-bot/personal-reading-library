@@ -1,12 +1,12 @@
 # 下一项任务
 
-## 补齐真机语音验收
+## 补齐真机朗读与电子书导入
 
-第一个公开版本已发布，先看 [开发进度](PROGRESS.md)、`git status --short --branch` 和最近的发布记录。目标是获得 iOS Safari 和 Android Chrome 的实测结果，并根据结果修复公开阅读器的兼容问题。
+从 [开发进度](PROGRESS.md)、`git status --short --branch` 和最新发布记录恢复。公开书籍页已提供 EPUB 入口，构建和校验方法见 [内容规范](content/README.md)。
 
-1. 用设备打开 [海面之下，一束光](https://thr1345833940-bot.github.io/personal-reading-library/#/read/subsea-networks/light-underwater/glass)，记录操作系统、浏览器和已安装的两种系统语音。
-2. 分别实际播放中日文，测试从当前区块及选区起播、暂停恢复、倍速、自动下一段和刷新后接续。核对阅读器的显示语种可以独立切换。
-3. 在 [已知问题](KNOWN_ISSUES.md) 附上复现条件。代码修复须重新运行单测、生产构建、浏览器测试和公开站检查，再提交推送。
-4. 如果当前会话缺少移动系统或设备，将真机验证保留为待完成。可先用公开样例加一个读取同一 Markdown、沿用目录与图片媒体数据的 EPUB 3 导出原型，验收章节、脚注和图注可在电子书阅读器打开。
+1. 在 iOS Safari 和 Android Chrome 打开 [海面之下，一束光](https://thr1345833940-bot.github.io/personal-reading-library/#/read/subsea-networks/light-underwater/glass)。分别实际播放中日文，测试从区块及选区起播、暂停恢复、换速、跳段和刷新断点。记录系统、浏览器和语音。
+2. 在可用的微信读书账号和设备导入 [《海底的互联网》书籍页](https://thr1345833940-bot.github.io/personal-reading-library/#/book/subsea-networks) 的中日 EPUB。检查目录、配图、脚注、公式及日文 Ruby。把实际结果和复现条件写入 [已知问题](KNOWN_ISSUES.md)。
+3. 若仍无法接入设备，推进增量翻译。复用构建器的区块状态，生成可交给 AI 的待翻译与待复核清单，包含书籍、章节、区块 ID、中文原文及源哈希。验证改动一处母版只提取对应区块。
+4. 确认私人托管方式后，先用公开样例从各入口验收认证，再迁移正文和导入个人备份。具体验证范围见 [部署决策](DECISIONS.md)。
 
-正式私人内容的托管与访问人群由用户确认。可从 [部署决策](DECISIONS.md) 继续评估候选方案。
+每个独立节点完成后运行相应测试、记录结果、提交并推送。

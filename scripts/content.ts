@@ -5,6 +5,7 @@ import { createRequire } from 'node:module'
 import sharp from 'sharp'
 import { contentHash, splitBlocks } from './blocks'
 import { createCompiler } from './markdown'
+import { writeEpubs } from './epub'
 import { bookSpec, japaneseSpec, translationSpec } from './spec'
 import type { BookSpec } from './spec'
 import type { Block, Book, Catalog, Chapter, Media, SearchPassage, TranslationStatus } from '../src/lib/content-types'
@@ -136,6 +137,7 @@ async function writeNotices(stage: string) {
     ['scheduler', join(dirname(reactDom.resolve('scheduler/package.json')), 'LICENSE')],
     ['Kuromoji.js (build only)', join(root, 'node_modules/kuromoji/LICENSE-2.0.txt')],
     ['IPADIC (build only)', join(root, 'node_modules/kuromoji/NOTICE.md')],
+    ['fflate (build only)', join(root, 'node_modules/fflate/LICENSE')],
   ] as const
   const licenses = await Promise.all(entries.map(async ([name, file]) => name + '\n\n' + await readFile(file, 'utf8')))
   await writeFile(join(stage, 'public/third-party-notices.txt'), licenses.join('\n\n--------------------\n\n'))
@@ -212,6 +214,14 @@ async function build() {
         }
       }
     }
+    const modified = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')
+    let editionCount = 0
+    for (const book of catalog.books) {
+      const chapters = book.chapters.map((chapter) => lookup(chaptersMap, book.id + '/' + chapter.id, book.id))
+      book.epubs = await writeEpubs(join(stage, 'public'), book, chapters, modified)
+      editionCount += Object.keys(book.epubs).length
+    }
+
     await Promise.all([
       writeJson(join(stage, 'catalog.json'), catalog),
       writeJson(join(stage, 'public/library/search.json'), search),
@@ -220,7 +230,7 @@ async function build() {
     await writeNotices(stage)
     await rm(output, { recursive: true, force: true })
     await rename(stage, output)
-    console.log(`书库构建完成：${books.length} 本书，${chaptersMap.size} 章，${search.length} 个语种区块。`)
+    console.log(`书库构建完成：${books.length} 本书，${chaptersMap.size} 章，${search.length} 个语种区块，${editionCount} 个 EPUB。`)
   } finally {
     await rm(stage, { recursive: true, force: true })
   }

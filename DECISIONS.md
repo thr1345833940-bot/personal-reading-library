@@ -8,14 +8,16 @@
 
 ## 私人馆藏的迁移候选
 
-- 使用单独的私有内容仓库构建同一份 `dist/`，部署到 Cloudflare Workers 静态资源，并在 Worker 级启用 Access，只允许指定身份访问。覆盖生产和预览地址。从未登录的浏览器逐一验证 HTML、章节 JSON、搜索索引和媒体的访问限制。确认账号、权限和费用后再迁移真实资料。[Cloudflare Access](https://developers.cloudflare.com/workers/configuration/cloudflare-access/)
+- 使用单独的私有内容仓库构建同一份 `dist/`，部署到 Cloudflare Workers 静态资源，并在 Worker 级启用 Access，只允许指定身份访问。覆盖生产和预览地址。从未登录的浏览器逐一验证 HTML、章节 JSON、搜索索引、媒体和 EPUB 下载的访问限制。确认账号、权限和费用后再迁移真实资料。[Cloudflare Access](https://developers.cloudflare.com/workers/configuration/cloudflare-access/)
 - 若读物只需在自己的设备访问，可在常开的自有机器运行静态服务，用 Tailscale Serve 向授权的 tailnet 设备提供 HTTPS。此方案依赖设备在线，并需要管理 tailnet 成员和访问规则。[Tailscale Serve](https://tailscale.com/docs/features/tailscale-serve)
+
+私人托管的验收可先用公开示例。用匿名会话从生产域名、预览域名和备用入口直接请求上述资源，确认应用只返回认证入口或拒绝响应；对 EPUB 额外用 `Range: bytes=0-63` 验证响应。再用允许和未获授权的身份分别检查访问。已经下载的 EPUB 由持有者保管。
 
 切换域名会改变浏览器的存储来源。迁移前从旧站导出个人备份，再在新站导入。
 
 ## Markdown 区块与自然译文
 
-中文母版可独立编辑，翻译可保留自然段落和语序。共享 ID 和哈希负责对应关系，段落和字符偏移用于辅助定位。后续 EPUB 构建可以沿用相同 Markdown、书籍资料、图注与校验逻辑，独立生成导航、样式和资源包。
+中文母版可独立编辑，翻译可保留自然段落和语序。共享 ID 和哈希负责对应关系，段落和字符偏移用于辅助定位。EPUB 沿用相同 Markdown、书籍资料、图注与校验逻辑，并生成适合离线阅读的导航、样式和资源包。为便于阅读器兼容，包内使用 JPEG 或 PNG 图像与原生 MathML。
 
 ## 本地个人数据和语音
 

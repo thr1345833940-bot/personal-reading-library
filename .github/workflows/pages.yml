@@ -29,6 +29,18 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
       - run: pnpm build
+      - name: Validate EPUB packages
+        shell: bash
+        run: |
+          archive="$RUNNER_TEMP/epubcheck-5.4.0.zip"
+          curl --fail --silent --show-error --location --retry 3 --max-time 60 \
+            --output "$archive" https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip
+          printf '%s  %s\n' 33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c "$archive" | sha256sum --check
+          unzip -q "$archive" -d "$RUNNER_TEMP"
+          shopt -s nullglob
+          for book in dist/library/epub/*.epub; do
+            java -jar "$RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar" --failonwarnings "$book"
+          done
       - run: pnpm exec playwright install --with-deps chromium webkit
       - run: pnpm test:e2e
       - name: Upload web files
