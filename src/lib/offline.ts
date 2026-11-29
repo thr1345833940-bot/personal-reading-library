@@ -53,7 +53,10 @@ export async function saveOfflineBook(book: Book) {
     for (const chapter of book.chapters) {
       const { url, response } = await download(`library/books/${book.id}/${chapter.id}.json`)
       const data: Chapter = await response.clone().json()
-      for (const block of data.blocks) for (const figure of block.figures) figures.add(figure.src)
+      for (const block of data.blocks) for (const figure of block.figures) {
+        figures.add(figure.src)
+        figures.add(figure.small)
+      }
       await cache.put(url, response)
     }
     for (const path of figures) {

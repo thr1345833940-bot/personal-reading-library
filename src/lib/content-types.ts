@@ -96,6 +96,7 @@ export interface Chapter {
 
 export interface GlossaryEntry {
   term: string
+  aliases?: string[]
   origin: { language: string; word: string } | null
   meaning: string
   note?: string

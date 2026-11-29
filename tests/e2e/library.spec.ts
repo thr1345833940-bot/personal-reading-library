@@ -120,6 +120,22 @@ test('阅读进度、语种位置、Ruby 与双语布局', async ({ page }) => {
   await page.getByRole('button', { name: '记住了' }).click()
   await expect(page.getByRole('status').filter({ hasText: '1 天后复习' })).toBeVisible()
   await expect(page.getByRole('heading', { name: '待复习词汇已完成' })).toBeVisible()
+  await page.getByRole('combobox', { name: '词汇', exact: true }).selectOption('dictionary')
+  const dictionarySearch = page.getByRole('searchbox', { name: '搜索词汇' })
+  for (const word of ['がらす', 'ｶﾞﾗｽ', 'glas', '玻璃']) {
+    await dictionarySearch.fill(word)
+    await expect(page.getByRole('heading', { name: 'ガラス', exact: true })).toBeVisible()
+    await expect(page.getByText('荷兰语 · glas', { exact: true })).toBeVisible()
+  }
+  await page.getByRole('button', { name: '收藏词汇', exact: true }).click()
+  await page.getByRole('combobox', { name: '词汇', exact: true }).selectOption('starred')
+  const newWord = page.locator('.study-terms li').filter({ has: page.getByRole('heading', { name: 'ガラス', exact: true }) })
+  await newWord.getByRole('link', { name: '查看书内用例' }).click()
+  await page.locator('.search-results').getByRole('link', { name: /ガラスで情報を運ぶ/ }).click()
+  await expect(page).toHaveURL(/\/glass\?lang=ja/)
+  await page.locator('#glass').getByRole('button', { name: '查询 ガラス' }).first().click()
+  await expect(page.getByRole('dialog').getByText('这里指海底光纤内部传输光信号的玻璃材料。')).toBeVisible()
+  await expect(page.getByRole('dialog').getByRole('button', { name: '已收藏词汇' })).toBeVisible()
 })
 
 test('图片、公式、脚注与目录跳转', async ({ page }) => {
@@ -178,6 +194,20 @@ test('选区高亮、笔记、书签与新浏览器备份恢复', async ({ page,
   const exported = JSON.parse(await readFile((await (await tasksDownload).path())!, 'utf8'))
   expect(exported).toMatchObject({ format: 'shuyu-research-tasks', tasks: [{ category: 'fact',
     note: '核对光纤通信的资料与单位', anchor: { bookId: 'subsea-networks', blockId: 'message' } }] })
+  const resultFile = {
+    name: 'research-results.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({
+      format: 'shuyu-research-results', version: 1,
+      results: [{ id: exported.tasks[0].id, basedOn: exported.tasks[0].updatedAt,
+        outcome: { summary: '用 ITU 的海底光缆建议书复核计量单位。', sources: [{ title: 'ITU 建议书', url: 'https://www.itu.int/rec/T-REC-G.971' }] } }],
+    })),
+  }
+  const resultInput = page.getByLabel('选择研究结果文件')
+  await resultInput.setInputFiles(resultFile)
+  await expect(page.getByRole('status').filter({ hasText: '已导入 1 条研究结果' })).toBeVisible()
+  await page.getByText('研究结果', { exact: true }).click()
+  await expect(page.getByRole('link', { name: 'ITU 建议书' })).toBeVisible()
+  await resultInput.setInputFiles(resultFile)
+  await expect(page.getByRole('status').filter({ hasText: '另有 1 条任务已变更' })).toBeVisible()
   await page.getByRole('button', { name: '标记完成' }).click()
   await expect(page.getByRole('button', { name: '导出研究任务' })).toBeDisabled()
   await page.getByLabel('处理状态').selectOption('done')
@@ -194,6 +224,8 @@ test('选区高亮、笔记、书签与新浏览器备份恢复', async ({ page,
     await imported.getByLabel('选择备份文件').setInputFiles(file)
     await expect(imported.locator('.note-card')).toHaveCount(3)
     await expect(imported.getByText('核对光纤通信的资料与单位')).toBeVisible()
+    await imported.getByText('研究结果', { exact: true }).click()
+    await expect(imported.getByText('用 ITU 的海底光缆建议书复核计量单位。')).toBeVisible()
     await imported.locator('.note-card').filter({ hasText: '核对光纤通信的资料与单位' }).getByRole('link', { name: '查看原文' }).click()
     await expect(imported).toHaveURL(/\/message\?note=/)
     await expect(imported.locator('#message .block-note-count')).toHaveText('3')

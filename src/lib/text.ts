@@ -13,3 +13,7 @@ export function cleanText(text: string) {
 export function normalizeSearch(text: string) {
   return text.normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()
 }
+
+export function normalizeGlossarySearch(text: string) {
+  return normalizeSearch(text).replace(/[ぁ-ゖ]/gu, (kana) => String.fromCharCode(kana.charCodeAt(0) + 0x60))
+}

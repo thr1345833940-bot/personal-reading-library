@@ -11,7 +11,7 @@ test('已保存书籍可以在网站网络中断后重新打开', async ({ page 
   }
   const prefix = '/personal-reading-library/'
   const server = createServer(async (request, response) => {
-    if (disconnected) { request.socket.destroy(); return }
+    if (disconnected) return
     const pathname = new URL(request.url!, 'http://localhost').pathname
     const relative = pathname.startsWith(prefix) ? pathname.slice(prefix.length) || 'index.html' : ''
     if (!relative || relative.includes('..')) { response.writeHead(404).end(); return }

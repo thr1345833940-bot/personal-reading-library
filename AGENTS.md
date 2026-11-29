@@ -8,6 +8,8 @@
 
 按 [内容规范](content/README.md) 新增书、修改正文、登记配图、翻译及维护语义区块 ID。用 [写作研究规范](content/EDITORIAL.md) 校对长篇非虚构内容。中文为母版，日语按区块保持对应。核对译文后才登记该区块的中文版本。预览时重建 `.generated/`，无需为每篇书稿编写程序。
 
+处理用户导出的标注任务时，沿用任务编号和导出的更新时间，按 [研究结果交接](content/EDITORIAL.md#研究结果交接) 交付可回填的 JSON。私人标注及其研究文件保存在仓库之外。
+
 ## 检查与发布
 
 - 使用 Node 24 和 pnpm 11，运行 `pnpm install --frozen-lockfile`。

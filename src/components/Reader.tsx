@@ -5,7 +5,7 @@ import {
   List, Moon, NotebookPen, Pause, Play, SkipBack, SkipForward, Square, Sun, TextCursorInput, Type, X,
 } from 'lucide-react'
 import 'katex/dist/katex.min.css'
-import { Figure, IconButton, Modal, ProgressBar } from './common'
+import { Figure, GlossaryDefinition, IconButton, Modal, ProgressBar } from './common'
 import { NoteEditor } from './Notes'
 import type { Block, Book, Chapter, GlossaryEntry, Language, Media, Passage, ReadingMode } from '../lib/content-types'
 import { bookIndex, loadChapter, loadGlossary, resourceUrl } from '../lib/resources'
@@ -139,37 +139,35 @@ type GlossaryTarget = {
 
 function Glossary({ target, onClose, chapter }: { target: GlossaryTarget; onClose: () => void; chapter: Chapter }) {
   const data = usePersonal()
-  const record = data.vocabulary.find((entry) => entry.id === target.term)
   const [lookup, setLookup] = useState<{ entry?: GlossaryEntry; error?: string }>()
+  const keyword = lookup?.entry?.term ?? target.term
+  const record = data.vocabulary.find((entry) => entry.id === keyword)
   useEffect(() => {
     let current = true
+    function result(found: { entry?: GlossaryEntry; error?: string }) {
+      if (!current) return
+      setLookup(found)
+      const key = found.entry?.term ?? target.term
+      const previous = getPersonal().vocabulary.find((entry) => entry.id === key)
+      void savePersonal('vocabulary', {
+        ...previous, id: key, bookId: chapter.bookId, chapterId: chapter.id, blockId: target.blockId,
+        excerpt: target.excerpt, context: target.context?.slice(0, 1000),
+        starred: previous?.starred ?? false, updatedAt: Date.now(),
+      })
+    }
     void loadGlossary().then(
-      (terms) => { if (current) setLookup({ entry: terms.find((value) => value.term === target.term) }) },
-      () => { if (current) setLookup({ error: '词库暂时无法载入。' }) },
+      (terms) => result({ entry: terms.find((value) => value.term === target.term) ??
+        terms.find((value) => value.aliases?.includes(target.term)) }),
+      () => result({ error: '词库暂时无法载入。' }),
     )
-    const previous = getPersonal().vocabulary.find((entry) => entry.id === target.term)
-    void savePersonal('vocabulary', {
-      ...previous, id: target.term, bookId: chapter.bookId, chapterId: chapter.id, blockId: target.blockId,
-      excerpt: target.excerpt, context: target.context?.slice(0, 1000),
-      starred: previous?.starred ?? false, updatedAt: Date.now(),
-    })
     return () => { current = false }
   }, [target, chapter])
-  const entry = lookup?.entry
   return <Modal title={target.term} onClose={onClose} className="glossary-dialog">
-    {!lookup ? <p role="status">正在查询…</p> : lookup.error ? <p role="alert">{lookup.error}</p> : <>
-      <dl className="glossary-details">
-        <dt>词源</dt><dd>{entry?.origin ? `${entry.origin.language} · ${entry.origin.word}` : '词源未确认'}</dd>
-        <dt>中文含义</dt><dd>{entry?.meaning ?? '本地词库暂无释义。'}</dd>
-        <dt>本段含义</dt><dd>{target.context ?? '暂无人工核对的本段释义。'}</dd>
-      </dl>
-      {target.excerpt && <blockquote className="quote-preview" lang="ja">{target.excerpt}</blockquote>}
-      {entry?.note && <p>{entry.note}</p>}
-      {entry?.sources.map((source) => <p className="glossary-source" key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.title}</a></p>)}
-    </>}
-    <button type="button" className="button outline" aria-pressed={record?.starred ?? false} onClick={() => {
+    {!lookup ? <p role="status">正在查询…</p> : lookup.error ? <p role="alert">{lookup.error}</p>
+      : <GlossaryDefinition entry={lookup.entry} context={target.context ?? '暂无人工核对的本段释义。'} excerpt={target.excerpt} />}
+    <button type="button" className="button outline" aria-pressed={record?.starred ?? false} disabled={!lookup} onClick={() => {
       void savePersonal('vocabulary', {
-        ...record, id: target.term, bookId: chapter.bookId, chapterId: chapter.id, blockId: target.blockId,
+        ...record, id: keyword, bookId: chapter.bookId, chapterId: chapter.id, blockId: target.blockId,
         excerpt: target.excerpt, context: target.context?.slice(0, 1000), starred: !record?.starred, updatedAt: Date.now(),
       })
     }}><Bookmark size={17} fill={record?.starred ? 'currentColor' : 'none'} />{record?.starred ? '已收藏词汇' : '收藏词汇'}</button>

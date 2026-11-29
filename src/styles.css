@@ -238,6 +238,10 @@ select { cursor: pointer; }
 .note-meta span { color: var(--muted); }
 .note-card blockquote, .quote-preview { padding: 9px 12px; margin: 9px 0 12px; border-left: 3px solid var(--accent); background: var(--soft); font-size: 0.95rem; overflow-wrap: anywhere; }
 .note-card > p { margin-bottom: 9px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.research-result { padding: 6px 0; font-size: 0.92rem; overflow-wrap: anywhere; }
+.research-result summary { color: var(--accent); cursor: pointer; }
+.research-result p { white-space: pre-wrap; }
+.research-result ul { padding-inline-start: 1.4em; }
 .note-card .unplaced { font-size: 0.86rem; color: var(--error); }
 .note-actions { display: flex; align-items: center; gap: 4px; font-size: 0.875rem; }
 .note-actions a { margin-right: 10px; }

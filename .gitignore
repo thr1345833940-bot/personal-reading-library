@@ -10,3 +10,5 @@ test-results/
 .env.*
 !.env.example
 *.library-backup.json
+shuyu-research-tasks*.json
+shuyu-research-results*.json

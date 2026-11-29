@@ -23,7 +23,7 @@ pnpm content:translations subsea-networks/light-underwater
 
 省略区块参数会登记该章全部现有译文，适用于首次完成整章翻译。母版改动后，相关译文会在构建中标记为过时。全章共用的脚注或链接定义改动会提示重查本章。可在 `ja.meta.json` 的 `context` 按区块、词条补写本段的中文词义。
 
-振假名由构建时的 Kuromoji + IPADIC 分词生成，专名和术语读音可写入 `content/japanese/glossary.json` 的 `readings`。词源和释义写在同文件的 `glossary`，附资料链接。无把握的词源可填 `null`。两类数据均在日语母版之外。
+振假名由构建时的 Kuromoji + IPADIC 分词生成，专名和术语读音可写入 `content/japanese/glossary.json` 的 `readings`。词源和释义写在同文件的 `glossary`，附资料链接。可在 `aliases` 记录经核对的异体写法，供词典检索和正文别名匹配。无把握的词源可填 `null`。两类数据均在日语母版之外。
 
 ## 支持的正文写法
 

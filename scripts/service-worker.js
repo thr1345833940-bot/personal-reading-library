@@ -28,14 +28,26 @@ self.addEventListener('activate', (event) => {
   })())
 })
 
-async function offlineResource(request) {
+async function offlineResource(book, request) {
   const index = await caches.open(saved)
-  for (const pointer of await index.keys()) {
-    const meta = await index.match(pointer)
-    if (!meta) continue
-    const { cacheName } = await meta.json()
-    const response = await caches.match(request, { cacheName })
-    if (response) return response
+  const meta = await index.match(publicUrl('.offline/' + book))
+  if (!meta) return
+  const { cacheName } = await meta.json()
+  return caches.match(request, { cacheName })
+}
+
+async function networkFirst(request, fallback) {
+  const unavailable = () => fallback ?? new Response('Offline', { status: 503 })
+  if (!fallback) return fetch(request).catch(unavailable)
+  const controller = new AbortController()
+  let timer
+  try {
+    return await Promise.race([
+      fetch(request, { signal: controller.signal }).then((response) => response.status >= 500 ? fallback : response).catch(unavailable),
+      new Promise((resolve) => { timer = setTimeout(() => { controller.abort(); resolve(fallback) }, 1200) }),
+    ])
+  } finally {
+    clearTimeout(timer)
   }
 }
 
@@ -46,17 +58,16 @@ self.addEventListener('fetch', (event) => {
   const relative = url.pathname.slice(scopePath.length)
   const navigation = request.mode === 'navigate' && (relative === '' || relative === 'index.html')
   const staticFile = files.includes(relative)
-  const bookFile = /^library\/(?:books|media)\//.test(relative)
-  if (!navigation && !staticFile && !bookFile) return
+  const book = /^library\/(?:books|media)\/([^/]+)\//.exec(relative)?.[1]
+  if (!navigation && !staticFile && !book) return
 
   event.respondWith((async () => {
-    try { return await fetch(request) } catch {
-      const fallback = navigation
-        ? await caches.match(publicUrl('index.html'), { cacheName: shell })
-        : staticFile
-          ? await caches.match(publicUrl(relative), { cacheName: shell })
-          : await offlineResource(request)
-      return fallback ?? new Response('Offline', { status: 503 })
-    }
+    const fallback = navigation
+      ? await caches.match(publicUrl('index.html'), { cacheName: shell })
+      : staticFile
+        ? await caches.match(publicUrl(relative), { cacheName: shell })
+        : await offlineResource(book, request)
+    if (fallback && (relative.startsWith('assets/') || self.navigator.onLine === false)) return fallback
+    return networkFirst(request, fallback)
   })())
 })

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Bookmark, Download, Highlighter, NotebookPen, Upload } from 'lucide-react'
 import { Empty, Modal } from './common'
 import { bookIndex, catalog, loadChapter } from '../lib/resources'
-import { downloadBackup, newest, noteTypes, restoreBackup, savePersonal } from '../lib/personal'
+import { downloadBackup, importResearchResults, isResearchTask, newest, noteTypes, restoreBackup, savePersonal } from '../lib/personal'
 import type { Anchor, Annotation, NoteCategory } from '../lib/personal'
 import { readerLink } from '../lib/routes'
 import { usePersonal } from '../lib/use-personal'
@@ -14,8 +14,6 @@ import { syncPersonal } from '../lib/sync'
 
 const labels = { highlight: '高亮', note: '笔记', bookmark: '书签' }
 const icons = { highlight: Highlighter, note: NotebookPen, bookmark: Bookmark }
-const workflows: NoteCategory[] = ['question', 'research', 'fact', 'edit', 'redundancy']
-const isTask = (entry: Annotation) => entry.kind === 'note' && workflows.includes(entry.category)
 
 export function NoteEditor({ anchor, existing, onClose, onSave }: {
   anchor: Anchor; existing?: Annotation; onClose: () => void; onSave: (message: string) => void
@@ -31,7 +29,8 @@ export function NoteEditor({ anchor, existing, onClose, onSave }: {
       setPending(true)
       const now = Date.now()
       await savePersonal('annotations', {
-        id: existing?.id ?? crypto.randomUUID(), kind, category, body: body.trim(), anchor, createdAt: existing?.createdAt ?? now, updatedAt: now, workflow: existing?.workflow,
+        id: existing?.id ?? crypto.randomUUID(), kind, category, body: body.trim(), anchor, createdAt: existing?.createdAt ?? now, updatedAt: now,
+        workflow: existing?.workflow, researchResult: existing?.researchResult,
       })
       onSave(existing ? '标注已更新' : '笔记已保存')
     }}>
@@ -61,6 +60,7 @@ export function Notes({ initialBook }: { initialBook?: string }) {
   const [status, setStatus] = useState('')
   const [resolution, setResolution] = useState<Record<string, boolean>>({})
   const input = useRef<HTMLInputElement>(null)
+  const researchInput = useRef<HTMLInputElement>(null)
 
   useEffect(() => {
     const chapters = new Map<string, ReturnType<typeof loadChapter>>()
@@ -83,8 +83,8 @@ export function Notes({ initialBook }: { initialBook?: string }) {
 
   const filtered = records.filter((entry) => (!book || entry.anchor.bookId === book) &&
     (!type || entry.kind === type || (entry.kind === 'note' && entry.category === type)) &&
-    (!workflow || (isTask(entry) && (entry.workflow ?? 'open') === workflow)))
-  const tasks = filtered.filter((entry) => isTask(entry) && entry.workflow !== 'done')
+    (!workflow || (isResearchTask(entry) && (entry.workflow ?? 'open') === workflow)))
+  const tasks = filtered.filter((entry) => isResearchTask(entry) && entry.workflow !== 'done')
   const addedBooks = [...new Set(records.map((record) => record.anchor.bookId))].filter((id) => !bookIndex.has(id))
 
   return <main id="main" className="notes-page container">
@@ -127,10 +127,22 @@ export function Notes({ initialBook }: { initialBook?: string }) {
       <button type="button" className="button outline" disabled={!tasks.length} onClick={() => {
         downloadJson({ format: 'shuyu-research-tasks', version: 1, tasks: tasks.map((entry) => ({
           id: entry.id, category: entry.category, categoryLabel: noteTypes[entry.category], note: entry.body,
-          anchor: entry.anchor, anchorResolved: resolution[entry.id] ?? null, updatedAt: entry.updatedAt,
+          anchor: entry.anchor, anchorResolved: resolution[entry.id] ?? null, updatedAt: entry.updatedAt, researchResult: entry.researchResult,
         })) }, 'shuyu-research-tasks.json')
         setStatus(`已导出 ${tasks.length} 条待处理研究任务。`)
       }}><Download size={16} />导出研究任务</button>
+      <button type="button" className="button outline" onClick={() => researchInput.current?.click()}>
+        <Upload size={16} />导入研究结果
+      </button>
+      <input className="sr-only" ref={researchInput} type="file" accept=".json,application/json" aria-label="选择研究结果文件" onChange={async (event) => {
+        const file = event.currentTarget.files?.[0]
+        event.currentTarget.value = ''
+        if (!file) return
+        try {
+          const { applied, skipped } = await importResearchResults(file)
+          setStatus(`已导入 ${applied} 条研究结果。${skipped ? `另有 ${skipped} 条任务已变更、已完成或不存在，已跳过。` : ''}`)
+        } catch (error) { setStatus(error instanceof Error ? error.message : '导入失败。') }
+      }} />
     </div>
     {filtered.length ? <ol className="notes-list">{filtered.map((record) => {
       const Icon = icons[record.kind]
@@ -139,15 +151,22 @@ export function Notes({ initialBook }: { initialBook?: string }) {
       return <li className="note-card" key={record.id}>
         <div className="note-meta"><Icon size={17} />
           <strong>{record.kind === 'note' ? noteTypes[record.category] : labels[record.kind]}</strong>
-          {isTask(record) && <span>{record.workflow === 'done' ? '已完成' : '待处理'}</span>}
+          {isResearchTask(record) && <span>{record.workflow === 'done' ? '已完成' : '待处理'}</span>}
           <span>{target?.title.zh ?? record.anchor.bookId}{chapter ? ' · ' + chapter.title.zh : ''}</span>
         </div>
         {record.anchor.quote && <blockquote lang={record.anchor.language}>{cleanText(record.anchor.quote)}</blockquote>}
         {record.body && <p>{record.body}</p>}
+        {record.researchResult && <details className="research-result">
+          <summary>研究结果</summary>
+          <p>{record.researchResult.summary}</p>
+          {record.researchResult.sources.length > 0 && <ul>{record.researchResult.sources.map((source, index) => <li key={source.url + index}>
+            <a href={source.url} target="_blank" rel="noreferrer">{source.title}</a>
+          </li>)}</ul>}
+        </details>}
         {resolution[record.id] === false && <p className="unplaced">原文位置待确认。标注及引用已保留。</p>}
         <div className="note-actions">
           {chapter && <a href={readerLink(record.anchor.bookId, record.anchor.chapterId, record.anchor.blockId, { note: record.id })}>查看原文</a>}
-          {isTask(record) && <button type="button" className="button subtle" onClick={() =>
+          {isResearchTask(record) && <button type="button" className="button subtle" onClick={() =>
             void savePersonal('annotations', { ...record, workflow: record.workflow === 'done' ? 'open' : 'done', updatedAt: Date.now() })}>
             {record.workflow === 'done' ? '重新打开' : '标记完成'}
           </button>}

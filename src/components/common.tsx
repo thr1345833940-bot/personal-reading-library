@@ -2,7 +2,7 @@ import { useEffect, useId, useRef } from 'react'
 import type { ButtonHTMLAttributes, ReactNode } from 'react'
 import { BookOpen, X } from 'lucide-react'
 import { resourceUrl } from '../lib/resources'
-import type { Language, Media } from '../lib/content-types'
+import type { GlossaryEntry, Language, Media } from '../lib/content-types'
 
 export function Brand() {
   return <a className="brand" href="#/library" aria-label="书屿书库">
@@ -43,6 +43,20 @@ export function ProgressBar({ percent, label = '阅读进度' }: { percent: numb
 
 export function Empty({ title, children }: { title: string; children?: ReactNode }) {
   return <div className="empty"><BookOpen size={25} /><h2>{title}</h2>{children && <p>{children}</p>}</div>
+}
+
+export function GlossaryDefinition({ entry, context, excerpt }: { entry?: GlossaryEntry; context?: string; excerpt?: string }) {
+  return <>
+    <dl className="glossary-details">
+      <dt>词源</dt><dd>{entry?.origin ? entry.origin.language + ' · ' + entry.origin.word : '词源未确认'}</dd>
+      <dt>中文含义</dt><dd>{entry?.meaning ?? '本地词库暂无释义。'}</dd>
+      {!!entry?.aliases?.length && <><dt>其他写法</dt><dd>{entry.aliases.join('、')}</dd></>}
+      {context && <><dt>本段含义</dt><dd>{context}</dd></>}
+    </dl>
+    {excerpt && <blockquote className="quote-preview" lang="ja">{excerpt}</blockquote>}
+    {entry?.note && <p>{entry.note}</p>}
+    {entry?.sources.map((source) => <p className="glossary-source" key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.title}</a></p>)}
+  </>
 }
 
 export function Modal({ title, onClose, children, className = '' }: {

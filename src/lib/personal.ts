@@ -33,6 +33,13 @@ const anchor = z.strictObject({
   start: z.number().int().nonnegative(),
   fraction: unit,
 })
+const researchOutcome = z.strictObject({
+  summary: z.string().trim().min(1).max(12_000),
+  sources: z.array(z.strictObject({
+    title: z.string().trim().min(1).max(500),
+    url: z.url({ protocol: /^https$/ }).max(2000),
+  })).max(20),
+})
 const annotation = z.strictObject({
   id: z.uuid(),
   kind: z.enum(['highlight', 'note', 'bookmark']),
@@ -43,6 +50,15 @@ const annotation = z.strictObject({
   updatedAt: time,
   deleted: z.boolean().optional(),
   workflow: z.enum(['open', 'done']).optional(),
+  researchResult: researchOutcome.optional(),
+})
+
+const researchResultFile = z.strictObject({
+  format: z.literal('shuyu-research-results'),
+  version: z.literal(1),
+  results: z.array(z.strictObject({
+    id: z.uuid(), basedOn: time, outcome: researchOutcome,
+  })).min(1).max(500),
 })
 
 const progress = z.strictObject({
@@ -80,16 +96,16 @@ const preferences = z.strictObject({
 
 const vocabulary = z.strictObject({
   id: z.string().min(1).max(100),
-  bookId: id,
-  chapterId: id,
-  blockId: id,
+  bookId: id.optional(),
+  chapterId: id.optional(),
+  blockId: id.optional(),
   starred: z.boolean(),
   excerpt: z.string().max(1200).optional(),
   context: z.string().max(1000).optional(),
   intervalDays: z.number().int().min(0).max(30).optional(),
   dueAt: time.optional(),
   updatedAt: time,
-})
+}).refine((entry) => Boolean(entry.bookId) === Boolean(entry.chapterId) && Boolean(entry.bookId) === Boolean(entry.blockId))
 
 const speech = z.strictObject({
   id: z.string(),
@@ -151,6 +167,9 @@ export type Position = z.infer<typeof position>
 export type Progress = Records['progress']
 export type BookState = Records['bookState']
 export type SpeechProgress = Records['speech']
+
+const researchCategories: NoteCategory[] = ['question', 'research', 'fact', 'edit', 'redundancy']
+export const isResearchTask = (entry: Annotation) => entry.kind === 'note' && researchCategories.includes(entry.category)
 export type Vocabulary = Records['vocabulary']
 
 export const defaults: Preferences = {
@@ -334,6 +353,39 @@ export async function restoreBackup(file: File) {
     throw new Error('选择的文件无法读取为 JSON。')
   }
   return mergePersonalBackup(payload)
+}
+
+export async function importResearchResults(file: File) {
+  if (file.size > 4 * 1024 * 1024) throw new Error('研究结果文件超过 4 MB。')
+  let payload: unknown
+  try { payload = JSON.parse(await file.text()) }
+  catch { throw new Error('选择的文件无法读取为 JSON。') }
+  const parsed = researchResultFile.safeParse(payload)
+  if (!parsed.success) throw new Error('这个文件与书屿研究结果格式不兼容。')
+  const results = parsed.data.results
+  if (new Set(results.map(({ id }) => id)).size !== results.length) throw new Error('研究结果包含重复的任务编号。')
+
+  initializePersonal()
+  return enqueue(async () => {
+    const transaction = (await db()).transaction('annotations', 'readwrite')
+    const written: Annotation[] = []
+    try {
+      for (const { id, basedOn, outcome } of results) {
+        const note = await transaction.store.get(id)
+        if (!note || note.deleted || !isResearchTask(note) || note.workflow === 'done' || note.updatedAt !== basedOn) continue
+        const record = { ...note, researchResult: outcome, updatedAt: Math.max(Date.now(), note.updatedAt + 1) }
+        await transaction.store.put(record)
+        written.push(record)
+      }
+      await transaction.done
+    } catch {
+      try { transaction.abort() } catch { /* Already finished. */ }
+      await transaction.done.catch(() => undefined)
+      throw new Error('浏览器未能保存研究结果。')
+    }
+    if (written.length) publish({ ...snapshot, annotations: merge(snapshot.annotations, written) })
+    return { applied: written.length, skipped: results.length - written.length }
+  })
 }
 
 export async function mergePersonalBackup(payload: unknown) {

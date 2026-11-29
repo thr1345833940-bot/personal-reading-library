@@ -48,6 +48,7 @@ export const japaneseSpec = z.strictObject({
   readings: z.record(text, z.string().regex(/^[\p{Script=Hiragana}ー]+$/u)).default({}),
   glossary: z.array(z.strictObject({
     term: z.string().regex(/^[\p{Script=Katakana}ー]{2,}$/u),
+    aliases: z.array(text).max(20).optional(),
     origin: z.strictObject({ language: text, word: text }).nullable(),
     meaning: text,
     note: text.optional(),
