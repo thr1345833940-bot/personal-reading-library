@@ -1,4 +1,4 @@
-import type { Language } from './content-types'
+import type { Block, Language } from './content-types'
 
 export interface SpeechRequest {
   text: string
@@ -13,7 +13,19 @@ export interface SpeechRequest {
 export interface SpeechEngine {
   speak(request: SpeechRequest): void
   cancel(): void
+  timeoutMs?: number
+  prefetch?(language: Language, text: string): void
+  pause?(): boolean
+  resume?(): boolean
+  seekBy?(seconds: number): boolean
+  setRate?(value: number): void
+  dispose?(): void
 }
+
+export type SpeechLoop = 'none' | 'sentence' | 'paragraph'
+export interface SpeechOrder { primary: Language; alternating: boolean }
+export interface SpeechTarget { index: number; offset: number; language: Language }
+export interface SpeechSegment { index: number; start: number; end: number; text: string; blockId: string; language: Language }
 
 export const speechLocales: Record<Language, string> = { zh: 'zh-CN', ja: 'ja-JP' }
 
@@ -59,4 +71,53 @@ export function speechClip(text: string, offset: number) {
   const last = clipped.charCodeAt(clipped.length - 1)
   const safeEnd = last >= 0xd800 && last <= 0xdbff ? end + 1 : end
   return { start, end: safeEnd, text: text.slice(start, safeEnd).trim() }
+}
+
+function languages(first: Language, order: SpeechOrder): Language[] {
+  return order.alternating && order.primary === first ? [first, first === 'zh' ? 'ja' : 'zh'] : [first]
+}
+
+export function locateSpeech(blocks: Block[], target: SpeechTarget, order: SpeechOrder): SpeechSegment | undefined {
+  for (let index = target.index; index < blocks.length; index++) {
+    const block = blocks[index]!
+    const first = index === target.index ? target.language : order.primary
+    for (const language of languages(first, order)) {
+      const passage = block[language]
+      const offset = index === target.index && language === target.language ? target.offset : 0
+      const clip = passage && speechClip(passage.text, offset)
+      if (clip) return { ...clip, blockId: block.id, language, index }
+    }
+  }
+}
+
+export function nextSpeech(blocks: Block[], clip: SpeechSegment, order: SpeechOrder, loop: SpeechLoop) {
+  if (loop === 'sentence') return clip
+  const next = { index: clip.index, offset: clip.end, language: clip.language }
+  if (loop === 'paragraph') {
+    const passage = blocks[clip.index]?.[clip.language]
+    const within = passage && (speechClip(passage.text, clip.end) ?? speechClip(passage.text, 0))
+    if (within) return { ...clip, ...within }
+  }
+  return locateSpeech(blocks, next, order)
+}
+
+export function previousSpeech(blocks: Block[], from: SpeechSegment, order: SpeechOrder) {
+  for (let index = from.index; index >= 0; index--) {
+    const block = blocks[index]!
+    const spoken = languages(order.primary, order)
+    const at = spoken.indexOf(from.language)
+    const candidates = index === from.index ? (at < 0 ? [from.language] : spoken.slice(0, at + 1)) : spoken
+    for (const language of candidates.reverse()) {
+      const text = block[language]?.text
+      if (!text) continue
+      const limit = index === from.index && language === from.language ? from.start : text.length
+      let last: SpeechSegment | undefined
+      let clip = speechClip(text, 0)
+      while (clip && clip.start < limit) {
+        last = { ...clip, blockId: block.id, language, index }
+        clip = speechClip(text, clip.end)
+      }
+      if (last) return last
+    }
+  }
 }

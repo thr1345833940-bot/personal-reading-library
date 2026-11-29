@@ -134,7 +134,9 @@ export async function privateLibrary(options: PrivateOptions) {
       const parsed = audioRequest.safeParse(await jsonBody(request, 8_192))
       if (!parsed.success) throw new HttpError(400)
       const clip = await options.audio.render(parsed.data.language, parsed.data.text)
-      response.writeHead(200, { 'Content-Type': 'audio/wav', 'Content-Length': clip.byteLength }).end(clip)
+      response.writeHead(200, {
+        'Content-Type': 'audio/wav', 'Content-Length': clip.byteLength, 'X-Shuyu-Audio-Revision': options.audio.revision,
+      }).end(clip)
       return
     }
 

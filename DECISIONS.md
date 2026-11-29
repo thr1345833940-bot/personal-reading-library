@@ -21,7 +21,7 @@
 
 ## 本地个人数据和语音
 
-IndexedDB 可独立演进并保留公开部署下的个人数据。第一版用系统 Web Speech API 和显式本地语音，减少运行成本并为不同设备保留错误反馈和替换接口。
+IndexedDB 可独立演进并保留公开部署下的个人数据。系统 Web Speech API 作为公开部署的默认入口。验证用的私人服务选择可本机运行的 Kokoro，使用同源的按需音频接口。这样可分别维护播放器与生成引擎，模型和语音缓存不进入 Git。[Kokoro 模型](https://huggingface.co/hexgrad/Kokoro-82M)
 
 ## 构建期日语读音
 

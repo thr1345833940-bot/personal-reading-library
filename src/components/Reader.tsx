@@ -17,6 +17,10 @@ import { makeAnchor, rangeForOffsets, resolveAnchor, selectionOffsets } from '..
 import { useReaderPosition } from '../lib/reader-position'
 import { usePersonal } from '../lib/use-personal'
 import { useSpeech } from '../lib/use-speech'
+import type { SpeechLoop } from '../lib/speech'
+import { useReaderMediaSession } from '../lib/use-media-session'
+import { createAudioSpeech } from '../lib/audio'
+import { useCapabilities } from '../lib/site'
 import { cleanText } from '../lib/text'
 
 type ReaderRoute = Extract<Route, { name: 'reader' }>
@@ -172,8 +176,9 @@ function Glossary({ target, onClose, chapter }: { target: GlossaryTarget; onClos
   </Modal>
 }
 
-function Player({ speech, prefs, visibleBlock, chapter, onClose }: {
+function Player({ speech, prefs, visibleBlock, chapter, neuralAvailable, onListen, onClose }: {
   speech: ReturnType<typeof useSpeech>; prefs: Preferences; visibleBlock: string; chapter: Chapter; onClose: () => void
+  neuralAvailable: boolean; onListen?: () => void
 }) {
   const { state } = speech
   const playing = state.status === 'starting' || state.status === 'playing'
@@ -199,7 +204,11 @@ function Player({ speech, prefs, visibleBlock, chapter, onClose }: {
         <label><span className="sr-only">朗读语言</span><select value={prefs.speechLanguage} onChange={(event) => {
           speech.stop(); void updatePreferences({ speechLanguage: event.target.value as Language })
         }}><option value="zh">中文语音</option><option value="ja" disabled={!voices}>日语语音</option></select></label>
-        <label><span className="sr-only">朗读倍速</span><select value={prefs.rate} onChange={(event) => void updatePreferences({ rate: +event.target.value })}>
+        <label><span className="sr-only">朗读倍速</span><select value={prefs.rate} onChange={(event) => {
+          const rate = +event.target.value
+          speech.setRate?.(rate)
+          void updatePreferences({ rate })
+        }}>
           {[0.65, 0.8, 1, 1.15, 1.3, 1.5, 1.75, 2].map((rate) => <option key={rate} value={rate}>{rate}×</option>)}
         </select></label>
         <label className="audio-follow"><input type="checkbox" checked={prefs.follow} onChange={(event) => void updatePreferences({ follow: event.target.checked })} />跟随</label>
@@ -207,15 +216,43 @@ function Player({ speech, prefs, visibleBlock, chapter, onClose }: {
       <IconButton className="audio-close" label="关闭播放器" onClick={onClose}><X size={18} /></IconButton>
     </div>
     {state.error && <p className="audio-error" role="status">{state.error}</p>}
-    <button type="button" className="audio-restart" onClick={() => speech.start(visibleBlock)}>从当前段落开始</button>
+    <div className="audio-shortcuts">
+      <button type="button" className="audio-restart" onClick={() => speech.start(visibleBlock)}>从当前段落开始</button>
+      {onListen && <button type="button" className="audio-restart" onClick={onListen}>仅收听</button>}
+      <details className="audio-details">
+        <summary>更多播放选项</summary>
+        <div className="audio-extras">
+          <button type="button" className="button outline" onClick={() => speech.step(-1, visibleBlock)}>上一句</button>
+          <button type="button" className="button outline" onClick={() => speech.step(1, visibleBlock)}>下一句</button>
+          {neuralAvailable && prefs.speechEngine === 'neural' && <>
+            <button type="button" className="button outline" onClick={() => speech.seek(-15, visibleBlock)}>后退 15 秒</button>
+            <button type="button" className="button outline" onClick={() => speech.seek(15, visibleBlock)}>前进 15 秒</button>
+          </>}
+          {neuralAvailable && <label>语音引擎 <select value={prefs.speechEngine ?? 'system'} onChange={(event) => {
+            speech.stop(); void updatePreferences({ speechEngine: event.target.value === 'neural' ? 'neural' : 'system' })
+          }}><option value="system">系统语音</option><option value="neural">本机神经语音</option></select></label>}
+          <label>循环 <select value={prefs.speechLoop ?? 'none'} onChange={(event) =>
+            void updatePreferences({ speechLoop: event.target.value as SpeechLoop })}>
+            <option value="none">关闭</option><option value="sentence">单句</option><option value="paragraph">单段</option>
+          </select></label>
+          <label><input type="checkbox" checked={voices && (prefs.speechAlternating ?? false)} disabled={!voices}
+            onChange={(event) => void updatePreferences({ speechAlternating: event.target.checked })} />中日交替</label>
+        </div>
+      </details>
+    </div>
   </section>
 }
 
 function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter; route: ReaderRoute }) {
   const personal = usePersonal()
   const prefs = personal.preferences[0] ?? defaults
+  const { audioRevision } = useCapabilities()
+  const supportedRevision = window.crypto?.subtle && typeof Audio !== 'undefined' ? audioRevision : null
+  const revision = prefs.speechEngine === 'neural' ? supportedRevision : null
+  const engine = useMemo(() => revision ? createAudioSpeech(revision) : undefined, [revision])
   const [menu, setMenu] = useState<'contents' | 'settings'>()
   const [playerOpen, setPlayer] = useState(false)
+  const [listenOpen, setListen] = useState(false)
   const [figure, setFigure] = useState<Media>()
   const [glossary, setGlossary] = useState<GlossaryTarget>()
   const [selected, setSelected] = useState<Anchor>()
@@ -225,7 +262,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const [override, setOverride] = useState<ReadingMode>()
   const toast = useRef<number | undefined>(undefined)
   const pending = useRef<Position | undefined>(undefined)
-  const speech = useSpeech(chapter)
+  const speech = useSpeech(chapter, engine)
 
   const annotations = useMemo(() => personal.annotations.filter((entry) => !entry.deleted &&
     entry.anchor.bookId === book.id && entry.anchor.chapterId === chapter.id), [personal.annotations, book.id, chapter.id])
@@ -248,6 +285,11 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const previous = book.chapters[chapterIndex - 1]
   const next = book.chapters[chapterIndex + 1]
   const playingBlock = speech.state.status !== 'idle' ? speech.state.cursor?.blockId : undefined
+  const currentSpeechBlock = chapter.blocks.find((block) => block.id === (speech.state.cursor?.blockId ?? reading.view.blockId))
+  const listeningLanguage = speech.state.cursor?.language ?? prefs.speechLanguage
+  const listeningMedia = currentSpeechBlock?.figures[0] ?? book.cover
+  const segment = speech.state.segment
+  useReaderMediaSession(playerOpen, speech, reading.view.blockId, book, chapter, listeningMedia)
   const chapterHasJapanese = chapter.blocks.some((block) => block.ja)
   const trail = route.trail ?? (route.back ? [route.back] : [])
   function trailLink(index: number) {
@@ -295,14 +337,25 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   }, [noteFocus?.blockId, noteFocus?.start, openedNote?.id])
 
   useEffect(() => {
-    if (!playingBlock || !prefs.follow || speech.state.status !== 'playing') return
+    if (!playingBlock || !prefs.follow || listenOpen || speech.state.status !== 'playing') return
     const element = document.getElementById(playingBlock)
-    const rect = element?.getBoundingClientRect()
+    const root = segment && element?.querySelector<HTMLElement>(`[data-passage][data-lang="${segment.language}"]`)
+    const sentence = root && segment && rangeForOffsets(root, segment.start, segment.end)?.getBoundingClientRect()
+    const rect = sentence?.height ? sentence : element?.getBoundingClientRect()
     const header = document.querySelector('.reader-header')?.getBoundingClientRect().bottom ?? 64
     if (rect && (rect.top > window.innerHeight * 0.62 || rect.bottom < header + 24)) {
-      reading.move({ blockId: playingBlock, fraction: 0 })
+      if (sentence?.height) window.scrollBy({ top: rect.top - header - 60, behavior: 'instant' })
+      else reading.move({ blockId: playingBlock, fraction: 0 })
     }
-  }, [playingBlock, prefs.follow, speech.state.status, reading.move])
+  }, [playingBlock, prefs.follow, listenOpen, speech.state.status, segment, reading.move])
+
+  useLayoutEffect(() => {
+    if (!playingBlock || !segment || !('highlights' in CSS) || typeof Highlight === 'undefined') return
+    const root = document.getElementById(playingBlock)?.querySelector<HTMLElement>(`[data-passage][data-lang="${segment.language}"]`)
+    const range = root && rangeForOffsets(root, segment.start, segment.end)
+    if (range) CSS.highlights.set('library-speech', new Highlight(range))
+    return () => { CSS.highlights.delete('library-speech') }
+  }, [mode, playingBlock, segment])
 
   useLayoutEffect(() => {
     if (!('highlights' in CSS) || typeof Highlight === 'undefined') return
@@ -416,6 +469,10 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
     }}>{icon}{label}</button>
   }
 
+  const player = playerOpen && <Player speech={speech} prefs={prefs} visibleBlock={reading.view.blockId}
+    chapter={chapter} neuralAvailable={Boolean(supportedRevision)} onListen={listenOpen ? undefined : () => setListen(true)}
+    onClose={() => { speech.stop(); setPlayer(false); setListen(false) }} />
+
   const contentsProps = { book, chapter, mode, activeBlock: reading.view.blockId, onJump: jump, onNavigate: () => setMenu(undefined) }
   return <div className={'reader-page' + (playerOpen ? ' player-open' : '')}>
     <header className="reader-header">
@@ -512,7 +569,16 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
         </article>
       </main>
     </div>
-    {playerOpen && <Player speech={speech} prefs={prefs} visibleBlock={reading.view.blockId} chapter={chapter} onClose={() => { speech.stop(); setPlayer(false) }} />}
+    {listenOpen ? <Modal title="仅收听" className="listen-dialog" onClose={() => setListen(false)}>
+      <img className="listen-art" src={resourceUrl(listeningMedia.src)}
+        alt={listeningMedia.alt[listeningLanguage] ?? listeningMedia.alt.zh} />
+      <div className="listen-description">
+        <p>{book.title[listeningLanguage] ?? book.title.zh}</p>
+        <h3 lang={listeningLanguage}>{currentSpeechBlock?.[listeningLanguage]?.heading ?? chapter.title[listeningLanguage] ?? chapter.title.zh}</h3>
+        {currentSpeechBlock?.figures.length ? <p>{listeningMedia.caption[listeningLanguage] ?? listeningMedia.caption.zh}</p> : null}
+      </div>
+      {player}
+    </Modal> : player}
     {selected && !editor && <div className="selection-bar" aria-label="选择操作">
       {selectionButton('高亮', <Highlighter size={16} />, (anchor) => add('highlight', anchor))}
       {selectionButton('笔记', <NotebookPen size={16} />, (anchor) => { setEditor(anchor); clearSelection() })}

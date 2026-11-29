@@ -72,6 +72,9 @@ const preferences = z.strictObject({
   speechLanguage: language,
   rate: z.number().min(0.6).max(2),
   follow: z.boolean(),
+  speechEngine: z.enum(['system', 'neural']).optional(),
+  speechLoop: z.enum(['none', 'sentence', 'paragraph']).optional(),
+  speechAlternating: z.boolean().optional(),
   updatedAt: time,
 })
 
