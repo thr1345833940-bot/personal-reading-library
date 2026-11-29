@@ -11,6 +11,7 @@ import { cleanText } from '../lib/text'
 import { downloadJson } from '../lib/download'
 import { useCapabilities } from '../lib/site'
 import { syncPersonal } from '../lib/sync'
+import { GitHubSync } from './GitHubSync'
 
 const labels = { highlight: '高亮', note: '笔记', bookmark: '书签' }
 const icons = { highlight: Highlighter, note: NotebookPen, bookmark: Bookmark }
@@ -93,6 +94,7 @@ export function Notes({ initialBook }: { initialBook?: string }) {
       <div className="backup-actions">
         <a className="button outline" href={editorialLink(initialBook)}>给 AI 的批注</a>
         <a className="button outline" href="#/study">词汇复习</a>
+        {capabilities.offline && <GitHubSync />}
         {capabilities.sync && <button type="button" className="button outline" disabled={syncing} onClick={async () => {
           setSyncing(true)
           try { await syncPersonal(); setStatus('已合并并保存跨设备数据。') }

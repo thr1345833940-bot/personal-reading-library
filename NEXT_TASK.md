@@ -6,6 +6,6 @@
 
 1. 在 iOS Safari 和 Android Chrome 打开 [海面之下，一束光](https://thr1345833940-bot.github.io/personal-reading-library/#/read/subsea-networks/light-underwater/glass)。分别实际播放中日文，测试从区块及选区起播、暂停恢复、换速、跳段、刷新断点、锁屏和切到后台后跨句推进。记录设备、系统、浏览器和语音。
 2. 在可用的微信读书账号和设备导入 [《海底的互联网》书籍页](https://thr1345833940-bot.github.io/personal-reading-library/#/book/subsea-networks) 的中日 EPUB。检查目录、配图、脚注、公式及日文 Ruby。把实际结果和复现条件写入 [已知问题](KNOWN_ISSUES.md)。
-3. 用户选择启用跨设备同步时，再确定主机和访问方式，用测试记录验收认证、HTTPS 和双向同步。[个人同步说明](PRIVATE.md)
+3. 用户在 GitHub 配好仅限私有仓库的令牌和同步口令后，可在两台自己的设备上完成首次笔记同步。想同步全部阅读状态时，再按需确认自托管主机和访问方式。[GitHub 笔记同步](GITHUB_SYNC.md) · [个人入口说明](PRIVATE.md)
 
 每个独立节点完成后运行相应测试、记录结果、提交并推送。

@@ -186,6 +186,13 @@ export const backupSchema = z.strictObject({
   }),
 })
 
+export const notesSnapshotSchema = z.strictObject({
+  annotations: z.array(annotation),
+  editorial: z.array(editorial),
+  writingRules: z.array(writingRule),
+})
+
+export type NotesSnapshot = z.infer<typeof notesSnapshotSchema>
 export type PersonalBackup = z.infer<typeof backupSchema>
 export type Preferences = Records['preferences']
 export type Annotation = Records['annotations']
@@ -434,15 +441,28 @@ export async function importResearchResults(file: File) {
 export async function mergePersonalBackup(payload: unknown) {
   const validated = backupSchema.safeParse(payload)
   if (!validated.success) throw new Error('这个文件与书屿备份格式不兼容。')
+  return mergeTables(validated.data.data)
+}
+
+export async function personalNotesSnapshot(): Promise<NotesSnapshot> {
+  const { data: { annotations, editorial, writingRules } } = await personalBackup()
+  return { annotations, editorial, writingRules }
+}
+
+export function mergePersonalNotes(notes: NotesSnapshot) {
+  return mergeTables(notes)
+}
+
+function mergeTables(changes: Partial<Tables>) {
   initializePersonal()
   return enqueue(async () => {
-    const changes = validated.data.data
     const database = await db()
-    const transaction = database.transaction(stores, 'readwrite')
+    const tables = stores.filter((store) => Object.hasOwn(changes, store))
+    const transaction = database.transaction(tables, 'readwrite')
     try {
-      for (const store of stores) {
+      for (const store of tables) {
         const target = transaction.objectStore(store)
-        const combined = merge(await target.getAll(), changes[store])
+        const combined = merge(await target.getAll(), changes[store] ?? [])
         await Promise.all(combined.map((entry) => target.put(entry)))
       }
       await transaction.done
