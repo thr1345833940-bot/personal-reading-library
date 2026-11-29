@@ -36,3 +36,11 @@ pnpm content:translations subsea-networks/light-underwater
 `pnpm content:build` 同时生成 `.generated/public/library/epub/` 下的中文 EPUB，以及正文齐全的日文 EPUB。译文、脚注、封面图和资料沿用上方格式。更新中文后，未复核的日语区块在 EPUB 中也会保留提示。
 
 本地可用 `java -jar /path/to/epubcheck.jar --failonwarnings <文件.epub>` 重跑规范检查。主分支发布工作流会校验每个 EPUB，源仓库按 Markdown 与元数据提交。
+
+## 分批翻译与回填
+
+运行 `pnpm --silent content:translation-queue [书籍ID/章节ID]` 提取缺译、过时或版本未登记的区块。把 JSON 保存到仓库外，按需交给 AI。每章附共用引用和来源，每个区块附中文哈希及旧译文。
+
+复核后用格式 `shuyu-ja-revisions`、版本 `1` 回填。`chapters[]` 内填写 `chapter` 和 `blocks[]`。每个区块填 `id`、任务中的 `sourceHash`、`previousJapaneseHash`（来自 `previousJapanese.hash`，无旧译文时为 `null`）以及不含区块标记的 `markdown`。如果需要修改共用日语引用，填写 `references: { previousHash, markdown }`，其中 `previousHash` 取任务的 `japaneseReferencesHash`。
+
+运行 `pnpm content:apply-translations /路径/复核译文.json`。工具在写入前核对涉及的中日版本，保留未选区块，按中文顺序写日文并登记复核哈希。最后检查 `git diff` 并运行 `pnpm build`。

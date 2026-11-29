@@ -13,6 +13,8 @@
     "preview": "vite preview --host 127.0.0.1",
     "content:build": "tsx scripts/content.ts build",
     "content:translations": "tsx scripts/content.ts status",
+    "content:translation-queue": "tsx scripts/content.ts queue",
+    "content:apply-translations": "tsx scripts/content.ts apply",
     "content:stamp": "tsx scripts/content.ts stamp",
     "test": "tsx --test tests/*.test.ts",
     "test:e2e": "playwright test"

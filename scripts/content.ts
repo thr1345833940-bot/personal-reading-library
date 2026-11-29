@@ -2,13 +2,15 @@ import { mkdir, mkdtemp, readFile, readdir, realpath, rename, rm, stat, writeFil
 import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createRequire } from 'node:module'
+import { randomUUID } from 'node:crypto'
 import sharp from 'sharp'
 import { contentHash, splitBlocks } from './blocks'
+import { applyTranslationChapter, sourceVersion, translationBatch, translationQueue, translationStatus } from './translation'
 import { createCompiler } from './markdown'
 import { writeEpubs } from './epub'
 import { bookSpec, japaneseSpec, translationSpec } from './spec'
 import type { BookSpec } from './spec'
-import type { Block, Book, Catalog, Chapter, Media, SearchPassage, TranslationStatus } from '../src/lib/content-types'
+import type { Block, Book, Catalog, Chapter, Media, SearchPassage } from '../src/lib/content-types'
 import { cleanText } from '../src/lib/text'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
@@ -77,17 +79,7 @@ async function readChapter(dir: string, entry: BookSpec['chapters'][number]) {
   for (const id of [...entry.figures.map((figure) => figure.block), ...entry.links.map((link) => link.from)]) {
     if (!zhIds.has(id)) throw new Error(`${zhFile}: unrecognized figure or link block ${id}`)
   }
-  return { zh, ja, meta, metaFile, jaIds }
-}
-
-function sourceVersion(markdown: string, refs: string) {
-  return contentHash(refs ? `${markdown}\n\n${refs}` : markdown)
-}
-
-function translationStatus(hasJapanese: boolean, stamped: string | undefined, actual: string): TranslationStatus {
-  if (!hasJapanese) return 'missing'
-  if (!stamped) return 'untracked'
-  return stamped === actual ? 'current' : 'stale'
+  return { zh, ja, meta, metaFile, jaFile, jaIds }
 }
 
 async function safeAsset(dir: string, file: string) {
@@ -239,12 +231,24 @@ async function build() {
 async function translations(command: string, filter?: string, selected: string[] = []) {
   if (command === 'stamp' && !filter) throw new Error('Usage: pnpm content:stamp book/chapter [block ...]')
   let found = false
+  const queue = []
   for (const { input, chapters } of await loadInputs()) {
     for (const [index, entry] of input.chapters.entries()) {
       const key = `${input.id}/${entry.id}`
       if (filter && filter !== key) continue
       found = true
-      const { zh, jaIds, meta, metaFile } = chapters[index]!
+      const record = chapters[index]!
+      const { zh, ja, jaIds, meta, metaFile } = record
+      if (command === 'queue') {
+        const blocks = translationQueue(record)
+        if (blocks.length) queue.push({
+          chapter: key, title: entry.title, blocks, sharedChineseReferences: zh.references,
+          sharedJapaneseReferences: ja?.references ?? '',
+          japaneseReferencesHash: contentHash(ja?.references ?? ''),
+          sources: input.sources.filter((source) => entry.sources.includes(source.id)),
+        })
+        continue
+      }
       if (command === 'stamp' && !jaIds.size) throw new Error(`${key}: Japanese text is missing`)
       for (const id of selected) {
         if (!jaIds.has(id)) throw new Error(`${key}: no Japanese block ${id}`)
@@ -256,17 +260,47 @@ async function translations(command: string, filter?: string, selected: string[]
         }
         console.log(`${key}/${block.id}\t${translationStatus(jaIds.has(block.id), meta.source[block.id], actual)}`)
       }
-      if (command === 'stamp') await writeFile(metaFile, JSON.stringify(meta, null, 2) + '\n')
+      if (command === 'stamp') await replaceText(metaFile, JSON.stringify(meta, null, 2) + '\n')
     }
   }
   if (!found && filter) throw new Error(`Unknown chapter ${filter}`)
+  if (command === 'queue') process.stdout.write(JSON.stringify({ format: 'shuyu-ja-queue', version: 1, chapters: queue }, null, 2) + '\n')
+}
+
+async function replaceText(file: string, text: string) {
+  const temporary = file + '.' + randomUUID() + '.tmp'
+  try {
+    await writeFile(temporary, text, { flag: 'wx' })
+    await rename(temporary, file)
+  } finally {
+    await rm(temporary, { force: true })
+  }
+}
+
+async function applyTranslations(file: string | undefined) {
+  if (!file) throw new Error('Usage: pnpm content:apply-translations revisions.json')
+  const batch = translationBatch.parse(await json(resolve(file)))
+  const existing = new Map((await loadInputs()).flatMap(({ input, chapters }) =>
+    input.chapters.map((chapter, index) => [input.id + '/' + chapter.id, chapters[index]!] as const)))
+  const revisions = unique(batch.chapters, (revision) => revision.chapter, 'translation batch')
+  const updates = [...revisions.values()].map((revision) => {
+    const input = lookup(existing, revision.chapter, 'translation batch')
+    return { input, ...applyTranslationChapter(input, revision) }
+  })
+  for (const { input, markdown, meta } of updates) {
+    // Store the text first. If interrupted, only the review stamp stays pending.
+    await replaceText(input.jaFile, markdown)
+    await replaceText(input.metaFile, JSON.stringify(meta, null, 2) + '\n')
+  }
+  console.log(`已写入并登记 ${updates.length} 章译文。`)
 }
 
 const [command, chapter, ...blocks] = process.argv.slice(2)
 try {
   if (command === 'build') await build()
-  else if (command === 'status' || command === 'stamp') await translations(command, chapter, blocks)
-  else throw new Error('Use build, status or stamp')
+  else if (command === 'apply') await applyTranslations(chapter)
+  else if (command === 'status' || command === 'stamp' || command === 'queue') await translations(command, chapter, blocks)
+  else throw new Error('Use build, status, stamp, queue or apply')
 } catch (error) {
   console.error(error instanceof Error ? error.message : error)
   process.exitCode = 1
