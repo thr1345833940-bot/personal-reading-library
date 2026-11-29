@@ -17,6 +17,6 @@
 - 使用 Node 24 和 pnpm 11，运行 `pnpm install --frozen-lockfile`。
 - 运行 `pnpm test`、`pnpm build`。涉及界面及内容发布的改动也执行 `pnpm test:e2e`，首次执行需要安装 Playwright 的 Chromium 和 WebKit。EPUB 生成在 `pnpm content:build` 内完成，发布工作流用 EPUBCheck 校验文件。
 - `main` 会经 [GitHub Actions](.github/workflows/pages.yml) 自动部署。推送后查最新工作流和实际站点，直接打开至少一个章节深链接。
-- 演示发布只使用适合公开的资料。私人正文、个人备份和凭据留在公开仓库之外。仅使用已确认的专用账号操作此仓库。
+- 在 GitHub 发布正文、译文、图片、图注、资料来源和生成的 EPUB。个人笔记、高亮、书签、编辑批注、写作指引、个人备份和凭据留在公开仓库及发布目录之外。仅使用已确认的专用账号操作此仓库。
 
 [产品](PRODUCT.md) · [架构](ARCHITECTURE.md) · [路线图](ROADMAP.md) · [决策](DECISIONS.md) · [已知问题](KNOWN_ISSUES.md)

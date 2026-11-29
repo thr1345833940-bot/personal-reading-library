@@ -29,7 +29,7 @@ pnpm content:translations subsea-networks/light-underwater
 
 支持 Markdown 标题、引用、列表、表格和脚注。数学公式用 `$...$` 或单独一行的 `$$` 围住。补充资料用 `::: details 标题` 开始并用 `:::` 结束。静态图表与照片同样登记为带图注的图片。跨书延伸阅读使用 `chapters[].links`，目标可精确到语义区块。本项目关闭 Markdown 原始 HTML。
 
-请保持公开示例中的来源说明和 [配图说明](IMAGE_CREDITS.md)。私人书稿、个人备份和账号凭据应放在公开项目目录之外。
+正文、译文、配图及来源说明随书稿一起公开，配图要求见 [配图说明](IMAGE_CREDITS.md)。个人笔记、编辑批注、写作指引、个人备份和凭据应留在公开仓库及发布目录之外。
 
 ## 导出 EPUB
 

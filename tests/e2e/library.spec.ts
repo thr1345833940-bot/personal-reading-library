@@ -236,7 +236,11 @@ test('选区高亮、笔记、书签与新浏览器备份恢复', async ({ page,
   }
 })
 
-test('AI 编辑批注独立于个人笔记，长期指引可跨设备备份', async ({ page, browser }, info) => {
+test('公开章节可分享，编辑批注、个人笔记及写作指引保持本地并可备份', async ({ page, browser }, info) => {
+  const writes: string[] = []
+  page.on('request', (request) => {
+    if (request.url().startsWith('http') && !['GET', 'HEAD'].includes(request.method())) writes.push(request.method())
+  })
   await page.route('**/legacy-editorial-test', (route) => route.fulfill({ contentType: 'text/html', body: '<title>旧版数据</title>' }))
   await page.goto('./legacy-editorial-test')
   await page.evaluate(() => new Promise<void>((resolve, reject) => {
@@ -283,6 +287,7 @@ test('AI 编辑批注独立于个人笔记，长期指引可跨设备备份', as
 
   await item.getByRole('link', { name: '查看原文' }).click()
   await expect(page).toHaveURL(/\/message\?note=/)
+  const sharedPassage = page.url()
   await expect(page.locator('main .notice').getByText(/需要展开/)).toBeVisible()
   const highlight = await page.evaluate(() => CSS.highlights ? CSS.highlights.get('library-focused-note')?.size ?? 0 : null)
   if (highlight !== null) expect(highlight).toBe(1)
@@ -309,7 +314,17 @@ test('AI 编辑批注独立于个人笔记，长期指引可跨设备备份', as
   const context = await browser.newContext({ baseURL: info.project.use.baseURL })
   try {
     const imported = await context.newPage()
+    await imported.goto(sharedPassage)
+    await expect(imported.getByRole('heading', { name: '海面之下，一束光', exact: true })).toBeVisible()
+    await expect(imported.locator('#message [data-passage] p').first()).toBeVisible()
+    await expect(imported.locator('main .notice').filter({ hasText: '给 AI 的批注' })).toHaveCount(0)
+    await imported.goto('./#/editorial')
+    await expect(imported.getByRole('heading', { name: '没有匹配的编辑批注' })).toBeVisible()
+    await imported.getByRole('button', { name: '长期写作指引' }).click()
+    await expect(imported.getByRole('heading', { name: '还没有长期写作指引' })).toBeVisible()
     await imported.goto('./#/notes')
+    await expect(imported.getByRole('heading', { name: '还没有标注' })).toBeVisible()
+    await expect(imported.getByRole('button', { name: '同步个人数据' })).toHaveCount(0)
     await imported.getByLabel('选择备份文件').setInputFiles(backup)
     await expect(imported.getByText('旧版私人的笔记')).toBeVisible()
     await imported.getByRole('link', { name: '给 AI 的批注' }).click()
@@ -318,6 +333,7 @@ test('AI 编辑批注独立于个人笔记，长期指引可跨设备备份', as
     await expect(imported.getByText('补充从东京送出邮件的具体过程。')).toBeVisible()
     await imported.getByRole('button', { name: '长期写作指引' }).click()
     await expect(imported.getByText(rule, { exact: true })).toBeVisible()
+    expect(writes).toEqual([])
   } finally {
     await context.close()
   }
