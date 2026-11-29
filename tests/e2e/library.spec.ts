@@ -236,6 +236,93 @@ test('选区高亮、笔记、书签与新浏览器备份恢复', async ({ page,
   }
 })
 
+test('AI 编辑批注独立于个人笔记，长期指引可跨设备备份', async ({ page, browser }, info) => {
+  await page.route('**/legacy-editorial-test', (route) => route.fulfill({ contentType: 'text/html', body: '<title>旧版数据</title>' }))
+  await page.goto('./legacy-editorial-test')
+  await page.evaluate(() => new Promise<void>((resolve, reject) => {
+    const opening = indexedDB.open('shuyu-personal-library', 1)
+    opening.onerror = () => reject(opening.error)
+    opening.onupgradeneeded = () => {
+      for (const store of ['progress', 'bookState', 'preferences', 'annotations', 'vocabulary', 'speech']) {
+        opening.result.createObjectStore(store, { keyPath: 'id' })
+      }
+      opening.transaction!.objectStore('annotations').put({
+        id: crypto.randomUUID(), kind: 'note', category: 'note', body: '旧版私人的笔记',
+        anchor: { bookId: 'subsea-networks', chapterId: 'light-underwater', blockId: 'message', language: 'zh',
+          version: '0'.repeat(64), quote: '私人引用', prefix: '', suffix: '', start: 0, fraction: 0 },
+        createdAt: 1, updatedAt: 1,
+      })
+    }
+    opening.onsuccess = () => { opening.result.close(); resolve() }
+  }))
+
+  await read(page)
+  await selectText(page, 0, 8)
+  await page.getByRole('button', { name: '给 AI 批注', exact: true }).click()
+  const editor = page.getByRole('dialog', { name: '给 AI 的批注' })
+  await expect(editor.getByRole('combobox').getByRole('option', { name: '写得好，值得保留' })).toHaveCount(1)
+  await editor.getByRole('combobox').selectOption('expand')
+  await editor.getByRole('textbox', { name: '补充说明' }).fill('补充从东京送出邮件的具体过程。')
+  await editor.getByRole('button', { name: '保存给 AI 的批注' }).click()
+  await expect(page.getByRole('status').filter({ hasText: '给 AI 的批注已保存' })).toBeVisible()
+  await page.goto('./#/notes')
+  await expect(page.locator('.note-card')).toHaveCount(1)
+  await expect(page.getByText('旧版私人的笔记')).toBeVisible()
+  await page.getByRole('link', { name: '给 AI 的批注', exact: true }).click()
+  const item = page.locator('.note-card')
+  await expect(item.getByText('补充从东京送出邮件的具体过程。')).toBeVisible()
+  await expect(item.getByText('需要展开')).toBeVisible()
+  let download = page.waitForEvent('download')
+  await page.getByRole('button', { name: '导出编辑批注' }).click()
+  const exported = JSON.parse(await readFile((await (await download).path())!, 'utf8'))
+  expect(exported).toMatchObject({ format: 'shuyu-editorial-feedback', feedback: [{
+    category: 'expand', status: 'open', comment: '补充从东京送出邮件的具体过程。',
+    anchor: { bookId: 'subsea-networks', chapterId: 'light-underwater', blockId: 'message', language: 'zh', version: expect.stringMatching(/^[a-f0-9]{64}$/) },
+  }] })
+  expect(JSON.stringify(exported)).not.toContain('旧版私人的笔记')
+
+  await item.getByRole('link', { name: '查看原文' }).click()
+  await expect(page).toHaveURL(/\/message\?note=/)
+  await expect(page.locator('main .notice').getByText(/需要展开/)).toBeVisible()
+  const highlight = await page.evaluate(() => CSS.highlights ? CSS.highlights.get('library-focused-note')?.size ?? 0 : null)
+  if (highlight !== null) expect(highlight).toBe(1)
+  await page.locator('main').getByRole('link', { name: '给 AI 的批注' }).click()
+  await page.getByRole('button', { name: '提炼为长期指引' }).click()
+  const rule = '讲解技术时，用一条具体场景串起系统。'
+  await page.getByRole('dialog').getByRole('textbox').fill(rule)
+  await page.getByRole('button', { name: '保存写作指引' }).click()
+  await expect(page.locator('.note-card')).toHaveText(new RegExp(rule))
+  download = page.waitForEvent('download')
+  await page.getByRole('button', { name: '导出写作指引' }).click()
+  const guidance = JSON.parse(await readFile((await (await download).path())!, 'utf8'))
+  expect(guidance).toMatchObject({ format: 'shuyu-writing-guidance', rules: [{ text: rule }] })
+  expect(guidance).not.toHaveProperty('feedback')
+
+  await page.getByRole('navigation', { name: '编辑工作区' }).getByRole('button', { name: '编辑批注', exact: true }).click()
+  await page.getByRole('button', { name: '标记已处理' }).click()
+  await expect(page.getByRole('button', { name: '导出编辑批注' })).toBeDisabled()
+  await page.goto('./#/notes')
+  download = page.waitForEvent('download')
+  await page.getByRole('button', { name: '导出备份' }).click()
+  const backup = info.outputPath('editorial.library-backup.json')
+  await (await download).saveAs(backup)
+  const context = await browser.newContext({ baseURL: info.project.use.baseURL })
+  try {
+    const imported = await context.newPage()
+    await imported.goto('./#/notes')
+    await imported.getByLabel('选择备份文件').setInputFiles(backup)
+    await expect(imported.getByText('旧版私人的笔记')).toBeVisible()
+    await imported.getByRole('link', { name: '给 AI 的批注' }).click()
+    await expect(imported.getByRole('heading', { name: '给 AI 的批注' })).toBeVisible()
+    await imported.getByRole('combobox', { name: '处理状态' }).selectOption('done')
+    await expect(imported.getByText('补充从东京送出邮件的具体过程。')).toBeVisible()
+    await imported.getByRole('button', { name: '长期写作指引' }).click()
+    await expect(imported.getByText(rule, { exact: true })).toBeVisible()
+  } finally {
+    await context.close()
+  }
+})
+
 test('语音控制通过引擎契约，并按语言独立记录断点', async ({ page }) => {
   await page.addInitScript(() => {
     const voices = [

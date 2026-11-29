@@ -4,7 +4,7 @@ import { Empty, Modal } from './common'
 import { bookIndex, catalog, loadChapter } from '../lib/resources'
 import { downloadBackup, importResearchResults, isResearchTask, newest, noteTypes, restoreBackup, savePersonal } from '../lib/personal'
 import type { Anchor, Annotation, NoteCategory } from '../lib/personal'
-import { readerLink } from '../lib/routes'
+import { editorialLink, readerLink } from '../lib/routes'
 import { usePersonal } from '../lib/use-personal'
 import { resolveAnchor } from '../lib/anchors'
 import { cleanText } from '../lib/text'
@@ -91,6 +91,7 @@ export function Notes({ initialBook }: { initialBook?: string }) {
     <div className="page-heading">
       <div><h1>我的标注</h1><p>{records.length} 条 · 保存在当前浏览器</p></div>
       <div className="backup-actions">
+        <a className="button outline" href={editorialLink(initialBook)}>给 AI 的批注</a>
         <a className="button outline" href="#/study">词汇复习</a>
         {capabilities.sync && <button type="button" className="button outline" disabled={syncing} onClick={async () => {
           setSyncing(true)

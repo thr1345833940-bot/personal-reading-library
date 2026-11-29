@@ -2,16 +2,17 @@ import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useStat
 import type { CSSProperties, KeyboardEvent as ReactKey, MouseEvent as ReactMouse, ReactNode } from 'react'
 import {
   ArrowUp, Bookmark, BookOpen, Check, ChevronDown, ChevronLeft, Headphones, Highlighter,
-  List, Moon, NotebookPen, Pause, Play, SkipBack, SkipForward, Square, Sun, TextCursorInput, Type, X,
+  List, MessageSquareText, Moon, NotebookPen, Pause, Play, SkipBack, SkipForward, Square, Sun, TextCursorInput, Type, X,
 } from 'lucide-react'
 import 'katex/dist/katex.min.css'
 import { Figure, GlossaryDefinition, IconButton, Modal, ProgressBar } from './common'
 import { NoteEditor } from './Notes'
+import { EditorialEditor } from './Editorial'
 import type { Block, Book, Chapter, GlossaryEntry, Language, Media, Passage, ReadingMode } from '../lib/content-types'
 import { bookIndex, loadChapter, loadGlossary, resourceUrl } from '../lib/resources'
-import { bookLink, notesLink, readerLink, readRoute } from '../lib/routes'
+import { bookLink, editorialLink, notesLink, readerLink, readRoute } from '../lib/routes'
 import type { Route } from '../lib/routes'
-import { chapterKey, defaults, getPersonal, savePersonal, updatePreferences } from '../lib/personal'
+import { chapterKey, defaults, editorialTypes, getPersonal, savePersonal, updatePreferences } from '../lib/personal'
 import type { Anchor, Position, Preferences } from '../lib/personal'
 import { makeAnchor, rangeForOffsets, resolveAnchor, selectionOffsets } from '../lib/anchors'
 import { useReaderPosition } from '../lib/reader-position'
@@ -105,6 +106,7 @@ function Contents({ book, chapter, activeBlock, mode, onJump, onNavigate }: {
             }}>{(mode === 'ja' || mode === 'with-zh') && block.ja ? block.ja.heading ?? '導入' : block.zh.heading ?? '引言'}</a>
           </li>)}</ul></>}
     </li>)}</ol>
+    <a className="sidebar-notes" href={editorialLink(book.id)} onClick={onNavigate}><MessageSquareText size={16} />给 AI 的批注</a>
   </nav>
 }
 
@@ -256,6 +258,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const [selected, setSelected] = useState<Anchor>()
   const [crossBlock, setCrossBlock] = useState(false)
   const [editor, setEditor] = useState<Anchor>()
+  const [editorialAnchor, setEditorialAnchor] = useState<Anchor>()
   const [status, setStatus] = useState('')
   const [override, setOverride] = useState<ReadingMode>()
   const toast = useRef<number | undefined>(undefined)
@@ -269,12 +272,17 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
     return target ? [{ note, target }] : []
   }), [annotations, chapter.blocks])
   const openedNote = annotations.find((note) => note.id === route.note)
+  const openedFeedback = route.note ? personal.editorial.find((entry) => entry.id === route.note && !entry.deleted &&
+    entry.anchor.bookId === book.id && entry.anchor.chapterId === chapter.id) : undefined
   const resolvedNote = positioned.find((entry) => entry.note === openedNote)
-  const positionTarget = resolvedNote ? { blockId: resolvedNote.target.blockId,
-    fraction: resolvedNote.note.kind === 'bookmark' ? resolvedNote.note.anchor.fraction : 0 }
+  const focused = openedNote ?? openedFeedback
+  const feedbackTarget = useMemo(() => openedFeedback && resolveAnchor(chapter.blocks, openedFeedback.anchor), [chapter.blocks, openedFeedback])
+  const focusTarget = resolvedNote?.target ?? feedbackTarget
+  const positionTarget = focusTarget ? { blockId: focusTarget.blockId,
+    fraction: openedNote?.kind === 'bookmark' ? openedNote.anchor.fraction : 0 }
     : route.block ? { blockId: route.block, fraction: route.at ?? 0 } : undefined
 
-  const mode = override ?? openedNote?.anchor.language ?? route.language ?? prefs.mode
+  const mode = override ?? focused?.anchor.language ?? route.language ?? prefs.mode
   const language = mode === 'ja' || mode === 'with-zh' ? 'ja' : 'zh'
   const title = chapter.title[language] ?? chapter.title.zh
   const reading = useReaderPosition(chapter, positionTarget, personal.progress.find((entry) => entry.id === chapterKey(book.id, chapter.id)))
@@ -319,12 +327,10 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
     }
   }, [mode, prefs.fontSize, prefs.lineHeight, prefs.ruby, reading.move])
 
-  const noteFocus = resolvedNote?.target
   useLayoutEffect(() => {
-    if (!noteFocus || !openedNote || openedNote.kind === 'bookmark') return
-    const anchor = noteFocus
-    const root = document.getElementById(anchor.blockId)?.querySelector<HTMLElement>(`[data-passage][data-lang="${openedNote.anchor.language}"]`)
-    const range = root && rangeForOffsets(root, anchor.start, anchor.end)
+    if (!focusTarget || !focused || openedNote?.kind === 'bookmark') return
+    const root = document.getElementById(focusTarget.blockId)?.querySelector<HTMLElement>(`[data-passage][data-lang="${focused.anchor.language}"]`)
+    const range = root && rangeForOffsets(root, focusTarget.start, focusTarget.end)
     const rectangle = range?.getBoundingClientRect()
     if (rectangle?.height) {
       const header = document.querySelector('.reader-header')?.getBoundingClientRect().bottom ?? 64
@@ -332,7 +338,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
       reading.sample()
       reading.persist()
     }
-  }, [noteFocus?.blockId, noteFocus?.start, openedNote?.id])
+  }, [focusTarget?.blockId, focusTarget?.start, focused?.id])
 
   useEffect(() => {
     if (!playingBlock || !prefs.follow || listenOpen || speech.state.status !== 'playing') return
@@ -364,10 +370,15 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
       const range = root && rangeForOffsets(root, target.start, target.end)
       if (range) (note.id === route.note ? focuses : ranges).push(range)
     }
+    if (feedbackTarget && openedFeedback) {
+      const root = document.getElementById(feedbackTarget.blockId)?.querySelector<HTMLElement>(`[data-passage][data-lang="${openedFeedback.anchor.language}"]`)
+      const range = root && rangeForOffsets(root, feedbackTarget.start, feedbackTarget.end)
+      if (range) focuses.push(range)
+    }
     CSS.highlights.set('library-notes', new Highlight(...ranges))
     CSS.highlights.set('library-focused-note', new Highlight(...focuses))
     return () => { CSS.highlights.delete('library-notes'); CSS.highlights.delete('library-focused-note') }
-  }, [positioned, mode, route.note])
+  }, [positioned, mode, route.note, feedbackTarget, openedFeedback])
 
   useEffect(() => {
     let frame = 0
@@ -520,7 +531,8 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
             <h1 lang={language}>{title}</h1>
             {language === 'zh' && <p>{chapter.description}</p>}
           </header>
-          {openedNote && !resolvedNote && <p className="notice">该标注仍然保留，原文位置待确认。</p>}
+          {openedFeedback && <p className="notice"><a href={editorialLink(book.id)}>给 AI 的批注</a> · {editorialTypes[openedFeedback.category]}</p>}
+          {focused && !focusTarget && <p className="notice">该标注仍然保留，原文位置待确认。</p>}
           {chapter.blocks.map((block) => {
             const count = positioned.filter(({ target }) => target.blockId === block.id).length
             const playing = playingBlock === block.id
@@ -577,9 +589,10 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
       </div>
       {player}
     </Modal> : player}
-    {selected && !editor && <div className="selection-bar" aria-label="选择操作">
+    {selected && !editor && !editorialAnchor && <div className="selection-bar" aria-label="选择操作">
       {selectionButton('高亮', <Highlighter size={16} />, (anchor) => add('highlight', anchor))}
       {selectionButton('笔记', <NotebookPen size={16} />, (anchor) => { setEditor(anchor); clearSelection() })}
+      {selectionButton('给 AI 批注', <MessageSquareText size={16} />, (anchor) => { setEditorialAnchor(anchor); clearSelection() })}
       {selectionButton('从这里朗读', <Headphones size={16} />, (anchor) => {
         clearSelection(); setPlayer(true); speech.start(anchor.blockId, anchor.language === prefs.speechLanguage ? anchor.start : 0)
       })}
@@ -589,6 +602,8 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
     {menu === 'contents' && <Modal title="章节目录" onClose={() => setMenu(undefined)}><Contents {...contentsProps} /></Modal>}
     {menu === 'settings' && <Settings prefs={prefs} onChange={changeSettings} onClose={() => setMenu(undefined)} />}
     {editor && <NoteEditor anchor={editor} onClose={() => setEditor(undefined)} onSave={(message) => { setEditor(undefined); feedback(message) }} />}
+    {editorialAnchor && <EditorialEditor anchor={editorialAnchor} onClose={() => setEditorialAnchor(undefined)}
+      onSave={() => { setEditorialAnchor(undefined); feedback('给 AI 的批注已保存。') }} />}
     {figure && <Modal title="图片详情" className="lightbox" onClose={() => setFigure(undefined)}>
       <img src={resourceUrl(figure.src)} alt={figure.alt[language] ?? figure.alt.zh} />
       <p>{figure.caption[language] ?? figure.caption.zh}</p>

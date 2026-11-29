@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BookOverview, Library, MainHeader } from './components/Library'
 import { Notes } from './components/Notes'
+import { Editorial } from './components/Editorial'
 import { Study } from './components/Study'
 import { Reader } from './components/Reader'
 import { Empty } from './components/common'
@@ -50,6 +51,7 @@ function App() {
         : route.name === 'book' && book ? <BookOverview book={book} />
         : route.name === 'study' ? <Study />
         : route.name === 'notes' ? <Notes key={route.book ?? 'all'} initialBook={route.book} />
+        : route.name === 'editorial' ? <Editorial key={route.book ?? 'all'} initialBook={route.book} />
         : <main id="main" className="container"><Empty title="找不到这页"><a href="#/library">返回书库</a></Empty></main>}
       <footer className="site-footer"><div className="container"><span>书屿 · 个人数字图书馆</span><a href="./third-party-notices.txt">依赖与许可</a></div></footer>
     </>}

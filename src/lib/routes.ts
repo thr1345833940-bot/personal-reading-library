@@ -3,6 +3,7 @@ export type Route =
   | { name: 'book'; book: string }
   | { name: 'reader'; book: string; chapter: string; block?: string; back?: string; note?: string; language?: 'zh' | 'ja'; at?: number; trail?: string[] }
   | { name: 'notes'; book?: string }
+  | { name: 'editorial'; book?: string }
   | { name: 'study' }
   | { name: 'missing' }
 
@@ -21,6 +22,7 @@ export function readRoute(hash: string): Route {
   }
   if (kind === 'study' && parts.length === 1) return { name: 'study' }
   if (kind === 'notes' && parts.length === 1) return { name: 'notes', book: params.get('book') ?? undefined }
+  if (kind === 'editorial' && parts.length === 1) return { name: 'editorial', book: params.get('book') ?? undefined }
   if (kind === 'book' && book && id.test(book) && parts.length === 2) return { name: 'book', book }
   if (kind === 'read' && book && chapter && parts.length <= 4 && [book, chapter, block ?? 'fallback'].every((part) => id.test(part))) {
     const back = params.get('back')
@@ -49,6 +51,7 @@ export function readerLink(book: string, chapter: string, block?: string, option
 
 export const bookLink = (id: string) => `#/book/${id}`
 export const notesLink = (book?: string) => book ? `#/notes?book=${encodeURIComponent(book)}` : '#/notes'
+export const editorialLink = (book?: string) => book ? `#/editorial?book=${encodeURIComponent(book)}` : '#/editorial'
 export function libraryLink(view: 'all' | 'saved' | 'recent' = 'all', query = '') {
   const params = new URLSearchParams()
   if (view !== 'all') params.set('view', view)

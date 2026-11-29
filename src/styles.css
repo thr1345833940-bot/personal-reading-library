@@ -381,6 +381,7 @@ select { cursor: pointer; }
   display: flex; align-items: center; gap: 5px; border-radius: 9px; border: 1px solid var(--line);
   background: var(--surface); box-shadow: var(--shadow); padding: 5px 9px; white-space: nowrap;
 }
+.selection-bar { width: max-content; max-width: calc(100vw - 16px); flex-wrap: wrap; justify-content: center; }
 .player-open :is(.selection-bar, .toast) { bottom: calc(105px + env(safe-area-inset-bottom)); }
 .toast { padding: 9px 14px; color: var(--accent); font-size: 0.9rem; }
 

@@ -2,6 +2,8 @@
 
 ## 当前续作
 
+- 新增独立的「给 AI 的批注」和长期写作指引。浏览器测试覆盖旧版个人数据升级、原文定位、单独导出、状态更新和完整备份恢复。生产构建、12 项单元测试和 40 项浏览器端到端测试已通过。[发布工作流](https://github.com/thr1345833940-bot/personal-reading-library/actions/workflows/pages.yml)
+
 - 中日区块的增量翻译可按书或章提取并回填。独立书稿副本验证了只提取一个待译区块，复核回填后任务清空。[部署记录](https://github.com/thr1345833940-bot/personal-reading-library/actions/runs/46266624425)
 - 公开样例书支持保存或移除离线副本。测试在服务切断网络后重新打开站点和已保存章节，并切到日文。桌面 Chromium、Pixel 尺寸 Chromium、iPhone 尺寸 WebKit 和 iPad 尺寸 WebKit 全部通过。
 - 知识链接记录多步阅读路径，支持逐步返回和查看引用本章的章节。词汇可查历史、收藏和按间隔复习。有处理价值的标注可标记完成，待处理项可导出为含原文锚点的研究任务。

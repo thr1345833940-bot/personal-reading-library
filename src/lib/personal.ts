@@ -53,6 +53,32 @@ const annotation = z.strictObject({
   researchResult: researchOutcome.optional(),
 })
 
+const editorialCategory = z.enum(['expand', 'concise', 'keep', 'error', 'other'])
+export const editorialTypes: Record<z.infer<typeof editorialCategory>, string> = {
+  expand: '需要展开',
+  concise: '语言啰嗦',
+  keep: '写得好，值得保留',
+  error: '疑似有误',
+  other: '其他编辑意见',
+}
+
+const editorial = z.strictObject({
+  id: z.uuid(),
+  category: editorialCategory,
+  body: z.string().max(20_000),
+  anchor,
+  createdAt: time,
+  updatedAt: time,
+  workflow: z.enum(['open', 'done']),
+  deleted: z.boolean().optional(),
+})
+const writingRule = z.strictObject({
+  id: z.uuid(),
+  text: z.string().trim().min(1).max(2000),
+  updatedAt: time,
+  deleted: z.boolean().optional(),
+})
+
 const researchResultFile = z.strictObject({
   format: z.literal('shuyu-research-results'),
   version: z.literal(1),
@@ -118,7 +144,7 @@ const speech = z.strictObject({
   updatedAt: time,
 }).refine((entry) => entry.id === speechKey(entry.bookId, entry.chapterId, entry.language))
 
-const schemas = { progress, bookState, preferences, annotations: annotation, vocabulary, speech }
+const schemas = { progress, bookState, preferences, annotations: annotation, vocabulary, speech, editorial, writingRules: writingRule }
 type Table = keyof typeof schemas
 type Records = { [K in Table]: z.infer<typeof schemas[K]> }
 type Tables = { [K in Table]: Records[K][] }
@@ -155,6 +181,8 @@ export const backupSchema = z.strictObject({
     annotations: z.array(annotation),
     vocabulary: z.array(vocabulary),
     speech: z.array(speech),
+    editorial: z.array(editorial).default([]),
+    writingRules: z.array(writingRule).default([]),
   }),
 })
 
@@ -167,6 +195,9 @@ export type Position = z.infer<typeof position>
 export type Progress = Records['progress']
 export type BookState = Records['bookState']
 export type SpeechProgress = Records['speech']
+export type EditorialFeedback = Records['editorial']
+export type EditorialCategory = EditorialFeedback['category']
+export type WritingRule = Records['writingRules']
 
 const researchCategories: NoteCategory[] = ['question', 'research', 'fact', 'edit', 'redundancy']
 export const isResearchTask = (entry: Annotation) => entry.kind === 'note' && researchCategories.includes(entry.category)
@@ -188,6 +219,7 @@ export function speechKey(book: string, chapter: string, lang: string) {
 type Snapshot = Tables & { ready: boolean; error?: string }
 let snapshot: Snapshot = {
   progress: [], bookState: [], preferences: [], annotations: [], vocabulary: [], speech: [],
+  editorial: [], writingRules: [],
   ready: false,
 }
 
@@ -202,10 +234,21 @@ function publish(next: Snapshot) {
 }
 
 function db() {
-  database ??= openDB<LibraryDB>('shuyu-personal-library', 1, {
+  database ??= openDB<LibraryDB>('shuyu-personal-library', 2, {
     upgrade(database) {
-      for (const store of stores) database.createObjectStore(store, { keyPath: 'id' })
+      for (const store of stores) {
+        if (!database.objectStoreNames.contains(store)) database.createObjectStore(store, { keyPath: 'id' })
+      }
     },
+    blocked() {
+      publish({ ...snapshot, error: '书屿正等待更新本地存储。请关闭其他书屿标签页，或等它们刷新。' })
+    },
+    blocking() {
+      const current = database
+      database = undefined
+      void current?.then((connection) => connection.close())
+    },
+    terminated() { database = undefined },
   })
   return database
 }

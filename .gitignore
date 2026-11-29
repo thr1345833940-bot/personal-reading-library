@@ -12,3 +12,5 @@ test-results/
 *.library-backup.json
 shuyu-research-tasks*.json
 shuyu-research-results*.json
+shuyu-editorial-feedback*.json
+shuyu-writing-guidance*.json

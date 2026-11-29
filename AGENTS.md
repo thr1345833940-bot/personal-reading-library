@@ -10,6 +10,8 @@
 
 处理用户导出的标注任务时，沿用任务编号和导出的更新时间，按 [研究结果交接](content/EDITORIAL.md#研究结果交接) 交付可回填的 JSON。私人标注及其研究文件保存在仓库之外。
 
+开始写作或修订前，检查用户提供的长期写作指引，或本地项目根目录下用户保存的 `shuyu-writing-guidance.json`（已被 Git 忽略）。按 [给 AI 的批注](content/EDITORIAL.md#给-ai-的批注) 处理选区反馈。单次批注只用于对应书稿。跨项目保存或共享写作指引时使用用户授权的范围。
+
 ## 检查与发布
 
 - 使用 Node 24 和 pnpm 11，运行 `pnpm install --frozen-lockfile`。
