@@ -116,11 +116,13 @@ function Settings({ prefs, onChange, onClose }: { prefs: Preferences; onChange: 
             </button>)}
         </div>
       </fieldset>
-      <label>字号 <output>{prefs.fontSize} px</output>
-        <input type="range" min="16" max="30" step="1" value={prefs.fontSize} onChange={(event) => onChange({ fontSize: +event.target.value })} />
+      <label htmlFor="reader-font-size">字号 <output aria-hidden="true">{prefs.fontSize} px</output>
+        <input id="reader-font-size" type="range" min="16" max="30" step="1" value={prefs.fontSize}
+          aria-valuetext={prefs.fontSize + ' 像素'} onChange={(event) => onChange({ fontSize: +event.target.value })} />
       </label>
-      <label>行距 <output>{prefs.lineHeight.toFixed(2)}</output>
-        <input type="range" min="1.5" max="2.5" step="0.05" value={prefs.lineHeight} onChange={(event) => onChange({ lineHeight: +event.target.value })} />
+      <label htmlFor="reader-line-height">行距 <output aria-hidden="true">{prefs.lineHeight.toFixed(2)}</output>
+        <input id="reader-line-height" type="range" min="1.5" max="2.5" step="0.05" value={prefs.lineHeight}
+          aria-valuetext={prefs.lineHeight.toFixed(2)} onChange={(event) => onChange({ lineHeight: +event.target.value })} />
       </label>
       <label className="switch-line">日语振假名 <input type="checkbox" checked={prefs.ruby} onChange={(event) => onChange({ ruby: event.target.checked })} /></label>
     </div>
