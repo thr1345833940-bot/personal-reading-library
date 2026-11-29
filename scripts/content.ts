@@ -192,7 +192,6 @@ async function build() {
           minutes: Math.max(1, Math.ceil(blocks.reduce((sum, block) => sum + cleanText(block.zh.text).length, 0) / 360)),
           count: blocks.length, hasJapanese: blocks.some((block) => block.ja),
         })
-        await writeJson(join(stage, 'public/library/books', input.id, chapter.id + '.json'), data)
       }
       catalog.books.push(book)
     }
@@ -203,9 +202,15 @@ async function build() {
           if (link.block && !target.blocks.some((candidate) => candidate.id === link.block)) {
             throw new Error(`${key}: unknown destination block ${link.block}`)
           }
+          const inbound = target.backlinks ??= []
+          if (!inbound.some((entry) => entry.book === chapter.bookId && entry.chapter === chapter.id && entry.block === block.id)) {
+            inbound.push({ book: chapter.bookId, chapter: chapter.id, block: block.id, label: chapter.title.zh })
+          }
         }
       }
     }
+    await Promise.all([...chaptersMap.values()].map((chapter) =>
+      writeJson(join(stage, 'public/library/books', chapter.bookId, chapter.id + '.json'), chapter)))
     const modified = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')
     let editionCount = 0
     for (const book of catalog.books) {
@@ -217,6 +222,7 @@ async function build() {
     await Promise.all([
       writeJson(join(stage, 'catalog.json'), catalog),
       writeJson(join(stage, 'public/library/search.json'), search),
+      writeJson(join(stage, 'public/library/site.json'), { offline: true, sync: false, audioRevision: null }),
       writeJson(join(stage, 'public/library/glossary.json'), japanese.glossary),
     ])
     await writeNotices(stage)

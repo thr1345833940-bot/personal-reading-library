@@ -2,6 +2,7 @@ import { openDB } from 'idb'
 import type { DBSchema } from 'idb'
 import { z } from 'zod'
 import type { Book } from './content-types'
+import { downloadJson } from './download'
 
 const id = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).max(80)
 const language = z.enum(['zh', 'ja'])
@@ -41,6 +42,7 @@ const annotation = z.strictObject({
   createdAt: time,
   updatedAt: time,
   deleted: z.boolean().optional(),
+  workflow: z.enum(['open', 'done']).optional(),
 })
 
 const progress = z.strictObject({
@@ -79,6 +81,10 @@ const vocabulary = z.strictObject({
   chapterId: id,
   blockId: id,
   starred: z.boolean(),
+  excerpt: z.string().max(1200).optional(),
+  context: z.string().max(1000).optional(),
+  intervalDays: z.number().int().min(0).max(30).optional(),
+  dueAt: time.optional(),
   updatedAt: time,
 })
 
@@ -119,7 +125,7 @@ function clearPendingPosition(record: Progress) {
     if (pending?.id === record.id && pending.updatedAt <= record.updatedAt) sessionStorage.removeItem(progressJournal)
   } catch { /* Browser storage may be disabled. */ }
 }
-const backup = z.strictObject({
+export const backupSchema = z.strictObject({
   format: z.literal('shuyu-library'),
   version: z.literal(1),
   exportedAt: time,
@@ -133,6 +139,7 @@ const backup = z.strictObject({
   }),
 })
 
+export type PersonalBackup = z.infer<typeof backupSchema>
 export type Preferences = Records['preferences']
 export type Annotation = Records['annotations']
 export type Anchor = z.infer<typeof anchor>
@@ -141,6 +148,7 @@ export type Position = z.infer<typeof position>
 export type Progress = Records['progress']
 export type BookState = Records['bookState']
 export type SpeechProgress = Records['speech']
+export type Vocabulary = Records['vocabulary']
 
 export const defaults: Preferences = {
   id: 'reader', theme: 'light', fontSize: 20, lineHeight: 1.95, mode: 'zh', ruby: true,
@@ -237,7 +245,19 @@ export function bookProgress(data: Pick<Tables, 'progress' | 'bookState'>, book:
 function merge<T extends { id: string; updatedAt: number }>(current: T[], incoming: T[]) {
   const entries = new Map(current.map((record) => [record.id, record]))
   for (const record of incoming) {
-    if ((entries.get(record.id)?.updatedAt ?? -1) <= record.updatedAt) entries.set(record.id, record)
+    const prior = entries.get(record.id)
+    const deleted = 'deleted' in record && record.deleted === true
+    const priorDeleted = prior && 'deleted' in prior && prior.deleted === true
+    if (!prior || record.updatedAt > prior.updatedAt ||
+      (record.updatedAt === prior.updatedAt && (deleted !== priorDeleted ? deleted : JSON.stringify(record) >= JSON.stringify(prior)))) {
+      entries.set(record.id, record)
+    }
+    if (prior && 'percent' in prior && 'percent' in record) {
+      const earlier = prior as unknown as Progress
+      const later = record as unknown as Progress
+      const current = entries.get(record.id)!
+      entries.set(record.id, { ...current, furthest: Math.max(earlier.furthest ?? earlier.percent, later.furthest ?? later.percent) })
+    }
   }
   return [...entries.values()]
 }
@@ -261,8 +281,8 @@ export function savePersonal<K extends Table>(table: K, value: Records[K]) {
       const transaction = (await db()).transaction(table, 'readwrite')
       const store = transaction.objectStore(table)
       const prior = await store.get(record.id) as Records[K] | undefined
-      if (prior && prior.updatedAt > record.updatedAt) committed = prior
-      else await store.put(record)
+      if (prior) committed = merge([prior], [record])[0]!
+      if (committed !== prior) await store.put(committed)
       await transaction.done
       if (table === 'progress') clearPendingPosition(committed as Progress)
     } catch {
@@ -289,20 +309,17 @@ export function updateBookState(bookId: string, change: Partial<Pick<BookState, 
   })
 }
 
-export async function downloadBackup() {
+export function personalBackup(): Promise<PersonalBackup> {
   initializePersonal()
   return enqueue(async () => {
-    const data = Object.fromEntries(stores.map((store) => [store, snapshot[store]]))
-    const payload = JSON.stringify({ format: 'shuyu-library', version: 1, exportedAt: Date.now(), data }, null, 2)
-    const url = URL.createObjectURL(new Blob([payload], { type: 'application/json' }))
-    const link = document.createElement('a')
-    link.href = url
-    link.download = `书屿-${new Date().toISOString().slice(0, 10)}.library-backup.json`
-    document.body.append(link)
-    link.click()
-    link.remove()
-    window.setTimeout(() => URL.revokeObjectURL(url), 1000)
+    const data = Object.fromEntries(stores.map((store) => [store, snapshot[store]])) as Tables
+    return { format: 'shuyu-library', version: 1, exportedAt: Date.now(), data }
   })
+}
+
+export async function downloadBackup() {
+  const backup = await personalBackup()
+  downloadJson(backup, `书屿-${new Date().toISOString().slice(0, 10)}.library-backup.json`)
 }
 
 export async function restoreBackup(file: File) {
@@ -313,7 +330,11 @@ export async function restoreBackup(file: File) {
   } catch {
     throw new Error('选择的文件无法读取为 JSON。')
   }
-  const validated = backup.safeParse(payload)
+  return mergePersonalBackup(payload)
+}
+
+export async function mergePersonalBackup(payload: unknown) {
+  const validated = backupSchema.safeParse(payload)
   if (!validated.success) throw new Error('这个文件与书屿备份格式不兼容。')
   initializePersonal()
   return enqueue(async () => {

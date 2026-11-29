@@ -8,8 +8,8 @@ import 'katex/dist/katex.min.css'
 import { Figure, IconButton, Modal, ProgressBar } from './common'
 import { NoteEditor } from './Notes'
 import type { Block, Book, Chapter, GlossaryEntry, Language, Media, Passage, ReadingMode } from '../lib/content-types'
-import { loadChapter, loadGlossary, resourceUrl } from '../lib/resources'
-import { bookLink, notesLink, readerLink } from '../lib/routes'
+import { bookIndex, loadChapter, loadGlossary, resourceUrl } from '../lib/resources'
+import { bookLink, notesLink, readerLink, readRoute } from '../lib/routes'
 import type { Route } from '../lib/routes'
 import { chapterKey, defaults, getPersonal, savePersonal, updatePreferences } from '../lib/personal'
 import type { Anchor, Position, Preferences } from '../lib/personal'
@@ -143,9 +143,11 @@ function Glossary({ target, onClose, chapter }: { target: GlossaryTarget; onClos
       (terms) => { if (current) setLookup({ entry: terms.find((value) => value.term === target.term) }) },
       () => { if (current) setLookup({ error: '词库暂时无法载入。' }) },
     )
+    const previous = getPersonal().vocabulary.find((entry) => entry.id === target.term)
     void savePersonal('vocabulary', {
-      id: target.term, bookId: chapter.bookId, chapterId: chapter.id, blockId: target.blockId,
-      starred: getPersonal().vocabulary.find((entry) => entry.id === target.term)?.starred ?? false, updatedAt: Date.now(),
+      ...previous, id: target.term, bookId: chapter.bookId, chapterId: chapter.id, blockId: target.blockId,
+      excerpt: target.excerpt, context: target.context?.slice(0, 1000),
+      starred: previous?.starred ?? false, updatedAt: Date.now(),
     })
     return () => { current = false }
   }, [target, chapter])
@@ -163,8 +165,8 @@ function Glossary({ target, onClose, chapter }: { target: GlossaryTarget; onClos
     </>}
     <button type="button" className="button outline" aria-pressed={record?.starred ?? false} onClick={() => {
       void savePersonal('vocabulary', {
-        id: target.term, bookId: chapter.bookId, chapterId: chapter.id, blockId: target.blockId,
-        starred: !record?.starred, updatedAt: Date.now(),
+        ...record, id: target.term, bookId: chapter.bookId, chapterId: chapter.id, blockId: target.blockId,
+        excerpt: target.excerpt, context: target.context?.slice(0, 1000), starred: !record?.starred, updatedAt: Date.now(),
       })
     }}><Bookmark size={17} fill={record?.starred ? 'currentColor' : 'none'} />{record?.starred ? '已收藏词汇' : '收藏词汇'}</button>
   </Modal>
@@ -235,7 +237,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const resolvedNote = positioned.find((entry) => entry.note === openedNote)
   const positionTarget = resolvedNote ? { blockId: resolvedNote.target.blockId,
     fraction: resolvedNote.note.kind === 'bookmark' ? resolvedNote.note.anchor.fraction : 0 }
-    : route.block ? { blockId: route.block, fraction: 0 } : undefined
+    : route.block ? { blockId: route.block, fraction: route.at ?? 0 } : undefined
 
   const mode = override ?? openedNote?.anchor.language ?? route.language ?? prefs.mode
   const language = mode === 'ja' || mode === 'with-zh' ? 'ja' : 'zh'
@@ -247,6 +249,14 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const next = book.chapters[chapterIndex + 1]
   const playingBlock = speech.state.status !== 'idle' ? speech.state.cursor?.blockId : undefined
   const chapterHasJapanese = chapter.blocks.some((block) => block.ja)
+  const trail = route.trail ?? (route.back ? [route.back] : [])
+  function trailLink(index: number) {
+    const target = readRoute(trail[index]!)
+    if (target.name !== 'reader') return { href: '#/library', label: '书库' }
+    const entry = bookIndex.get(target.book)?.chapters.find((chapter) => chapter.id === target.chapter)
+    return { href: readerLink(target.book, target.chapter, target.block, { at: target.at, trail: trail.slice(0, index) }),
+      label: entry?.title.zh ?? target.chapter }
+  }
 
   useEffect(() => {
     document.title = title + ' · 书屿'
@@ -339,8 +349,8 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const jump = useCallback((id: string) => {
     setMenu(undefined)
     reading.move({ blockId: id, fraction: 0 })
-    window.history.replaceState(null, '', readerLink(book.id, chapter.id, id, { back: route.back }))
-  }, [book.id, chapter.id, route.back, reading.move])
+    window.history.replaceState(null, '', readerLink(book.id, chapter.id, id, { back: route.back, trail: route.trail }))
+  }, [book.id, chapter.id, route.back, route.trail, reading.move])
 
   function changeSettings(change: Partial<Preferences>) {
     if ('fontSize' in change || 'lineHeight' in change || 'mode' in change || 'ruby' in change) {
@@ -443,9 +453,15 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
       } as CSSProperties}>
         <article className="chapter-article" onClick={bodyClick} onKeyDown={bodyKey}>
           <header className="chapter-heading">
-            <div>{route.back ? <a href={route.back}>返回原阅读位置</a> : <a href={bookLink(book.id)}>{book.title[language] ?? book.title.zh}</a>}
+            <div>{trail.length ? <a href={trailLink(trail.length - 1).href}>返回原阅读位置</a> : <a href={bookLink(book.id)}>{book.title[language] ?? book.title.zh}</a>}
               <span>第 {chapterIndex + 1} 章 · {chapterSummary.minutes} 分钟</span>
             </div>
+            {trail.length > 1 && <nav className="reading-trail" aria-label="阅读路径">
+              {trail.map((step, index) => {
+                const target = trailLink(index)
+                return <a href={target.href} key={step + index}>{target.label}</a>
+              })}
+            </nav>}
             <h1 lang={language}>{title}</h1>
             {language === 'zh' && <p>{chapter.description}</p>}
           </header>
@@ -462,10 +478,24 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
               <Translation block={block} mode={mode} />
               {block.figures.map((image) => <Figure key={image.id} media={image} lang={language} onOpen={() => setFigure(image)} />)}
               {block.links.length > 0 && <ul className="branch-links">{block.links.map((link) => <li key={`${link.book}/${link.chapter}/${link.block ?? ''}`}>
-                <a href={readerLink(link.book, link.chapter, link.block, { back: readerLink(book.id, chapter.id, block.id) })}>{link.label}</a>
+                <a href={readerLink(link.book, link.chapter, link.block, { trail: [...trail, readerLink(book.id, chapter.id, block.id)] })}
+                  onClick={(event) => {
+                    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+                    event.preventDefault()
+                    const position = reading.sample().position
+                    reading.persist()
+                    const from = readerLink(book.id, chapter.id, block.id, { at: position.blockId === block.id ? position.fraction : 0 })
+                    location.hash = readerLink(link.book, link.chapter, link.block, { trail: [...trail, from] })
+                  }}>{link.label}</a>
               </li>)}</ul>}
             </section>
           })}
+          {!!chapter.backlinks?.length && <details className="references">
+            <summary>引用本章的章节</summary>
+            <ul>{chapter.backlinks.map((link) => <li key={link.book + '/' + link.chapter + '/' + link.block}>
+              <a href={readerLink(link.book, link.chapter, link.block)}>{link.label}</a>
+            </li>)}</ul>
+          </details>}
           {chapter.sources.length > 0 && <details className="references" open>
             <summary>资料来源 <span>{chapter.sources.length}</span></summary>
             <ol>{chapter.sources.map((source) => <li id={`source-${source.id}`} key={source.id}>

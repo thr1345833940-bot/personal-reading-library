@@ -85,6 +85,7 @@ export interface Block {
 }
 
 export interface Chapter {
+  backlinks?: ChapterLink[]
   bookId: string
   id: string
   title: LocalizedText

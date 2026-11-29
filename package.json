@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "pnpm content:build && vite --host 127.0.0.1",
     "build": "pnpm content:build && tsc --noEmit && vite build",
+    "private:serve": "tsx scripts/private-server.ts",
     "preview": "vite preview --host 127.0.0.1",
     "content:build": "tsx scripts/content.ts build",
     "content:translations": "tsx scripts/content.ts status",

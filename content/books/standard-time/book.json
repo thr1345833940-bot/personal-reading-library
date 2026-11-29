@@ -23,6 +23,7 @@
   ],
   "chapters": [{
     "id": "station-clocks",
+    "links": [{ "from": "timetable", "label": "通勤时段与街道热暴露", "book": "urban-heat", "chapter": "two-summers", "block": "decisions" }],
     "title": { "zh": "为什么火车站的钟要一致", "ja": "なぜ駅の時計は同じ時刻を示すのか" },
     "description": "当地的正午可以各自成立，时刻表上的十一点必须能互相转换。",
     "sources": ["nist-time", "meridian-conference", "nict-jst"],

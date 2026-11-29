@@ -8,9 +8,14 @@ import { readerLink } from '../lib/routes'
 import { usePersonal } from '../lib/use-personal'
 import { resolveAnchor } from '../lib/anchors'
 import { cleanText } from '../lib/text'
+import { downloadJson } from '../lib/download'
+import { useCapabilities } from '../lib/site'
+import { syncPersonal } from '../lib/sync'
 
 const labels = { highlight: '高亮', note: '笔记', bookmark: '书签' }
 const icons = { highlight: Highlighter, note: NotebookPen, bookmark: Bookmark }
+const workflows: NoteCategory[] = ['question', 'research', 'fact', 'edit', 'redundancy']
+const isTask = (entry: Annotation) => entry.kind === 'note' && workflows.includes(entry.category)
 
 export function NoteEditor({ anchor, existing, onClose, onSave }: {
   anchor: Anchor; existing?: Annotation; onClose: () => void; onSave: (message: string) => void
@@ -26,7 +31,7 @@ export function NoteEditor({ anchor, existing, onClose, onSave }: {
       setPending(true)
       const now = Date.now()
       await savePersonal('annotations', {
-        id: existing?.id ?? crypto.randomUUID(), kind, category, body: body.trim(), anchor, createdAt: existing?.createdAt ?? now, updatedAt: now,
+        id: existing?.id ?? crypto.randomUUID(), kind, category, body: body.trim(), anchor, createdAt: existing?.createdAt ?? now, updatedAt: now, workflow: existing?.workflow,
       })
       onSave(existing ? '标注已更新' : '笔记已保存')
     }}>
@@ -45,9 +50,12 @@ export function NoteEditor({ anchor, existing, onClose, onSave }: {
 
 export function Notes({ initialBook }: { initialBook?: string }) {
   const data = usePersonal()
+  const capabilities = useCapabilities()
+  const [syncing, setSyncing] = useState(false)
   const records = useMemo(() => newest(data.annotations.filter((entry) => !entry.deleted)), [data.annotations])
   const [book, setBook] = useState(initialBook ?? '')
   const [type, setType] = useState('')
+  const [workflow, setWorkflow] = useState('')
   const [editing, edit] = useState<Annotation>()
   const [removing, remove] = useState<Annotation>()
   const [status, setStatus] = useState('')
@@ -74,13 +82,22 @@ export function Notes({ initialBook }: { initialBook?: string }) {
   }, [records])
 
   const filtered = records.filter((entry) => (!book || entry.anchor.bookId === book) &&
-    (!type || entry.kind === type || (entry.kind === 'note' && entry.category === type)))
+    (!type || entry.kind === type || (entry.kind === 'note' && entry.category === type)) &&
+    (!workflow || (isTask(entry) && (entry.workflow ?? 'open') === workflow)))
+  const tasks = filtered.filter((entry) => isTask(entry) && entry.workflow !== 'done')
   const addedBooks = [...new Set(records.map((record) => record.anchor.bookId))].filter((id) => !bookIndex.has(id))
 
   return <main id="main" className="notes-page container">
     <div className="page-heading">
       <div><h1>我的标注</h1><p>{records.length} 条 · 保存在当前浏览器</p></div>
       <div className="backup-actions">
+        <a className="button outline" href="#/study">词汇复习</a>
+        {capabilities.sync && <button type="button" className="button outline" disabled={syncing} onClick={async () => {
+          setSyncing(true)
+          try { await syncPersonal(); setStatus('已合并并保存跨设备数据。') }
+          catch (error) { setStatus(error instanceof Error ? error.message : '同步失败。') }
+          finally { setSyncing(false) }
+        }}>同步个人数据</button>}
         <button type="button" className="button outline" onClick={() => { void downloadBackup().then(() => setStatus('个人数据备份已导出。')) }}>
           <Download size={17} />导出备份
         </button>
@@ -104,6 +121,16 @@ export function Notes({ initialBook }: { initialBook?: string }) {
         <option value="">全部类型</option><option value="highlight">高亮</option><option value="bookmark">书签</option>
         {Object.entries(noteTypes).map(([key, value]) => <option key={key} value={key}>{value}</option>)}
       </select></label>
+      <label>处理状态 <select value={workflow} onChange={(event) => setWorkflow(event.target.value)}>
+        <option value="">全部状态</option><option value="open">待处理</option><option value="done">已完成</option>
+      </select></label>
+      <button type="button" className="button outline" disabled={!tasks.length} onClick={() => {
+        downloadJson({ format: 'shuyu-research-tasks', version: 1, tasks: tasks.map((entry) => ({
+          id: entry.id, category: entry.category, categoryLabel: noteTypes[entry.category], note: entry.body,
+          anchor: entry.anchor, anchorResolved: resolution[entry.id] ?? null, updatedAt: entry.updatedAt,
+        })) }, 'shuyu-research-tasks.json')
+        setStatus(`已导出 ${tasks.length} 条待处理研究任务。`)
+      }}><Download size={16} />导出研究任务</button>
     </div>
     {filtered.length ? <ol className="notes-list">{filtered.map((record) => {
       const Icon = icons[record.kind]
@@ -112,6 +139,7 @@ export function Notes({ initialBook }: { initialBook?: string }) {
       return <li className="note-card" key={record.id}>
         <div className="note-meta"><Icon size={17} />
           <strong>{record.kind === 'note' ? noteTypes[record.category] : labels[record.kind]}</strong>
+          {isTask(record) && <span>{record.workflow === 'done' ? '已完成' : '待处理'}</span>}
           <span>{target?.title.zh ?? record.anchor.bookId}{chapter ? ' · ' + chapter.title.zh : ''}</span>
         </div>
         {record.anchor.quote && <blockquote lang={record.anchor.language}>{cleanText(record.anchor.quote)}</blockquote>}
@@ -119,6 +147,10 @@ export function Notes({ initialBook }: { initialBook?: string }) {
         {resolution[record.id] === false && <p className="unplaced">原文位置待确认。标注及引用已保留。</p>}
         <div className="note-actions">
           {chapter && <a href={readerLink(record.anchor.bookId, record.anchor.chapterId, record.anchor.blockId, { note: record.id })}>查看原文</a>}
+          {isTask(record) && <button type="button" className="button subtle" onClick={() =>
+            void savePersonal('annotations', { ...record, workflow: record.workflow === 'done' ? 'open' : 'done', updatedAt: Date.now() })}>
+            {record.workflow === 'done' ? '重新打开' : '标记完成'}
+          </button>}
           <button type="button" className="button subtle" onClick={() => edit(record)}>编辑</button>
           <button type="button" className="button subtle" onClick={() => remove(record)}>删除</button>
         </div>

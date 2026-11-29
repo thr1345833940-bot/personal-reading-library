@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { BookOpen, Bookmark, ChevronDown, Clock3, Download, Search, SlidersHorizontal, X } from 'lucide-react'
 import { Brand, Cover, Empty, IconButton, ProgressBar } from './common'
+import { OfflineBook } from './OfflineBook'
 import type { Book, SearchPassage } from '../lib/content-types'
 import { bookIndex, bookMatches, catalog, resourceUrl, searchExcerpt, searchPassages } from '../lib/resources'
 import { bookProgress, updateBookState } from '../lib/personal'
@@ -243,6 +244,7 @@ export function BookOverview({ book }: { book: Book }) {
           <a className="button outline" download href={resourceUrl(book.epubs.zh)}><Download size={16} />中文 EPUB</a>
           {book.epubs.ja && <a className="button outline" download href={resourceUrl(book.epubs.ja)}><Download size={16} />日文 EPUB</a>}
         </nav>}
+        <OfflineBook key={book.id} book={book} />
       </div>
     </section>
     <section className="book-chapters">

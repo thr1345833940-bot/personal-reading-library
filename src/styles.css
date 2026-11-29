@@ -482,3 +482,11 @@ select { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+.offline-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.offline-actions p { flex-basis: 100%; font-size: 0.83rem; color: var(--muted); }
+.reading-trail { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 10px; font-family: var(--sans); font-size: 0.85rem; }
+.reading-trail a + a::before { content: '›'; display: inline-block; margin-right: 8px; color: var(--muted); }
+.study-terms h2 { color: var(--ink); font-family: var(--serif); margin-bottom: 6px; }
+.filter-panel input[type=search] { min-width: 0; max-width: 100%; border: 1px solid var(--line); border-radius: 6px; padding: 6px 9px; background: var(--paper); color: var(--ink); }
+.note-actions { flex-wrap: wrap; }
