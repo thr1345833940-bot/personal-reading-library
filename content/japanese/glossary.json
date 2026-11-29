@@ -1,0 +1,52 @@
+{
+  "readings": {
+    "敷設": "ふせつ",
+    "光ファイバー": "ひかりふぁいばー",
+    "大西洋": "たいせいよう",
+    "太平洋": "たいへいよう",
+    "蒸散": "じょうさん",
+    "日射": "にっしゃ",
+    "時刻表": "じこくひょう",
+    "子午線": "しごせん",
+    "経度": "けいど",
+    "正午": "しょうご"
+  },
+  "glossary": [
+    {
+      "term": "ケーブル", "origin": { "language": "英语", "word": "cable" },
+      "meaning": "电缆、光缆或粗索。通信语境中可指承载光纤的整条缆线。",
+      "sources": [{ "title": "Cambridge Dictionary · cable", "url": "https://dictionary.cambridge.org/dictionary/english/cable" }]
+    },
+    {
+      "term": "インターネット", "origin": { "language": "英语", "word": "Internet" },
+      "meaning": "互联网，指相互连接的计算机网络所构成的全球系统。",
+      "sources": [{ "title": "Cambridge Dictionary · internet", "url": "https://dictionary.cambridge.org/dictionary/english/internet" }]
+    },
+    {
+      "term": "ネットワーク", "origin": { "language": "英语", "word": "network" },
+      "meaning": "相互连接的网络。可以指设备、组织、交通路线等。",
+      "sources": [{ "title": "Cambridge Dictionary · network", "url": "https://dictionary.cambridge.org/dictionary/english/network" }]
+    },
+    {
+      "term": "データ", "origin": { "language": "英语", "word": "data" },
+      "meaning": "资料、数据；在计算机系统中常指以数字形式储存或传输的信息。",
+      "sources": [{ "title": "Cambridge Dictionary · data", "url": "https://dictionary.cambridge.org/dictionary/english/data" }]
+    },
+    {
+      "term": "ファイバー", "origin": { "language": "英语", "word": "fiber" },
+      "meaning": "纤维；与光组合时指能导引光的光纤。",
+      "note": "英式拼法也写作 fibre。",
+      "sources": [{ "title": "Cambridge Dictionary · fiber", "url": "https://dictionary.cambridge.org/dictionary/english/fiber" }]
+    },
+    {
+      "term": "センサー", "origin": { "language": "英语", "word": "sensor" },
+      "meaning": "传感器，检测温度、光线等物理条件并产生可读取的信号。",
+      "sources": [{ "title": "Cambridge Dictionary · sensor", "url": "https://dictionary.cambridge.org/dictionary/english/sensor" }]
+    },
+    {
+      "term": "アスファルト", "origin": { "language": "英语", "word": "asphalt" },
+      "meaning": "沥青。日常用语中也可借指由沥青混合料铺成的地面。",
+      "sources": [{ "title": "Cambridge Dictionary · asphalt", "url": "https://dictionary.cambridge.org/dictionary/english/asphalt" }]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "source": {
+    "detour": "84227640a4a43b72c7cc8e88ec554f4e298d940d88bbaa89b270cc1aa314ac0f",
+    "spare-capacity": "c50220ce7c1fdbf1276a6825dd7e23bfeaf7ac3831506ccdd8c35e076b0530d4",
+    "repair": "f71a0477e1feb42ad9673b0764029e9fcfa5d535e690151f4fefbd8e97b5d6c7",
+    "redundancy": "402972f80a4677f8786b2159e5751380ec404ef475bcb82ca25fb8dc3134bea8"
+  },
+  "context": {
+    "detour": {
+      "ネットワーク": "这里指能在多个物理连接之间重新安排通信去向的网络。"
+    },
+    "spare-capacity": {
+      "データ": "这里指排队等待从网络设备转发的信息。"
+    },
+    "repair": {
+      "ケーブル": "这里指发生故障时需要调度修复的水下通信线路。"
+    }
+  }
+}

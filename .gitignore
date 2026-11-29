@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.generated/
+.generated-*/
+playwright-report/
+test-results/
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+*.library-backup.json

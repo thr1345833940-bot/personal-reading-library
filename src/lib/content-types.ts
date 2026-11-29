@@ -1,0 +1,105 @@
+export type Language = 'zh' | 'ja'
+export type ReadingMode = Language | 'paired' | 'columns' | 'with-zh'
+export type TranslationStatus = 'current' | 'stale' | 'untracked' | 'missing'
+
+export interface LocalizedText {
+  zh: string
+  ja?: string
+}
+
+export interface Media {
+  id: string
+  src: string
+  small: string
+  width: number
+  height: number
+  alt: LocalizedText
+  caption: LocalizedText
+  credit: string
+  sourceUrl?: string
+  position?: string
+}
+
+export interface Source {
+  id: string
+  title: string
+  publisher: string
+  url: string
+  year?: number
+}
+
+export interface ChapterSummary {
+  id: string
+  title: LocalizedText
+  description: string
+  minutes: number
+  count: number
+  hasJapanese: boolean
+}
+
+export interface Book {
+  id: string
+  title: LocalizedText
+  description: LocalizedText
+  category: string
+  tags: string[]
+  series?: string
+  published: string
+  cover: Media
+  featured: boolean
+  chapters: ChapterSummary[]
+}
+
+export interface Catalog {
+  books: Book[]
+}
+
+export interface Passage {
+  html: string
+  text: string
+  heading: string | null
+  version: string
+}
+
+export interface ChapterLink {
+  label: string
+  book: string
+  chapter: string
+  block?: string
+}
+
+export interface Block {
+  id: string
+  zh: Passage
+  ja?: Passage
+  translation: TranslationStatus
+  figures: Media[]
+  links: ChapterLink[]
+  glossaryContext: Record<string, string>
+}
+
+export interface Chapter {
+  bookId: string
+  id: string
+  title: LocalizedText
+  description: string
+  sources: Source[]
+  blocks: Block[]
+}
+
+export interface GlossaryEntry {
+  term: string
+  origin: { language: string; word: string } | null
+  meaning: string
+  note?: string
+  sources: { title: string; url: string }[]
+}
+
+export interface SearchPassage {
+  book: string
+  chapter: string
+  block: string
+  language: Language
+  heading: string
+  text: string
+}

@@ -1,0 +1,32 @@
+{
+  "id": "urban-heat",
+  "title": { "zh": "城市为何变热", "ja": "なぜ街は暑くなるのか" },
+  "description": {
+    "zh": "从树荫、屋顶和夜间仍在散热的街道，理解城市如何累积热量，又怎样把凉意送到行人身边。",
+    "ja": "並木の木陰や屋根、夜になっても熱を放つ道路から、街の暑さが生まれる仕組みを考える。"
+  },
+  "category": "自然科学",
+  "tags": ["城市", "气候", "热岛"],
+  "series": "看不见的基础设施",
+  "published": "2026-11-28",
+  "cover": "tree-lined-street",
+  "assets": [{
+    "id": "tree-lined-street", "file": "media/tree-lined-street.webp",
+    "alt": { "zh": "夏日街道一侧的树荫覆盖人行道", "ja": "夏の通りで街路樹の影が歩道を覆う" },
+    "caption": { "zh": "同一条街上，屋顶和树荫下的人行道处在不同的辐射环境中。图片为场景示意。", "ja": "同じ通りでも、屋根と木陰の歩道とでは受ける放射が異なる。写真はイメージ。" },
+    "credit": "书屿 · ImageGen 场景示意",
+    "position": "50% 50%"
+  }],
+  "sources": [
+    { "id": "epa-heat", "title": "Learn About Heat Island Effects", "publisher": "U.S. Environmental Protection Agency", "url": "https://www.epa.gov/heatislands/learn-about-heat-island-effects" },
+    { "id": "epa-trees", "title": "Using Trees and Vegetation to Reduce Heat Islands", "publisher": "U.S. Environmental Protection Agency", "url": "https://www.epa.gov/heatislands/using-trees-and-vegetation-reduce-heat-islands" },
+    { "id": "epa-roofs", "title": "Using Cool Roofs to Reduce Heat Islands", "publisher": "U.S. Environmental Protection Agency", "url": "https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands" }
+  ],
+  "chapters": [{
+    "id": "two-summers",
+    "title": { "zh": "一条街上的两种夏天", "ja": "同じ通りにある二つの夏" },
+    "description": "测量夏天，先要说清测的是什么、在哪里测。",
+    "sources": ["epa-heat", "epa-trees", "epa-roofs"],
+    "figures": [{ "block": "shade", "asset": "tree-lined-street" }]
+  }]
+}

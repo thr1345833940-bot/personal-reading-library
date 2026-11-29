@@ -1,0 +1,13 @@
+{
+  "source": {
+    "noon": "b0502d75256e495c458f85834f842a7f038817c06538bd242304ac6e516f500f",
+    "timetable": "e2b610698ae35f711d4957ec7883453e15db03255b174b82b1b0ead5cdde7e42",
+    "meridian": "dd3b8c61ec0b5274d35a7b1c1d107884282aebdfc6e86812b56b59e3c830a9c0",
+    "coordination": "baeff2fbb8e120c80601ae07582257a4c65dfb53fcad69aa39955e7ce32116e2"
+  },
+  "context": {
+    "meridian": {
+      "ネットワーク": "这里指用于分发标准时间的计算机网络。"
+    }
+  }
+}
