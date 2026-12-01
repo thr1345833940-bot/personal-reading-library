@@ -57,4 +57,4 @@ pnpm test:e2e
 
 ## 维护入口
 
-[AI 操作说明](AGENTS.md) · [产品](PRODUCT.md) · [架构](ARCHITECTURE.md) · [路线图](ROADMAP.md) · [进度](PROGRESS.md) · [下一项任务](NEXT_TASK.md)
+[手机 Work 交接](WORK_HANDOFF.md) · [AI 操作说明](AGENTS.md) · [产品](PRODUCT.md) · [架构](ARCHITECTURE.md) · [路线图](ROADMAP.md) · [进度](PROGRESS.md) · [下一项任务](NEXT_TASK.md)
