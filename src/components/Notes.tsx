@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Bookmark, Download, Highlighter, NotebookPen, Upload } from 'lucide-react'
+import { Bookmark, Download, Highlighter, NotebookPen, Star, Upload } from 'lucide-react'
 import { Empty, Modal } from './common'
 import { bookIndex, catalog, loadChapter } from '../lib/resources'
-import { downloadBackup, importResearchResults, isResearchTask, newest, noteTypes, restoreBackup, savePersonal } from '../lib/personal'
+import { downloadBackup, importResearchResults, isResearchTask, newest, noteTypes, restoreBackup, savePersonal, toggleAnnotationStar } from '../lib/personal'
 import type { Anchor, Annotation, NoteCategory } from '../lib/personal'
 import { editorialLink, readerLink } from '../lib/routes'
 import { usePersonal } from '../lib/use-personal'
@@ -56,6 +56,7 @@ export function Notes({ initialBook }: { initialBook?: string }) {
   const [book, setBook] = useState(initialBook ?? '')
   const [type, setType] = useState('')
   const [workflow, setWorkflow] = useState('')
+  const [onlyStarred, setOnlyStarred] = useState(false)
   const [editing, edit] = useState<Annotation>()
   const [removing, remove] = useState<Annotation>()
   const [status, setStatus] = useState('')
@@ -84,7 +85,8 @@ export function Notes({ initialBook }: { initialBook?: string }) {
 
   const filtered = records.filter((entry) => (!book || entry.anchor.bookId === book) &&
     (!type || entry.kind === type || (entry.kind === 'note' && entry.category === type)) &&
-    (!workflow || (isResearchTask(entry) && (entry.workflow ?? 'open') === workflow)))
+    (!workflow || (isResearchTask(entry) && (entry.workflow ?? 'open') === workflow)) &&
+    (!onlyStarred || entry.star?.active))
   const tasks = filtered.filter((entry) => isResearchTask(entry) && entry.workflow !== 'done')
   const addedBooks = [...new Set(records.map((record) => record.anchor.bookId))].filter((id) => !bookIndex.has(id))
 
@@ -127,6 +129,7 @@ export function Notes({ initialBook }: { initialBook?: string }) {
       <label>处理状态 <select value={workflow} onChange={(event) => setWorkflow(event.target.value)}>
         <option value="">全部状态</option><option value="open">待处理</option><option value="done">已完成</option>
       </select></label>
+      <label><input type="checkbox" checked={onlyStarred} onChange={(event) => setOnlyStarred(event.target.checked)} />只看收藏</label>
       <button type="button" className="button outline" disabled={!tasks.length} onClick={() => {
         downloadJson({ format: 'shuyu-research-tasks', version: 1, tasks: tasks.map((entry) => ({
           id: entry.id, category: entry.category, categoryLabel: noteTypes[entry.category], note: entry.body,
@@ -151,6 +154,7 @@ export function Notes({ initialBook }: { initialBook?: string }) {
       const Icon = icons[record.kind]
       const target = bookIndex.get(record.anchor.bookId)
       const chapter = target?.chapters.find((entry) => entry.id === record.anchor.chapterId)
+      const starred = record.star?.active ?? false
       return <li className="note-card" key={record.id}>
         <div className="note-meta"><Icon size={17} />
           <strong>{record.kind === 'note' ? noteTypes[record.category] : labels[record.kind]}</strong>
@@ -169,6 +173,10 @@ export function Notes({ initialBook }: { initialBook?: string }) {
         {resolution[record.id] === false && <p className="unplaced">原文位置待确认。标注及引用已保留。</p>}
         <div className="note-actions">
           {chapter && <a href={readerLink(record.anchor.bookId, record.anchor.chapterId, record.anchor.blockId, { note: record.id })}>查看原文</a>}
+          <button type="button" className={'button subtle' + (starred ? ' active-control' : '')} aria-pressed={starred}
+            onClick={() => void toggleAnnotationStar(record.id)}>
+            <Star size={16} aria-hidden="true" fill={starred ? 'currentColor' : 'none'} />收藏
+          </button>
           {isResearchTask(record) && <button type="button" className="button subtle" onClick={() =>
             void savePersonal('annotations', { ...record, workflow: record.workflow === 'done' ? 'open' : 'done', updatedAt: Date.now() })}>
             {record.workflow === 'done' ? '重新打开' : '标记完成'}
@@ -177,7 +185,9 @@ export function Notes({ initialBook }: { initialBook?: string }) {
           <button type="button" className="button subtle" onClick={() => remove(record)}>删除</button>
         </div>
       </li>
-    })}</ol> : <Empty title={records.length ? '没有匹配的标注' : '还没有标注'}>在正文中选中文字，即可添加高亮或笔记。</Empty>}
+    })}</ol> : <Empty title={records.length ? '没有匹配的标注' : '还没有标注'}>
+      {!records.length && '在正文中选中文字，即可添加高亮或笔记。'}
+    </Empty>}
     {editing && <NoteEditor anchor={editing.anchor} existing={editing} onClose={() => edit(undefined)} onSave={(message) => {
       edit(undefined)
       setStatus(message)

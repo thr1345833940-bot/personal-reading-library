@@ -48,6 +48,7 @@ const annotation = z.strictObject({
   anchor,
   createdAt: time,
   updatedAt: time,
+  star: z.strictObject({ active: z.boolean(), updatedAt: time }).optional(),
   deleted: z.boolean().optional(),
   workflow: z.enum(['open', 'done']).optional(),
   researchResult: researchOutcome.optional(),
@@ -314,22 +315,40 @@ export function bookProgress(data: Pick<Tables, 'progress' | 'bookState'>, book:
   return { latest, percent, favorite: state?.favorite ?? false, state, status }
 }
 
-function merge<T extends { id: string; updatedAt: number }>(current: T[], incoming: T[]) {
+type MergeableRecord = { id: string; updatedAt: number; deleted?: boolean; star?: Annotation['star'] }
+
+function latestRecord<T extends MergeableRecord>(prior: T, incoming: T): T {
+  if (incoming.updatedAt !== prior.updatedAt) return incoming.updatedAt > prior.updatedAt ? incoming : prior
+  if (Boolean(incoming.deleted) !== Boolean(prior.deleted)) return incoming.deleted ? incoming : prior
+  const { star: priorStar, ...priorContent } = prior
+  const { star: incomingStar, ...incomingContent } = incoming
+  return JSON.stringify(incomingContent) >= JSON.stringify(priorContent) ? incoming : prior
+}
+
+function latestStar(prior: Annotation['star'], incoming: Annotation['star']) {
+  if (!prior || !incoming) return prior ?? incoming
+  if (incoming.updatedAt !== prior.updatedAt) return incoming.updatedAt > prior.updatedAt ? incoming : prior
+  return incoming.active ? prior : incoming
+}
+
+function merge<T extends MergeableRecord>(current: T[], incoming: T[]) {
   const entries = new Map(current.map((record) => [record.id, record]))
   for (const record of incoming) {
     const prior = entries.get(record.id)
-    const deleted = 'deleted' in record && record.deleted === true
-    const priorDeleted = prior && 'deleted' in prior && prior.deleted === true
-    if (!prior || record.updatedAt > prior.updatedAt ||
-      (record.updatedAt === prior.updatedAt && (deleted !== priorDeleted ? deleted : JSON.stringify(record) >= JSON.stringify(prior)))) {
+    if (!prior) {
       entries.set(record.id, record)
+      continue
     }
-    if (prior && 'percent' in prior && 'percent' in record) {
+    let latest = latestRecord(prior, record)
+    // Stars merge independently so they cannot replace edits or invalidate exported research tasks.
+    const star = latestStar(prior.star, record.star)
+    if (star !== latest.star) latest = { ...latest, star }
+    if ('percent' in prior && 'percent' in record) {
       const earlier = prior as unknown as Progress
       const later = record as unknown as Progress
-      const current = entries.get(record.id)!
-      entries.set(record.id, { ...current, furthest: Math.max(earlier.furthest ?? earlier.percent, later.furthest ?? later.percent) })
+      latest = { ...latest, furthest: Math.max(earlier.furthest ?? earlier.percent, later.furthest ?? later.percent) }
     }
+    entries.set(record.id, latest)
   }
   return [...entries.values()]
 }
@@ -344,6 +363,10 @@ export function savePersonal<K extends Table>(table: K, value: Records[K]) {
     position.furthest = Math.max(position.percent, position.furthest ?? 0, earlier?.furthest ?? earlier?.percent ?? 0)
     stagePosition(position)
   }
+  return saveRecord(table, record)
+}
+
+function saveRecord<K extends Table>(table: K, record: Records[K]) {
   if (snapshot.ready) publish({ ...snapshot, [table]: merge(snapshot[table] as Records[K][], [record]) })
 
   return enqueue(async () => {
@@ -365,6 +388,15 @@ export function savePersonal<K extends Table>(table: K, value: Records[K]) {
     if (same !== committed || error !== snapshot.error) {
       publish({ ...snapshot, [table]: merge(rows, [committed]), error })
     }
+  })
+}
+
+export function toggleAnnotationStar(id: string) {
+  const record = snapshot.annotations.find((entry) => entry.id === id)
+  if (!record || record.deleted) return
+  return saveRecord('annotations', {
+    ...record,
+    star: { active: !record.star?.active, updatedAt: Math.max(Date.now(), (record.star?.updatedAt ?? -1) + 1) },
   })
 }
 

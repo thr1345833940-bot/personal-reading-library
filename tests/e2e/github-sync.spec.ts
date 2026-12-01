@@ -17,21 +17,21 @@ const note = (index: number, body: string): Annotation => ({
     version: '0'.repeat(64), quote: '演示引用', prefix: '', suffix: '', start: 0, fraction: 0 },
 })
 
-async function seed(page: Page, entry: Annotation, extra = false) {
+async function seed(page: Page, annotations: Annotation[], extra = false) {
   await page.goto('./#/notes')
   await page.getByLabel('选择备份文件').setInputFiles({
     name: 'test.library-backup.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({
       format: 'shuyu-library', version: 1, exportedAt: 10, data: {
         progress: [], bookState: [{ id: 'subsea-networks', favorite: true, status: 'auto', updatedAt: 10 }],
-        preferences: [], annotations: [entry], vocabulary: [], speech: [],
+        preferences: [], annotations, vocabulary: [], speech: [],
         ...(extra && {
-          editorial: [{ id: note(7, '').id, category: 'keep', body: '保留这个例子', anchor: entry.anchor, createdAt: 1, updatedAt: 1, workflow: 'open' }],
+          editorial: [{ id: note(7, '').id, category: 'keep', body: '保留这个例子', anchor: annotations[0]!.anchor, createdAt: 1, updatedAt: 1, workflow: 'open' }],
           writingRules: [{ id: note(8, '').id, text: '先写实例再解释概念', updatedAt: 1 }],
         }),
       },
     })),
   })
-  await expect(page.getByText(entry.body, { exact: true })).toBeVisible()
+  for (const entry of annotations) await expect(page.getByText(entry.body, { exact: true })).toBeVisible()
 }
 
 const dialog = (page: Page) => page.getByRole('dialog', { name: 'GitHub 笔记同步' })
@@ -48,7 +48,7 @@ async function connect(page: Page, password = passphrase) {
   return panel
 }
 
-test('加密 Git 笔记合并并发写入与删除，并拒绝错误口令及公开仓库', async ({ page, browser }, info) => {
+test('加密 Git 笔记合并收藏、并发写入与删除，并拒绝错误口令及公开仓库', async ({ page, browser }, info) => {
   let isPrivate = true
   let encrypted: string | undefined
   let sha: string | undefined
@@ -110,12 +110,16 @@ test('加密 Git 笔记合并并发写入与删除，并拒绝错误口令及公
   }
 
   await attach(page.context())
-  await seed(page, note(1, '第一台设备的笔记'), true)
+  await seed(page, [note(1, '第一台设备的笔记')], true)
+  const favorite = page.locator('.note-card').getByRole('button', { name: '收藏', exact: true })
+  await expect(favorite).toHaveAttribute('aria-pressed', 'false')
+  await favorite.click()
   const first = await connect(page)
   await expect(first.getByRole('status')).toHaveText('已合并笔记并写入 GitHub。')
   expect(encrypted).not.toContain('第一台设备的笔记')
   expect(encrypted).not.toContain(passphrase)
   const snapshot = JSON.parse(await decryptNotes(encrypted!, passphrase, repoId)) as NotesSnapshot
+  expect(snapshot.annotations[0]?.star?.active).toBe(true)
   expect(snapshot.editorial[0]?.body).toBe('保留这个例子')
   expect(snapshot.writingRules[0]?.text).toBe('先写实例再解释概念')
   expect(Object.keys(snapshot).sort()).toEqual(['annotations', 'editorial', 'writingRules'])
@@ -130,7 +134,8 @@ test('加密 Git 笔记合并并发写入与删除，并拒绝错误口令及公
     await attach(second)
     await attach(check)
     const device = await second.newPage()
-    await seed(device, note(2, '第二台设备的笔记'))
+    const revisedBody = '第一台设备的笔记（另一设备修订）'
+    await seed(device, [{ ...note(1, revisedBody), updatedAt: 20 }, note(2, '第二台设备的笔记')])
     interleave = true
     useBlob = true
     const secondDialog = await connect(device)
@@ -139,18 +144,33 @@ test('加密 Git 笔记合并并发写入与删除，并拒绝错误口令及公
     expect(commitCount).toBe(2)
     await secondDialog.getByRole('button', { name: '关闭', exact: true }).click()
     await expect(device.locator('.note-card')).toHaveCount(3)
-    await device.locator('.note-card').filter({ hasText: '第一台设备的笔记' }).getByRole('button', { name: '删除', exact: true }).click()
-    await device.getByRole('button', { name: '删除标注' }).click()
+    const revisedCard = device.locator('.note-card').filter({ hasText: revisedBody })
+    const receivedStar = revisedCard.getByRole('button', { name: '收藏', exact: true })
+    await expect(receivedStar).toHaveAttribute('aria-pressed', 'true')
+    await receivedStar.click()
     const sync = await open(device)
     await sync.getByRole('button', { name: '立即同步' }).click()
     await expect(sync.getByRole('status')).toHaveText('已合并笔记并写入 GitHub。')
+    await sync.getByRole('button', { name: '关闭', exact: true }).click()
 
     const reconnect = await open(page)
     await reconnect.getByRole('button', { name: '立即同步' }).click()
     await expect(reconnect.getByRole('status')).toHaveText('同步完成，仓库已是最新。')
     await reconnect.getByRole('button', { name: '关闭', exact: true }).click()
-    await expect(page.getByText('第一台设备的笔记', { exact: true })).toHaveCount(0)
+    const syncedCard = page.locator('.note-card').filter({ hasText: revisedBody })
+    await expect(syncedCard.getByRole('button', { name: '收藏', exact: true })).toHaveAttribute('aria-pressed', 'false')
     await expect(page.getByText('第三台设备的编辑', { exact: true })).toBeVisible()
+
+    await revisedCard.getByRole('button', { name: '删除', exact: true }).click()
+    await device.getByRole('button', { name: '删除标注' }).click()
+    await open(device)
+    await sync.getByRole('button', { name: '立即同步' }).click()
+    await expect(sync.getByRole('status')).toHaveText('已合并笔记并写入 GitHub。')
+    await open(page)
+    await reconnect.getByRole('button', { name: '立即同步' }).click()
+    await expect(reconnect.getByRole('status')).toHaveText('同步完成，仓库已是最新。')
+    await reconnect.getByRole('button', { name: '关闭', exact: true }).click()
+    await expect(syncedCard).toHaveCount(0)
     expect(await page.evaluate(() => Object.values(localStorage))).toEqual([repository])
     await page.reload()
     const afterReload = await open(page)
