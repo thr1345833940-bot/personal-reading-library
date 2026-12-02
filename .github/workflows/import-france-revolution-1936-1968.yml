@@ -1,4 +1,4 @@
-name: Import and validate France 1936–1968
+name: Import and validate France 1936–1968 (metadata fixed)
 on:
   push:
     branches: [staging/france-revolution-1936-1968]
