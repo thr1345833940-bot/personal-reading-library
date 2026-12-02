@@ -29,7 +29,6 @@
 - french-revolutionary-syndicalism（1章）
 - ghq-inside（1章）
 - ghq-official-view（1章）
-- itinerant-performers-china（1章）
 - mobile-theatres（1章）
 - postwar-japan-education-children（8章）
 - postwar-japan-food（6章）
