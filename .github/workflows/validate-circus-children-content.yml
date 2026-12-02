@@ -1,0 +1,26 @@
+name: validate-circus-children-content
+
+on:
+  push:
+    branches:
+      - staging/circus-children
+    paths:
+      - .github/workflows/validate-circus-children-content.yml
+
+permissions:
+  contents: read
+
+jobs:
+  validate-circus-children-content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/circus-children
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'pnpm'
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
