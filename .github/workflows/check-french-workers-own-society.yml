@@ -1,0 +1,51 @@
+name: Check French workers own society staging
+on:
+  push:
+    branches: ['staging/french-workers-own-society']
+    paths: ['.github/workflows/check-french-workers-own-society.yml']
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
+      - name: Verify book images and remove staging check
+        if: success()
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib,json,re
+          root=pathlib.Path("content/books/french-workers-own-society")
+          m=json.loads((root/"book.json").read_text())
+          body=(root/"chapters/main/zh.md").read_text()
+          blocks=re.findall(r"^<!-- block: ([a-z0-9-]+) -->$",body,re.M)
+          assert len(blocks)==len(set(blocks))
+          source_ids={s["id"] for s in m["sources"]}
+          assert set(re.findall(r"#source-([a-z0-9-]+)\)",body)) <= source_ids
+          assert set(m["chapters"][0]["sources"]) <= source_ids
+          tags={x["id"] for x in json.loads(pathlib.Path("content/tags.json").read_text())}
+          assert set(m["tags"]) <= tags
+          ids={a["id"] for a in m["assets"]}
+          assert m["cover"] in ids
+          for f in m["chapters"][0]["figures"]:
+              assert f["asset"] in ids and f["block"] in blocks
+          for a in m["assets"]:
+              p=root/a["file"]
+              data=p.read_bytes()
+              assert a["file"].startswith("media/") and data[:3]==b"\xff\xd8\xff" and data[-2:]==b"\xff\xd9"
+              print(p,len(data))
+          print("blocks",len(blocks),"characters",len(body),"sources",len(source_ids),"assets",len(ids))
+          PY
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm '.github/workflows/check-french-workers-own-society.yml'
+          git commit -m 'Remove temporary staging validation workflow'
+          git push origin HEAD:staging/french-workers-own-society
