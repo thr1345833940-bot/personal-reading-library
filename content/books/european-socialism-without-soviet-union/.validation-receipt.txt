@@ -1,0 +1,35 @@
+exit_code=1
+
+dependencies:
++ idb 8.0.4
++ katex 0.19.1
++ lucide-react 1.83.0
++ react 19.3.1
++ react-dom 19.3.1
++ zod 4.6.7
+
+devDependencies:
++ @playwright/test 1.65.1
++ @types/kuromoji 0.1.3
++ @types/markdown-it 14.2.0
++ @types/node 26.6.11
++ @types/react 19.3.3
++ @types/react-dom 19.3.0
++ @vitejs/plugin-react 6.3.0
++ fflate 0.8.3
++ htmlparser2 12.0.0
++ kuromoji 0.1.2
++ markdown-it 15.0.3
++ markdown-it-container 4.0.0
++ markdown-it-footnote 4.0.0
++ markdown-it-texmath 1.0.0
++ sharp 0.35.5
++ tsx 4.23.15
++ typescript 7.0.2
++ vite 8.4.0
+
+Done in 2.5s using pnpm v11.25.0
+$ node --import tsx scripts/content.ts check
+{"severity":"error","code":"invalid-image","file":"content/books/european-socialism-without-soviet-union/book.json","block":"luxemburg","field":"assets[0].file","message":"图片 media/luxemburg.jpg 无法解码。请替换有效图片，最大 3600 万像素。Input image exceeds pixel limit"}
+::error file=content/books/european-socialism-without-soviet-union/book.json,title=invalid-image::区块 luxemburg · assets[0].file · 图片 media/luxemburg.jpg 无法解码。请替换有效图片，最大 3600 万像素。Input image exceeds pixel limit
+[ELIFECYCLE] Command failed with exit code 1.
