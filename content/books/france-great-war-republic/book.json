@@ -233,7 +233,132 @@
         "carnet-b",
         "southern-identities",
         "postwar"
+      ],
+      "figures": [
+        {
+          "block": "opening",
+          "asset": "departure"
+        },
+        {
+          "block": "jaures",
+          "asset": "jaures-rally"
+        },
+        {
+          "block": "mobilization",
+          "asset": "mobilization-order"
+        },
+        {
+          "block": "women",
+          "asset": "women-workers"
+        },
+        {
+          "block": "strikes",
+          "asset": "midinettes"
+        },
+        {
+          "block": "colonial",
+          "asset": "colonial-soldiers"
+        },
+        {
+          "block": "compensation",
+          "asset": "wounded-veteran"
+        },
+        {
+          "block": "memorials",
+          "asset": "memorial"
+        }
       ]
     }
-  ]
+  ],
+  "assets": [
+    {
+      "id": "departure",
+      "file": "media/departure.webp",
+      "alt": {
+        "zh": "巴黎东站外的动员人群"
+      },
+      "caption": {
+        "zh": "1914年8月3日，动员期间的巴黎东站。新闻照片记录公共场所中的战争动员，但人群表情并不能直接证明全体法国人热衷战争。"
+      },
+      "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mobilisation_08-1914.jpg"
+    },
+    {
+      "id": "jaures-rally",
+      "file": "media/jaures-rally.webp",
+      "alt": {
+        "zh": "饶勒斯在群众集会中演说"
+      },
+      "caption": {
+        "zh": "1913年5月25日，饶勒斯在普雷圣热尔韦参加反对三年兵役法的示威集会。"
+      },
+      "credit": "Maurice-Louis Branger，1913，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Jean_Jaur%C3%A8s_1913.png"
+    },
+    {
+      "id": "mobilization-order",
+      "file": "media/mobilization-order.webp",
+      "alt": {
+        "zh": "巴黎街头张贴的总动员公告"
+      },
+      "caption": {
+        "zh": "1914年8月，巴黎第八区市政机关在皇家街张贴的动员公告。国家动员通过地方行政机构进入日常生活。"
+      },
+      "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Affiche_de_la_mobilisation_1914.jpg"
+    },
+    {
+      "id": "women-workers",
+      "file": "media/women-workers.webp",
+      "alt": {
+        "zh": "法国军需工厂内的女性工人"
+      },
+      "caption": {
+        "zh": "1917年4月《国家地理》刊载的法国军需女工照片。总体战扩大了女性在工业劳动中的可见性，却没有使她们立即取得政治平等。"
+      },
+      "credit": "American Press Association／National Geographic，1917年4月，第326页，美国公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ammunition_Factory_NGM-v31-p326.jpg"
+    },
+    {
+      "id": "midinettes",
+      "file": "media/midinettes.webp",
+      "alt": {
+        "zh": "1917年巴黎服装女工罢工场面"
+      },
+      "caption": {
+        "zh": "1917年5月18日，巴黎服装女工罢工。战时生活成本和劳动条件推动了妇女自主行动。"
+      },
+      "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%2818%29_mai_1917_%28Paris%29%2C_gr%C3%A8ve_des_midinettes_%28couturi%C3%A8res%29_-_btv1b530031175.jpg"
+    },
+    {
+      "id": "colonial-soldiers",
+      "file": "media/colonial-soldiers.webp",
+      "alt": {
+        "zh": "出现在巴黎街头的塞内加尔步兵"
+      },
+      "caption": {
+        "zh": "1916年6月，巴黎林荫大道上的塞内加尔步兵。法国战争动员超出本土公民范围。"
+      },
+      "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:S%C3%A9n%C3%A9galais_sur_les_boulevards_-_btv1b6946549s.jpg"
+    },
+    {
+      "id": "wounded-veteran",
+      "file": "media/wounded-veteran.webp",
+      "alt": {
+        "zh": "香榭丽舍大街上出售纪念标志的伤残军人"
+      },
+      "caption": {
+        "zh": "1919年7月14日胜利庆典期间，一名战争伤残者出售纪念标志。国家荣耀与退伍军人的谋生问题在同一场景中并存。"
+      },
+      "credit": "Maurice Grosclaude／ECPAD，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_mutil%C3%A9_de_guerre_14_juillet_1919.jpg"
+    },
+    {
+      "id": "memorial",
+      "file": "media/memorial.webp",
+      "alt": {
+        "zh": "敦刻尔克阵亡者纪念碑揭幕仪式"
+      },
+      "caption": {
+        "zh": "1923年4月15日，敦刻尔克举行阵亡者纪念碑揭幕仪式。地方纪念将战争损失转化为公共记忆。"
+      },
+      "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dunkerque%2C_15-4-23%2C_inauguration_du_monument_aux_morts_-_btv1b53103011c.jpg"
+    }
+  ],
+  "cover": "departure"
 }
