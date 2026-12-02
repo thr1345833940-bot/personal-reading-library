@@ -29,7 +29,7 @@ jobs:
 
           curl -L --fail --retry 3             'https://commons.wikimedia.org/wiki/Special:Redirect/file/Revolutionary%20opera.jpg'             -o "$dir/revolutionary-opera-1972.jpg"
 
-          curl -L --fail --retry 3             'https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c37000/3c37081r.jpg'             -o "$dir/qianmen-street-1900.jpg"
+          curl -L --fail --retry 3             'https://commons.wikimedia.org/wiki/Special:Redirect/file/Ch%27ien%20Men%20Street%20LCCN2006691460.jpg'             -o "$dir/qianmen-street-1900.jpg"
 
           for f in "$dir"/*; do
             test -s "$f"
