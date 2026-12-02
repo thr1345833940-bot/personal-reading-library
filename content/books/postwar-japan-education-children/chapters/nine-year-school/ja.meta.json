@@ -1,0 +1,12 @@
+{
+  "source": {
+    "new-junior-high": "b33c0a93eae108e3b904753add87c844e71a4a5c616d1ba012ef28fd40243a56",
+    "older-system": "bacb5770c444cd665f30d9a038c90a15bbb61a0410238036e333b05747324a6f",
+    "facility-statistics": "d7a0275246f6f3b4dfbf045e4f4f60da497041e3e62ff9118c007c4a8b0744bd",
+    "operating-budget": "b252ce94a292d02a90f8ca9a4965ebf6f1545c6aec94786cc9381d2ccb6a068d",
+    "teachers": "ac8083fb3419ff998498ecc9bc61f49f70212543f183e4bea48295c10c9e448e",
+    "local-governance": "44f8eaa6de0edd8be4c689957adedf43f58c62154575d6957ddf110fbe0bdd1b",
+    "equality-not-equal-experience": "42717e4b891398e633af11c0e17b84741e08512d2c70d72d800a3d4c2dfc47fa"
+  },
+  "context": {}
+}
