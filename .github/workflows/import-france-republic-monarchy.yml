@@ -1,70 +1,63 @@
-name: Import france-republic-monarchy historical images
+name: Import and validate France republic monarchy archival media
 on:
   push:
     branches: [staging/france-republic-monarchy]
-    paths: [.github/workflows/import-france-republic-monarchy.yml]
+    paths: ['.github/workflows/import-france-republic-monarchy.yml']
 permissions:
   contents: write
+concurrency:
+  group: import-france-republic-monarchy
+  cancel-in-progress: true
 jobs:
   import:
+    if: github.ref == 'refs/heads/staging/france-republic-monarchy'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - name: Download and register verified historical images
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - name: Download verified archival photographs and artwork
+        shell: bash
         run: |
-          python - <<'PY'
-          import json, urllib.request, time, io
+          set -euo pipefail
+          d=content/books/france-republic-monarchy/media
+          mkdir -p "$d"
+          curl -fL --retry 3 --retry-delay 2 --max-time 75 -A 'ShuyuReadingLibrary/1.0 (historical research)' 'https://upload.wikimedia.org/wikipedia/commons/5/58/Affiche_l%C3%A9gitimiste_-_La_France_faite_par_ses_Rois._Henri_comte_de_Chambord.jpg' -o "$d/royalist-poster.jpg"
+          curl -fL --retry 3 --retry-delay 2 --max-time 75 -A 'ShuyuReadingLibrary/1.0 (historical research)' 'https://upload.wikimedia.org/wikipedia/commons/f/ff/Mar%C3%A9chal_de_Mac-Mahon.jpg' -o "$d/macmahon.jpg"
+          curl -fL --retry 3 --retry-delay 2 --max-time 75 -A 'ShuyuReadingLibrary/1.0 (historical research)' 'https://upload.wikimedia.org/wikipedia/commons/9/97/Alfred_Philippe_Roll_-_14_juillet_1880%2C_inauguration_du_monument_%C3%A0_la_R%C3%A9publique_-_PPP829_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg' -o "$d/national-day.jpg"
+          python3 - <<'PY'
+          import json
           from pathlib import Path
-          from PIL import Image
-          p = Path('content/books/france-republic-monarchy')
-          (p/'media').mkdir(exist_ok=True)
-          items = [
-            ('royalist-poster','https://upload.wikimedia.org/wikipedia/commons/5/58/Affiche_l%C3%A9gitimiste_-_La_France_faite_par_ses_Rois._Henri_comte_de_Chambord.jpg','https://commons.wikimedia.org/wiki/File:Affiche_l%C3%A9gitimiste_-_La_France_faite_par_ses_Rois._Henri_comte_de_Chambord.jpg','正统派宣传画中尚博伯爵、历代国王、王室纹章与法国地图','约1870年前后的正统派宣传画《法国由它的国王建成》。它把王朝继承、领土形成与对帝国战败的批评连接起来。','Pannier & Cie 出版；巴黎卡纳瓦莱博物馆藏，Wikimedia Commons 公版','royalist-factions'),
-            ('macmahon','https://upload.wikimedia.org/wikipedia/commons/f/ff/Mar%C3%A9chal_de_Mac-Mahon.jpg','https://commons.wikimedia.org/wiki/File:Mar%C3%A9chal_de_Mac-Mahon.jpg','身着便服坐在椅上的麦克马洪元帅肖像','麦克马洪在第二帝国时期的摄影肖像，约1860—1870年。他于1873年担任总统，1877年与众议院共和派发生宪政冲突。','Le Jeune 摄影；法国国家图书馆藏，Wikimedia Commons 公版','restoration'),
-            ('national-day','https://upload.wikimedia.org/wikipedia/commons/9/97/Alfred_Philippe_Roll_-_14_juillet_1880%2C_inauguration_du_monument_%C3%A0_la_R%C3%A9publique_-_PPP829_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg','https://commons.wikimedia.org/wiki/File:Alfred_Philippe_Roll_-_14_juillet_1880,_inauguration_du_monument_%C3%A0_la_R%C3%A9publique_-_PPP829_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg','1880年国庆庆典的油画草图，人群、三色旗与共和国纪念碑','阿尔弗雷德·菲利普·罗尔约1881年油画草图，表现1880年7月14日共和国纪念碑揭幕庆典。这是历史绘画而非现场照片。','Alfred Philippe Roll；Petit Palais / Paris Musées，CC0；Wikimedia Commons','ritual')
-          ]
+          p=Path('content/books/france-republic-monarchy')
+          assets=json.loads('''[{"id":"royalist-poster","file":"media/royalist-poster.jpg","alt":{"zh":"正统派宣传画中尚博伯爵、历代国王、王室纹章与法国地图"},"caption":{"zh":"约1870年前后的正统派宣传画《法国由它的国王建成》。王朝继承、领土形成及对帝国战败的批评被连接起来。"},"credit":"Pannier & Cie 出版；巴黎卡纳瓦莱博物馆藏，Wikimedia Commons 公版；来源：https://commons.wikimedia.org/wiki/File:Affiche_l%C3%A9gitimiste_-_La_France_faite_par_ses_Rois._Henri_comte_de_Chambord.jpg"},{"id":"macmahon","file":"media/macmahon.jpg","alt":{"zh":"麦克马洪元帅身着便服的坐姿肖像"},"caption":{"zh":"约1860—1870年的麦克马洪摄影肖像。他于1873年担任总统，1877年与众议院共和派发生宪政冲突。"},"credit":"Le Jeune 摄影；法国国家图书馆藏，Wikimedia Commons 公版；来源：https://commons.wikimedia.org/wiki/File:Mar%C3%A9chal_de_Mac-Mahon.jpg"},{"id":"national-day","file":"media/national-day.jpg","alt":{"zh":"1880年国庆庆典的油画，人群、三色旗与共和国纪念碑"},"caption":{"zh":"阿尔弗雷德·菲利普·罗尔1881年油画，表现1880年7月14日共和国纪念碑揭幕庆典。这是历史绘画而非现场照片。"},"credit":"Alfred Philippe Roll；Petit Palais / Paris Musées；Wikimedia Commons；来源：https://commons.wikimedia.org/wiki/File:Alfred_Philippe_Roll_-_14_juillet_1880,_inauguration_du_monument_%C3%A0_la_R%C3%A9publique_-_PPP829_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg"}]''')
+          figures=json.loads('''[{"asset":"royalist-poster","block":"royalist-factions"},{"asset":"macmahon","block":"restoration"},{"asset":"national-day","block":"ritual"}]''')
+          for a in assets:
+              f=p/a['file']
+              x=f.read_bytes()
+              assert len(x)>1000 and x[:3]==bytes([255,216,255]), f
+              print(f,len(x))
           b=json.loads((p/'book.json').read_text())
-          assets=[]; figures=[]
-          for id,url,source,alt,caption,credit,block in items:
-              for attempt in range(3):
-                  try:
-                      req=urllib.request.Request(url,headers={'User-Agent':'ShuyuReadingLibrary/1.0 (historical public-domain educational collection)'})
-                      with urllib.request.urlopen(req,timeout=60) as resp: data=resp.read()
-                      im=Image.open(io.BytesIO(data))
-                      im.verify()
-                      im=Image.open(io.BytesIO(data)).convert('RGB')
-                      im.thumbnail((1800,1800))
-                      f=p/'media'/f'{id}.webp'
-                      im.save(f,'WEBP',quality=88)
-                      with Image.open(f) as check: check.verify()
-                      assert f.stat().st_size>1000
-                      break
-                  except Exception as e:
-                      print(id,attempt,e)
-                      if attempt==2: raise
-                      time.sleep(5*(attempt+1))
-              assets.append({'id':id,'file':f'media/{id}.webp','alt':{'zh':alt},'caption':{'zh':caption},'credit':credit+'；来源：'+source})
-              figures.append({'block':block,'asset':id})
-              print(id,f.stat().st_size)
           b['assets']=assets
           b['cover']='national-day'
           b['chapters'][0]['figures']=figures
           (p/'book.json').write_text(json.dumps(b,ensure_ascii=False,indent=2)+'\n')
           PY
-      - uses: pnpm/action-setup@v4
-        with:
-          version: 11.25.0
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '24'
+          file "$d"/*
       - run: pnpm install --frozen-lockfile
       - run: pnpm content:check
-      - name: Commit verified book and remove importer
+      - name: Decode every historical image
         run: |
-          git config user.name "shuyu-image-import"
-          git config user.email "shuyu-image-import@users.noreply.github.com"
-          git add content/books/france-republic-monarchy
+          node --input-type=module -e "import sharp from 'sharp'; import fs from 'node:fs'; const d='content/books/france-republic-monarchy/media'; for(const f of fs.readdirSync(d)){const m=await sharp(d+'/'+f).metadata(); if(m.format!=='jpeg'||!m.width||!m.height)throw Error(f); await sharp(d+'/'+f).stats(); console.log(f,m.width,m.height);}"
+      - name: Commit verified media and metadata; remove temporary workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/books/france-republic-monarchy/media content/books/france-republic-monarchy/book.json
           git rm .github/workflows/import-france-republic-monarchy.yml
-          git commit -m "Add three verified historical illustrations; remove importer"
-          git push origin HEAD:staging/france-republic-monarchy
+          git commit -m 'Import three verified French historical illustrations and remove temporary importer'
+          git push origin HEAD:refs/heads/staging/france-republic-monarchy
