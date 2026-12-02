@@ -1,0 +1,192 @@
+{
+  "id": "familiar-knowledge-cognitive-frames",
+  "title": {
+    "zh": "为什么熟悉的知识反而难以受到质疑？"
+  },
+  "description": {
+    "zh": "从一个历史术语突然变得陌生的阅读经历出发，追踪熟悉感、知识忽视、解释深度错觉、知识迁移与课程分类如何影响理解，并以资产阶级革命为例，讨论怎样把既有知识重新变成可检验的解释。"
+  },
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "published": "2026-12-02",
+  "series": "马克思与革命思想·独立专题",
+  "cover": "knowledge-paths",
+  "assets": [
+    {
+      "id": "knowledge-paths",
+      "file": "media/knowledge-paths.png",
+      "alt": {
+        "zh": "两条知识路径：教材标签与具体材料各自积累，经比较与检验建立联系。"
+      },
+      "caption": {
+        "zh": "概念与材料之间的联系不是自动建立的。原创解释示意；箭头表示假设性的知识调用路径，不是已测量的神经过程。"
+      },
+      "credit": "书屿 · 原创机制示意（非实验数据）"
+    },
+    {
+      "id": "truth-effects",
+      "file": "media/truth-effects.png",
+      "alt": {
+        "zh": "2026年元分析的三种最初接触任务分组：主动判断真实性0.10，无关任务0.42，被动接触0.47，含95%置信区间。"
+      },
+      "caption": {
+        "zh": "重复对真实性评价的标准化效应量，按初次接触任务分组。圆点表示 Hedges' g，横线表示95%置信区间；这些跨研究分组不是统一课堂随机实验。"
+      },
+      "credit": "书屿 · 根据 Nature Communications（2026），https://www.nature.com/articles/s41467-026-70041-x 中的估计值重新绘制"
+    }
+  ],
+  "sources": [
+    {
+      "id": "hasher",
+      "title": "Hasher, Goldstein & Toppino · Frequency and the Conference of Referential Validity",
+      "publisher": "Journal of Verbal Learning and Verbal Behavior",
+      "url": "https://doi.org/10.1016/S0022-5371(77)80012-1",
+      "year": 1977
+    },
+    {
+      "id": "fazio",
+      "title": "Fazio et al. · Knowledge Does Not Protect Against Illusory Truth",
+      "publisher": "Journal of Experimental Psychology: General",
+      "url": "https://doi.org/10.1037/xge0000098",
+      "year": 2015
+    },
+    {
+      "id": "pennycook",
+      "title": "Pennycook, Cannon & Rand · Prior Exposure Increases Perceived Accuracy of Fake News",
+      "publisher": "Journal of Experimental Psychology: General",
+      "url": "https://doi.org/10.1037/xge0000465",
+      "year": 2018
+    },
+    {
+      "id": "meta",
+      "title": "Systematic review and meta-analysis of the evidence for an illusory truth effect and its determinants",
+      "publisher": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-70041-x",
+      "year": 2026
+    },
+    {
+      "id": "map",
+      "title": "A reproducible systematic map of research on the illusory truth effect",
+      "publisher": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34708397/",
+      "year": 2021
+    },
+    {
+      "id": "satiation",
+      "title": "Testing an associative account of semantic satiation",
+      "publisher": "Cognition",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2882703/",
+      "year": 2010
+    },
+    {
+      "id": "moses",
+      "title": "Erickson & Mattson · From words to meaning: A semantic illusion",
+      "publisher": "Journal of Verbal Learning and Verbal Behavior",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022537181901651",
+      "year": 1981
+    },
+    {
+      "id": "depth",
+      "title": "Rozenblit & Keil · The misunderstood limits of folk science: an illusion of explanatory depth",
+      "publisher": "Cognitive Science",
+      "url": "https://doi.org/10.1207/s15516709cog2605_1",
+      "year": 2002
+    },
+    {
+      "id": "transfer",
+      "title": "Gick & Holyoak · Schema induction and analogical transfer",
+      "publisher": "Cognitive Psychology",
+      "url": "https://www.sciencedirect.com/science/article/pii/0010028583900026",
+      "year": 1983
+    },
+    {
+      "id": "future",
+      "title": "Bransford & Schwartz · Rethinking Transfer: A Simple Proposal With Multiple Implications",
+      "publisher": "Review of Research in Education",
+      "url": "https://doi.org/10.3102/0091732X024001061",
+      "year": 1999
+    },
+    {
+      "id": "learning",
+      "title": "How People Learn II: Learners, Contexts, and Cultures",
+      "publisher": "National Academies Press",
+      "url": "https://www.nationalacademies.org/read/24783/chapter/3",
+      "year": 2018
+    },
+    {
+      "id": "wineburg",
+      "title": "Sam Wineburg · On the Reading of Historical Texts: Notes on the Breach Between School and Academy",
+      "publisher": "American Educational Research Journal",
+      "url": "https://doi.org/10.3102/00028312028003495",
+      "year": 1991
+    },
+    {
+      "id": "correction",
+      "title": "Ecker et al. · The psychological drivers of misinformation belief and its resistance to correction",
+      "publisher": "Nature Reviews Psychology",
+      "url": "https://doi.org/10.1038/s44159-021-00006-y",
+      "year": 2022
+    },
+    {
+      "id": "curriculum",
+      "title": "义务教育历史课程标准（2022年版）",
+      "publisher": "中华人民共和国教育部",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582345700037.pdf",
+      "year": 2022
+    },
+    {
+      "id": "marx",
+      "title": "Karl Marx · Die Bourgeoisie und die Kontrerevolution",
+      "publisher": "德文原作电子转录",
+      "url": "https://marxismo.school/archivo/marx-engels/originales/1848%20Die%20Bourgeoisie%20und%20die%20Kontrerevolution",
+      "year": 1848
+    },
+    {
+      "id": "cobban",
+      "title": "Alfred Cobban · The Social Interpretation of the French Revolution",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/social-interpretation-of-the-french-revolution/62756F64ED4915B533A82FEBDC4C899F",
+      "year": 1964
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "熟悉感、教材与历史判断"
+      },
+      "description": "从认知实验到历史文本，理解熟悉知识为何可能不再受到主动检验。",
+      "sources": [
+        "hasher",
+        "fazio",
+        "pennycook",
+        "meta",
+        "map",
+        "satiation",
+        "moses",
+        "depth",
+        "transfer",
+        "future",
+        "learning",
+        "wineburg",
+        "correction",
+        "curriculum",
+        "marx",
+        "cobban"
+      ],
+      "figures": [
+        {
+          "block": "transfer",
+          "asset": "knowledge-paths"
+        },
+        {
+          "block": "evidence",
+          "asset": "truth-effects"
+        }
+      ]
+    }
+  ]
+}
