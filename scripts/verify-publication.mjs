@@ -55,6 +55,6 @@ for (const book of books) {
       }
     }
   }
-  for (const file of [...images, ...Object.values(book.epubs)]) await read(file, 'HEAD')
+  for (const file of [...images, ...Object.values(book.epubs ?? {})]) await read(file, 'HEAD')
   console.log('已核对 ' + book.title.zh + ' 的章节、图片和 EPUB。')
 }
