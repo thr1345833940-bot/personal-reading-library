@@ -1,0 +1,193 @@
+{
+  "id": "european-socialism-without-soviet-union",
+  "title": {
+    "zh": "如果没有苏联，欧洲共产党会是什么样？"
+  },
+  "description": {
+    "zh": "从德国社民党的内部分歧、卢森堡、法国工团主义、英国行会社会主义、红色维也纳与挪威工党的真实道路出发，追踪共产国际如何重塑欧洲左翼，并检验民主激进社会主义的历史可能性。"
+  },
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "series": "马克思与革命思想",
+  "published": "2026-12-02",
+  "cover": "tours",
+  "assets": [
+    {
+      "id": "luxemburg",
+      "file": "media/luxemburg.jpg",
+      "alt": {
+        "zh": "罗莎·卢森堡的黑白肖像"
+      },
+      "caption": {
+        "zh": "约1910年代的罗莎·卢森堡。她坚持革命社会主义，却对布尔什维克限制公共政治自由提出尖锐批评。"
+      },
+      "credit": "摄影者不详；最迟1921年出版；Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:Rosa_Luxemburg.jpg"
+    },
+    {
+      "id": "red-vienna",
+      "file": "media/red-vienna.jpg",
+      "alt": {
+        "zh": "约1930年维也纳卡尔·马克思大院的正面建筑及雕塑"
+      },
+      "caption": {
+        "zh": "约1930年，维也纳卡尔·马克思大院。公共住房将社会主义的政治目标转化为城市居民可使用的日常设施。"
+      },
+      "credit": "Wienbibliothek im Rathaus，B-344322，摄影者不详；Wikimedia Commons，CC0 1.0。https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_(ca._1930).jpg"
+    },
+    {
+      "id": "tours",
+      "file": "media/tours.jpg",
+      "alt": {
+        "zh": "1920年图尔大会主席台的三位与会者及国际主义横幅"
+      },
+      "caption": {
+        "zh": "1920年12月法国社会党图尔大会主席台。大会围绕是否加入共产国际发生历史性分裂。"
+      },
+      "credit": "Agence de presse Meurisse；法国国家图书馆 Gallica，btv1b9038083w；公版。https://commons.wikimedia.org/wiki/File:Congr%C3%A8s_de_Tours,_la_pr%C3%A9sidence._Citoyen_Paoli,_le_pr%C3%A9sident_Jules_Blanc,_la_citoyenne_Sadoul.jpeg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "erfurt",
+      "title": "德国社会民主党：《爱尔福特纲领》",
+      "publisher": "German History in Documents and Images",
+      "url": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/the-erfurt-program-1891",
+      "year": 1891
+    },
+    {
+      "id": "bernstein",
+      "title": "爱德华·伯恩施坦：社会民主主义的当前任务",
+      "publisher": "German History in Documents and Images",
+      "url": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/socialist-revisionism-the-immediate-tasks-of-social-democracy-1899",
+      "year": 1899
+    },
+    {
+      "id": "luxemburg-reform",
+      "title": "罗莎·卢森堡：《社会改良还是革命？》",
+      "publisher": "Marxists Internet Archive",
+      "url": "https://www.marxists.org/deutsch/archiv/luxemburg/1899/sozrefrev/",
+      "year": 1899
+    },
+    {
+      "id": "luxemburg-russia",
+      "title": "罗莎·卢森堡：《论俄国革命》（手稿及编者说明）",
+      "publisher": "罗莎·卢森堡基金会",
+      "url": "https://www.rosalux.de/stiftung/rosa-luxemburg-1/on-the-russian-revolution",
+      "year": 1918
+    },
+    {
+      "id": "luxemburg-assembly",
+      "title": "罗莎·卢森堡关于国民议会的争论",
+      "publisher": "German History in Documents and Images",
+      "url": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/rosa-luxemburg-on-the-national-assembly-debate-december-1918",
+      "year": 1918
+    },
+    {
+      "id": "amiens",
+      "title": "1906年亚眠宪章及历史背景",
+      "publisher": "Institutions professionnelles",
+      "url": "https://institutions-professionnelles.fr/reperes/documents/127-1906-la-charte-d-amiens-enterine-la-creation-de-la-premiere-confederation-ouvriere"
+    },
+    {
+      "id": "british-labour",
+      "title": "Who needs the ILP? How Labour’s 1918 constitution set it an existential challenge",
+      "publisher": "Society for the Study of Labour History",
+      "url": "https://sslh.org.uk/2023/02/21/who-needs-the-ilp-how-labours-1918-constitution-set-it-an-existential-challenge/",
+      "year": 2023
+    },
+    {
+      "id": "red-vienna",
+      "title": "Municipal Socialism and Housing in Red Vienna (1919–1934)",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/rebuilding-cities-and-citizens/municipal-socialism-and-housing-in-red-vienna-19191934/9B60DB0A0D312006BC65F16E7F181575"
+    },
+    {
+      "id": "linz",
+      "title": "1926：奥地利社会民主工人党林茨纲领",
+      "publisher": "Haus der Geschichte Österreich",
+      "url": "https://hdgoe.at/linz-programme_en"
+    },
+    {
+      "id": "norway",
+      "title": "From revolutionary paroles to democratic rhetoric: replacement of the political vocabulary within the Norwegian Labour Party in the interwar period",
+      "publisher": "Scandinavian Journal of History",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/03468755.2022.2125435",
+      "year": 2022
+    },
+    {
+      "id": "denmark",
+      "title": "Ruptures within foreign and domestic politics",
+      "publisher": "Aarhus University, Danish History",
+      "url": "https://cas.au.dk/en/danish-history/modules/module-7-the-world-war-era-1914-1945/3-ruptures-within-foreign-and-domestic-politics"
+    },
+    {
+      "id": "lenin-conditions",
+      "title": "列宁：加入共产国际的条件（草案）",
+      "publisher": "Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/lenin/works/1920/jul/x01.htm",
+      "year": 1920
+    },
+    {
+      "id": "comintern-minutes",
+      "title": "共产国际第二次代表大会会议记录",
+      "publisher": "Marxists Internet Archive",
+      "url": "https://www.marxists.org/history/international/comintern/2nd-congress/ch13a.htm",
+      "year": 1920
+    },
+    {
+      "id": "three-internationals",
+      "title": "An Abortive Attempt at International Unity of the Workers’ Movement (The Berlin Conference of the Three Internationals, 1922)",
+      "publisher": "Project MUSE",
+      "url": "https://muse.jhu.edu/pub/3/oa_edited_volume/chapter/3055424"
+    },
+    {
+      "id": "eurocommunism",
+      "title": "Communism in Eastern Europe：欧洲共产主义相关章节",
+      "publisher": "Indiana University Press",
+      "url": "https://publish.iupress.indiana.edu/read/communism-in-eastern-europe/section/637a721f-ece5-4427-ab6c-bb6c67fb2402"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "欧洲社会主义的本土道路与被中断的历史可能性"
+      },
+      "description": "从1917年前的多元社会主义传统到共产国际的组织分岔，再到民主激进左翼的反事实检验。",
+      "sources": [
+        "erfurt",
+        "bernstein",
+        "luxemburg-reform",
+        "luxemburg-russia",
+        "luxemburg-assembly",
+        "amiens",
+        "british-labour",
+        "red-vienna",
+        "linz",
+        "norway",
+        "denmark",
+        "lenin-conditions",
+        "comintern-minutes",
+        "three-internationals",
+        "eurocommunism"
+      ],
+      "figures": [
+        {
+          "block": "opening",
+          "asset": "tours"
+        },
+        {
+          "block": "luxemburg",
+          "asset": "luxemburg"
+        },
+        {
+          "block": "austria",
+          "asset": "red-vienna"
+        }
+      ]
+    }
+  ]
+}
