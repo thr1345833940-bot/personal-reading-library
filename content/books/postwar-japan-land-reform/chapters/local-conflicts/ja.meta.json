@@ -1,0 +1,11 @@
+{
+  "source": {
+    "disputes-scale": "e9cd16353511e3c0f57bbf442235d59ad1eb76363f33a6d48e0f84720f6a440e",
+    "tochigi-case": "e7576062b6e395f1c51fa2b8a8d27eef12c64093cdc729ef75933bedb1b3715e",
+    "kyushu-case": "f0d12540ff09e42728f0525acc0a0343e10802537732e4911e8f32766785f788",
+    "mie-committee": "3460630291dc58ae02a238c3789433d7fcee9e00ca527acb6b822313b04b8bf5",
+    "mie-newspaper": "f1ff65991c2fed3b16a7bbb50f32b94ce72b2687d52b4af7ac186b9a918ae10f",
+    "case-range": "4ae7435286b139c15a5dd98a425e40140f6b11e80f50287252ef73bdcfbab4ab"
+  },
+  "context": {}
+}
