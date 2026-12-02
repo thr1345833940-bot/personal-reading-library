@@ -1,0 +1,72 @@
+name: Import and validate France 1936–1968
+on:
+  push:
+    branches: [staging/france-revolution-1936-1968]
+    paths:
+      - '.github/workflows/import-france-revolution-1936-1968.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.ref == 'refs/heads/staging/france-revolution-1936-1968'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Download and validate actual media
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p content/books/france-revolution-1936-1968/media
+          cp content/books/france-popular-front-1920-1938/media/paid-leave-law.jpg content/books/france-revolution-1936-1968/media/paid-leave-law.jpg
+          python -m pip install --quiet Pillow
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess, tempfile, hashlib, json
+          from PIL import Image
+          root=Path('content/books/france-revolution-1936-1968')
+          urls={
+            'liberation-paris':'https://upload.wikimedia.org/wikipedia/commons/a/a1/Paris1944.jpg',
+            'sorbonne-leaflet':'https://upload.wikimedia.org/wikipedia/commons/1/18/Tract_du_comit%C3%A9_d%27occupation_de_la_Sorbonne_du_16_mai_1968%2C_19h_Mouvement_de_Mai_68.jpg',
+            'edf-poster':'https://upload.wikimedia.org/wikipedia/commons/2/22/Mai_1968._Soutien_populaire_de_la_gr%C3%A8ve_de_l%27EDF_%28affiche_texte%29_affiche%2C_non_identifi%C3%A9.jpg',
+            'struggle-continues':'https://upload.wikimedia.org/wikipedia/commons/b/b5/Mai_1968._Notre_lutte_continue%2C_Atelier_populaire_affiche%2C_non_identifi%C3%A9.jpg'
+          }
+          with tempfile.TemporaryDirectory() as tmp:
+              for id,url in urls.items():
+                  p=Path(tmp)/f'{id}.jpg'
+                  subprocess.run(['curl','--fail','--location','--retry','3','--retry-delay','2','--connect-timeout','15','--max-time','100','--user-agent','ShuyuEditorial/1.0 (historical educational publication; GitHub repository personal-reading-library)','-o',str(p),url],check=True)
+                  with Image.open(p) as im:
+                      assert im.format=='JPEG' and min(im.size)>400, (id,im.format,im.size)
+                      im.verify()
+                  with Image.open(p) as im:
+                      im.thumbnail((1800,1800))
+                      im.convert('RGB').save(root/'media'/f'{id}.jpg',quality=89,optimize=True)
+          book=json.loads((root/'book.json').read_text())
+          assert len(book['assets'])==5
+          for a in book['assets']:
+              p=root/a['file']; data=p.read_bytes()
+              assert len(data)>1000 and data.startswith(b'\xff\xd8\xff')
+              with Image.open(p) as im:
+                  im.verify()
+              with Image.open(p) as im:
+                  print(a['id'], im.size, len(data), hashlib.sha256(data).hexdigest())
+          for c in book['chapters']:
+              body=(root/'chapters'/c['id']/'zh.md').read_text()
+              for f in c.get('figures',[]):
+                  assert '<!-- block: '+f['block']+' -->' in body
+                  assert any(a['id']==f['asset'] for a in book['assets'])
+          PY
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
+      - run: pnpm build
+      - name: Commit only verified book media
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/france-revolution-1936-1968/media
+          git commit -m "Import five verified historical images for France 1936–1968"
+          git push origin HEAD:refs/heads/staging/france-revolution-1936-1968
