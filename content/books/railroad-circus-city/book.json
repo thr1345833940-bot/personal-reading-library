@@ -1,10 +1,12 @@
 {
   "id": "railroad-circus-city",
   "title": {
-    "zh": "每天建一座城市：铁路时代的大马戏"
+    "zh": "每天建一座城市：铁路时代的大马戏",
+    "ja": "一日で都市を建てる：鉄道時代の大サーカス"
   },
   "description": {
-    "zh": "从1895年凌晨三点半的一块空地出发，进入美国铁路马戏的搭建、厨房、动物、游行、夜间拆场与专列调度。它不是现代化以前的残余，而是工业时代把铁路、标准化、广告和大众消费推到极致后制造出的移动城市。"
+    "zh": "从1895年凌晨三点半的一块空地出发，进入美国铁路马戏的搭建、厨房、动物、游行、夜间拆场与专列调度。它不是现代化以前的残余，而是工业时代把铁路、标准化、广告和大众消费推到极致后制造出的移动城市。",
+    "ja": "1895年午前三時半の空き地から出発し、米国の鉄道サーカスがいかに組み立てられ、厨房、動物、パレード、夜間の解体、専用列車の運行を行ったかをたどる。それは近代化以前の残滓ではない。工業時代に鉄道、標準化、広告、大衆消費が極限まで発展して生まれた移動都市だった。"
   },
   "tags": [
     "history",
@@ -131,7 +133,8 @@
     {
       "id": "city-in-a-day",
       "title": {
-        "zh": "一座二十四小时的城市"
+        "zh": "一座二十四小时的城市",
+        "ja": "二十四時間の都市"
       },
       "description": "跟随铁路马戏从凌晨卸车到午夜再出发，理解工业化如何把一场演出扩张成一整套移动城市基础设施。",
       "sources": [
@@ -183,10 +186,12 @@
       "id": "barnum-bailey-twelve-tents",
       "file": "media/barnum-bailey-twelve-tents.jpg",
       "alt": {
-        "zh": "1899年前后的彩色马戏海报，前景是蒸汽机车和马戏专列，后方铺开十二座巨型白色帐篷。"
+        "zh": "1899年前后的彩色马戏海报，前景是蒸汽机车和马戏专列，后方铺开十二座巨型白色帐篷。",
+        "ja": "1899年ごろのカラーサーカスポスター。前景に蒸気機関車とサーカス列車、後方に12張りの巨大な白いテントが広がる。"
       },
       "caption": {
-        "zh": "巴纳姆与贝利“地球上最伟大的表演”海报。铁路专列与十二座巨型帆布馆被放在同一画面中，准确表现了铁路马戏把运输系统本身变成奇观的方式。"
+        "zh": "巴纳姆与贝利“地球上最伟大的表演”海报。铁路专列与十二座巨型帆布馆被放在同一画面中，准确表现了铁路马戏把运输系统本身变成奇观的方式。",
+        "ja": "バーナム＆ベイリー「地上最大のショー」のポスター。鉄道列車と12張りの巨大な帆布テントを同じ画面に収め、輸送システムそのものを見世物に変えた鉄道サーカスをよく表している。"
       },
       "credit": "Strobridge Lithographing Co. / Wikimedia Commons / Library of Congress。公有领域。",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Barnum_%26_Bailey_greatest_show_on_Earth,_circus_poster,_1899.jpg"
@@ -195,10 +200,12 @@
       "id": "ringling-trains-1907",
       "file": "media/ringling-brothers-trains-1907.jpg",
       "alt": {
-        "zh": "1907年Ringling Bros.马戏专列旁聚集的大象、工作人员和围观人群。"
+        "zh": "1907年Ringling Bros.马戏专列旁聚集的大象、工作人员和围观人群。",
+        "ja": "1907年、リングリング兄弟サーカスの列車のそばに集まるゾウ、スタッフ、見物人。"
       },
       "caption": {
-        "zh": "1907年，Ringling Bros.的大象、铁路车厢与围观人群。动物运输本身就是一场公开发生的城市事件。"
+        "zh": "1907年，Ringling Bros.的大象、铁路车厢与围观人群。动物运输本身就是一场公开发生的城市事件。",
+        "ja": "1907年のリングリング兄弟のゾウ、鉄道車両、見物人。動物の輸送そのものが、人々の目の前で起きる都市の出来事だった。"
       },
       "credit": "Library of Congress / Wikimedia Commons。PD-US。",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ringling_Brothers_trains.jpg"
@@ -207,10 +214,12 @@
       "id": "ringling-parade-1902",
       "file": "media/ringling-parade-film-1902.jpg",
       "alt": {
-        "zh": "1902年Ringling Brothers街头游行影片的历史画面，可见巡游队伍与城市街道。"
+        "zh": "1902年Ringling Brothers街头游行影片的历史画面，可见巡游队伍与城市街道。",
+        "ja": "1902年リングリング兄弟の街頭パレードを撮影した映画の歴史的な一場面。行進する一団と街路が見える。"
       },
       "caption": {
-        "zh": "1902年Ringling Brothers游行影片截图。正式演出之前，街头游行本身就是覆盖整座城市的广告媒介。"
+        "zh": "1902年Ringling Brothers游行影片截图。正式演出之前，街头游行本身就是覆盖整座城市的广告媒介。",
+        "ja": "1902年リングリング兄弟のパレード映像の一場面。正式な公演の前に、街頭パレードそのものが都市全体を覆う広告媒体となった。"
       },
       "credit": "Selig Polyscope Company / Wikimedia Commons。Public Domain Mark 1.0。",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ringling_Brothers_Parade_Film_1902_(screencap).jpg"
@@ -219,10 +228,12 @@
       "id": "ringling-bellingham-1900",
       "file": "media/ringling-parade-bellingham-1900.jpeg",
       "alt": {
-        "zh": "1900年华盛顿州贝灵厄姆的Ringling Brothers马戏游行，队伍沿街前进，路旁挤满观众。"
+        "zh": "1900年华盛顿州贝灵厄姆的Ringling Brothers马戏游行，队伍沿街前进，路旁挤满观众。",
+        "ja": "1900年、ワシントン州ベリンガムのリングリング兄弟サーカスのパレード。行進の沿道は見物人で埋まっている。"
       },
       "caption": {
-        "zh": "1900年7月30日，Ringling Brothers马戏游行经过华盛顿州贝灵厄姆。马戏在搭帐篷之前，先用整支游行队伍占领城市的注意力。"
+        "zh": "1900年7月30日，Ringling Brothers马戏游行经过华盛顿州贝灵厄姆。马戏在搭帐篷之前，先用整支游行队伍占领城市的注意力。",
+        "ja": "1900年7月30日、リングリング兄弟のパレードがワシントン州ベリンガムを通過した。テントを張る前に、サーカスはパレード全体で都市の注目を集めた。"
       },
       "credit": "H. Ambrose Kiehl Photograph Collection / Wikimedia Commons。Public Domain Mark。",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ringling_Brothers_Circus_parade_in_Bellingham,_Washington,_July_30,_1900_(KIEHL_225).jpeg"
@@ -231,10 +242,12 @@
       "id": "barnum-human-curiosities-1899",
       "file": "media/barnum-human-curiosities-1899.jpg",
       "alt": {
-        "zh": "1899年Barnum & Bailey宣传“living human curiosities”的彩色海报，展示当时sideshow对人体差异的商业化陈列。"
+        "zh": "1899年Barnum & Bailey宣传“living human curiosities”的彩色海报，展示当时sideshow对人体差异的商业化陈列。",
+        "ja": "1899年、見世物小屋で身体の違いを商品化して展示した様子を描く、バーナム＆ベイリーの「生きた人間の珍品」カラー広告。"
       },
       "caption": {
-        "zh": "1899年Barnum & Bailey宣传所谓“living human curiosities”的海报。它记录了大型马戏经济的一部分，也提醒我们这种娱乐体系同时包含今天看来明显具有剥削性的展示制度。"
+        "zh": "1899年Barnum & Bailey宣传所谓“living human curiosities”的海报。它记录了大型马戏经济的一部分，也提醒我们这种娱乐体系同时包含今天看来明显具有剥削性的展示制度。",
+        "ja": "1899年、バーナム＆ベイリーが「生きた人間の珍品」と称した展示のポスター。大サーカス経済の一部を記録するとともに、今日から見れば明らかに搾取的な展示制度も含まれていたことを示す。"
       },
       "credit": "Library of Congress / Wikimedia Commons。Public Domain Mark 1.0。",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Barnum_%26_Bailey_greatest_show_on_earth-the_peerless_prodigies_of_physical_phenomena_and_great_presentation_of_marvelous_living_human_curiosities_LCCN95501056.jpg"
