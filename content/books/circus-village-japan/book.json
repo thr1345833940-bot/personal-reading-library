@@ -17,7 +17,7 @@
   "assets": [
     {
       "id": "kigure-sendai-2009",
-      "file": "kigure-new-circus-2009.jpg",
+      "file": "media/kigure-new-circus-2009.jpg",
       "alt": {
         "zh": "2009年仙台公演时，宫城县综合运动公园内的キグレニューサーカス绿色与黄色大帐篷。"
       },
@@ -29,7 +29,7 @@
     },
     {
       "id": "kinoshita-masuda-1934",
-      "file": "kinoshita-circus-masuda-1934.jpg",
+      "file": "media/kinoshita-circus-masuda-1934.jpg",
       "alt": {
         "zh": "1934年木下马戏团到岛根县益田町演出时的黑白历史照片，可见帐篷、车辆与聚集的人群。"
       },
@@ -41,7 +41,7 @@
     },
     {
       "id": "yamane-woman-1940",
-      "file": "yamane-circus-woman-1940.png",
+      "file": "media/yamane-circus-woman-1940.png",
       "alt": {
         "zh": "安井仲治1940年拍摄的山根曲马团女艺人黑白肖像。"
       },
@@ -53,7 +53,7 @@
     },
     {
       "id": "korakuen-audience-1947",
-      "file": "korakuen-circus-audience-1947.png",
+      "file": "media/korakuen-circus-audience-1947.png",
       "alt": {
         "zh": "林忠彦1947年在后乐园拍摄的马戏观众，许多普通市民和儿童围绕演出现场观看。"
       },
