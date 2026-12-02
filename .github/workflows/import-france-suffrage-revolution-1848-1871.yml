@@ -1,0 +1,57 @@
+name: Import and check France suffrage 1848-1871
+on:
+  push:
+    branches:
+      - 'staging/france-suffrage-revolution-1848-1871'
+    paths:
+      - '.github/workflows/import-france-suffrage-revolution-1848-1871.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.ref == 'refs/heads/staging/france-suffrage-revolution-1848-1871'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Fetch public domain originals
+        shell: bash
+        run: |
+          python -m pip install Pillow
+          python - <<'PY'
+          import hashlib, pathlib, urllib.parse, subprocess
+          from PIL import Image
+          files = {"suffrage-print.jpg":"Suffrage universel 1848.jpg","coup-poster.jpg":"Appel au peuple - 2 December 1851 proclamation.jpg","emperor.jpg":"Franz Xaver Winterhalter Napoleon III.jpg","commune-election.jpg":"Commune de Paris résultats des élection 28 mars 1871.jpg","commune-proclamation.jpg":"Commune de Paris Proclamation du 29 mars 1871.jpg","rue-de-la-paix.jpg":"La Commune de Paris barricade, rue de la Paix, 2ème arrondissement, Paris, PH58963.jpg"}
+          target = pathlib.Path('content/books/france-suffrage-revolution-1848-1871/media')
+          target.mkdir(parents=True,exist_ok=True)
+          for dest, name in files.items():
+              filename = name.replace(' ', '_')
+              md = hashlib.md5(filename.encode()).hexdigest()
+              url = 'https://upload.wikimedia.org/wikipedia/commons/' + md[0] + '/' + md[:2] + '/' + urllib.parse.quote(filename)
+              tmp = target / (dest + '.tmp')
+              subprocess.run(['curl','-fL','--retry','4','--retry-all-errors','--connect-timeout','20','--max-time','100','-A','ShuyuPersonalLibrary/1.0 (historical public-domain image import; github.com/thr1345833940-bot/personal-reading-library)','-o',str(tmp),url],check=True)
+              with Image.open(tmp) as im:
+                  im.verify()
+              with Image.open(tmp) as im:
+                  assert im.width >= 200 and im.height >= 200
+                  im.thumbnail((2400,2400))
+                  im.convert('RGB').save(target / dest, 'JPEG', quality=91, optimize=True)
+              tmp.unlink()
+              assert (target / dest).stat().st_size > 1000
+              print(dest, (target/dest).stat().st_size, flush=True)
+          PY
+      - name: Commit verified images and remove temporary workflow
+        shell: bash
+        run: |
+          git config user.name shuyu-image-import
+          git config user.email shuyu-image-import@users.noreply.github.com
+          git add 'content/books/france-suffrage-revolution-1848-1871/media'
+          git rm '.github/workflows/import-france-suffrage-revolution-1848-1871.yml'
+          git commit -m 'Import six verified historical images; remove temporary workflow'
+          git push origin HEAD:refs/heads/staging/france-suffrage-revolution-1848-1871
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
