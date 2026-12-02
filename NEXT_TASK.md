@@ -2,7 +2,7 @@
 
 ## 已上架文章日译补齐
 
-按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前19本已完整补齐；另在《贫困年代的新学校：战后日本儿童的教育与文化》中完成7章。累计已译47章、520个区块；尚余5本的27章、217个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前20本已完整补齐，累计48章、527个区块；尚余4本的26章、210个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
 
 ### 已完成
 
@@ -25,22 +25,10 @@
 - ghq-inside/main：《在GHQ内部：改革者的理想、工作与分歧》，20个区块。
 - ghq-official-view/main：《GHQ眼中的日本：调查、政策与官方自我评价》，25个区块。
 - mobile-theatres/three-mobile-worlds：《移动的剧场：马达加斯加、爪哇与加纳的三种表演社会》，20个区块。
+- postwar-japan-education-children（8章）：《贫困年代的新学校：战后日本儿童的教育与文化》，69个区块。
 
-### 正在处理
+### 剩余4本、26章、210个区块
 
-- postwar-japan-education-children/childrens-reading：《教科书以外：儿童杂志、漫画、广播与报纸》，11个区块。该书书名、简介、8章标题及8组配图说明已加入日文。
-- postwar-japan-education-children/return-to-school：《从废墟重返教室》，6个区块。
-- postwar-japan-education-children/nine-year-school：《九年义务教育与一座装不下学生的学校》，7个区块。
-- postwar-japan-education-children/new-classroom：《新教室怎样讲课：社会科、自由研究与儿童自治》，10个区块。
-- postwar-japan-education-children/school-and-home：《午饭、取暖、家庭劳动：学校生活的物质条件》，9个区块。
-- postwar-japan-education-children/yamabiko-school：《山びこ学校：农村孩子把生活写成书》，9个区块。
-- postwar-japan-education-children/paths-and-differences：《并不相同的青春：女学生、夜校、棒球与旧制高校》，10个区块。
-
-19本完整译文及当前七章的520个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。目前内容在 work/japanese-backfill 分支完成校验，工作副本与 publish 按检查点同步；main 仍为基线 7511f07，正式站点未更新。剩余译文全部完成后统一更新 main。
-
-### 剩余5本、27章、217个区块
-
-- postwar-japan-education-children（余1章，共8章）
 - postwar-japan-food（6章）
 - postwar-japan-land-reform（7章）
 - postwar-japan-rights-revolution（6章）
