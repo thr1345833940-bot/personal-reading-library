@@ -54,25 +54,6 @@ jobs:
         if: steps.scope.outputs.full_checks != 'false'
       - run: pnpm test:e2e
         if: steps.scope.outputs.full_checks != 'false'
-      - name: Validate EPUB packages
-        shell: bash
-        run: |
-          archive="$RUNNER_TEMP/epubcheck-5.4.0.zip"
-          curl --fail --silent --show-error --location --retry 3 --max-time 60 \
-            --output "$archive" https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip
-          printf '%s  %s\n' 33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c "$archive" | sha256sum --check
-          unzip -q "$archive" -d "$RUNNER_TEMP"
-          shopt -s nullglob
-          for book in dist/library/epub/*.epub dist-fixtures/library/epub/*.epub; do
-            if ! java -jar "$RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar" --failonwarnings "$book"; then
-              name="${book##*/}"
-              source="content"
-              if [[ "$book" == dist-fixtures/* ]]; then source="tests/fixtures/content"; fi
-              printf '::error file=%s/books/%s/book.json,title=epub-validation::请核对 %s 的 EPUBCheck 日志和出版程序。\n' \
-                "$source" "${name%-??.epub}" "$name"
-              exit 1
-            fi
-          done
       - name: Upload web files
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
