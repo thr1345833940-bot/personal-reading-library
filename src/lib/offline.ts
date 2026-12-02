@@ -1,5 +1,7 @@
-import type { Book, Chapter } from './content-types'
-import { resourceUrl } from './resources'
+import type { Book, Chapter, SearchPassage } from './content-types'
+import { catalog, resourceUrl, searchPassages } from './resources'
+import { chapterSearchPassages, matchPassages } from './search'
+import { getCapabilities } from './site'
 
 const absolute = (path: string) => new URL(resourceUrl(path), document.baseURI).href
 const prefix = () => 'shuyu|' + absolute('./') + '|'
@@ -26,6 +28,46 @@ export async function hasOfflineBook(book: string) {
   if (!record) return false
   const { cacheName } = await record.json()
   return caches.has(cacheName)
+}
+
+export interface LibrarySearchResult {
+  results: SearchPassage[]
+  offlineBooks?: Set<string>
+}
+
+export async function searchLibrary(terms: string[]): Promise<LibrarySearchResult> {
+  if (!supportsOffline() || !(await getCapabilities()).offline) {
+    return { results: await searchPassages(terms) }
+  }
+
+  if (navigator.onLine) {
+    const controller = new AbortController()
+    const timer = setTimeout(() => controller.abort(), 4000)
+    try {
+      return { results: await searchPassages(terms, { cache: 'no-cache', signal: controller.signal }) }
+    } catch {
+      // A browser can report that it is online even when the site is unreachable.
+    } finally {
+      clearTimeout(timer)
+    }
+  }
+
+  const offlineBooks = new Set<string>()
+  const docs: SearchPassage[] = []
+  const index = await indexCache()
+  for (const book of catalog.books) {
+    const saved = await index.match(pointer(book.id))
+    if (!saved) continue
+    const { cacheName } = await saved.json()
+    for (const chapter of book.chapters) {
+      const response = await caches.match(absolute(`library/books/${book.id}/${chapter.id}.json`), { cacheName })
+      if (!response) continue
+      const data: Chapter = await response.json()
+      offlineBooks.add(book.id)
+      for (const passage of chapterSearchPassages(data)) docs.push(passage)
+    }
+  }
+  return { results: matchPassages(docs, terms), offlineBooks }
 }
 
 async function download(path: string) {

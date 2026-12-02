@@ -2,8 +2,10 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { BookOpen, Bookmark, ChevronDown, Clock3, Download, Search, SlidersHorizontal, X } from 'lucide-react'
 import { Brand, Cover, Empty, IconButton, ProgressBar } from './common'
 import { OfflineBook } from './OfflineBook'
-import type { Book, SearchPassage } from '../lib/content-types'
-import { bookIndex, bookMatches, catalog, resourceUrl, searchExcerpt, searchPassages } from '../lib/resources'
+import type { Book } from '../lib/content-types'
+import { searchLibrary } from '../lib/offline'
+import type { LibrarySearchResult } from '../lib/offline'
+import { bookIndex, bookMatches, catalog, resourceUrl, searchExcerpt } from '../lib/resources'
 import { bookProgress, updateBookState } from '../lib/personal'
 import { bookLink, libraryLink, notesLink, readerLink } from '../lib/routes'
 import type { Route } from '../lib/routes'
@@ -130,22 +132,33 @@ export function Library({ route }: { route: LibraryRoute }) {
   const [more, setMore] = useState(false)
   const childTags = rootTag ? tags.filter((tag) => tag.parent === rootTag) : []
   const terms = useMemo(() => normalizeSearch(route.query).split(' ').filter(Boolean), [route.query])
-  const [matches, setMatches] = useState<{
-    query: string; results: SearchPassage[]; error?: string
-  }>({ query: '', results: [] })
+  const [matches, setMatches] = useState<LibrarySearchResult & { query: string; error?: string }>({ query: '', results: [] })
   useEffect(() => {
     if (!terms.length) return
-    let active = true
-    void searchPassages(terms).then(
-      (results) => { if (active) setMatches({ query: route.query, results }) },
-      (error: Error) => { if (active) setMatches({ query: route.query, results: [], error: error.message }) },
-    )
-    return () => { active = false }
+    let attempt = 0
+    const search = () => {
+      const current = ++attempt
+      setMatches({ query: '', results: [] })
+      void searchLibrary(terms).then(
+        (result) => { if (current === attempt) setMatches({ query: route.query, ...result }) },
+        (error: Error) => { if (current === attempt) setMatches({ query: route.query, results: [], error: error.message }) },
+      )
+    }
+    window.addEventListener('offline', search)
+    window.addEventListener('online', search)
+    search()
+    return () => {
+      attempt++
+      window.removeEventListener('offline', search)
+      window.removeEventListener('online', search)
+    }
   }, [terms, route.query])
+  const offlineBooks = matches.query === route.query ? matches.offlineBooks : undefined
 
   const inView = (book: Book) => {
     const info = bookProgress(personal, book)
-    return (route.view !== 'saved' || info.favorite) && (route.view !== 'recent' || info.latest)
+    return (!offlineBooks || offlineBooks.has(book.id))
+      && (route.view !== 'saved' || info.favorite) && (route.view !== 'recent' || info.latest)
       && (!rootTag || book.tags.some((tag) => tag.id === rootTag))
       && (!childTag || book.tags.some((tag) => tag.id === childTag))
       && (!selectedSeries || book.series === selectedSeries) && (!status || info.status === status)
@@ -208,6 +221,7 @@ export function Library({ route }: { route: LibraryRoute }) {
     </section>
     {terms.length > 0 && <section className="search-results">
       <h2>正文</h2>
+      {offlineBooks && <p role="status">{offlineBooks.size ? '离线搜索 · 仅搜索本机已保存的书籍' : '本机还没有已保存的离线书籍。'}</p>}
       {matches.query !== route.query ? <p role="status">正在查找正文…</p> : matches.error ? <p role="alert">{matches.error}</p>
         : results.length ? <ul className="result-list">{results.map((entry) => <li key={[entry.book, entry.chapter, entry.block, entry.language].join('/')}>
           <a href={readerLink(entry.book, entry.chapter, entry.block, { language: entry.language })}><strong lang={entry.language}>{entry.heading}</strong>

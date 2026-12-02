@@ -1,5 +1,6 @@
 import catalogData from '@shuyu/catalog'
 import type { Book, Catalog, Chapter, GlossaryEntry, SearchPassage } from './content-types'
+import { matchPassages } from './search'
 import { normalizeSearch } from './text'
 
 export const catalog: Catalog = catalogData
@@ -9,14 +10,13 @@ export function resourceUrl(path: string) {
   return /^https:\/\//i.test(path) ? path : import.meta.env.BASE_URL + path
 }
 
-async function loadJson<T>(path: string): Promise<T> {
-  const response = await fetch(resourceUrl(path))
+async function loadJson<T>(path: string, options?: RequestInit): Promise<T> {
+  const response = await fetch(resourceUrl(path), options)
   if (!response.ok) throw new Error(`目前无法载入资料（${response.status}）。`)
   return response.json() as Promise<T>
 }
 
 const chapters = new Map<string, Promise<Chapter>>()
-let searchData: Promise<SearchPassage[]> | undefined
 let glossaryData: Promise<GlossaryEntry[]> | undefined
 
 export function loadChapter(book: string, chapter: string) {
@@ -48,19 +48,9 @@ export function bookMatches(book: Book, terms: string[]) {
   return terms.every((term) => content.includes(term))
 }
 
-export async function searchPassages(terms: string[]) {
-  searchData ??= loadJson<SearchPassage[]>('library/search.json').catch((error) => {
-    searchData = undefined
-    throw error
-  })
-  const docs = await searchData
-  return docs.filter((passage) => {
-    const text = normalizeSearch(passage.text)
-    return terms.every((term) => text.includes(term))
-  }).sort((a, b) => {
-    const weight = (passage: SearchPassage) => terms.filter((term) => normalizeSearch(passage.heading).includes(term)).length
-    return weight(b) - weight(a)
-  }).slice(0, 24)
+export async function searchPassages(terms: string[], options?: RequestInit) {
+  const docs = await loadJson<SearchPassage[]>('library/search.json', options)
+  return matchPassages(docs, terms)
 }
 
 export function searchExcerpt(text: string, terms: string[]) {

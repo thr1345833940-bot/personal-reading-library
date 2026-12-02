@@ -16,6 +16,7 @@ import type { BookSpec } from './spec'
 import { createTagIndex } from './tags'
 import type { Block, Book, Catalog, Chapter, Media, SearchPassage } from '../src/lib/content-types'
 import { cleanText } from '../src/lib/text'
+import { chapterSearchPassages } from '../src/lib/search'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const epubReleaseBase = 'https://github.com/thr1345833940-bot/personal-reading-library/releases/download/epub-latest/'
@@ -300,12 +301,6 @@ async function build(content: string, output: string, epubBook?: string) {
         const blocks = record.passages.map(({ zh, ja, status }): Block => {
           const zhPassage = compile(zh, record.zh.references, 'zh', renderKey, { file: record.zhFile, sources: sourceIds })
           const jaPassage = ja && compile(ja, record.ja?.references ?? '', 'ja', renderKey, { file: record.jaFile, sources: sourceIds })
-          for (const [language, passage] of [['zh', zhPassage], ['ja', jaPassage]] as const) {
-            if (passage) search.push({
-              book: input.id, chapter: chapter.id, block: zh.id, language,
-              heading: passage.heading ?? chapter.title[language] ?? chapter.title.zh, text: cleanText(passage.text),
-            })
-          }
           return {
             id: zh.id, zh: zhPassage, ja: jaPassage, translation: status,
             figures: chapter.figures.filter((figure) => figure.block === zh.id)
@@ -318,6 +313,7 @@ async function build(content: string, output: string, epubBook?: string) {
           bookId: input.id, id: chapter.id, title: chapter.title, description: chapter.description,
           sources: record.chapterSources, blocks,
         }
+        for (const passage of chapterSearchPassages(data)) search.push(passage)
         chaptersMap.set(chapterKey, data)
         book.chapters.push({
           id: chapter.id, title: chapter.title, description: chapter.description,
