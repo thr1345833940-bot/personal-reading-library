@@ -1,0 +1,439 @@
+{
+  "id": "postwar-japan-land-reform",
+  "title": {
+    "zh": "没有内战的土地革命：日本农地改革及其社会冲突"
+  },
+  "description": {
+    "zh": "从1920年代的小作争议到1946年法律、1947年村庄地权转移及1965年原地主补偿，沿着新潟、栃木、三重与山形的农民和地主经历，追问一次庞大的财产再分配为何未演成全国武装革命，又怎样改变战后日本的经济与政治。"
+  },
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "archives-overview",
+      "title": "农地改革史料专题",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/"
+    },
+    {
+      "id": "prewar-disputes",
+      "title": "战前小作争议与农林省调查",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_1/"
+    },
+    {
+      "id": "archives-first",
+      "title": "第一次农地改革：1945年11月22日阁议决定",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_3/"
+    },
+    {
+      "id": "archives-second",
+      "title": "第二次农地改革：1946年7月26日措施要纲",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_4/"
+    },
+    {
+      "id": "archives-law",
+      "title": "第二次农地改革法律：1946年10月19日",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_5/"
+    },
+    {
+      "id": "archives-leaflet",
+      "title": "农地改革早わかり：1947年农林省宣传册",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_6/"
+    },
+    {
+      "id": "archives-poster",
+      "title": "农地改革宣传图与农地委员会",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/exhibition/digital/koubunshonosekai/contents/41.html"
+    },
+    {
+      "id": "scapin411",
+      "title": "SCAPIN-411: Rural Land Reform, 9 December 1945",
+      "publisher": "GHQ/SCAP；Wikimedia Commons影印",
+      "url": "https://commons.wikimedia.org/wiki/File:NDL9885478_SCAPIN-411-_RURAL_LAND_REFORM_1945-12-09.pdf"
+    },
+    {
+      "id": "scapin1855",
+      "title": "SCAP memorandum against obstruction of rural land reform, 1948",
+      "publisher": "JACAR，亚洲历史资料中心",
+      "url": "https://www.jacar.archives.go.jp/acv/contents/pub/pdf/B18/B18090100700.BAdash_0007.Adash-0144.00000115.pdf"
+    },
+    {
+      "id": "diet-disputes",
+      "title": "第5届参议院农林委员会会议记录：农地收回纠纷",
+      "publisher": "日本国会会议录，1949-05-18",
+      "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100514988X02119490518"
+    },
+    {
+      "id": "partner",
+      "title": "Rural Life under the Occupation: A Japanese Village in the 1940s and 1950s",
+      "publisher": "Simon Partner／University of Maryland档案整理",
+      "url": "https://archive.mith.umd.edu/gcr/text/text_1498927688.html"
+    },
+    {
+      "id": "mie-record",
+      "title": "战后农地改革的历程：三重县委员会与农民反应",
+      "publisher": "三重县史资料",
+      "url": "https://www.bunka.pref.mie.lg.jp/rekishi/kenshi/asp/arekore/detail107.html"
+    },
+    {
+      "id": "honma-research",
+      "title": "本间家与战前土地所有结构的农业史研究",
+      "publisher": "农林省农业综合研究所，1969年",
+      "url": "https://www.maff.go.jp/primaff/kanko/nosoken/attach/pdf/196907_nsk23_3_01.pdf"
+    },
+    {
+      "id": "honma-timeline",
+      "title": "光丘文库与本间家战后年表",
+      "publisher": "酒田市历史文库／ADEAC",
+      "url": "https://adeac.jp/kokyubunko/texthtml/d100010/mp000010-100010/ht019450"
+    },
+    {
+      "id": "honma-film",
+      "title": "生れかわった地主さま：1958年新闻纪录片",
+      "publisher": "放送番组中心 BPCJ",
+      "url": "https://www.bpcj.or.jp/program/detail/N00621/"
+    },
+    {
+      "id": "supreme-1953",
+      "title": "农地改革事件最高法院大法庭判决（1953-12-23）",
+      "publisher": "日本最高法院判决转录／京都产业大学",
+      "url": "https://www.cc.kyoto-su.ac.jp/~suga/hanrei/55-3.html"
+    },
+    {
+      "id": "compensation-1965",
+      "title": "农地被买收者等给付金支付法（1965年第121号法律）",
+      "publisher": "日本众议院法律数据库",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04819650603121.htm"
+    },
+    {
+      "id": "diet-compensation",
+      "title": "1965年国会政府对原地主给付方案的说明",
+      "publisher": "日本国会会议录，1965-03-23",
+      "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104805254X02119650323"
+    },
+    {
+      "id": "stats-1950",
+      "title": "日本长期农业历史统计：战前及战后农地所有权",
+      "publisher": "帝国书院",
+      "url": "https://www.teikokushoin.co.jp/statistics/history/detail/10/"
+    },
+    {
+      "id": "ohara-timeline",
+      "title": "战后农地改革规模与农村社会结构变化",
+      "publisher": "法政大学大原社会问题研究所",
+      "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9001345"
+    },
+    {
+      "id": "agrarian-coops",
+      "title": "战后农业合作社、农村现代化与农地政策",
+      "publisher": "日本农林水产省",
+      "url": "https://www.maff.go.jp/j/study/attach/pdf/tochi_kentokai-7.pdf"
+    },
+    {
+      "id": "farmland-law-1952",
+      "title": "1952年农地法与自耕农制度的维持",
+      "publisher": "日本农林水产省",
+      "url": "https://www.maff.go.jp/j/keiei/koukai/kaikaku/pdf/kaisei_sh.pdf"
+    },
+    {
+      "id": "paddies-1911",
+      "title": "Farmers of Forty Centuries: Fields of Rice in Japan (1911)",
+      "publisher": "F. H. King；Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Fields_of_rice_in_Japan.jpg"
+    },
+    {
+      "id": "harvest-1911",
+      "title": "Farmers of Forty Centuries: Harvesting Rice with Sickles (1911)",
+      "publisher": "F. H. King；Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Japanese_farmers_harvesting_rice_with_sickles.jpg"
+    },
+    {
+      "id": "women-1911",
+      "title": "Farmers of Forty Centuries: Japanese Women Transplanting Rice (1911)",
+      "publisher": "F. H. King；Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Japanese_women_transplanting_rice.jpg"
+    },
+    {
+      "id": "my-japan-farmers",
+      "title": "My Japan (1945): Farmers in Fields",
+      "publisher": "US Department of the Treasury；Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:My_Japan_05_farmers_in_fields.JPG"
+    },
+    {
+      "id": "nara-committee-1947",
+      "title": "1947年埼玉县美笹村地方农地委员会委员合影",
+      "publisher": "U.S. Army Signal Corps / NARA SC-295638；昭和馆数字档案",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90015380"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "before-1945",
+      "title": {
+        "zh": "土地革命以前：地主、佃农与乡村权力"
+      },
+      "description": "从二十世纪初的田地、地租、小作争议与战时制度，理解改革为何并非凭空发生。",
+      "sources": [
+        "archives-overview",
+        "prewar-disputes",
+        "paddies-1911",
+        "harvest-1911",
+        "women-1911"
+      ],
+      "figures": [
+        {
+          "block": "rice-landscape",
+          "asset": "paddies-1911"
+        },
+        {
+          "block": "rice-landscape",
+          "asset": "transplanting-1911"
+        },
+        {
+          "block": "prewar-conflicts",
+          "asset": "rice-harvest-1911"
+        }
+      ]
+    },
+    {
+      "id": "reform-design",
+      "title": {
+        "zh": "政府怎样把土地卖给耕作者"
+      },
+      "description": "1945—1947年的两轮政策、法律限额、农地委员会与实际定价。",
+      "sources": [
+        "archives-first",
+        "archives-second",
+        "archives-law",
+        "archives-leaflet",
+        "archives-poster",
+        "scapin411",
+        "supreme-1953",
+        "nara-committee-1947"
+      ],
+      "figures": [
+        {
+          "block": "committee",
+          "asset": "farmland-committee-1947"
+        },
+        {
+          "block": "propaganda",
+          "asset": "reform-leaflet-1947"
+        },
+        {
+          "block": "propaganda",
+          "asset": "reform-slogan-1947"
+        },
+        {
+          "block": "propaganda",
+          "asset": "reform-panel-1947"
+        }
+      ]
+    },
+    {
+      "id": "local-conflicts",
+      "title": {
+        "zh": "冲突在村庄、委员会和法院中展开"
+      },
+      "description": "官方纠纷数据与栃木、九州、三重县案例，恢复和平叙事背后的阻力。",
+      "sources": [
+        "diet-disputes",
+        "partner",
+        "scapin1855",
+        "mie-record",
+        "archives-leaflet"
+      ],
+      "figures": [
+        {
+          "block": "disputes-scale",
+          "asset": "reform-explainer-1947"
+        }
+      ]
+    },
+    {
+      "id": "people-and-land",
+      "title": {
+        "zh": "农民与地主：几种不同的人生"
+      },
+      "description": "以新潟的芳贺、坂上、伊藤家和山形本间家为中心观察不均等的结果。",
+      "sources": [
+        "partner",
+        "honma-research",
+        "honma-timeline",
+        "honma-film",
+        "my-japan-farmers"
+      ],
+      "figures": [
+        {
+          "block": "women-and-work",
+          "asset": "japan-farmers-1945"
+        }
+      ]
+    },
+    {
+      "id": "why-no-civil-war",
+      "title": {
+        "zh": "为什么没有地主武装反革命"
+      },
+      "description": "行政连续、国家收购、地主分化、村庄人情与大批农民的受益。",
+      "sources": [
+        "partner",
+        "archives-overview",
+        "diet-disputes",
+        "scapin1855"
+      ],
+      "figures": []
+    },
+    {
+      "id": "economic-and-political-effects",
+      "title": {
+        "zh": "土地革命后的新农村"
+      },
+      "description": "自耕农的收入与风险、农协、小农政治和城乡、地区差异。",
+      "sources": [
+        "stats-1950",
+        "ohara-timeline",
+        "agrarian-coops",
+        "farmland-law-1952",
+        "partner"
+      ],
+      "figures": []
+    },
+    {
+      "id": "long-aftermath",
+      "title": {
+        "zh": "土地证书之后：1953年的判决与1965年的补偿"
+      },
+      "description": "从司法判决、原地主补偿诉求到现代农业经营难题，辨认改革的长期后果。",
+      "sources": [
+        "supreme-1953",
+        "compensation-1965",
+        "diet-compensation",
+        "farmland-law-1952"
+      ],
+      "figures": []
+    }
+  ],
+  "cover": "farmland-committee-1947",
+  "assets": [
+    {
+      "id": "paddies-1911",
+      "file": "media/paddies-1911.jpg",
+      "alt": {
+        "zh": "1911年出版的日本稻田照片，细小的水田块被田埂和灌溉水分隔。"
+      },
+      "caption": {
+        "zh": "1911年出版的《四千年的农夫》中的稻田照片。它呈现近代日本水田的地形和小地块环境；拍摄年代早于战后农地改革，不能当作1947年的土地交接现场。"
+      },
+      "credit": "F. H. King, Farmers of Forty Centuries (1911)，摄影者不详；Wikimedia Commons，公有领域。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Fields_of_rice_in_Japan.jpg"
+    },
+    {
+      "id": "rice-harvest-1911",
+      "file": "media/rice-harvest-1911.jpg",
+      "alt": {
+        "zh": "1911年出版的黑白照片，日本农民用镰刀收割稻谷。"
+      },
+      "caption": {
+        "zh": "近代日本农民使用镰刀收割稻谷。图片1911年出版，显示地主制时代的田间劳动方式，而非战后改革过程。"
+      },
+      "credit": "F. H. King (1911)，摄影者不详；Wikimedia Commons，公有领域。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Japanese_farmers_harvesting_rice_with_sickles.jpg"
+    },
+    {
+      "id": "transplanting-1911",
+      "file": "media/transplanting-1911.jpg",
+      "alt": {
+        "zh": "日本女性身穿传统雨具在田间插秧的黑白照片，1911年出版。"
+      },
+      "caption": {
+        "zh": "福冈农业试验场女性插秧场景，1911年出版。农业家庭的实际生产长期由男女共同承担，地权登记却不一定反映家庭内部劳动分工。"
+      },
+      "credit": "F. H. King (1911)，摄影者不详；Wikimedia Commons，公有领域。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Japanese_women_transplanting_rice.jpg"
+    },
+    {
+      "id": "japan-farmers-1945",
+      "file": "media/japan-farmers-1945.jpg",
+      "alt": {
+        "zh": "1945年美国财政部影片《My Japan》中田间劳动的日本农民影像截图。"
+      },
+      "caption": {
+        "zh": "1945年美国财政部宣传影片《My Japan》的田间劳动画面。该片是战时宣传制作，不是1947年的农地改革纪录片；此处仅用于展示当时农业劳动方式。"
+      },
+      "credit": "美国财政部 War Finance Division，1945年，美国联邦政府职务作品，公有领域；Wikimedia Commons。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:My_Japan_05_farmers_in_fields.JPG"
+    },
+    {
+      "id": "farmland-committee-1947",
+      "file": "media/farmland-committee-1947.jpg",
+      "alt": {
+        "zh": "1947年6月24日埼玉县美笹村农地委员会十二名男性委员站在木造村公所门前。"
+      },
+      "caption": {
+        "zh": "1947年6月24日埼玉县北足立郡美笹村地方农地委员会合影。委员站在村公所门前，牌子标明委员会名称。农地改革通过这样的地方组织调查地权并执行收购。"
+      },
+      "credit": "U.S. Army Signal Corps / U.S. National Archives SC-295638；昭和馆数字档案。美国联邦政府官方摄影资料，公有领域。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90015380"
+    },
+    {
+      "id": "reform-leaflet-1947",
+      "file": "media/reform-leaflet-1947.jpg",
+      "alt": {
+        "zh": "1947年日本农林省《农地改革早わかり》橙色封面，中央是手扶锄头的农民。"
+      },
+      "caption": {
+        "zh": "1947年4月，农林省发行《農地改革早わかり》，用图解及通俗文字向农民解释新政策。原文与实物收藏于日本国立公文书馆。"
+      },
+      "credit": "日本农林省，1947年；日本国立公文书馆，历史政府宣传物，年代已进入公有领域。",
+      "sourceUrl": "https://www.archives.go.jp/learning/archive_collection_6/collection_6/"
+    },
+    {
+      "id": "reform-slogan-1947",
+      "file": "media/reform-slogan-1947.jpg",
+      "alt": {
+        "zh": "1947年农地改革宣传册展开页，印有口号“解放的土地培育民主主义”。"
+      },
+      "caption": {
+        "zh": "1947年农林省《农地改革早わかり》中的宣传页，以「解放の土に培え民主主義」说明土地所有权与民主政治之间的联系。"
+      },
+      "credit": "日本农林省，1947年；国立公文书馆，历史政府出版物。",
+      "sourceUrl": "https://www.archives.go.jp/learning/archive_collection_6/collection_6/"
+    },
+    {
+      "id": "reform-explainer-1947",
+      "file": "media/reform-explainer-1947.jpg",
+      "alt": {
+        "zh": "1947年日本农林省图解宣传册的文字内页，逐项解释农地改革办法。"
+      },
+      "caption": {
+        "zh": "1947年农林省向农村居民解释收购对象、地主保有限额和农地委员会作用的文字页。图中的条款是政策宣传表达，不应替代正式法律。"
+      },
+      "credit": "日本农林省，1947年；日本国立公文书馆。",
+      "sourceUrl": "https://www.archives.go.jp/learning/archive_collection_6/collection_6/"
+    },
+    {
+      "id": "reform-panel-1947",
+      "file": "media/reform-panel-1947.jpg",
+      "alt": {
+        "zh": "1947年农地改革九格图解宣传画，红棕色版面依次描绘农地收购与农协。"
+      },
+      "caption": {
+        "zh": "农林省1947年《解放された農民・生れかわる農村》宣传图，用九格画面描绘地主制结束、农协、农业技术及农村生活前景。它表现的是政策期望，而非实际成果照片。"
+      },
+      "credit": "日本农林省，1947年；国立公文书馆。",
+      "sourceUrl": "https://www.archives.go.jp/learning/archive_collection_6/collection_6/"
+    }
+  ]
+}
