@@ -2,6 +2,8 @@
 
 ## 当前续作
 
+- 发布流程正在改为两阶段：长期 `publish` 分支积累待上架书稿，只有合并/快进到 `main` 才触发正式 Pages CI。网页构建与 EPUB 已拆分；网页发布不再生成或 EPUBCheck 电子书，EPUB 改由手动 `Build EPUB` 工作流生成指定书或全部书，校验后覆盖持久 `epub-latest` Release，并在首次生成时登记书目下载入口。
+
 - 书屿从两级标签生成首页栏目，书籍可通过多个标签归入不同栏目。历史书目继续通过原分类和标签读取。稿件只提交 Markdown、书目 JSON 和配图，新标签可随稿加入标签表。`pnpm content:check` 输出源文件及区块诊断。CI 根据上次成功发布选择检查，纯稿执行构建、EPUBCheck 和线上核对，工程改动用固定测试馆藏回归。
 
 - 本地通过 17 项单元测试、44 项浏览器端到端测试，正式馆藏与测试馆藏的 12 份 EPUB 均通过 EPUBCheck。临时馆藏新增一篇带图和脚注的合成稿，验证了缺图定位、纯稿分流、两级标签、生产构建和发布后资源核对。正式稿件的上架验收见 [下一项任务](NEXT_TASK.md#首篇正式稿上架)。[发布工作流](https://github.com/thr1345833940-bot/personal-reading-library/actions/workflows/pages.yml)
