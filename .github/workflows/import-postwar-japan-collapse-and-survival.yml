@@ -1,0 +1,79 @@
+name: Temporary image import — postwar-japan-collapse-and-survival
+on:
+  push:
+    branches:
+      - staging/postwar-japan-collapse-and-survival
+    paths:
+      - .github/workflows/import-postwar-japan-collapse-and-survival.yml
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.ref == 'refs/heads/staging/postwar-japan-collapse-and-survival'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Install image support
+        run: python -m pip install --quiet pillow
+      - name: Download verified public-domain historical photos
+        shell: bash
+        run: |
+          python - <<'PY'
+          import io, json, os, time, urllib.request, urllib.parse
+          from PIL import Image, ImageOps
+          photos = [
+            ("tokyo-shibuya-1945.webp", "Shibuya Tokyo in 1945.jpg"),
+            ("ginza-food-queue-1946.webp", "A long line for food distribution - Ginza, Tokyo 1946.png"),
+            ("shinagawa-returnees-1946.webp", "Scene of demobilization - 2 - Shinagawa Station - 1946 - Hayashi Tadahiko.png"),
+            ("shinbashi-market-1946.webp", "Black market in Shinbashi.JPG"),
+            ("food-mayday-1946.webp", "Mayday for food supplies in Japan 01.jpg"),
+            ("labor-mayday-1946.webp", "17th Labor Day in Japan.jpg"),
+            ("first-women-legislators-1946.webp", "First Japanese Congresswomen.jpg"),
+            ("womens-democratic-club-1946.webp", "Women-of-Japan-Volume-1-4.jpg"),
+            ("constitution-committee-1946.webp", "The-Committee-on-Bill-for-Revision-of-the-Imperial-Constitution-1.jpg"),
+            ("constitution-original-1946.webp", "Nihon Kenpo01.jpg"),
+          ]
+          folder = "content/books/postwar-japan-collapse-and-survival/media"
+          os.makedirs(folder, exist_ok=True)
+          headers={"User-Agent":"ShuyuHistoricalResearch/1.0 (contact: github.com/thr1345833940-bot/personal-reading-library; educational attribution)", "Accept":"application/json,image/*,*/*"}
+          for filename, name in photos:
+            qs=urllib.parse.urlencode({"action":"query","format":"json","prop":"imageinfo","iiprop":"url|mime|size","titles":"File:"+name})
+            api="https://commons.wikimedia.org/w/api.php?"+qs
+            data=None
+            for attempt in range(4):
+              try:
+                with urllib.request.urlopen(urllib.request.Request(api,headers=headers),timeout=35) as r:
+                  response=json.loads(r.read())
+                page=next(iter(response["query"]["pages"].values()))
+                url=page["imageinfo"][0]["url"]
+                with urllib.request.urlopen(urllib.request.Request(url, headers={**headers, "Accept":"image/*"}),timeout=90) as r:
+                  data=r.read()
+                im=Image.open(io.BytesIO(data))
+                im.verify()
+                break
+              except Exception as e:
+                print("attempt",filename,attempt+1,str(e)[:160],flush=True)
+                if attempt==3: raise
+                time.sleep(2+attempt*3)
+            im=Image.open(io.BytesIO(data))
+            im=ImageOps.exif_transpose(im).convert("RGB")
+            if min(im.size)<140: raise RuntimeError(f"Image too small: {filename} {im.size}")
+            im.thumbnail((1800,1800))
+            target=os.path.join(folder,filename)
+            im.save(target,"WEBP",quality=84,method=6)
+            size=os.path.getsize(target)
+            if size<2500: raise RuntimeError(f"Empty/corrupted image {target}")
+            print("OK", filename, im.size, size, "source", name,flush=True)
+          PY
+      - name: Commit real image bytes to this staging branch
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/postwar-japan-collapse-and-survival/media
+          git diff --cached --quiet && exit 0
+          git commit -m "Import verified public-domain 1945–1946 historical photos for postwar Japan"
+          git push origin HEAD:staging/postwar-japan-collapse-and-survival
