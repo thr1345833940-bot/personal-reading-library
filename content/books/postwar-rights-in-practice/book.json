@@ -277,6 +277,24 @@
         "women-democracy-photo",
         "women-league-photo",
         "shufuren"
+      ],
+      "figures": [
+        {
+          "block": "first-vote",
+          "asset": "election-polling-1946"
+        },
+        {
+          "block": "first-vote",
+          "asset": "first-women-legislators-1946"
+        },
+        {
+          "block": "organized-women",
+          "asset": "womens-democratic-club-1946"
+        },
+        {
+          "block": "beyond-election",
+          "asset": "katsuyama-election"
+        }
       ]
     },
     {
@@ -292,6 +310,16 @@
         "farmland-committees",
         "mie-history",
         "mlit-land"
+      ],
+      "figures": [
+        {
+          "block": "handout",
+          "asset": "farmland-guide-1947"
+        },
+        {
+          "block": "committee",
+          "asset": "farmland-committee-1947"
+        }
       ]
     },
     {
@@ -307,6 +335,12 @@
         "family-hearing",
         "inheritance-history",
         "nonmarital-inheritance"
+      ],
+      "figures": [
+        {
+          "block": "change-of-law",
+          "asset": "new-constitution-poster-1947"
+        }
       ]
     },
     {
@@ -326,6 +360,28 @@
         "labor-standards",
         "women-union-photo",
         "ndl-labor"
+      ],
+      "figures": [
+        {
+          "block": "union-rise",
+          "asset": "labor-mayday-1946"
+        },
+        {
+          "block": "union-rise",
+          "asset": "labor-rally-1947"
+        },
+        {
+          "block": "kitchen-and-wages",
+          "asset": "food-mayday-1946"
+        },
+        {
+          "block": "kitchen-and-wages",
+          "asset": "mayday-children-1946"
+        },
+        {
+          "block": "kitchen-and-wages",
+          "asset": "ration-queue-1946"
+        }
       ]
     },
     {
@@ -343,6 +399,24 @@
         "school-meals-history",
         "childrens-literature",
         "manga-shonen"
+      ],
+      "figures": [
+        {
+          "block": "junior-high",
+          "asset": "opening-school-1947"
+        },
+        {
+          "block": "junior-high",
+          "asset": "school-building-pre1950"
+        },
+        {
+          "block": "classroom",
+          "asset": "childrens-editors-1949"
+        },
+        {
+          "block": "girls",
+          "asset": "schoolchildren-1950"
+        }
       ]
     },
     {
@@ -355,6 +429,12 @@
         "welfare-1950-circular",
         "welfare-law",
         "child-welfare-history"
+      ],
+      "figures": [
+        {
+          "block": "children-law",
+          "asset": "hiroshima-kindergarten"
+        }
       ]
     },
     {
@@ -368,6 +448,213 @@
         "welfare-law",
         "morosawa-interview"
       ]
+    }
+  ],
+  "cover": "election-polling-1946",
+  "assets": [
+    {
+      "id": "election-polling-1946",
+      "file": "media/election-polling-1946.jpg",
+      "alt": {
+        "zh": "1946年4月10日东京四谷区役所的投票所，居民在战后首届男女平等普选中投票。"
+      },
+      "caption": {
+        "zh": "东京四谷区役所的投票现场，摄于1946年4月10日。成年妇女首次参与全国众议院选举，这是政治资格改变的直接场景。"
+      },
+      "credit": "美国国家档案馆 NARA，RG111-SC235850，美国联邦政府公务摄影，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90099383"
+    },
+    {
+      "id": "first-women-legislators-1946",
+      "file": "media/first-women-legislators-1946.jpg",
+      "alt": {
+        "zh": "1946年日本首批女性众议员身穿和服和西式服装集体合影。"
+      },
+      "caption": {
+        "zh": "1946年39名女性首次当选日本众议院议员；照片呈现取得公职的女性，并非一般女性选民的随机样本。"
+      },
+      "credit": "1946年历史照片；Wikimedia Commons，PD-Japan-oldphoto（日本和美国公有领域）。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Japanese_Congresswomen.jpg"
+    },
+    {
+      "id": "womens-democratic-club-1946",
+      "file": "media/womens-democratic-club-1946.webp",
+      "alt": {
+        "zh": "1946年妇人民主俱乐部成立时，女性作家与社会活动家的集体合影。"
+      },
+      "caption": {
+        "zh": "1946年妇人民主俱乐部的成员和参与者合影。日本女性战前已有组织和思想传统，战后开始在新政治空间内重新活动。"
+      },
+      "credit": "1946年历史照片，后收入《写真・絵画集成 日本の女たち》；Wikimedia Commons，PD-Japan-oldphoto。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women-of-Japan-Volume-1-4.jpg"
+    },
+    {
+      "id": "katsuyama-election",
+      "file": "media/katsuyama-election.jpg",
+      "alt": {
+        "zh": "1947年4月5日冈山县胜山町的居民在投票所外排队。"
+      },
+      "caption": {
+        "zh": "1947年4月5日，冈山县胜山町居民参加都道府县知事选举。地方首长公选把原由中央任命的职位交由选民决定。"
+      },
+      "credit": "Australian War Memorial，P01205.026，公版历史影像。",
+      "sourceUrl": "https://www.awm.gov.au/collection/C277247"
+    },
+    {
+      "id": "farmland-guide-1947",
+      "file": "media/farmland-guide-1947.jpg",
+      "alt": {
+        "zh": "1947年农林省《农地改革早わかり》图文材料，解释农地收购和转卖规则。"
+      },
+      "caption": {
+        "zh": "1947年日本农林省的农地改革说明材料。政府通过通俗的宣传册告知农民如何取得新产权；它记录政策承诺而非实施效果。"
+      },
+      "credit": "日本农林省，1947年；日本国立公文书馆，政府历史宣传物。",
+      "sourceUrl": "https://www.archives.go.jp/learning/archive_collection_6/collection_6/"
+    },
+    {
+      "id": "farmland-committee-1947",
+      "file": "media/farmland-committee-1947.jpg",
+      "alt": {
+        "zh": "1947年6月24日埼玉县美笹村农地委员会成员站在村公所外合影。"
+      },
+      "caption": {
+        "zh": "1947年6月24日埼玉县北足立郡美笹村的农地委员会。改革必须依靠地方组织处理土地登记、收购和购买纠纷。"
+      },
+      "credit": "美国国家档案馆 NARA，Signal Corps SC-295638，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90015380"
+    },
+    {
+      "id": "new-constitution-poster-1947",
+      "file": "media/new-constitution-poster-1947.jpg",
+      "alt": {
+        "zh": "1947年宣传新宪法的展示画面，将旧有身份等级与公民平等作视觉对照。"
+      },
+      "caption": {
+        "zh": "1947年宣传新宪法的材料，强调个人平等。宣传中描绘的理想不能直接等同于家庭和经济生活已经完全平等。"
+      },
+      "credit": "美国国家档案馆 NARA，Signal Corps SC-284508，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90015340"
+    },
+    {
+      "id": "labor-mayday-1946",
+      "file": "media/labor-mayday-1946.webp",
+      "alt": {
+        "zh": "1946年5月1日日本劳动节活动上的工会队伍和标语。"
+      },
+      "caption": {
+        "zh": "1946年5月1日的战后劳动节，工会和劳动组织重新进入城市公共空间。"
+      },
+      "credit": "1946年历史摄影，原载共同通信社《战后20年写真集》；Wikimedia Commons，PD-Japan-oldphoto。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:17th_Labor_Day_in_Japan.jpg"
+    },
+    {
+      "id": "labor-rally-1947",
+      "file": "media/labor-rally-1947.jpg",
+      "alt": {
+        "zh": "1947年3月4日东京皇居广场大批工人与标语的集会现场。"
+      },
+      "caption": {
+        "zh": "1947年3月4日的东京工会集会。公开组织劳动诉求，是新劳动关系进入社会生活的具体表现。"
+      },
+      "credit": "美国国家档案馆 NARA，Signal Corps SC-284535，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90015347"
+    },
+    {
+      "id": "food-mayday-1946",
+      "file": "media/food-mayday-1946.jpg",
+      "alt": {
+        "zh": "1946年粮食要求示威中的群众与标语。"
+      },
+      "caption": {
+        "zh": "1946年公开的食品供应抗议。缺粮使工资和配给问题紧密连接，也让家庭日常困难成为公共政治诉求。"
+      },
+      "credit": "每日新闻1946年历史照片；Wikimedia Commons，PD-Japan-oldphoto。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayday_for_food_supplies_in_Japan_01.jpg"
+    },
+    {
+      "id": "mayday-children-1946",
+      "file": "media/mayday-children-1946.jpg",
+      "alt": {
+        "zh": "1946年参与粮食示威的儿童，现场可见孩子与标语。"
+      },
+      "caption": {
+        "zh": "田村茂摄于1946年的粮食抗议儿童；饥饿不仅是成人的工资问题，也直接关系到孩子与家庭照顾。"
+      },
+      "credit": "田村茂，1946年；Wikimedia Commons，PD-Japan-oldphoto。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Children_who_were_participating_on_the_Mayday_for_food_supplies_in_Japan.jpg"
+    },
+    {
+      "id": "ration-queue-1946",
+      "file": "media/ration-queue-1946.png",
+      "alt": {
+        "zh": "1946年东京银座居民为领取粮食配给而排起长队。"
+      },
+      "caption": {
+        "zh": "林忠彦摄于1946年东京银座的配给队列；在物资匮乏和价格上涨时期，工人的名义工资变化无法单独说明家庭真实生活。"
+      },
+      "credit": "林忠彦，1946年；Wikimedia Commons，PD-Japan-oldphoto。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_long_line_for_food_distribution_-_Ginza,_Tokyo_1946.png"
+    },
+    {
+      "id": "opening-school-1947",
+      "file": "media/opening-school-1947.jpg",
+      "alt": {
+        "zh": "1947年春季日本学童与家人走过樱花树下的街道。"
+      },
+      "caption": {
+        "zh": "1947年春天的学童与家长；九年义务教育在原有的季节性校园生活与战后物资短缺中开始实施。"
+      },
+      "credit": "美国国家档案馆 NARA，公务摄影，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90017263"
+    },
+    {
+      "id": "school-building-pre1950",
+      "file": "media/school-building-pre1950.webp",
+      "alt": {
+        "zh": "1950年前埼玉县下忍小学木造校舍的历史照片。"
+      },
+      "caption": {
+        "zh": "1950年前埼玉县下忍小学校舍。此图展示战后学校设施的旧有建筑背景，不是某一项新学制改革的特定现场。"
+      },
+      "credit": "1951年地方村史历史照片；Wikimedia Commons，公有领域。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konosu_City_Shimooshi_Elementary_School_(before_1950).jpg"
+    },
+    {
+      "id": "childrens-editors-1949",
+      "file": "media/childrens-editors-1949.jpg",
+      "alt": {
+        "zh": "1949年2月8日东京葛饰小学的学生围在课桌边编辑自己的文集。"
+      },
+      "caption": {
+        "zh": "1949年2月8日，葛饰小学学生编辑自己撰写的《子どもの町》。这是一所学校的具体课堂活动，不能代表全国所有学校。"
+      },
+      "credit": "美国国家档案馆 NARA，公务摄影，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90016560"
+    },
+    {
+      "id": "schoolchildren-1950",
+      "file": "media/schoolchildren-1950.webp",
+      "alt": {
+        "zh": "1950年4月26日日本一群身穿不同衣服的学童合影。"
+      },
+      "caption": {
+        "zh": "1950年4月26日的日本学童；战后基础教育扩大，学生之间的家庭物质条件仍然存在差别。"
+      },
+      "credit": "Mennonite Church USA Archives，Flickr Commons／Wikimedia Commons“无已知版权限制”，出处见原图页。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:School_Children_In_Japan_(5660955913).jpg"
+    },
+    {
+      "id": "hiroshima-kindergarten",
+      "file": "media/hiroshima-kindergarten.jpg",
+      "alt": {
+        "zh": "1947年6月广岛升町遭战争破坏的教堂内，儿童在临时桌椅旁活动。"
+      },
+      "caption": {
+        "zh": "1947年6月广岛升町的临时幼儿园设在一座受损教堂中。这张照片反映战后儿童照顾设施的物质困难，不应误作专业儿童救济所。"
+      },
+      "credit": "Australian War Memorial，P01205.034，公版历史影像。",
+      "sourceUrl": "https://www.awm.gov.au/collection/C277255"
     }
   ]
 }
