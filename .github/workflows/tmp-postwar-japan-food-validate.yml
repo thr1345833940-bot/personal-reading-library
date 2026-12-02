@@ -1,0 +1,58 @@
+name: Temporary postwar-japan-food editorial validation
+on:
+  push:
+    branches:
+      - staging/postwar-japan-food
+    paths:
+      - .github/workflows/tmp-postwar-japan-food-validate.yml
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/postwar-japan-food
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: '11'
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Run content validation
+        run: pnpm content:check
+      - name: Verify this book has only Chinese, 5 registered archival images and no missing sources
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, re
+          root=Path("content/books/postwar-japan-food")
+          doc=json.loads((root/"book.json").read_text(encoding="utf-8"))
+          assert len(doc["chapters"])==6
+          assert len(doc["assets"])==5
+          sources={s["id"] for s in doc["sources"]}
+          imgs={x["id"] for x in doc["assets"]}
+          assert all(a["file"].startswith("media/") for a in doc["assets"])
+          assert not list(root.rglob("ja.md"))
+          for a in doc["assets"]:
+              p=root/a["file"]; b=p.read_bytes()
+              assert len(b)>1000, p
+              assert b.startswith(b'\xff\xd8\xff') or b.startswith(b'\x89PNG\r\n\x1a\n'),p
+          blocks=0
+          for chapter in doc["chapters"]:
+              text=(root/"chapters"/chapter["id"]/"zh.md").read_text(encoding="utf-8")
+              ids=re.findall(r"<!-- block: ([a-z0-9-]+) -->",text)
+              assert len(ids)==len(set(ids)) and len(ids)>2
+              links=re.findall(r"\]\(#source-([a-z0-9-]+)\)",text)
+              assert set(links).issubset(sources)
+              assert set(links).issubset(chapter["sources"])
+              for fig in chapter.get("figures",[]):
+                  assert fig["block"] in ids
+                  assert fig["asset"] in imgs
+              blocks+=len(ids)
+          print("Verified", len(doc["chapters"]),"chapters",blocks,"blocks",len(doc["assets"]),"actual image files")
+          PY
