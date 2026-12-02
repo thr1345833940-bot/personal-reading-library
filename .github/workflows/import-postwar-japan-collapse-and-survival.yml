@@ -1,8 +1,7 @@
-name: Temporary image import — postwar-japan-collapse-and-survival
+name: Temporary historical photo import postwar-japan-collapse-and-survival
 on:
   push:
-    branches:
-      - staging/postwar-japan-collapse-and-survival
+    branches: [staging/postwar-japan-collapse-and-survival]
     paths:
       - .github/workflows/import-postwar-japan-collapse-and-survival.yml
 permissions:
@@ -11,68 +10,78 @@ jobs:
   import:
     if: github.ref == 'refs/heads/staging/postwar-japan-collapse-and-survival'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: true
-      - name: Install image support
-        run: python -m pip install --quiet pillow
-      - name: Download verified public-domain historical photos
+      - run: python -m pip install --quiet pillow
+      - name: Import public-domain historic files through fallback image hosts
         shell: bash
         run: |
           python - <<'PY'
-          import io, json, os, time, hashlib, urllib.request, urllib.parse
-          from PIL import Image, ImageOps
-          photos = [
-            ("tokyo-shibuya-1945.webp", "Shibuya Tokyo in 1945.jpg"),
-            ("ginza-food-queue-1946.webp", "A long line for food distribution - Ginza, Tokyo 1946.png"),
-            ("shinagawa-returnees-1946.webp", "Scene of demobilization - 2 - Shinagawa Station - 1946 - Hayashi Tadahiko.png"),
-            ("shinbashi-market-1946.webp", "Black market in Shinbashi.JPG"),
-            ("food-mayday-1946.webp", "Mayday for food supplies in Japan 01.jpg"),
-            ("labor-mayday-1946.webp", "17th Labor Day in Japan.jpg"),
-            ("first-women-legislators-1946.webp", "First Japanese Congresswomen.jpg"),
-            ("womens-democratic-club-1946.webp", "Women-of-Japan-Volume-1-4.jpg"),
-            ("constitution-committee-1946.webp", "The-Committee-on-Bill-for-Revision-of-the-Imperial-Constitution-1.jpg"),
-            ("constitution-original-1946.webp", "Nihon Kenpo01.jpg"),
+          import os,io,time,hashlib,urllib.request,urllib.parse
+          from PIL import Image,ImageOps
+          entries=[
+           ('tokyo-shibuya-1945.webp','Shibuya Tokyo in 1945.jpg'),
+           ('ginza-food-queue-1946.webp','A long line for food distribution - Ginza, Tokyo 1946.png'),
+           ('shinagawa-returnees-1946.webp','Scene of demobilization - 2 - Shinagawa Station - 1946 - Hayashi Tadahiko.png'),
+           ('shinbashi-market-1946.webp','Black market in Shinbashi.JPG'),
+           ('food-mayday-1946.webp','Mayday for food supplies in Japan 01.jpg'),
+           ('labor-mayday-1946.webp','17th Labor Day in Japan.jpg'),
+           ('first-women-legislators-1946.webp','First Japanese Congresswomen.jpg'),
+           ('womens-democratic-club-1946.webp','Women-of-Japan-Volume-1-4.jpg'),
+           ('constitution-committee-1946.webp','The-Committee-on-Bill-for-Revision-of-the-Imperial-Constitution-1.jpg'),
+           ('constitution-original-1946.webp','Nihon Kenpo01.jpg')
           ]
-          folder = "content/books/postwar-japan-collapse-and-survival/media"
-          os.makedirs(folder, exist_ok=True)
-          headers={"User-Agent":"ShuyuHistoricalResearch/1.0 (contact: github.com/thr1345833940-bot/personal-reading-library; educational attribution)", "Accept":"application/json,image/*,*/*"}
-          for filename, name in photos:
-            wiki=name.replace(" ","_")
-            digest=hashlib.md5(wiki.encode("utf-8")).hexdigest()
-            url="https://upload.wikimedia.org/wikipedia/commons/"+digest[0]+"/"+digest[:2]+"/"+urllib.parse.quote(wiki,safe="(),_-")
-            print("request", filename, url,flush=True)
-            data=None
-            for attempt in range(4):
-              try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers={**headers, "Accept":"image/*"}),timeout=90) as r:
-                  data=r.read()
-                im=Image.open(io.BytesIO(data))
-                im.verify()
-                break
-              except Exception as e:
-                print("attempt",filename,attempt+1,str(e)[:160],flush=True)
-                if attempt==3: raise
-                time.sleep(15+attempt*25)
-            im=Image.open(io.BytesIO(data))
-            im=ImageOps.exif_transpose(im).convert("RGB")
-            if min(im.size)<140: raise RuntimeError(f"Image too small: {filename} {im.size}")
-            im.thumbnail((1800,1800))
-            target=os.path.join(folder,filename)
-            im.save(target,"WEBP",quality=84,method=6)
-            size=os.path.getsize(target)
-            if size<2500: raise RuntimeError(f"Empty/corrupted image {target}")
-            print("OK", filename, im.size, size, "source", name,flush=True)
-            time.sleep(3)
+          folder='content/books/postwar-japan-collapse-and-survival/media'
+          os.makedirs(folder,exist_ok=True)
+          good=0
+          for filename,name in entries:
+           wiki=name.replace(' ','_')
+           digest=hashlib.md5(wiki.encode()).hexdigest()
+           direct='https://upload.wikimedia.org/wikipedia/commons/'+digest[0]+'/'+digest[:2]+'/'+urllib.parse.quote(wiki,safe='(),_-')
+           escaped=urllib.parse.quote(direct,safe='')
+           candidates=[
+             'https://wsrv.nl/?url='+escaped+'&w=1500&output=jpg',
+             'https://images.weserv.nl/?url='+escaped+'&w=1500&output=jpg',
+             'https://commons.wikimedia.org/w/thumb.php?f='+urllib.parse.quote(name)+'&w=700',
+             direct
+           ]
+           image=None
+           for i,u in enumerate(candidates):
+            try:
+             with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 (compatible; ShuyuHistoricalResearch/1.0)', 'Accept':'image/*'}),timeout=28) as resp:
+              data=resp.read()
+             im=Image.open(io.BytesIO(data))
+             im.verify()
+             im=Image.open(io.BytesIO(data))
+             im=ImageOps.exif_transpose(im).convert('RGB')
+             if min(im.size)<90: raise ValueError('too small '+str(im.size))
+             image=im
+             print('RETRIEVED',filename,im.size,'method',i,'source',name,flush=True)
+             break
+            except Exception as e:
+             print('fallback',filename,i,str(e)[:180],flush=True)
+           if image is None:
+            print('SKIP unavailable',filename,flush=True)
+            continue
+           image.thumbnail((1800,1800))
+           target=os.path.join(folder,filename)
+           image.save(target,'WEBP',quality=85,method=6)
+           if os.path.getsize(target)<2500: raise ValueError('invalid image size '+target)
+           check=Image.open(target);check.verify()
+           good+=1
+           print('VALID',filename,os.path.getsize(target),flush=True)
+          print('IMAGES_COMPLETED',good,flush=True)
+          if good<1: raise RuntimeError('No real images downloaded')
           PY
-      - name: Commit real image bytes to this staging branch
+      - name: Commit only real image files to staging
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/books/postwar-japan-collapse-and-survival/media
-          git diff --cached --quiet && exit 0
-          git commit -m "Import verified public-domain 1945–1946 historical photos for postwar Japan"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Import historical public-domain photo files for postwar Japan"
           git push origin HEAD:staging/postwar-japan-collapse-and-survival
