@@ -1,0 +1,60 @@
+name: Temporary postwar-japan-food media importer
+on:
+  push:
+    branches:
+      - staging/postwar-japan-food
+    paths:
+      - .github/workflows/tmp-postwar-japan-food-media.yml
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/postwar-japan-food
+          persist-credentials: true
+      - name: Download documented public-domain archival photographs
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import pathlib, urllib.parse, urllib.request, time
+          out=pathlib.Path("content/books/postwar-japan-food/media")
+          out.mkdir(parents=True, exist_ok=True)
+          images={
+            "ration-queue-1946.png":"A long line for food distribution - Ginza, Tokyo 1946.png",
+            "asakusa-soup-1946.jpg":"Asakusa street stall in 1946.jpg",
+            "shinbashi-market-1946.jpg":"Black market in Shinbashi.JPG",
+            "food-mayday-1946.jpg":"Mayday for food supplies in Japan 01.jpg",
+            "mayday-children-1946.jpg":"Children who were participating on the Mayday for food supplies in Japan.jpg",
+            "family-table-1954.jpg":"Japanese family meal in 1950s.jpg",
+          }
+          for name,title in images.items():
+              url="https://commons.wikimedia.org/wiki/Special:Redirect/file/"+urllib.parse.quote(title)
+              req=urllib.request.Request(url,headers={"User-Agent":"ShuyuNonfictionBookImageImporter/1.0 (noncommercial archival attribution; GitHub Actions)"})
+              exc=None
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(req,timeout=35) as f:data=f.read(12_000_000)
+                      if len(data)<1000:raise ValueError("download too small")
+                      if not (data.startswith(b"\xff\xd8\xff") or data.startswith(b"\x89PNG\r\n\x1a\n")):raise ValueError("not a JPEG or PNG")
+                      (out/name).write_bytes(data)
+                      print(name,len(data),"bytes")
+                      exc=None
+                      break
+                  except Exception as e:
+                      exc=e
+                      print("retry",name,str(e))
+                      time.sleep(3)
+              if exc:raise RuntimeError(f"{name}: {exc}")
+          PY
+      - name: Commit media only to this staging branch
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/postwar-japan-food/media/
+          git diff --cached --quiet && exit 1
+          git commit -m "Add six public-domain archival food-history photographs"
+          git push origin HEAD:staging/postwar-japan-food
