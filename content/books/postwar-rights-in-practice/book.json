@@ -112,9 +112,10 @@
     },
     {
       "id": "inheritance-history",
-      "title": "日本继承制度历次修法的历史说明",
-      "publisher": "日本法务省",
-      "url": "https://www.moj.go.jp/MINJI/minji07_00139.html"
+      "title": "1980年民法继承份额改革法（将配偶与子女共同继承时的配偶份额由三分之一提高至二分之一）",
+      "publisher": "日本众议院《法律》第51号",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09119800517051.htm",
+      "year": 1980
     },
     {
       "id": "nonmarital-inheritance",
@@ -262,6 +263,19 @@
       "publisher": "日本厚生劳动省",
       "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/kousei/1999/dl/10.pdf",
       "year": 1999
+    },
+    {
+      "id": "women-voters-archive",
+      "title": "日本妇人有权者同盟的早期组织文件与1947年主食配给请愿",
+      "publisher": "日本妇人有权者同盟档案",
+      "url": "https://www.fujinyukensha.jp/",
+      "year": 1947
+    },
+    {
+      "id": "nwec-chronology",
+      "title": "近现代日本妇女史年表（含1948年东京教职员男女同酬）",
+      "publisher": "日本国立女性教育会馆女性数字档案",
+      "url": "https://w-archive.nwec.go.jp/contents/nwec/chronological.html"
     }
   ],
   "chapters": [
@@ -276,7 +290,8 @@
         "morosawa-interview",
         "women-democracy-photo",
         "women-league-photo",
-        "shufuren"
+        "shufuren",
+        "women-voters-archive"
       ],
       "figures": [
         {
@@ -359,7 +374,8 @@
         "toho-research",
         "labor-standards",
         "women-union-photo",
-        "ndl-labor"
+        "ndl-labor",
+        "nwec-chronology"
       ],
       "figures": [
         {
