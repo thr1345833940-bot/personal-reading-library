@@ -161,6 +161,27 @@
       "title": "吴桥杂技",
       "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
       "url": "https://www.ihchina.cn/project_details/13774/"
+    },
+    {
+      "id": "commons-asperg-1940",
+      "title": "Bundesarchiv R 165 Bild-244-48, Asperg, Deportation von Sinti und Roma.jpg",
+      "publisher": "Wikimedia Commons / Bundesarchiv",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_R_165_Bild-244-48,_Asperg,_Deportation_von_Sinti_und_Roma.jpg",
+      "year": 1940
+    },
+    {
+      "id": "commons-yamane-scene-1940",
+      "title": "Title unknown, from Yamane Circus - 1 - ca1940 - Yasui Nakaji.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Title_unknown,_from_Yamane_Circus_-_1_-_ca1940_-_Yasui_Nakaji.png",
+      "year": 1940
+    },
+    {
+      "id": "commons-beijing-musician-1930",
+      "title": "Blind Chinese Street Musician - Beijing (1930).jpg",
+      "publisher": "Wikimedia Commons / Narodowe Archiwum Cyfrowe",
+      "url": "https://commons.wikimedia.org/wiki/File:Blind_Chinese_Street_Musician_-_Beijing_(1930).jpg",
+      "year": 1930
     }
   ],
   "chapters": [
@@ -193,8 +214,91 @@
         "1954-directive",
         "shanghai-troupe",
         "yu-jianghu",
-        "ihchina-wuqiao"
+        "ihchina-wuqiao",
+        "commons-asperg-1940",
+        "commons-yamane-scene-1940",
+        "commons-beijing-musician-1930"
+      ],
+      "figures": [
+        {
+          "block": "strassburger",
+          "asset": "strassburger-1946"
+        },
+        {
+          "block": "roma-sinti",
+          "asset": "asperg-roma-deportation-1940"
+        },
+        {
+          "block": "japan-images",
+          "asset": "yamane-circus-woman-1940"
+        },
+        {
+          "block": "japan-images",
+          "asset": "yamane-circus-scene-1940"
+        },
+        {
+          "block": "china-before-1949",
+          "asset": "beijing-street-musician-1930"
+        }
       ]
+    }
+  ],
+  "cover": "strassburger-1946",
+  "assets": [
+    {
+      "id": "strassburger-1946",
+      "file": "media/strassburger-1946.jpg",
+      "alt": {
+        "zh": "1946年7月30日，Circus Strassburger 的马术表演现场"
+      },
+      "caption": {
+        "zh": "1946年7月30日的 Circus Strassburger。家族在纳粹迫害和被迫出售德国马戏之后，于荷兰重新建立事业；这张战后照片记录了重新出现的骑术节目。"
+      },
+      "credit": "Koos Raucamp / Anefo / Nationaal Archief · CC0 1.0"
+    },
+    {
+      "id": "asperg-roma-deportation-1940",
+      "file": "media/asperg-roma-deportation-1940.jpg",
+      "alt": {
+        "zh": "1940年5月22日，德国阿斯佩格，被纳粹当局集中等待强制迁移的 Sinti 和 Roma 家庭"
+      },
+      "caption": {
+        "zh": "1940年5月22日，德国阿斯佩格。Sinti 和 Roma 家庭在被强制迁移前的集合点。对许多流动家庭而言，迁徙从生活方式被国家重新定义为需要登记、拘束和驱逐的对象。"
+      },
+      "credit": "Bundesarchiv, R 165 Bild-244-48 · CC BY-SA 3.0 DE"
+    },
+    {
+      "id": "yamane-circus-woman-1940",
+      "file": "media/yamane-circus-woman-1940.png",
+      "alt": {
+        "zh": "安井仲治1940年拍摄的山根曲马团女艺人黑白照片"
+      },
+      "caption": {
+        "zh": "安井仲治《サーカスの女》，山根曲马团，1940年。镜头没有追逐舞台上的最高难度动作，而把一名艺人置于临时演出生活的日常空间中。"
+      },
+      "credit": "安井仲治，1940年 · Public Domain（PD-Japan-oldphoto）"
+    },
+    {
+      "id": "yamane-circus-scene-1940",
+      "file": "media/yamane-circus-scene-1940.png",
+      "alt": {
+        "zh": "安井仲治约1940年拍摄的山根曲马团黑白现场照片"
+      },
+      "caption": {
+        "zh": "安井仲治约1940年拍摄的山根曲马团一景。这个系列把演员、观众和临时场地同时纳入镜头，留下战争全面改变巡回条件之前的马戏日常。"
+      },
+      "credit": "安井仲治，约1940年 · Public Domain（PD-Japan-oldphoto）"
+    },
+    {
+      "id": "beijing-street-musician-1930",
+      "file": "media/beijing-street-musician-1930.jpg",
+      "alt": {
+        "zh": "1930年北京，一名盲人街头乐师在树下演奏，旁边坐着一名儿童"
+      },
+      "caption": {
+        "zh": "1930年北京的街头艺人。这不是杂技照片，而是与天桥艺人相近的旧式公共空间生态：艺人携带少量工具，在街头面对现场观众维持生计。"
+      },
+      "credit": "作者不详 / Narodowe Archiwum Cyfrowe · CC0 1.0"
     }
   ]
 }

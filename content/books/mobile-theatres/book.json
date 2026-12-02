@@ -1,0 +1,310 @@
+{
+  "id": "mobile-theatres",
+  "title": {
+    "zh": "移动的剧场：马达加斯加、爪哇与加纳的三种表演社会"
+  },
+  "description": {
+    "zh": "从马达加斯加的 Hira Gasy、爪哇的 Ketoprak Tobong 到加纳 Concert Party，观察三种流动表演共同体怎样把村庄、家庭、道路和观众变成剧场，也追问传统为何有的冻结、有的仍会继续生长。"
+  },
+  "tags": [
+    "history",
+    "social-history",
+    "itinerant-performers"
+  ],
+  "series": "在路上的人",
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "unesco-hiragasy",
+      "title": "Hiragasy, a performing art of the Central Highlands of Madagascar",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/hiragasy-a-performing-art-of-the-central-highlands-of-madagascar-01740",
+      "year": 2023
+    },
+    {
+      "id": "edkvist",
+      "title": "The Performance of Tradition: An Ethnography of Hira Gasy Popular Theatre in Madagascar",
+      "publisher": "Uppsala University",
+      "url": "https://hig.diva-portal.org/smash/person.jsf?faces-redirect=true&language=en&pid=authority-person%3A60910&searchType=SIMPLE",
+      "year": 1997
+    },
+    {
+      "id": "mauro",
+      "title": "Madagascar, l'opéra du peuple : anthropologie d'un fait social total, l'art Hira Gasy entre tradition et rébellion",
+      "publisher": "Bibliothèque nationale de France",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb388022497",
+      "year": 2001
+    },
+    {
+      "id": "mcm-hira",
+      "title": "Le hira gasy, l’opéra des champs",
+      "publisher": "Maison des Cultures du Monde",
+      "url": "https://www.maisondesculturesdumonde.org/nos-actions/production-et-ingenierie/hira-gasy"
+    },
+    {
+      "id": "pharos-hira",
+      "title": "L’avenir de la profession de chanteur de Hira gasy au regard du déclin de la religion traditionnelle malgache",
+      "publisher": "Observatoire Pharos",
+      "url": "https://www.observatoirepharos.com/pays/madagascar/lavenir-de-la-profession-de-chanteur-de-hira-gasy-au-regard-du-declin-de-la-religion-traditionnelle-malgache/",
+      "year": 2020
+    },
+    {
+      "id": "emeline",
+      "title": "Émeline Raholiharisoa « Hira gasy à l’UNESCO : un combat de 30 ans »",
+      "publisher": "no comment® Madagascar",
+      "url": "https://www.nocomment.mg/emeline-raholiharisoa-hira-gasy-a-lunesco-un-combat-de-30-ans?page=2",
+      "year": 2023
+    },
+    {
+      "id": "lexpress-hira",
+      "title": "« Hira gasy makotrokotroka » - Ramilison Besigara et Ravalomanana s'annoncent",
+      "publisher": "L'Express de Madagascar",
+      "url": "https://lexpress.mg/24/07/2017/hira-gasy-makotrokotroka-ramilison-besigara-et-ravalomanana-sannoncent/",
+      "year": 2017
+    },
+    {
+      "id": "sitowati",
+      "title": "Existence, Identity and Survive Strategy Kethoprak Tobong Kelana Bhakti Budaya",
+      "publisher": "International Journal of Creative and Arts Studies",
+      "url": "https://journal.isi.ac.id/index.php/IJCAS/article/view/1439",
+      "year": 2015
+    },
+    {
+      "id": "sleman-tobong",
+      "title": "Melihat Tobong Sebagai Gerbang Lahirnya Generasi Seniman Ketoprak",
+      "publisher": "Media Center Sleman",
+      "url": "https://mediacenter.slemankab.go.id/2019/03/11/melihat-tobong-sebagai-gerbang-lahirnya-generasi-seniman-ketoprak/",
+      "year": 2019
+    },
+    {
+      "id": "antara-tobong",
+      "title": "Ketoprak tobong tetap bertahan di simpang zaman",
+      "publisher": "ANTARA News Yogyakarta",
+      "url": "https://jogja.antaranews.com/berita/742421/ketoprak-tobong-tetap-bertahan-di-simpang-zaman",
+      "year": 2025
+    },
+    {
+      "id": "detik-tobong",
+      "title": "Ketoprak Tobong Kelana Bhakti Budaya Sleman Bertahan Digerus Zaman",
+      "publisher": "detikJogja",
+      "url": "https://www.detik.com/jogja/budaya/d-7530033/ketoprak-tobong-kelana-bhakti-budaya-sleman-bertahan-digerus-zaman",
+      "year": 2024
+    },
+    {
+      "id": "commons-ketoprak-1953",
+      "title": "Ketoprak performance of Damarwulan photographed by RRI, Daerah Istimewa Jogjakarta (1953), p862.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ketoprak_performance_of_Damarwulan_photographed_by_RRI,_Daerah_Istimewa_Jogjakarta_(1953),_p862.jpg",
+      "year": 1953
+    },
+    {
+      "id": "collins-80",
+      "title": "Cultural colossus John Collins is 80",
+      "publisher": "Graphic Online",
+      "url": "https://www.graphic.com.gh/lifestyle/life/cultural-colossus-john-collins-is-80.html",
+      "year": 2024
+    },
+    {
+      "id": "collins-brief",
+      "title": "Ghana Brief Pop. Music History 2000",
+      "publisher": "Bokoor African Popular Music Archives Foundation",
+      "url": "https://bapmafafricanmusicinfo.page.tl/Ghana-Brief-Pop-.--Music-History--2000.htm",
+      "year": 2000
+    },
+    {
+      "id": "collins-concert",
+      "title": "The Ghanaian Concert Party",
+      "publisher": "African Quarterly on the Arts / Michigan State University African e-Journals Project",
+      "url": "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2Fglendora+review%2Fvol1no4%2Fgraa001004022.pdf"
+    },
+    {
+      "id": "cole",
+      "title": "Ghana's Concert Party Theatre",
+      "publisher": "University of Washington / Indiana University Press",
+      "url": "https://drama.washington.edu/research/publications/ghanas-concert-party-theatre",
+      "year": 2001
+    },
+    {
+      "id": "collins-academic",
+      "title": "Popular Performance Research and Practice in the Academy: The Case of the Ghanaian Concert Party",
+      "publisher": "African Performance Review",
+      "url": "https://apr.african-theatre.org/index.php/apr/article/download/162/156",
+      "year": 2018
+    },
+    {
+      "id": "collins-women",
+      "title": "Women enter Ghanaian popular entertainment",
+      "publisher": "Bokoor African Popular Music Archives Foundation",
+      "url": "https://bapmafafricanmusicinfo.page.tl/Women-enter-Ghanaian-popular-entertainment-.htm"
+    },
+    {
+      "id": "graphic-concert",
+      "title": "Concert party drama to air on Joy, Adom",
+      "publisher": "Graphic Online",
+      "url": "https://www.graphic.com.gh/tv-radio/concert-party-drama-to-air-on-joy-adom.html",
+      "year": 2017
+    },
+    {
+      "id": "commons-hiragasy-child",
+      "title": "Hiragasy.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Hiragasy.jpg",
+      "year": 2015
+    },
+    {
+      "id": "commons-hiragasy-dancer",
+      "title": "Hira gasy dancer Madagascar.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Hira_gasy_dancer_Madagascar.jpg"
+    },
+    {
+      "id": "commons-hiragasy-musicians",
+      "title": "Hira Gasy musicians playing drums and violins in Madagascar.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Hira_Gasy_musicians_playing_drums_and_violins_in_Madagascar.jpg"
+    },
+    {
+      "id": "commons-hiragasy-singer",
+      "title": "Female Hira Gasy singer performing in Antananarivo, Madagascar.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Female_Hira_Gasy_singer_performing_in_Antananarivo,_Madagascar.jpg"
+    },
+    {
+      "id": "commons-ketoprak-tobong-2009",
+      "title": "Kethoprak Tobong Kelana Bhakti Budaya 1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kethoprak_Tobong_Kelana_Bhakti_Budaya_1.jpg",
+      "year": 2009
+    }
+  ],
+  "chapters": [
+    {
+      "id": "three-mobile-worlds",
+      "title": {
+        "zh": "村庄、剧场与道路"
+      },
+      "description": "三种流动结构如何形成不同的家庭、职业与公共文化，也如何以不同方式进入现代社会。",
+      "sources": [
+        "unesco-hiragasy",
+        "edkvist",
+        "mauro",
+        "mcm-hira",
+        "pharos-hira",
+        "emeline",
+        "lexpress-hira",
+        "sitowati",
+        "sleman-tobong",
+        "antara-tobong",
+        "detik-tobong",
+        "commons-ketoprak-1953",
+        "collins-80",
+        "collins-brief",
+        "collins-concert",
+        "cole",
+        "collins-academic",
+        "collins-women",
+        "graphic-concert",
+        "commons-hiragasy-child",
+        "commons-hiragasy-dancer",
+        "commons-hiragasy-musicians",
+        "commons-hiragasy-singer",
+        "commons-ketoprak-tobong-2009"
+      ],
+      "figures": [
+        {
+          "block": "hira-village",
+          "asset": "hiragasy-musicians"
+        },
+        {
+          "block": "hira-famadihana",
+          "asset": "hiragasy-singer"
+        },
+        {
+          "block": "hira-contest",
+          "asset": "hiragasy-dancer"
+        },
+        {
+          "block": "hira-children",
+          "asset": "hiragasy-child"
+        },
+        {
+          "block": "ketoprak-tobong",
+          "asset": "ketoprak-tobong-2009"
+        },
+        {
+          "block": "not-pre-modern-remnants",
+          "asset": "ketoprak-damarwulan-1953"
+        }
+      ]
+    }
+  ],
+  "cover": "hiragasy-musicians",
+  "assets": [
+    {
+      "id": "hiragasy-musicians",
+      "file": "media/hiragasy-musicians.jpg",
+      "alt": {
+        "zh": "马达加斯加 Hira Gasy 团体的乐手在露天场地演奏鼓和小提琴，身穿红色长外套并戴草帽。"
+      },
+      "caption": {
+        "zh": "Hira Gasy 乐手在露天场地演奏。鼓、小提琴、红色长外套与草帽共同构成这种中央高地表演的典型现场。"
+      },
+      "credit": "Rakotovaogael · CC BY-SA 4.0 · Wikimedia Commons（缩放版，未改变画面内容）"
+    },
+    {
+      "id": "hiragasy-singer",
+      "file": "media/hiragasy-singer.jpg",
+      "alt": {
+        "zh": "一名身穿粉色服装的 Hira Gasy 女性歌手在观众面前演唱，后方是穿红色长外套的团员。"
+      },
+      "caption": {
+        "zh": "2012 年 Antananarivo 的 Hira Gasy 演出。女性歌手在前方演唱，团员和密集观众共同构成开放式公共剧场。"
+      },
+      "credit": "Rakotovaogael · CC BY-SA 4.0 · Wikimedia Commons（缩放版，未改变画面内容）"
+    },
+    {
+      "id": "hiragasy-dancer",
+      "file": "media/hiragasy-dancer.jpg",
+      "alt": {
+        "zh": "马达加斯加 Hira Gasy 舞者在露天场地表演，身体动作占据画面主体。"
+      },
+      "caption": {
+        "zh": "2011 年的 Hira Gasy 舞者。固定程式并不意味着固定内容，舞蹈、演说和歌曲都处在现场竞争与观众判断之中。"
+      },
+      "credit": "Hery Zo Rakotondramanana (Saveoursmile) · CC BY-SA 2.0 · Wikimedia Commons/Flickr（缩放版，未改变画面内容）"
+    },
+    {
+      "id": "hiragasy-child",
+      "file": "media/hiragasy-child.jpg",
+      "alt": {
+        "zh": "一名 Hira Gasy 团体儿童在户外进行杂技舞蹈表演，周围有成年团员和观众。"
+      },
+      "caption": {
+        "zh": "2015 年拍摄的 Hira Gasy 儿童杂技舞蹈。家庭内部的学习与随父母参加演出，至今仍是这一传统的重要传承方式。"
+      },
+      "credit": "Tolojanahary R · CC BY-SA 4.0 · Wikimedia Commons（缩放版，未改变画面内容）"
+    },
+    {
+      "id": "ketoprak-tobong-2009",
+      "file": "media/ketoprak-tobong-2009.jpg",
+      "alt": {
+        "zh": "2009 年 Kelana Bhakti Budaya Ketoprak Tobong 舞台上，两名演员站在木质布景前，一辆旧式自行车位于舞台中央。"
+      },
+      "caption": {
+        "zh": "2009 年 Bantul 的 Kelana Bhakti Budaya 演出。这个团体正是本文追踪的 Ketoprak Tobong 幸存案例之一。"
+      },
+      "credit": "dian_vasthu00 · CC BY-SA 2.0 · Wikimedia Commons/Flickr"
+    },
+    {
+      "id": "ketoprak-damarwulan-1953",
+      "file": "media/ketoprak-damarwulan-1953.jpg",
+      "alt": {
+        "zh": "1953 年日惹 Ketoprak《Damarwulan》演出黑白照片，演员在舞台布景前表演。"
+      },
+      "caption": {
+        "zh": "1953 年日惹的 Ketoprak《Damarwulan》演出，由 Radio Republik Indonesia 拍摄。它说明 Ketoprak 在二十世纪中叶已经形成成熟的舞台表演形态。"
+      },
+      "credit": "Radio Republik Indonesia / Ministry of Information, Republic of Indonesia · Public Domain · Wikimedia Commons"
+    }
+  ]
+}

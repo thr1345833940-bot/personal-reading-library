@@ -1,0 +1,295 @@
+{
+  "id": "circus-children",
+  "title": {
+    "zh": "马戏里的孩子：保护、训练、自由与退出权"
+  },
+  "description": {
+    "zh": "从明治日本的儿童轻业师、20世纪初美国儿童杂技家庭，到战后キグレ的转校生活与现代移动学校，拆开随家庭流动、学习技艺、正式劳动和高风险表演，追问传统传承与儿童真实选择怎样同时成立。"
+  },
+  "tags": [
+    "history",
+    "social-history",
+    "itinerant-performers",
+    "institutions",
+    "japan-history"
+  ],
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "hine-grahams",
+      "title": "Four Novelty Grahams, Victoria Theatre, Philadelphia, June 10, 1910",
+      "publisher": "Library of Congress, National Child Labor Committee Collection",
+      "url": "https://www.loc.gov/pictures/item/2018675948/",
+      "year": 1910
+    },
+    {
+      "id": "hine-capps",
+      "title": "Capps family at Columbia vaudeville, Grand Rapids, Michigan",
+      "publisher": "Library of Congress, National Child Labor Committee Collection",
+      "url": "https://www.loc.gov/item/2018678661/",
+      "year": 1917
+    },
+    {
+      "id": "farsari-acrobats",
+      "title": "Acrobats",
+      "publisher": "Université Côte d’Azur, Photothèque ASEMI",
+      "url": "https://humazur.univ-cotedazur.fr/s/Humazur/item/17881",
+      "year": 1889
+    },
+    {
+      "id": "kusakabe-mountebanks",
+      "title": "Street Mountebanks",
+      "publisher": "Université Côte d’Azur, Photothèque ASEMI",
+      "url": "https://humazur.univ-cotedazur.fr/s/Humazur/item/17869",
+      "year": 1889
+    },
+    {
+      "id": "akune-children",
+      "title": "逆立ちする子供たち：角兵衛獅子の軽業を見る、聞く、読む",
+      "publisher": "小学館 / CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA51951830",
+      "year": 2001
+    },
+    {
+      "id": "child-abuse-1933",
+      "title": "児童虐待防止法（昭和8年法律第40号）",
+      "publisher": "名古屋大学 日本法令索引",
+      "url": "https://jahis.law.nagoya-u.ac.jp/lawdb/l/308a0040",
+      "year": 1933
+    },
+    {
+      "id": "child-welfare-current",
+      "title": "児童福祉法 第34条",
+      "publisher": "e-Gov 法令検索",
+      "url": "https://laws.e-gov.go.jp/law/322AC0000000164?hit_toc=Mp-Ch_2-Se_10-At_34",
+      "year": 2026
+    },
+    {
+      "id": "labor-minimum-age",
+      "title": "年少者の保護規定：最低年齢",
+      "publisher": "厚生労働省",
+      "url": "https://kecc.mhlw.go.jp/pdf/point_of_laws_2410.pdf",
+      "year": 2024
+    },
+    {
+      "id": "youth-labor-rules",
+      "title": "年少者労働基準規則",
+      "publisher": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=73029000&dataType=0&pageNo=1"
+    },
+    {
+      "id": "hisada-interview",
+      "title": "「ファンタスティックに生きる」と決めました。1/4",
+      "publisher": "club willbe",
+      "url": "https://www.club-willbe.jp/interview/hisada140919a.html"
+    },
+    {
+      "id": "enomoto-circus",
+      "title": "榎本敏雄 写真展「CIRCUS」開催のお知らせ",
+      "publisher": "公益社団法人 日本写真家協会",
+      "url": "https://www.jps.gr.jp/kaiin_tell/toshio-enomoto_circus/",
+      "year": 2025
+    },
+    {
+      "id": "eca-education",
+      "title": "Education for Travelling Children",
+      "publisher": "European Circus Association",
+      "url": "https://www.europeancircus.eu/education/"
+    },
+    {
+      "id": "eu-circus-education",
+      "title": "The Situation of the Circus in the EU Member States",
+      "publisher": "European Parliament",
+      "url": "https://www.europarl.europa.eu/thinktank/en/document/DG-4-CULT_ET%282003%29326724",
+      "year": 2003
+    },
+    {
+      "id": "david-rawls",
+      "title": "David Rawls interview conducted by Tanya Ducker Finchum and Juliana M. Nykolaiszyn, 2011-06-15",
+      "publisher": "Library of Congress, American Folklife Center",
+      "url": "https://www.loc.gov/item/2017655369",
+      "year": 2011
+    },
+    {
+      "id": "carletti-school",
+      "title": "Photographs by Willem van de Poll of the Carletti circus school",
+      "publisher": "Nationaal Archief / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Photographs_by_Willem_van_de_Poll_of_the_Carletti_circus_school",
+      "year": 1936
+    },
+    {
+      "id": "everybody-works",
+      "title": "Everybody Works: Documenting Circus Life in Hugo, Oklahoma",
+      "publisher": "Library of Congress, Folklife Today",
+      "url": "https://blogs.loc.gov/folklife/2018/12/everybody-works-documenting-circus-life-in-hugo-oklahoma/",
+      "year": 2018
+    },
+    {
+      "id": "inaizumi-miichi",
+      "title": "『サーカスの子』第一章書摘：井上美一と駒一",
+      "publisher": "PRESIDENT Online",
+      "url": "https://president.jp/articles/-/67976",
+      "year": 2023
+    },
+    {
+      "id": "loyal-pirtle",
+      "title": "Luciana Loyal and Zefta Pirtle interview conducted by Tanya Ducker Finchum and Juliana M. Nykolaiszyn, 2011-06-30",
+      "publisher": "Library of Congress, American Folklife Center",
+      "url": "https://www.loc.gov/resource/afc2012003.afc2012003_00287_ph/",
+      "year": 2011
+    },
+    {
+      "id": "loyal-pirtle-transcript",
+      "title": "Lucy Loyal & Dolly Pirtle interview log",
+      "publisher": "Library of Congress, American Folklife Center",
+      "url": "https://tile.loc.gov/storage-services/service/afc/afc2012003/afc2012003_00287/afc2012003_00287_ms02.pdf",
+      "year": 2011
+    },
+    {
+      "id": "ec-1989",
+      "title": "Resolution of 22 May 1989 on school provision for children of occupational travellers",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:41989X0621",
+      "year": 1989
+    },
+    {
+      "id": "labor-standards",
+      "title": "労働基準法 第56条—第58条",
+      "publisher": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=73022000&dataType=0&pageNo=1"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "children-on-the-road",
+      "title": {
+        "zh": "孩子在路上"
+      },
+      "description": "家庭可以是照护者，也可以是雇主。沿着儿童艺人、移动学校与马戏家族的真实材料，重新划分生活、训练、劳动和危险表演之间的边界。",
+      "sources": [
+        "hine-grahams",
+        "hine-capps",
+        "farsari-acrobats",
+        "kusakabe-mountebanks",
+        "akune-children",
+        "child-abuse-1933",
+        "child-welfare-current",
+        "labor-minimum-age",
+        "youth-labor-rules",
+        "hisada-interview",
+        "enomoto-circus",
+        "eca-education",
+        "eu-circus-education",
+        "david-rawls",
+        "carletti-school",
+        "everybody-works",
+        "inaizumi-miichi",
+        "loyal-pirtle",
+        "loyal-pirtle-transcript",
+        "ec-1989",
+        "labor-standards"
+      ],
+      "figures": [
+        {
+          "block": "opening",
+          "asset": "hine-four-novelty-grahams-1910"
+        },
+        {
+          "block": "japanese-child-acrobats",
+          "asset": "farsari-child-acrobats-1889"
+        },
+        {
+          "block": "japanese-child-acrobats",
+          "asset": "kusakabe-street-mountebanks-1889"
+        },
+        {
+          "block": "family-economy",
+          "asset": "hine-capps-family-1917"
+        },
+        {
+          "block": "learning-before-working",
+          "asset": "carletti-young-student-training"
+        },
+        {
+          "block": "standard-childhood",
+          "asset": "circus-krone-children-animals-1980"
+        }
+      ]
+    }
+  ],
+  "cover": "hine-four-novelty-grahams-1910",
+  "assets": [
+    {
+      "id": "hine-four-novelty-grahams-1910",
+      "file": "media/hine-four-novelty-grahams-1910.jpg",
+      "alt": {
+        "zh": "1910年费城，一个成年男子与两名年幼男孩组成的杂技家庭合影。"
+      },
+      "caption": {
+        "zh": "1910年费城，刘易斯·海因拍摄的 Four Novelty Grahams。调查记录称，五岁和三岁的两个男孩每天演四场；最小的孩子据父亲说十个半月大就开始上台。"
+      },
+      "credit": "Lewis W. Hine / National Child Labor Committee Collection, Library of Congress · No known restrictions on publication",
+      "sourceUrl": "https://www.loc.gov/pictures/item/2018675948/"
+    },
+    {
+      "id": "farsari-child-acrobats-1889",
+      "file": "media/farsari-child-acrobats-1889.jpg",
+      "alt": {
+        "zh": "五名日本儿童杂技艺人在摄影棚中表演倒立、叠人与鼓乐。"
+      },
+      "caption": {
+        "zh": "约1887—1889年，横滨摄影师阿道夫·法萨利拍摄的儿童杂技团。商业摄影带有面向西方游客的“异国奇观”构图，也留下了明治早期儿童轻业师的罕见视觉记录。"
+      },
+      "credit": "Adolfo Farsari / Université Côte d’Azur, Photothèque ASEMI · Domaine public",
+      "sourceUrl": "https://humazur.univ-cotedazur.fr/s/Humazur/item/17881"
+    },
+    {
+      "id": "kusakabe-street-mountebanks-1889",
+      "file": "media/kusakabe-street-mountebanks-1889.jpg",
+      "alt": {
+        "zh": "三名年幼杂技艺人与一名持鼓成年艺人在摄影棚内摆出表演姿势。"
+      },
+      "caption": {
+        "zh": "日下部金兵卫约1889年的《Street Mountebanks》。儿童、成年带队者与鼓乐共同出现，比孤立的“童星”更接近旧式街头艺人班社的组织形态。"
+      },
+      "credit": "Kusakabe Kinbē / Université Côte d’Azur, Photothèque ASEMI · Domaine public",
+      "sourceUrl": "https://humazur.univ-cotedazur.fr/s/Humazur/item/17869"
+    },
+    {
+      "id": "hine-capps-family-1917",
+      "file": "media/hine-capps-family-1917.jpg",
+      "alt": {
+        "zh": "一个由父母、婴儿和多名不同年龄儿童组成的美国流动舞台家庭。"
+      },
+      "caption": {
+        "zh": "1917年密歇根州大急流城的 Capps 家庭。海因记录这个家庭从21个月大的婴儿到14岁的孩子都参与舞台节目，一天通常演三四场，晚场接近十一点。"
+      },
+      "credit": "Lewis W. Hine / National Child Labor Committee Collection, Library of Congress · No known restrictions on publication",
+      "sourceUrl": "https://www.loc.gov/item/2018678661/"
+    },
+    {
+      "id": "carletti-young-student-training",
+      "file": "media/carletti-young-student-training.jpg",
+      "alt": {
+        "zh": "巴黎杂技学校内，教练正在协助年轻学生进行跳跃练习。"
+      },
+      "caption": {
+        "zh": "巴黎 Carletti 杂技学校的训练现场。训练从家族后台中分离出来，教练、训练空间和保护装置开始成为可以独立监管的职业教育体系。"
+      },
+      "credit": "Willem van de Poll / Nationaal Archief · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Photographs_by_Willem_van_de_Poll_of_the_Carletti_circus_school"
+    },
+    {
+      "id": "circus-krone-children-animals-1980",
+      "file": "media/circus-krone-children-animals-1980.jpg",
+      "alt": {
+        "zh": "一群儿童隔着围栏观看马戏团动物的黑白照片。"
+      },
+      "caption": {
+        "zh": "1980年阿姆斯特丹 Circus Krone，孩子们在动物区观看马戏动物。现代欧洲马戏仍保留强烈的家庭与儿童生活空间，但教育和劳动制度已经越来越与旧式家族传承分离。"
+      },
+      "credit": "Hans van Dijk / Anefo / Nationaal Archief · CC0 1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circus_Krone_in_Amsterdam_kinderen_kijken_bij_de_dieren,_Bestanddeelnr_930-9080.jpg"
+    }
+  ]
+}
