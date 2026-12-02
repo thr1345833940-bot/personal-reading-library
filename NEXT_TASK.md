@@ -11,10 +11,11 @@
 - circus-village-japan/moving-village：《帐篷村：1980年代日本的移动马戏生活》，14个区块。
 - postwar-japan-former-nobility（7章）：《贵族消失之后：日本旧华族的生活重组》，41个区块。
 - living-traditions/how-traditions-grow：《还会自己生长的传统：什么让一种表演艺术真正活着》，14个区块。
+- postwar-japan-stabilization（6章）：《稳定的形成：1949—1952年的日本》，41个区块。
 
-五本共106个区块已登记为当前译文。校验通过：27本、78章。前四本已通过 GitHub 连接器推送到长期 publish 分支；main 仍为 7511f07。当前本地分支 work/japanese-backfill 保存第五本，继续在全部补齐后统一更新 main。
+六本共147个区块已登记为当前译文。校验通过：27本、78章。前五本已通过 GitHub 连接器推送到长期 publish 分支；本批《稳定的形成》待推送。main 仍为 7511f07。当前本地分支 work/japanese-backfill 保存本批进度，继续在全部补齐后统一更新 main。
 
-### 剩余19本、63章、631个区块
+### 剩余18本、57章、590个区块
 
 - france-great-war-republic（1章）
 - france-popular-front-1920-1938（5章）
@@ -32,7 +33,6 @@
 - postwar-japan-food（6章）
 - postwar-japan-land-reform（7章）
 - postwar-japan-rights-revolution（6章）
-- postwar-japan-stabilization（6章）
 - postwar-rights-in-practice（7章）
 - railroad-circus-city（1章）
 

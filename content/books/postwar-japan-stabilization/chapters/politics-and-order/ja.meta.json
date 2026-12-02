@@ -1,0 +1,12 @@
+{
+  "source": {
+    "votes-1950": "1a61d77819bf0817dd2f9aaae246a6ece5ea43888e7d3802903c2fe3462c49d6",
+    "local-democracy": "7ab36d575743fb5ce2911a97c2142946cd47f9383b579814479f2ee69ea1489f",
+    "labor-tradeoffs": "4eb4a8079858ae7d7523df35311198071f7896baa2998fd4c49a83bb0bb3439a",
+    "red-purge": "ad607b0b5aee252ac7960ae82d0c084ca057ce97de56aa1341b6746e4ae6e3be",
+    "censorship-transition": "f73bf2e3e92e3142a5472c75695656d0e04f165e2344c3c1f27a95c86ce0ab06",
+    "social-services": "b8ac15960ba67b2b880e6ce70e1c7b3f99b5fa879f99d4585cd1a896bf6d89b7",
+    "ordinary-politics": "f743d342423f021f3fa0f25135f663ef4deb9df8954197ce60e47a0e5336c54e"
+  },
+  "context": {}
+}

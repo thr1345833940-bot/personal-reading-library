@@ -1,0 +1,13 @@
+{
+  "source": {
+    "city-1949": "cbfc0daf279fd06c5e4015e74df6ca356448f0737e99ea35ea55d6e29c4c4988",
+    "housing-constraints": "18e24d5dab10197376c3541d0c9e9ff1ebbfdce99dab6afd3d12876024bfbbd5",
+    "school-1950": "3e4dac35e61117a1f187bf0de6303db392026e3594399abb61b02723e9e6c891",
+    "meals-1951": "e2fd3ea6717ccd887220d1aa18defd381d30fc5184f9fb8ad9b2aaaf42a7103d",
+    "market-food": "18714b092bb45a32833be575ce082820806d2c6f8ecec92b668f23e278426dbb",
+    "culture-paper": "093a8aecff724c710a45afb93f4ff137ef073631ca5bd93ba3f758a426432a92",
+    "film-rashomon": "2920ac15ca9009410f6ff98e3e3ba112bda183695be6ed5289c7909b9aa98b0b",
+    "new-normal": "1bc7c4d6a14b943deeb14548fc2d5c3f7551ad15b165873d6872a191b1ea0bdd"
+  },
+  "context": {}
+}
