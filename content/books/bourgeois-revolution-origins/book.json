@@ -214,7 +214,72 @@
         "weydemeyer",
         "revisionism",
         "bourgeois-nation"
+      ],
+      "figures": [
+        {
+          "block": "barnave",
+          "asset": "barnave"
+        },
+        {
+          "block": "mignet",
+          "asset": "mignet"
+        },
+        {
+          "block": "thierry",
+          "asset": "thierry"
+        },
+        {
+          "block": "guizot",
+          "asset": "guizot"
+        }
       ]
     }
-  ]
+  ],
+  "assets": [
+    {
+      "id": "barnave",
+      "file": "media/barnave.jpg",
+      "alt": {
+        "zh": "一幅被认为描绘了安托万·巴纳夫的十八世纪粉彩肖像"
+      },
+      "caption": {
+        "zh": "约瑟夫·博兹1791年所作、被认为描绘巴纳夫的肖像。革命亲历者在1793年狱中写下经济社会解释，作品直到1843年才出版。"
+      },
+      "credit": "Joseph Boze，卡纳瓦莱博物馆；Wikimedia Commons；公版标记；https://commons.wikimedia.org/wiki/File:Antoine-Pierre-Joseph-Marie_Barnave.png"
+    },
+    {
+      "id": "mignet",
+      "file": "media/mignet.jpg",
+      "alt": {
+        "zh": "弗朗索瓦-奥古斯特·米涅的十九世纪肖像"
+      },
+      "caption": {
+        "zh": "米涅1865年肖像。他在1824年出版的两卷本法国革命史早于马克思的理论写作二十余年。"
+      },
+      "credit": "Auguste Charpentier，法兰西学士院；Wikimedia Commons；公版标记；https://commons.wikimedia.org/wiki/File:Francois-Auguste_Mignet.jpg"
+    },
+    {
+      "id": "thierry",
+      "file": "media/thierry.jpg",
+      "alt": {
+        "zh": "坐在扶手椅中的奥古斯坦·梯也里的版画肖像"
+      },
+      "caption": {
+        "zh": "十九世纪梯也里肖像版画。他把中世纪城市共同体与第三等级的长期成长写入法国历史。"
+      },
+      "credit": "Lecouturier 刻制，依据 Henry Scheffer 作品；浪漫生活博物馆，编号2001.3；Paris Musées / Wikimedia Commons；CC0 1.0；https://commons.wikimedia.org/wiki/File:Augustin_Thierry%2C_2001.3.jpg"
+    },
+    {
+      "id": "guizot",
+      "file": "media/guizot.jpg",
+      "alt": {
+        "zh": "基佐的十九世纪名片式肖像照片"
+      },
+      "caption": {
+        "zh": "基佐的历史照片。1828年的文明史讲演强调社会力量间的长期竞争；1848年革命则结束了他参与领导的七月王朝。"
+      },
+      "credit": "André-Adolphe-Eugène Disdéri；卡纳瓦莱博物馆，编号PH51545；Paris Musées / Wikimedia Commons；CC0 1.0；https://commons.wikimedia.org/wiki/File:Portrait_de_Fran%C3%A7ois_Guizot%2C_%281784-1874%29%2C_%C3%A9crivain%2C_homme_d%27Etat%2C_PH51545%282%29.jpg"
+    }
+  ],
+  "cover": "mignet"
 }
