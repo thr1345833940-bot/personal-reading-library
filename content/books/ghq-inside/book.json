@@ -1,0 +1,215 @@
+{
+  "id": "ghq-inside",
+  "title": {
+    "zh": "在GHQ内部：改革者的理想、工作与分歧"
+  },
+  "description": {
+    "zh": "从宪法起草者、农业经济学家、妇女事务官员、劳工顾问和法律专家的个人记录出发，理解战后日本民主改革怎样形成、怎样实施，又怎样在现实中偏离设计者的期望。"
+  },
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "series": "战败之后：日本社会的瓦解、重建与稳定",
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "ladejinsky",
+      "title": "Wolf I. Ladejinsky, Japan’s Land Reform（1951年9月，第187–190页）",
+      "publisher": "美国农业部 Foreign Agriculture",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Foreign_agriculture_-_a_review_of_foreign_farm_policy%2C_production%2C_and_trade_%28IA_foreignagricultu159unit%29.pdf",
+      "year": 1951
+    },
+    {
+      "id": "land-archive",
+      "title": "The Acting Political Adviser in Japan to the Secretary of State：SCAPIN 1855",
+      "publisher": "美国国务院外交史办公室",
+      "url": "https://history.state.gov/historicaldocuments/frus1948v06/d499",
+      "year": 1948
+    },
+    {
+      "id": "land-policy",
+      "title": "农地改革专题史料",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/"
+    },
+    {
+      "id": "farm-exchange",
+      "title": "A Brief History of the Japan Agricultural Exchange Council",
+      "publisher": "美国农业部海外农业局",
+      "url": "https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=A+Brief+History+of+the+Japan+Agricultural+Exchange+Council+_Tokyo+ATO_Japan_2-1-2010.pdf",
+      "year": 2010
+    },
+    {
+      "id": "gordon-interview",
+      "title": "A Long Interview with Beate Sirota Gordon",
+      "publisher": "渡边真也采访",
+      "url": "https://www.shinyawatanabe.net/atomicsunshine/BeateSirotaGordon/en/interview"
+    },
+    {
+      "id": "gordon-oral",
+      "title": "An Interview with Beate Sirota Gordon from the Marlene J. Mayo Oral Histories",
+      "publisher": "马里兰大学 Gordon W. Prange Collection",
+      "url": "https://prangecollection.wordpress.com/2023/10/25/an-interview-with-beate-sirota-gordon-from-the-marlene-j-mayo-oral-histories/"
+    },
+    {
+      "id": "weed",
+      "title": "Malia McAndrew, Lt. Ethel Weed through Her Letters（公开摘要）",
+      "publisher": "U.S.-Japan Women’s Journal",
+      "url": "https://collected.jcu.edu/fac_bib_2019/85/",
+      "year": 2019
+    },
+    {
+      "id": "housewives",
+      "title": "主婦連のあゆみ",
+      "publisher": "主妇联合会",
+      "url": "https://shufuren.net/introduction/003-2/"
+    },
+    {
+      "id": "cohen-papers",
+      "title": "Theodore Cohen Papers, 1945–1980",
+      "publisher": "Online Archive of California",
+      "url": "https://oac.cdlib.org/findaid/ark%3A%2F13030%2Fkt4f59p62m"
+    },
+    {
+      "id": "cohen-book",
+      "title": "Remaking Japan: The American Occupation as New Deal（书目）",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000003144566",
+      "year": 1987
+    },
+    {
+      "id": "cohen-review",
+      "title": "How Democracy Came to Japan（书评）",
+      "publisher": "The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/entertainment/books/1987/08/09/how-democracy-came-to-japan/4a7e1272-10fd-4d81-9fb5-036b25bc1332/",
+      "year": 1987
+    },
+    {
+      "id": "sebald",
+      "title": "The Acting Political Adviser in Japan (Sebald) to the Secretary of State, 13 August 1948",
+      "publisher": "美国国务院外交史办公室",
+      "url": "https://history.state.gov/historicaldocuments/frus1948v06/d576",
+      "year": 1948
+    },
+    {
+      "id": "hadley",
+      "title": "Eleanor M. Hadley, A Trust Buster in Occupied Japan（回忆录节选）",
+      "publisher": "马里兰大学",
+      "url": "https://archive.mith.umd.edu/gcr/text/text_46513983.html",
+      "year": 2003
+    },
+    {
+      "id": "kades",
+      "title": "Peter K. Frost, Framing Japan’s Constitution: An EAA Interview with Colonel Charles L. Kades",
+      "publisher": "Education About Asia",
+      "url": "https://www.educationaboutasia.org/article/id/42/",
+      "year": 1996
+    },
+    {
+      "id": "williams-article",
+      "title": "Justin Williams, Party Politics in the New Japanese Diet",
+      "publisher": "American Political Science Review",
+      "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/v-party-politics-in-the-new-japanese-diet/884A0FD8D3E3A93F18D6B2C8D8E6C8C6",
+      "year": 1948
+    },
+    {
+      "id": "williams-papers",
+      "title": "Justin Williams Papers",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://ndlsearch.ndl.go.jp/en/rnavi/occupation/JWP"
+    },
+    {
+      "id": "oppler",
+      "title": "Alfred C. Oppler, Legal Reform in Occupied Japan: A Participant Looks Back（出版社介绍）",
+      "publisher": "Princeton University Press",
+      "url": "https://press.princeton.edu/books/hardcover/9780691644486/legal-reform-in-occupied-japan",
+      "year": 1976
+    },
+    {
+      "id": "takemae",
+      "title": "竹前荣治《GHQの人びと――経歴と政策》（馆藏目录）",
+      "publisher": "昭和馆",
+      "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=000044503",
+      "year": 2002
+    },
+    {
+      "id": "education",
+      "title": "战后教育改革：美国教育使节团报告",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_5/collection_2/"
+    },
+    {
+      "id": "gayn",
+      "title": "Mark Gayn, Japan Diary（日译本书目）",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA37031526",
+      "year": 1948
+    },
+    {
+      "id": "ghq-photo",
+      "title": "第一生命大楼（P02497.009）",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/collection/C327990",
+      "year": 1946
+    },
+    {
+      "id": "election-observers",
+      "title": "1946年4月10日选举观察员（126908）",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/collection/C234253",
+      "year": 1946
+    },
+    {
+      "id": "election-queue",
+      "title": "三津的选民队列与选举观察员（126899）",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/collection/C232018",
+      "year": 1946
+    },
+    {
+      "id": "hiroshima-school",
+      "title": "广岛升町的儿童与教师（P01205.036）",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/collection/C277257",
+      "year": 1947
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "改革者的理想与现实"
+      },
+      "description": "从个人经历、书信与同时代记录追踪1945—1951年GHQ内部的工作、合作及争执。",
+      "sources": [
+        "ladejinsky",
+        "land-archive",
+        "land-policy",
+        "farm-exchange",
+        "gordon-interview",
+        "gordon-oral",
+        "weed",
+        "housewives",
+        "cohen-papers",
+        "cohen-book",
+        "cohen-review",
+        "sebald",
+        "hadley",
+        "kades",
+        "williams-article",
+        "williams-papers",
+        "oppler",
+        "takemae",
+        "education",
+        "gayn",
+        "ghq-photo",
+        "election-observers",
+        "election-queue",
+        "hiroshima-school"
+      ]
+    }
+  ]
+}
