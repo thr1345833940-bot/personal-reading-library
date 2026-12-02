@@ -1,5 +1,44 @@
 # 下一项任务
 
+## 已上架文章日译补齐
+
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
+
+### 已完成
+
+- state-war-itinerant-performers/who-can-move：《谁能继续移动：战争、国家与流动艺人的断裂》，20个区块。
+- circus-children/children-on-the-road：《马戏里的孩子：保护、训练、自由与退出权》，17个区块。
+
+两篇共37个区块已登记为当前译文。校验通过：27本、78章。当前本地分支 work/japanese-backfill 基于 origin/publish 的 7511f07，含提交 48c6792、4fb77c5；等待 GitHub CLI 设备授权后推送到长期 publish 分支。回填期间不要更新 main。
+
+### 剩余22本、72章、700个区块
+
+- circus-village-japan（1章）
+- france-great-war-republic（1章）
+- france-popular-front-1920-1938（5章）
+- france-republic-monarchy（1章）
+- france-suffrage-revolution-1848-1871（1章）
+- french-revolutionary-syndicalism（1章）
+- ghq-inside（1章）
+- ghq-official-view（1章）
+- goose-society-and-migration（1章）
+- itinerant-performers-china（1章）
+- living-traditions（1章）
+- mobile-theatres（1章）
+- postwar-japan-collapse-and-survival（7章）
+- postwar-japan-conservatism（1章）
+- postwar-japan-education-children（8章）
+- postwar-japan-food（6章）
+- postwar-japan-former-nobility（7章）
+- postwar-japan-land-reform（7章）
+- postwar-japan-rights-revolution（6章）
+- postwar-japan-stabilization（6章）
+- postwar-rights-in-practice（7章）
+- railroad-circus-city（1章）
+
+全部完成后，把 publish 快进到当时最新的 main，一次性触发正式网页构建与部署；核对 Actions、线上目录、日文正文和配图。EPUB 继续按需单独触发，不生成朗读音频。
+
+## 发布流程验收
 ## 发布流程验收
 
 完成 `publish` → `main` 的首批正式上架：在 `publish` 连续提交至少两次纯稿变更，确认不会触发 Pages；准备完成后一次性更新 `main`，核对只进行一轮正式网页构建、部署与线上正文/图片验证。随后手动运行一次 `Build EPUB`，分别验证单本选择和 `all` 的 EPUBCheck、`epub-latest` Release 覆盖更新，以及首次生成后书籍页出现持久下载入口。
