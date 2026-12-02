@@ -1,0 +1,55 @@
+name: Import verified photos for ghq-inside staging
+on:
+  push:
+    branches: ['staging/ghq-inside']
+    paths: ['.github/workflows/import-ghq-inside.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: staging/ghq-inside
+      - name: Import public domain archival photographs
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/staging/ghq-inside
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          base = pathlib.Path('content/books/ghq-inside')
+          records = json.loads("[{\"id\":\"headquarters\",\"file\":\"media/headquarters.jpg\",\"alt\":{\"zh\":\"皇居护城河旁的第一生命大楼，行人和车辆经过楼前。\"},\"caption\":{\"zh\":\"约1946年，东京第一生命大楼。占领总司令部设在这里；各部门人员的工作远非最高统帅个人决定所能概括。\"},\"credit\":\"Australian War Memorial，P02497.009，公版；https://www.awm.gov.au/collection/C327990\",\"url\":\"https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/P02497.009/screen/4026613.JPG\",\"block\":\"headquarters\"},{\"id\":\"election-observers\",\"file\":\"media/election-observers.jpg\",\"alt\":{\"zh\":\"两名澳大利亚女军人在日本一处投票站标牌旁站立。\"},\"caption\":{\"zh\":\"1946年4月10日，广岛县广地区。澳大利亚陆军医疗妇女部队的玛丽·蒙克与乔伊丝·克兰担任选举观察员；两人都能流利使用日语。她们不是威德的下属。\"},\"credit\":\"Alan Queale / Australian War Memorial，126908，公版；https://www.awm.gov.au/collection/C234253\",\"url\":\"https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/126908/screen/4104198.JPG\",\"block\":\"everyday-democracy\"},{\"id\":\"election-queue\",\"file\":\"media/election-queue.jpg\",\"alt\":{\"zh\":\"两名选举观察员身旁聚集着日本选民，远处有排队人群。\"},\"caption\":{\"zh\":\"1946年4月10日，三津镇公所外，选举观察员与等待投票的人群。馆藏原始说明指出队伍中女性多于男性。\"},\"credit\":\"Australian War Memorial，126899，公版；https://www.awm.gov.au/collection/C232018\",\"url\":\"https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/126899/screen/3945028.JPG\",\"block\":\"everyday-democracy\"},{\"id\":\"hiroshima-school\",\"file\":\"media/hiroshima-school.jpg\",\"alt\":{\"zh\":\"广岛的教师和儿童聚集在长形简易校舍外。\"},\"caption\":{\"zh\":\"1947年6月，广岛升町。教师和儿童站在没有窗户的临时校舍外。教育改革者面对的是这样的现实物质条件；照片并非奥尔的个人视察记录。\"},\"credit\":\"Australian War Memorial，P01205.036，公版；https://www.awm.gov.au/collection/C277257\",\"url\":\"https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/P01205.036/screen/3980686.JPG\",\"block\":\"orr\"}]")
+          (base/'media').mkdir(exist_ok=True)
+          for asset in records:
+              target = base/asset['file']
+              subprocess.run(['curl','--fail','--location','--retry','3','--max-time','45','-o',str(target),asset['url']],check=True)
+              data = target.read_bytes()
+              assert len(data) > 1000 and data.startswith(b'\xff\xd8') and data.endswith(b'\xff\xd9'), str(target)
+              print(target, len(data))
+          meta = json.loads((base/'book.json').read_text())
+          meta['assets'] = [{k:v for k,v in a.items() if k not in ('url','block')} for a in records]
+          meta['cover'] = 'headquarters'
+          meta['chapters'][0]['figures'] = [{'block':a['block'],'asset':a['id']} for a in records]
+          (base/'book.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - run: pnpm install --frozen-lockfile
+      - name: Validate book and decode photos
+        run: |
+          pnpm content:check
+          node --input-type=module -e 'import sharp from "sharp"; import fs from "node:fs"; const root="content/books/ghq-inside/media/"; for(const f of fs.readdirSync(root)){const m=await sharp(root+f).metadata(); if(m.format!=="jpeg"||!m.width||!m.height)throw Error(f); await sharp(root+f).raw().toBuffer(); console.log(f,m.width,m.height);}'
+      - name: Commit media and remove temporary workflow
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/staging/ghq-inside
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/books/ghq-inside/book.json content/books/ghq-inside/media/
+          git rm .github/workflows/import-ghq-inside.yml
+          git commit -m 'Import four public domain GHQ-related photos; content validation passed'
+          git push origin HEAD:refs/heads/staging/ghq-inside
