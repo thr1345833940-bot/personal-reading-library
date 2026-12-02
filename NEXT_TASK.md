@@ -2,7 +2,7 @@
 
 ## 已上架文章日译补齐
 
-按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前已补齐15本、36章、369个区块；尚余9本、38章、368个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前已补齐16本、37章、393个区块；尚余8本、37章、344个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
 
 ### 已完成
 
@@ -21,12 +21,12 @@
 - france-great-war-republic/main：《祖国、阶级与牺牲：第一次世界大战怎样改变法国》，24个区块。
 - france-republic-monarchy/main：《共和国怎样战胜国王，又怎样吸收保守主义》，21个区块。
 - france-suffrage-revolution-1848-1871/main：《普选如何改变革命——从二月革命到巴黎公社》，21个区块。
+- french-revolutionary-syndicalism/main：《共和国中的革命者：法国工人社会与革命工团主义》，24个区块。
 
-本批已补译的15本共369个区块，所有区块版本戳均为 current；pnpm content:check 通过（27本、78章）。目前15本内容在 work/japanese-backfill 分支完成校验，工作副本与 publish 按检查点同步；main 仍为基线 7511f07，正式站点未更新。剩余译文全部完成后统一更新 main。
+本批已补译的16本共393个区块，所有区块版本戳均为 current；pnpm content:check 通过（27本、78章）。目前16本内容在 work/japanese-backfill 分支完成校验，工作副本与 publish 按检查点同步；main 仍为基线 7511f07，正式站点未更新。剩余译文全部完成后统一更新 main。
 
-### 剩余9本、38章、368个区块
+### 剩余8本、37章、344个区块
 
-- french-revolutionary-syndicalism（1章）
 - ghq-inside（1章）
 - ghq-official-view（1章）
 - mobile-theatres（1章）
