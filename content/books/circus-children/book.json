@@ -1,10 +1,12 @@
 {
   "id": "circus-children",
   "title": {
-    "zh": "马戏里的孩子：保护、训练、自由与退出权"
+    "zh": "马戏里的孩子：保护、训练、自由与退出权",
+    "ja": "サーカスの子どもたち――保護、訓練、自由、退出する権利"
   },
   "description": {
-    "zh": "从明治日本的儿童轻业师、20世纪初美国儿童杂技家庭，到战后キグレ的转校生活与现代移动学校，拆开随家庭流动、学习技艺、正式劳动和高风险表演，追问传统传承与儿童真实选择怎样同时成立。"
+    "zh": "从明治日本的儿童轻业师、20世纪初美国儿童杂技家庭，到战后キグレ的转校生活与现代移动学校，拆开随家庭流动、学习技艺、正式劳动和高风险表演，追问传统传承与儿童真实选择怎样同时成立。",
+    "ja": "明治期日本の子ども軽業師、20世紀初頭の米国の子ども曲芸一家、戦後キグレの転校生活、現代の移動学校をたどり、家族に同行すること、技を学ぶこと、職業として働くこと、高リスクの演目に立つことを切り分ける。伝統の継承と子ども自身の選択がどう両立しうるかを考える。"
   },
   "tags": [
     "history",
@@ -163,7 +165,8 @@
     {
       "id": "children-on-the-road",
       "title": {
-        "zh": "孩子在路上"
+        "zh": "孩子在路上",
+        "ja": "旅する子どもたち"
       },
       "description": "家庭可以是照护者，也可以是雇主。沿着儿童艺人、移动学校与马戏家族的真实材料，重新划分生活、训练、劳动和危险表演之间的边界。",
       "sources": [
@@ -223,10 +226,12 @@
       "id": "hine-four-novelty-grahams-1910",
       "file": "media/hine-four-novelty-grahams-1910.jpg",
       "alt": {
-        "zh": "1910年费城，一个成年男子与两名年幼男孩组成的杂技家庭合影。"
+        "zh": "1910年费城，一个成年男子与两名年幼男孩组成的杂技家庭合影。",
+        "ja": "1910年、フィラデルフィア。成人男性一人と幼い男児二人が並ぶ曲芸一家の記念写真。"
       },
       "caption": {
-        "zh": "1910年费城，刘易斯·海因拍摄的 Four Novelty Grahams。调查记录称，五岁和三岁的两个男孩每天演四场；最小的孩子据父亲说十个半月大就开始上台。"
+        "zh": "1910年费城，刘易斯·海因拍摄的 Four Novelty Grahams。调查记录称，五岁和三岁的两个男孩每天演四场；最小的孩子据父亲说十个半月大就开始上台。",
+        "ja": "1910年、フィラデルフィア。ルイス・ハインが撮影した「フォー・ノベルティ・グレアムズ」。調査記録によると、5歳と3歳の男児は毎日4回出演し、父親は末の子が生後10か月半で舞台に立ち始めたと述べた。"
       },
       "credit": "Lewis W. Hine / National Child Labor Committee Collection, Library of Congress · No known restrictions on publication",
       "sourceUrl": "https://www.loc.gov/pictures/item/2018675948/"
@@ -235,10 +240,12 @@
       "id": "farsari-child-acrobats-1889",
       "file": "media/farsari-child-acrobats-1889.jpg",
       "alt": {
-        "zh": "五名日本儿童杂技艺人在摄影棚中表演倒立、叠人与鼓乐。"
+        "zh": "五名日本儿童杂技艺人在摄影棚中表演倒立、叠人与鼓乐。",
+        "ja": "写真館で倒立、組み体操、太鼓を披露する日本人の子ども曲芸師5人。"
       },
       "caption": {
-        "zh": "约1887—1889年，横滨摄影师阿道夫·法萨利拍摄的儿童杂技团。商业摄影带有面向西方游客的“异国奇观”构图，也留下了明治早期儿童轻业师的罕见视觉记录。"
+        "zh": "约1887—1889年，横滨摄影师阿道夫·法萨利拍摄的儿童杂技团。商业摄影带有面向西方游客的“异国奇观”构图，也留下了明治早期儿童轻业师的罕见视觉记录。",
+        "ja": "1887～1889年頃、横浜の写真家アドルフォ・ファルサーリが撮影した子ども曲芸団。西洋の旅行者向けに「異国の見世物」として構図された商業写真だが、明治初期の子ども軽業師を伝える貴重な視覚資料でもある。"
       },
       "credit": "Adolfo Farsari / Université Côte d’Azur, Photothèque ASEMI · Domaine public",
       "sourceUrl": "https://humazur.univ-cotedazur.fr/s/Humazur/item/17881"
@@ -247,10 +254,12 @@
       "id": "kusakabe-street-mountebanks-1889",
       "file": "media/kusakabe-street-mountebanks-1889.jpg",
       "alt": {
-        "zh": "三名年幼杂技艺人与一名持鼓成年艺人在摄影棚内摆出表演姿势。"
+        "zh": "三名年幼杂技艺人与一名持鼓成年艺人在摄影棚内摆出表演姿势。",
+        "ja": "写真館で演技の姿勢をとる幼い曲芸師3人と、太鼓を持つ成人芸人。"
       },
       "caption": {
-        "zh": "日下部金兵卫约1889年的《Street Mountebanks》。儿童、成年带队者与鼓乐共同出现，比孤立的“童星”更接近旧式街头艺人班社的组织形态。"
+        "zh": "日下部金兵卫约1889年的《Street Mountebanks》。儿童、成年带队者与鼓乐共同出现，比孤立的“童星”更接近旧式街头艺人班社的组织形态。",
+        "ja": "日下部金兵衛が1889年頃に撮影した「Street Mountebanks」。子ども、成人の引率者、太鼓が一緒に写っており、孤立した「子役スター」よりも、旧来の街頭芸人一座の組織形態に近い。"
       },
       "credit": "Kusakabe Kinbē / Université Côte d’Azur, Photothèque ASEMI · Domaine public",
       "sourceUrl": "https://humazur.univ-cotedazur.fr/s/Humazur/item/17869"
@@ -259,10 +268,12 @@
       "id": "hine-capps-family-1917",
       "file": "media/hine-capps-family-1917.jpg",
       "alt": {
-        "zh": "一个由父母、婴儿和多名不同年龄儿童组成的美国流动舞台家庭。"
+        "zh": "一个由父母、婴儿和多名不同年龄儿童组成的美国流动舞台家庭。",
+        "ja": "親と赤ん坊、年齢の異なる子どもたちから成る米国の巡業舞台一家。"
       },
       "caption": {
-        "zh": "1917年密歇根州大急流城的 Capps 家庭。海因记录这个家庭从21个月大的婴儿到14岁的孩子都参与舞台节目，一天通常演三四场，晚场接近十一点。"
+        "zh": "1917年密歇根州大急流城的 Capps 家庭。海因记录这个家庭从21个月大的婴儿到14岁的孩子都参与舞台节目，一天通常演三四场，晚场接近十一点。",
+        "ja": "1917年、ミシガン州グランドラピッズのカップス一家。ハインは、生後21か月の赤ん坊から14歳の子どもまでが舞台に出ていたと記録した。一日に通常3～4回公演し、夜の部は午後11時近くに終わった。"
       },
       "credit": "Lewis W. Hine / National Child Labor Committee Collection, Library of Congress · No known restrictions on publication",
       "sourceUrl": "https://www.loc.gov/item/2018678661/"
@@ -271,10 +282,12 @@
       "id": "carletti-young-student-training",
       "file": "media/carletti-young-student-training.jpg",
       "alt": {
-        "zh": "巴黎杂技学校内，教练正在协助年轻学生进行跳跃练习。"
+        "zh": "巴黎杂技学校内，教练正在协助年轻学生进行跳跃练习。",
+        "ja": "パリの雑技学校で、コーチが若い生徒の跳躍練習を支えている。"
       },
       "caption": {
-        "zh": "巴黎 Carletti 杂技学校的训练现场。训练从家族后台中分离出来，教练、训练空间和保护装置开始成为可以独立监管的职业教育体系。"
+        "zh": "巴黎 Carletti 杂技学校的训练现场。训练从家族后台中分离出来，教练、训练空间和保护装置开始成为可以独立监管的职业教育体系。",
+        "ja": "パリのカレッティ雑技学校での訓練風景。訓練が家族の舞台裏から切り離され、コーチ、練習場所、安全装備が独立して監督可能な職業教育の仕組みになり始めた。"
       },
       "credit": "Willem van de Poll / Nationaal Archief · Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Photographs_by_Willem_van_de_Poll_of_the_Carletti_circus_school"
@@ -283,10 +296,12 @@
       "id": "circus-krone-children-animals-1980",
       "file": "media/circus-krone-children-animals-1980.jpg",
       "alt": {
-        "zh": "一群儿童隔着围栏观看马戏团动物的黑白照片。"
+        "zh": "一群儿童隔着围栏观看马戏团动物的黑白照片。",
+        "ja": "柵越しにサーカスの動物を見る子どもたちの白黒写真。"
       },
       "caption": {
-        "zh": "1980年阿姆斯特丹 Circus Krone，孩子们在动物区观看马戏动物。现代欧洲马戏仍保留强烈的家庭与儿童生活空间，但教育和劳动制度已经越来越与旧式家族传承分离。"
+        "zh": "1980年阿姆斯特丹 Circus Krone，孩子们在动物区观看马戏动物。现代欧洲马戏仍保留强烈的家庭与儿童生活空间，但教育和劳动制度已经越来越与旧式家族传承分离。",
+        "ja": "1980年、アムステルダムのサーカス・クローネで動物を見学する子どもたち。現代のヨーロッパ・サーカスにも家族や子どもの生活空間は色濃く残るが、教育と労働の制度は旧来の家族内継承から次第に分離している。"
       },
       "credit": "Hans van Dijk / Anefo / Nationaal Archief · CC0 1.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circus_Krone_in_Amsterdam_kinderen_kijken_bij_de_dieren,_Bestanddeelnr_930-9080.jpg"
