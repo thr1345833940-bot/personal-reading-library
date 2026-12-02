@@ -2,7 +2,7 @@
 
 ## 已上架文章日译补齐
 
-按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前21本已完整补齐。累计59章、611个区块；尚余3本的15章、126个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前21本已完整补齐。累计60章、619个区块；尚余3本的14章、118个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
 
 ### 已完成
 
@@ -28,7 +28,7 @@
 - postwar-japan-education-children（8章）：《贫困年代的新学校：战后日本儿童的教育与文化》，69个区块。
 - postwar-japan-food（6章）：《从饥饿到饱食：战后日本的粮食与餐桌》，50个区块。
 
-21本完整译文及当前已译章节共611个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。远端 publish 已逐批校验；main 仍为基线 7511f07，正式站点未更新。
+21本完整译文及当前已译章节共619个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。远端 publish 已逐批校验；main 仍为基线 7511f07，正式站点未更新。
 
 ### 正在处理
 
@@ -37,10 +37,11 @@
 - postwar-japan-land-reform/local-conflicts：《冲突在村庄、委员会和法院中展开》，6个区块。
 - postwar-japan-land-reform/people-and-land：《农民与地主：几种不同的人生》，7个区块。
 - postwar-japan-land-reform/why-no-civil-war：《为什么没有地主武装反革命》，8个区块。
+- postwar-japan-land-reform/economic-and-political-effects：《土地革命后的新农村》，8个区块。
 
-### 剩余3本、15章、126个区块
+### 剩余3本、14章、118个区块
 
-- postwar-japan-land-reform（2章）
+- postwar-japan-land-reform（1章）
 - postwar-japan-rights-revolution（6章）
 - postwar-rights-in-practice（7章）
 
