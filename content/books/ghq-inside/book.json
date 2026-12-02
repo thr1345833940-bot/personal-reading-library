@@ -209,7 +209,72 @@
         "election-observers",
         "election-queue",
         "hiroshima-school"
+      ],
+      "figures": [
+        {
+          "block": "headquarters",
+          "asset": "headquarters"
+        },
+        {
+          "block": "everyday-democracy",
+          "asset": "election-observers"
+        },
+        {
+          "block": "everyday-democracy",
+          "asset": "election-queue"
+        },
+        {
+          "block": "orr",
+          "asset": "hiroshima-school"
+        }
       ]
     }
-  ]
+  ],
+  "assets": [
+    {
+      "id": "headquarters",
+      "file": "media/headquarters.jpg",
+      "alt": {
+        "zh": "皇居护城河旁的第一生命大楼，行人和车辆经过楼前。"
+      },
+      "caption": {
+        "zh": "约1946年，东京第一生命大楼。占领总司令部设在这里；各部门人员的工作远非最高统帅个人决定所能概括。"
+      },
+      "credit": "Australian War Memorial，P02497.009，公版；https://www.awm.gov.au/collection/C327990"
+    },
+    {
+      "id": "election-observers",
+      "file": "media/election-observers.jpg",
+      "alt": {
+        "zh": "两名澳大利亚女军人在日本一处投票站标牌旁站立。"
+      },
+      "caption": {
+        "zh": "1946年4月10日，广岛县广地区。澳大利亚陆军医疗妇女部队的玛丽·蒙克与乔伊丝·克兰担任选举观察员；两人都能流利使用日语。她们不是威德的下属。"
+      },
+      "credit": "Alan Queale / Australian War Memorial，126908，公版；https://www.awm.gov.au/collection/C234253"
+    },
+    {
+      "id": "election-queue",
+      "file": "media/election-queue.jpg",
+      "alt": {
+        "zh": "两名选举观察员身旁聚集着日本选民，远处有排队人群。"
+      },
+      "caption": {
+        "zh": "1946年4月10日，三津镇公所外，选举观察员与等待投票的人群。馆藏原始说明指出队伍中女性多于男性。"
+      },
+      "credit": "Australian War Memorial，126899，公版；https://www.awm.gov.au/collection/C232018"
+    },
+    {
+      "id": "hiroshima-school",
+      "file": "media/hiroshima-school.jpg",
+      "alt": {
+        "zh": "广岛的教师和儿童聚集在长形简易校舍外。"
+      },
+      "caption": {
+        "zh": "1947年6月，广岛升町。教师和儿童站在没有窗户的临时校舍外。教育改革者面对的是这样的现实物质条件；照片并非奥尔的个人视察记录。"
+      },
+      "credit": "Australian War Memorial，P01205.036，公版；https://www.awm.gov.au/collection/C277257"
+    }
+  ],
+  "cover": "headquarters"
 }
