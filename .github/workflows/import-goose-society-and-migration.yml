@@ -1,0 +1,66 @@
+name: Import goose society book photographs and validate
+on:
+  push:
+    branches: ['staging/goose-society-and-migration']
+    paths:
+      - '.github/workflows/import-goose-society-and-migration.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.ref == 'refs/heads/staging/goose-society-and-migration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Download licensed photographs
+        shell: bash
+        run: |
+          set -euo pipefail
+          media=content/books/goose-society-and-migration/media
+          mkdir -p "$media"
+          fetch() {
+            curl -fL --retry 3 --connect-timeout 15 --max-time 90 -A 'ShuyuReadingLibrary/1.0 (nonprofit editorial project; https://github.com/thr1345833940-bot/personal-reading-library)' "$1" -o "$media/$2"
+          }
+          fetch 'https://upload.wikimedia.org/wikipedia/commons/5/5f/Greylag_Goose_%28Anser_anser%29_with_goslings%2C_Clugan_-_geograph.org.uk_-_4490700.jpg' greylag-family.jpg
+          fetch 'https://s3.geograph.org.uk/geophotos/07/49/82/7498291_32fd3a24_800x800.jpg' urban-canada.jpg
+          fetch 'https://upload.wikimedia.org/wikipedia/commons/9/97/Anser_erythropus.jpg' lesser-white-fronted.jpg
+          fetch 'https://upload.wikimedia.org/wikipedia/commons/5/51/Barnacle_goose_%28Branta_leucopsis%29.jpg' barnacle.jpg
+          python - <<'PY'
+          import pathlib, json, re
+          root = pathlib.Path("content/books/goose-society-and-migration")
+          book = json.loads((root/"book.json").read_text())
+          assert book["id"] == root.name
+          assert len(book["assets"]) == 4
+          assert {p.name for p in (root/"media").iterdir()} == {pathlib.Path(a["file"]).name for a in book["assets"]}
+          assets = {a["id"] for a in book["assets"]}
+          assert book["cover"] in assets
+          for a in book["assets"]:
+              assert a["file"].startswith("media/")
+              data = (root/a["file"]).read_bytes()
+              assert len(data) > 1000 and data.startswith(b'\xff\xd8\xff'), a["file"]
+              assert data.endswith(b'\xff\xd9'), a["file"]
+              print(a["file"], len(data), "bytes")
+          for c in book["chapters"]:
+              md=(root/"chapters"/c["id"]/"zh.md").read_text()
+              blocks=re.findall(r"<!-- block: ([a-z0-9-]+) -->",md)
+              assert len(blocks)==len(set(blocks))
+              assert all(f["asset"] in assets and f["block"] in blocks for f in c["figures"])
+              assert set(re.findall(r"#source-([a-z0-9-]+)",md)) <= set(c["sources"])
+          PY
+          file "$media"/*
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
+      - name: Commit verified media and remove importer
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/books/goose-society-and-migration/media
+          git rm .github/workflows/import-goose-society-and-migration.yml
+          git commit -m 'Import four verified licensed goose photographs and remove temporary importer'
+          git push origin HEAD:refs/heads/staging/goose-society-and-migration
