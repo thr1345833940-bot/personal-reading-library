@@ -1,0 +1,85 @@
+{
+  "readings": {
+    "敷設": "ふせつ",
+    "光ファイバー": "ひかりふぁいばー",
+    "大西洋": "たいせいよう",
+    "太平洋": "たいへいよう",
+    "蒸散": "じょうさん",
+    "日射": "にっしゃ",
+    "時刻表": "じこくひょう",
+    "子午線": "しごせん",
+    "経度": "けいど",
+    "正午": "しょうご"
+  },
+  "glossary": [
+    {
+      "term": "ケーブル", "origin": { "language": "英语", "word": "cable" },
+      "meaning": "电缆、光缆或粗索。通信语境中可指承载光纤的整条缆线。",
+      "sources": [{ "title": "Cambridge Dictionary · cable", "url": "https://dictionary.cambridge.org/dictionary/english/cable" }]
+    },
+    {
+      "term": "インターネット", "origin": { "language": "英语", "word": "Internet" },
+      "meaning": "互联网，指相互连接的计算机网络所构成的全球系统。",
+      "sources": [{ "title": "Cambridge Dictionary · internet", "url": "https://dictionary.cambridge.org/dictionary/english/internet" }]
+    },
+    {
+      "term": "ネットワーク", "origin": { "language": "英语", "word": "network" },
+      "meaning": "相互连接的网络。可以指设备、组织、交通路线等。",
+      "sources": [{ "title": "Cambridge Dictionary · network", "url": "https://dictionary.cambridge.org/dictionary/english/network" }]
+    },
+    {
+      "term": "データ", "origin": { "language": "英语", "word": "data" },
+      "meaning": "资料、数据；在计算机系统中常指以数字形式储存或传输的信息。",
+      "sources": [{ "title": "Cambridge Dictionary · data", "url": "https://dictionary.cambridge.org/dictionary/english/data" }]
+    },
+    {
+      "term": "ファイバー", "origin": { "language": "英语", "word": "fiber" },
+      "meaning": "纤维；与光组合时指能导引光的光纤。",
+      "note": "英式拼法也写作 fibre。",
+      "sources": [{ "title": "Cambridge Dictionary · fiber", "url": "https://dictionary.cambridge.org/dictionary/english/fiber" }]
+    },
+    {
+      "term": "センサー", "origin": { "language": "英语", "word": "sensor" },
+      "meaning": "传感器，检测温度、光线等物理条件并产生可读取的信号。",
+      "sources": [{ "title": "Cambridge Dictionary · sensor", "url": "https://dictionary.cambridge.org/dictionary/english/sensor" }]
+    },
+    {
+      "term": "アスファルト", "origin": { "language": "英语", "word": "asphalt" },
+      "meaning": "沥青。日常用语中也可借指由沥青混合料铺成的地面。",
+      "sources": [{ "title": "Cambridge Dictionary · asphalt", "url": "https://dictionary.cambridge.org/dictionary/english/asphalt" }]
+    },
+    {
+      "term": "メール", "aliases": ["メイル", "電子メール", "email"], "origin": { "language": "英语", "word": "mail" },
+      "meaning": "邮件，现代通信语境中常指电子邮件。",
+      "sources": [{ "title": "精選版 日本国語大辞典 · メール", "url": "https://kotobank.jp/word/%E3%82%81%E3%83%BC%E3%82%8B-3219559" }]
+    },
+    {
+      "term": "ガラス", "aliases": ["硝子"], "origin": { "language": "荷兰语", "word": "glas" },
+      "meaning": "玻璃，可指窗玻璃等制品，也指制造光纤等材料时所用的玻璃。",
+      "sources": [{ "title": "精選版 日本国語大辞典 · 硝子", "url": "https://kotobank.jp/word/%E7%A1%9D%E5%AD%90-467413" }]
+    },
+    {
+      "term": "ヒートアイランド", "aliases": ["ヒート・アイランド", "都市熱島"], "origin": { "language": "英语", "word": "heat island" },
+      "meaning": "城市热岛现象。城区气温高于周围地区，高温分布在地图上看起来像一座岛。",
+      "sources": [
+        { "title": "気象庁 · ヒートアイランド現象の知識・解説", "url": "https://www.jma.go.jp/jma/kishou/know/cpdinfo/himr_faq/01/qa.html" },
+        { "title": "精選版 日本国語大辞典 · ヒートアイランド", "url": "https://kotobank.jp/word/%E3%81%B2%E3%83%BC%E3%81%A8%E3%81%82%E3%81%84%E3%82%89%E3%82%93%E3%81%A9-3165715" }
+      ]
+    },
+    {
+      "term": "バス", "aliases": ["路線バス", "バス停"], "origin": { "language": "英语", "word": "bus" },
+      "meaning": "公共汽车。街道和出行的语境中，「バス停」指公共汽车停靠站。",
+      "sources": [{ "title": "精選版 日本国語大辞典 · 路線バス", "url": "https://kotobank.jp/word/%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9-3189134" }]
+    },
+    {
+      "term": "スマートフォン", "aliases": ["スマートホン"], "origin": { "language": "英语", "word": "smartphone" },
+      "meaning": "智能手机。除了通话，也具备联网、运行应用等功能。",
+      "sources": [{ "title": "デジタル大辞泉 · スマートホン", "url": "https://kotobank.jp/word/%E3%81%99%E3%81%BE%E3%83%BC%E3%81%A8%E3%81%BB%E3%82%93-543434" }]
+    },
+    {
+      "term": "システム", "origin": { "language": "英语", "word": "system" },
+      "meaning": "系统、体系或制度。技术文中可以指由多个装置协同组成的整体。",
+      "sources": [{ "title": "精選版 日本国語大辞典 · システム", "url": "https://kotobank.jp/word/%E3%81%97%E3%81%99%E3%81%A6%E3%82%80-3153961" }]
+    }
+  ]
+}

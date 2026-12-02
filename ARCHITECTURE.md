@@ -4,7 +4,11 @@
 
 `content/books/<id>/book.json` 提供书目、共享章节目录、图片和来源。源文本在各章的 `zh.md`、`ja.md`。Node CLI 使用 Zod 校验元数据，Markdown-it 生成 HTML，KaTeX 渲染公式，Sharp 生成 WebP 与缩略图。各章验证后写入临时目录，成功时替换 `.generated/`。
 
-`catalog.json` 随前端提供书目元数据，各章的 `library/books/<book>/<chapter>.json` 按需加载，全文索引与词库首次使用时加载。图片跨语种共用。Vite 构建发布 `dist/`。路由使用 URL 片段，深链接和相对资源路径均适用于 GitHub Pages 子路径。
+`catalog.json` 随前端提供书目元数据，公开副本 `library/catalog.json` 记录构建提交和部署核对所需的资源清单。各章的 `library/books/<book>/<chapter>.json` 按需加载，全文索引与词库首次使用时加载。图片跨语种共用。Vite 构建发布 `dist/`。路由使用 URL 片段，深链接和相对资源路径均适用于 GitHub Pages 子路径。
+
+标签表维护稳定 ID、展示名及可选父级，构建时为二级标签补齐一级归属。旧书目的单值分类及平面标签在同一阶段映射到该层级。改栏目或显示名称时，阅读器继续按书籍、章节和区块 ID 定位。
+
+稿件校验与正式构建共用输入及 Markdown 解析入口。CI 将当前变更与上次成功发布比较。纯稿变更经过正式构建、EPUBCheck 和线上核对。工程回归用 `tests/fixtures/content/` 得到独立测试产物，测试覆盖固定馆藏的图文版式及交互。
 
 ## 区块与版本
 

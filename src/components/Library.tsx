@@ -12,8 +12,9 @@ import { usePersonal } from '../lib/use-personal'
 
 export type LibraryRoute = Extract<Route, { name: 'library' }>
 
-const categories = [...new Set(catalog.books.map((book) => book.category))].sort((a, b) => a.localeCompare(b, 'zh-CN'))
-const tags = [...new Set(catalog.books.flatMap((book) => book.tags))].sort((a, b) => a.localeCompare(b, 'zh-CN'))
+const usedTags = new Set(catalog.books.flatMap((book) => book.tags.map((tag) => tag.id)))
+const tags = catalog.tags.filter((tag) => usedTags.has(tag.id)).sort((a, b) => a.label.localeCompare(b.label, 'zh-CN'))
+const rootTags = tags.filter((tag) => !tag.parent)
 const series = [...new Set(catalog.books.flatMap((book) => book.series ? [book.series] : []))]
 const ordered = [...catalog.books].sort((a, b) => b.published.localeCompare(a.published))
 const featured = ordered.find((book) => book.featured) ?? ordered[0]
@@ -72,7 +73,7 @@ export function BookCard({ book }: { book: Book }) {
   const progress = bookProgress(data, book)
   return <article className="book-card">
     <div className="book-card-cover">
-      <a href={bookLink(book.id)} aria-label={`查看《${book.title.zh}》目录`}><Cover media={book.cover} /></a>
+      <a href={bookLink(book.id)} aria-label={`查看《${book.title.zh}》目录`}><Cover media={book.cover} title={book.title.zh} /></a>
       <IconButton label={progress.favorite ? `取消收藏《${book.title.zh}》` : `收藏《${book.title.zh}》`}
         className="favorite-button" aria-pressed={progress.favorite}
         onClick={() => void updateBookState(book.id, { favorite: !progress.favorite })}>
@@ -80,7 +81,7 @@ export function BookCard({ book }: { book: Book }) {
       </IconButton>
     </div>
     <div className="book-card-body">
-      <div className="card-meta"><span className="category">{book.category}</span><span>{book.chapters.length} 篇</span></div>
+      <div className="card-meta"><RootTagLabels book={book} /><span>{book.chapters.length} 篇</span></div>
       <h3><a href={bookLink(book.id)}>{book.title.zh}</a></h3>
       {book.title.ja && <p className="jp-title" lang="ja">{book.title.ja}</p>}
       <p className="book-description">{book.description.zh}</p>
@@ -93,12 +94,16 @@ export function BookCard({ book }: { book: Book }) {
   </article>
 }
 
+function RootTagLabels({ book }: { book: Book }) {
+  return book.tags.filter((tag) => !tag.parent).map((tag) => <span className="category" key={tag.id}>{tag.label}</span>)
+}
+
 function Featured({ book }: { book: Book }) {
   const data = usePersonal()
   const { latest } = bookProgress(data, book)
   return <section className="featured" aria-label="馆藏推荐">
     <div className="featured-copy">
-      <p className="featured-label"><span /> 馆藏推荐 <span className="small-dot">·</span> {book.category}</p>
+      <p className="featured-label"><span /> 馆藏推荐 <span className="small-dot">·</span> {book.tags.filter((tag) => !tag.parent).map((tag) => tag.label).join(' / ')}</p>
       <h2>{book.title.zh}</h2>
       {book.title.ja && <p className="featured-ja" lang="ja">{book.title.ja}</p>}
       <p className="featured-description">{book.description.zh}</p>
@@ -110,19 +115,20 @@ function Featured({ book }: { book: Book }) {
       </div>
     </div>
     <a className="featured-image" href={bookLink(book.id)} aria-label={`查看《${book.title.zh}》目录`}>
-      <Cover media={book.cover} large eager />
+      <Cover media={book.cover} title={book.title.zh} large eager />
     </a>
   </section>
 }
 
 export function Library({ route }: { route: LibraryRoute }) {
   const personal = usePersonal()
-  const [category, setCategory] = useState('')
-  const [tag, setTag] = useState('')
+  const [rootTag, setRootTag] = useState('')
+  const [childTag, setChildTag] = useState('')
   const [selectedSeries, setSeries] = useState('')
   const [sort, setSort] = useState(route.view === 'recent' ? 'recent' : 'published')
   const [status, setStatus] = useState('')
   const [more, setMore] = useState(false)
+  const childTags = rootTag ? tags.filter((tag) => tag.parent === rootTag) : []
   const terms = useMemo(() => normalizeSearch(route.query).split(' ').filter(Boolean), [route.query])
   const [matches, setMatches] = useState<{
     query: string; results: SearchPassage[]; error?: string
@@ -140,7 +146,8 @@ export function Library({ route }: { route: LibraryRoute }) {
   const inView = (book: Book) => {
     const info = bookProgress(personal, book)
     return (route.view !== 'saved' || info.favorite) && (route.view !== 'recent' || info.latest)
-      && (!category || book.category === category) && (!tag || book.tags.includes(tag))
+      && (!rootTag || book.tags.some((tag) => tag.id === rootTag))
+      && (!childTag || book.tags.some((tag) => tag.id === childTag))
       && (!selectedSeries || book.series === selectedSeries) && (!status || info.status === status)
   }
   const filtered = ordered.filter((book) => inView(book) && (!terms.length || bookMatches(book, terms)))
@@ -165,7 +172,7 @@ export function Library({ route }: { route: LibraryRoute }) {
         <h2>{terms.length ? '书籍' : route.view === 'all' ? '全部馆藏' : route.view === 'recent' ? '阅读记录' : '已收藏书籍'}</h2>
         <div className="collection-controls">
           <button type="button" className="button subtle filter-button" aria-expanded={more} onClick={() => setMore(!more)}>
-            <SlidersHorizontal size={16} />筛选{(tag || selectedSeries || status) && <span className="small-dot">●</span>}
+            <SlidersHorizontal size={16} />筛选{(selectedSeries || status) && <span className="small-dot">●</span>}
           </button>
           <label className="select-control sort-select">
             <span className="sr-only">书籍排序</span>
@@ -175,14 +182,17 @@ export function Library({ route }: { route: LibraryRoute }) {
           </label>
         </div>
       </div>
-      <div className="category-tabs" aria-label="书籍分类">
-        {['', ...categories].map((value) => <button type="button" key={value} onClick={() => setCategory(value)}
-          aria-pressed={category === value}>{value || '全部'}</button>)}
+      <div className="category-tabs" role="group" aria-label="一级标签">
+        {[{ id: '', label: '全部' }, ...rootTags].map(({ id, label }) => <button type="button" key={id}
+          onClick={() => { setRootTag(id); setChildTag('') }} aria-pressed={rootTag === id}>{label}</button>)}
       </div>
-      {more && <div className="filter-panel">
-        <label>标签 <select value={tag} onChange={(event) => setTag(event.target.value)}>
-          <option value="">全部标签</option>{tags.map((value) => <option key={value}>{value}</option>)}
+      {childTags.length > 0 && <div className="filter-panel">
+        <label>二级标签 <select value={childTag} onChange={(event) => setChildTag(event.target.value)}>
+          <option value="">全部二级标签</option>
+          {childTags.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
         </select></label>
+      </div>}
+      {more && <div className="filter-panel">
         <label>系列 <select value={selectedSeries} onChange={(event) => setSeries(event.target.value)}>
           <option value="">全部系列与独立专题</option>{series.map((value) => <option key={value}>{value}</option>)}
         </select></label>
@@ -192,7 +202,7 @@ export function Library({ route }: { route: LibraryRoute }) {
         </select></label>
       </div>}
       {filtered.length ? <div className="book-grid">{filtered.map((book) => <BookCard book={book} key={book.id} />)}</div>
-        : <Empty title={route.view === 'recent' && !category ? '还没有阅读记录' : route.view === 'saved' && !category ? '还没有收藏' : '没有匹配的书籍'}>
+        : <Empty title={route.view === 'recent' && !rootTag ? '还没有阅读记录' : route.view === 'saved' && !rootTag ? '还没有收藏' : '没有匹配的书籍'}>
           {route.view === 'recent' ? '开始读一本书后，可从这里继续。' : route.view === 'saved' ? '点击封面上的书签图标收藏书籍。' : undefined}
         </Empty>}
     </section>
@@ -217,13 +227,13 @@ export function BookOverview({ book }: { book: Book }) {
   return <main id="main" className="book-page container">
     <div className="breadcrumb"><a href={libraryLink()}>书库</a><span> / </span>{book.title.zh}</div>
     <section className="book-intro">
-      <div className="book-intro-image"><Cover media={book.cover} large eager /></div>
+      <div className="book-intro-image"><Cover media={book.cover} title={book.title.zh} large eager /></div>
       <div className="book-intro-text">
-        <div className="card-meta"><span className="category">{book.category}</span>{book.series && <span>{book.series}</span>}</div>
+        <div className="card-meta"><RootTagLabels book={book} />{book.series && <span>{book.series}</span>}</div>
         <h1>{book.title.zh}</h1>
         {book.title.ja && <p className="featured-ja" lang="ja">{book.title.ja}</p>}
         <p>{book.description.zh}</p>
-        <ul className="tag-list" aria-label="书籍标签">{book.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul>
+        <ul className="tag-list" aria-label="书籍标签">{book.tags.filter((tag) => tag.parent).map((tag) => <li key={tag.id}>{tag.label}</li>)}</ul>
         <div className="featured-actions">
           <a className="button primary" href={readerLink(book.id, start)}><BookOpen size={18} />{progress.latest ? '继续阅读' : '开始阅读'}</a>
           <button type="button" className="button outline" aria-pressed={progress.favorite}

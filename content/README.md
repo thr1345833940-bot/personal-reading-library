@@ -1,14 +1,38 @@
 # 内容制作
 
-## 添加书籍
+## 提交稿件
 
-1. 在 `content/books/<book-id>/` 建立目录。复制现有的 `book.json` 作为起点，设置唯一的书籍 ID、标题、简介、分类、标签、上架日期和章节顺序。可填写 `series`；整个书库最多有一个 `featured`。
-2. 把封面及配图放进该书的 `media/`，在 `assets` 中填写路径、两种语言可用的替代文本和图注、来源或制作说明。用 `cover` 指定封面资产 ID，用 `chapters[].figures` 将图绑定到一个语义区块。
+1. 在 `content/books/<book-id>/` 建立目录。用 `book.json` 声明唯一 ID、标题、简介、标签、上架日期和章节顺序。可填写 `series`。整个书库最多有一个 `featured`。
+2. 将可公开的配图放入本书的 `media/`。在 `assets` 登记路径、替代文本、图注和来源或制作说明。用 `cover` 指定封面资产 ID，用 `chapters[].figures` 将图片绑定到语义区块。纯文字稿可省略 `assets` 和 `cover`，书屿会提供书名封面。
 3. 在 `chapters/<chapter-id>/zh.md` 写中文母版。每个区块以一行 `<!-- block: stable-id -->` 开头。一个区块可以有标题和多个段落。区块应围绕一个相对稳定的意思组织。
 4. 在 `book.json` 的 `sources` 注册资料，再用 `chapters[].sources` 选出该章所用的资料。在正文用 `[资料名称](#source-资料ID)` 链接。可将脚注和引用式链接定义放在文末的 `<!-- references -->` 之后。
-5. 运行 `pnpm content:build`。构建验证 ID、图片位置和关联目标，并生成书库、优化缩略图和正文搜索数据。
+5. 将书稿目录交给发布端，或按用户的上架授权提交到 GitHub。有新增标签时同次提交 `content/tags.json`。CI 校验并生成网页、目录、朗读文本、索引和 EPUB，完成部署后核对线上书目及资源。创作任务交付源文件，浏览器回归由工程改动触发。
 
-发布目录按 `book.json` 查找书籍。看 [一本完整示例](books/subsea-networks/book.json)。
+最小的 `content/books/example/book.json` 如下。另建 `chapters/main/zh.md`，首行写 `<!-- block: opening -->`，下方写正文。脚注、图片和双语完整案例见 [固定测试书](../tests/fixtures/content/books/subsea-networks)。
+
+```json
+{
+  "id": "example",
+  "title": { "zh": "文章标题" },
+  "description": { "zh": "文章简介" },
+  "tags": ["history"],
+  "published": "2026-12-02",
+  "sources": [],
+  "chapters": [{ "id": "main", "title": { "zh": "正文" }, "description": "章节简介" }]
+}
+```
+
+## 分级标签
+
+从 [标签表](tags.json) 选择任意数量的标签 ID 写入 `book.json` 的 `tags`，每篇至少选一个标签。选二级标签时自动获得它的一级父标签。「全部馆藏」为每篇书稿展示一张卡，从它所属的任意一级标签都能找到，选中一级后可继续筛二级。
+
+新标签可随书稿加入标签表。一级标签记录 `id` 和 `label`，二级标签再填写一级标签的 `parent`。沿用已有名称及 ID，同级标签名须唯一。改名时保留 ID，可将旧名称登记为 `aliases`。构建兼容旧稿的 `category` 和平面标签，按名称和别名映射到一级和二级。
+
+## 上架校验
+
+发布端可运行 `pnpm content:check` 验证格式、语义区块、图片、引用及译文版本。它共用正式构建的校验和 Markdown 解析入口。错误以 JSON 行输出，含文件、错误代码、字段及可确定的区块和行号。CI 同时在对应源文件上标注错误。译文过期或未登记时报告待复核的区块，阅读器和 EPUB 保留相应提示。
+
+纯稿路径包括书目 JSON、两种语言 Markdown、译文元数据、配图及标签表。CI 从最近一次成功发布比较变动，正常的纯稿变动执行生产构建、EPUBCheck 和部署后的数据核对。工程改动和无法确认范围的发布使用固定测试书做完整回归。
 
 ## 修改正文与翻译
 

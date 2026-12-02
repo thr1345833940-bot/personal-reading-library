@@ -9,6 +9,7 @@
     "noUncheckedIndexedAccess": true,
     "verbatimModuleSyntax": true,
     "resolveJsonModule": true,
+    "paths": { "@shuyu/catalog": ["./.generated/catalog.json"] },
     "allowImportingTsExtensions": true,
     "isolatedModules": true,
     "skipLibCheck": true,

@@ -48,7 +48,7 @@ export async function saveOfflineBook(book: Book) {
   const cacheName = prefix() + 'book|' + book.id + '|' + crypto.randomUUID()
   const cache = await caches.open(cacheName)
   try {
-    const figures = new Set([book.cover.src, book.cover.small])
+    const figures = new Set(book.cover ? [book.cover.src, book.cover.small] : [])
     // Bound downloads by a chapter rather than keeping an entire book's responses in memory.
     for (const chapter of book.chapters) {
       const { url, response } = await download(`library/books/${book.id}/${chapter.id}.json`)

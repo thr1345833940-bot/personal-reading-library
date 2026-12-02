@@ -1,0 +1,14 @@
+[
+  { "id": "history", "label": "历史" },
+  { "id": "technology", "label": "技术" },
+  { "id": "natural-science", "label": "自然科学" },
+  { "id": "standard-time", "label": "标准时间", "parent": "history" },
+  { "id": "railways", "label": "铁路", "parent": "history" },
+  { "id": "institutions", "label": "制度", "parent": "history" },
+  { "id": "subsea-cables", "label": "海底光缆", "parent": "technology" },
+  { "id": "communications", "label": "通信", "parent": "technology" },
+  { "id": "infrastructure", "label": "基础设施", "parent": "technology" },
+  { "id": "cities", "label": "城市", "parent": "natural-science" },
+  { "id": "climate", "label": "气候", "parent": "natural-science" },
+  { "id": "heat-islands", "label": "热岛", "parent": "natural-science" }
+]

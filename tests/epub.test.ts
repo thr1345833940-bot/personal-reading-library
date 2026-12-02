@@ -19,7 +19,8 @@ const media: Media = {
 }
 const book: Book = {
   id: 'example', title: { zh: '书 & 图', ja: '電子書籍' }, description: { zh: '一句简介' },
-  category: '测试', tags: ['插图'], published: '2026-11-29', cover: media, featured: false, chapters: [],
+  tags: [{ id: 'test', label: '测试' }, { id: 'illustrations', label: '插图', parent: 'test' }],
+  published: '2026-11-29', cover: media, featured: false, chapters: [],
 }
 const chapter: Chapter = {
   bookId: book.id, id: 'one', title: { zh: '第一章', ja: '第一章' }, description: '示例',

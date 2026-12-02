@@ -18,17 +18,42 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      books: ${{ steps.scope.outputs.books }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: '24.22.3'
+      - name: Select publication checks
+        id: scope
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          baseline=""
+          if [[ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]]; then
+            baseline="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow pages.yml --branch main \
+              --event push --status success --limit 1 --json headSha --jq '.[0].headSha // ""')" || baseline=""
+          fi
+          scope="$(node scripts/publication-scope.mjs "$baseline")"
+          printf '%s\n' "$scope" >> "$GITHUB_OUTPUT"
+          printf '%s\n' "$scope"
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
+        if: steps.scope.outputs.full_checks != 'false'
       - run: pnpm build
+      - run: pnpm exec playwright install --with-deps chromium webkit
+        if: steps.scope.outputs.full_checks != 'false'
+      - run: pnpm test:e2e
+        if: steps.scope.outputs.full_checks != 'false'
       - name: Validate EPUB packages
         shell: bash
         run: |
@@ -38,11 +63,16 @@ jobs:
           printf '%s  %s\n' 33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c "$archive" | sha256sum --check
           unzip -q "$archive" -d "$RUNNER_TEMP"
           shopt -s nullglob
-          for book in dist/library/epub/*.epub; do
-            java -jar "$RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar" --failonwarnings "$book"
+          for book in dist/library/epub/*.epub dist-fixtures/library/epub/*.epub; do
+            if ! java -jar "$RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar" --failonwarnings "$book"; then
+              name="${book##*/}"
+              source="content"
+              if [[ "$book" == dist-fixtures/* ]]; then source="tests/fixtures/content"; fi
+              printf '::error file=%s/books/%s/book.json,title=epub-validation::请核对 %s 的 EPUBCheck 日志和出版程序。\n' \
+                "$source" "${name%-??.epub}" "$name"
+              exit 1
+            fi
           done
-      - run: pnpm exec playwright install --with-deps chromium webkit
-      - run: pnpm test:e2e
       - name: Upload web files
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
@@ -54,6 +84,8 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      page_url: ${{ steps.deploy.outputs.page_url }}
     permissions:
       pages: write
       id-token: write
@@ -64,3 +96,21 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  verify:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24.22.3'
+      - name: Verify published content
+        env:
+          PAGE_URL: ${{ needs.deploy.outputs.page_url }}
+          CHANGED_BOOKS: ${{ needs.build.outputs.books }}
+        run: node scripts/verify-publication.mjs "$PAGE_URL" "$GITHUB_SHA" "$CHANGED_BOOKS"

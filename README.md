@@ -37,13 +37,11 @@ pnpm test:e2e
 
 `pnpm dev` 构建内容后启动开发服务器。改动书稿或媒体后运行 `pnpm content:build` 并刷新页面。`pnpm build` 写出 `dist/`。Linux 首次安装浏览器依赖时可用 `pnpm exec playwright install --with-deps chromium webkit`。
 
-## 添加一本书
+## 上架文章
 
-1. 复制一个 [已有书籍目录](content/books/subsea-networks)，重命名文件夹并匹配 `book.json` 中的 `id`。
-2. 在 `book.json` 更新封面、简介、分类、标签、资料来源和章节清单。将图片放到该书的 `media/`。
-3. 在各章的 `zh.md` 写中文母版，每个区块以 `<!-- block: unique-id -->` 开始。沿用已有区块 ID 以便恢复旧标注。
-4. 用相同区块 ID 添加可选的 `ja.md`，核对后运行 `pnpm content:stamp <书籍ID>/<章节ID> [区块ID...]`。
-5. 运行 `pnpm content:build` 与 `pnpm test`。提交内容变更，推送或合入 `main` 后，GitHub Actions 会测试和发布。
+按 [交稿示例](content/README.md#提交稿件) 准备书目 JSON、中文 Markdown、可选日文 Markdown 和图片。需要新标签时可随稿更新 [标签表](content/tags.json)。标签和翻译均沿用已有 ID，便于原文定位和复核。
+
+稿件推送或合入 `main` 后，由 GitHub Actions 校验、构建、发布并核对线上正文和 EPUB。工程回归通过 `pnpm test:e2e` 运行，它会构建独立的 [固定测试书](tests/fixtures/content/books/subsea-networks)。
 
 格式、图注、注音覆盖及引用写法见 [内容规范](content/README.md) 与 [写作研究规范](content/EDITORIAL.md)。
 

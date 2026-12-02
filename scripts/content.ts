@@ -4,114 +4,170 @@ import { fileURLToPath } from 'node:url'
 import { createRequire } from 'node:module'
 import { randomUUID } from 'node:crypto'
 import sharp from 'sharp'
+import type { ZodType } from 'zod'
 import { contentHash, splitBlocks } from './blocks'
+import { ContentError, reportContentIssue } from './content-issue'
+import type { ContentLocation } from './content-issue'
 import { applyTranslationChapter, sourceVersion, translationBatch, translationQueue, translationStatus } from './translation'
 import { createCompiler } from './markdown'
 import { writeEpubs } from './epub'
-import { bookSpec, japaneseSpec, translationSpec } from './spec'
+import { bookSpec, japaneseSpec, tagSpec, translationSpec } from './spec'
 import type { BookSpec } from './spec'
+import { createTagIndex } from './tags'
 import type { Block, Book, Catalog, Chapter, Media, SearchPassage } from '../src/lib/content-types'
 import { cleanText } from '../src/lib/text'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
-const booksDir = join(root, 'content/books')
-const output = join(root, '.generated')
 
-const json = async (file: string): Promise<unknown> => JSON.parse(await readFile(file, 'utf8'))
-
-async function optional<T>(read: () => Promise<T>): Promise<T | undefined> {
+function readSource(file: string): Promise<string>
+function readSource(file: string, allowMissing: true): Promise<string | undefined>
+async function readSource(file: string, allowMissing = false) {
   try {
-    return await read()
+    return await readFile(file, 'utf8')
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error
+    const code = (error as NodeJS.ErrnoException).code
+    if (allowMissing && code === 'ENOENT') return
+    throw new ContentError('unreadable-input', { file }, `无法读取文件（${code ?? '读入失败'}）。请核对文件名并补齐源文件。`)
   }
 }
 
-function unique<K, T>(items: T[], key: (item: T) => K, label: string): Map<K, T> {
+async function readJson<T>(file: string, schema: ZodType<T>, fallback?: unknown): Promise<T> {
+  const source = fallback === undefined ? await readSource(file) : await readSource(file, true)
+  let input: unknown = fallback
+  if (source !== undefined) {
+    try { input = JSON.parse(source) }
+    catch (error) {
+      throw new ContentError('invalid-json', { file }, '请修正 JSON 语法。' + (error as Error).message)
+    }
+  }
+  const parsed = schema.safeParse(input)
+  if (!parsed.success) {
+    const issues = parsed.error.issues
+    throw new ContentError('invalid-metadata', { file, field: issues[0]?.path.join('.') },
+      issues.map((issue) => `${issue.path.join('.') || 'JSON'} ${issue.message}`).join(' / '))
+  }
+  return parsed.data
+}
+
+function unique<K, T>(items: T[], key: (item: T) => K, location: ContentLocation): Map<K, T> {
   const index = new Map<K, T>()
   for (const item of items) {
     const id = key(item)
-    if (index.has(id)) throw new Error(`${label}: duplicate ${id}`)
+    if (index.has(id)) {
+      throw new ContentError('duplicate-id', location, `ID ${id} 重复，请为不同记录使用唯一 ID。`)
+    }
     index.set(id, item)
   }
   return index
 }
 
-function lookup<K, T>(map: Map<K, T>, key: K, label: string): T {
+function lookup<K, T>(map: Map<K, T>, key: K, location: ContentLocation): T {
   const result = map.get(key)
-  if (!result) throw new Error(`${label}: unknown ID ${key}`)
+  if (result === undefined) {
+    throw new ContentError('unknown-id', location, `找不到 ID ${key}。请登记目标或修正引用。`)
+  }
   return result
 }
 
-async function bookInputs() {
+async function bookInputs(booksDir: string) {
   const entries = (await readdir(booksDir, { withFileTypes: true }))
     .filter((entry) => entry.isDirectory() && !entry.name.startsWith('.'))
     .sort((a, b) => a.name.localeCompare(b.name))
   const books = await Promise.all(entries.map(async (entry) => {
     const dir = join(booksDir, entry.name)
-    const input = bookSpec.parse(await json(join(dir, 'book.json')))
-    if (entry.name !== input.id) throw new Error(`Book folder ${entry.name} does not match ID ${input.id}`)
-    unique(input.chapters, (chapter) => chapter.id, input.id)
-    return { dir, input }
+    const file = join(dir, 'book.json')
+    const input = await readJson(file, bookSpec)
+    if (entry.name !== input.id) {
+      throw new ContentError('book-directory-mismatch', { file, field: 'id' }, `书籍 ID 应与目录 ${entry.name} 一致。`)
+    }
+    unique(input.chapters, (chapter) => chapter.id, { file, field: 'chapters' })
+    return { dir, file, input }
   }))
-  if (books.filter(({ input }) => input.featured).length > 1) throw new Error('Only one featured book is allowed')
+  const extraFeatured = books.filter(({ input }) => input.featured)[1]
+  if (extraFeatured) {
+    throw new ContentError('multiple-featured-books', { file: extraFeatured.file, field: 'featured' },
+      '馆藏最多保留一个 featured 书籍。请取消重复的推荐设置。')
+  }
   return books
 }
 
-async function readChapter(dir: string, entry: BookSpec['chapters'][number]) {
+async function readChapter(dir: string, file: string, entry: BookSpec['chapters'][number]) {
   const files = join(dir, 'chapters', entry.id)
   const zhFile = join(files, 'zh.md')
   const jaFile = join(files, 'ja.md')
   const metaFile = join(files, 'ja.meta.json')
-  const zh = splitBlocks(await readFile(zhFile, 'utf8'), zhFile)
-  const jaSource = await optional(() => readFile(jaFile, 'utf8'))
+  const zh = splitBlocks(await readSource(zhFile), zhFile)
+  const jaSource = await readSource(jaFile, true)
   const ja = jaSource === undefined ? undefined : splitBlocks(jaSource, jaFile)
-  const rawMeta = await optional(() => json(metaFile))
-  const meta = translationSpec.parse(rawMeta ?? {})
+  const meta = await readJson(metaFile, translationSpec, {})
   const zhIds = new Set(zh.blocks.map((block) => block.id))
   const jaIds = new Set(ja?.blocks.map((block) => block.id))
-  for (const id of jaIds) {
-    if (!zhIds.has(id)) throw new Error(`${jaFile}: Japanese block ${id} has no Chinese source`)
+  for (const block of ja?.blocks ?? []) {
+    if (!zhIds.has(block.id)) {
+      throw new ContentError('unmatched-translation-block', { file: jaFile, block: block.id, line: block.line },
+        '请使用对应中文区块的 ID，或先补齐该区块的中文母版。')
+    }
   }
   for (const id of new Set([...Object.keys(meta.source), ...Object.keys(meta.context)])) {
-    if (!jaIds.has(id)) throw new Error(`${metaFile}: metadata has no Japanese block ${id}`)
+    if (!jaIds.has(id)) {
+      throw new ContentError('orphan-translation-metadata', { file: metaFile, block: id },
+        '请补齐该日文区块，或移除它的旧译文元数据。')
+    }
   }
   for (const id of [...entry.figures.map((figure) => figure.block), ...entry.links.map((link) => link.from)]) {
-    if (!zhIds.has(id)) throw new Error(`${zhFile}: unrecognized figure or link block ${id}`)
+    if (!zhIds.has(id)) {
+      throw new ContentError('unknown-chapter-block', { file, block: id, field: 'chapters.' + entry.id },
+        '请将图片或延伸链接绑定到本章存在的中文区块。')
+    }
   }
-  return { zh, ja, meta, metaFile, jaFile, jaIds }
+  return { zh, ja, meta, metaFile, zhFile, jaFile, zhIds, jaIds }
 }
 
-async function safeAsset(dir: string, file: string) {
-  const allowed = await realpath(join(dir, 'media'))
-  if (relative(await realpath(dir), allowed) !== 'media') throw new Error(`Media folder must stay in the book: ${dir}`)
-  const actual = await realpath(resolve(dir, file))
-  const path = relative(allowed, actual)
-  if (!path || isAbsolute(path) || path === '..' || path.startsWith('..' + sep) || !(await stat(actual)).isFile()) {
-    throw new Error(`Media must stay inside the book's media folder: ${file}`)
+async function safeAsset(dir: string, file: string, location: ContentLocation) {
+  try {
+    const allowed = await realpath(join(dir, 'media'))
+    const actual = await realpath(resolve(dir, file))
+    const path = relative(allowed, actual)
+    if (relative(await realpath(dir), allowed) === 'media' && path && !isAbsolute(path) &&
+      path !== '..' && !path.startsWith('..' + sep) && (await stat(actual)).isFile()) {
+      if (!/\.(?:png|jpe?g|webp|avif)$/i.test(actual)) {
+        throw new ContentError('unsupported-image', location, `请将 ${file} 转为 PNG、JPEG、WebP 或 AVIF。`)
+      }
+      return actual
+    }
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error
+    throw new ContentError('missing-image', location, `找不到图片 ${file}，请补齐图片或修正路径。`)
   }
-  if (!/\.(?:png|jpe?g|webp|avif)$/i.test(actual)) throw new Error(`Unsupported raster image: ${file}`)
-  return actual
+  throw new ContentError('invalid-image-path', location, `请将 ${file} 放在该书的 media 目录内。`)
 }
 
-async function optimizeAssets(stage: string, dir: string, input: BookSpec) {
-  unique(input.assets, (entry) => entry.id, input.id + '/media')
-  const group = `library/media/${input.id}`
+type SourceImage = BookSpec['assets'][number] & { path: string; location: ContentLocation }
+const imageInput = (file: string) => sharp(file, { limitInputPixels: 36_000_000 }).autoOrient()
+
+function invalidImage(image: SourceImage, error: unknown) {
+  return new ContentError('invalid-image', image.location,
+    `图片 ${image.file} 无法解码。请替换有效图片，最大 3600 万像素。${(error as Error).message}`)
+}
+
+async function optimizeAssets(stage: string, book: string, assets: SourceImage[]) {
+  const group = `library/media/${book}`
   const target = join(stage, 'public', group)
   await mkdir(target, { recursive: true })
-  return unique(await Promise.all(input.assets.map(async ({ file, ...asset }): Promise<Media> => {
-    const source = await safeAsset(dir, file)
+  const published = await Promise.all(assets.map(async (entry): Promise<Media> => {
+    const { file: _file, path, location: _location, ...asset } = entry
     const large = `${asset.id}.webp`
     const small = `${asset.id}-small.webp`
-    const image = sharp(source, { limitInputPixels: 36_000_000 }).autoOrient()
+    const image = imageInput(path)
     const [dimensions] = await Promise.all([
       image.clone().resize({ width: 1600, height: 1800, fit: 'inside', withoutEnlargement: true })
         .webp({ quality: 85 }).toFile(join(target, large)),
       image.clone().resize({ width: 540, height: 700, fit: 'inside', withoutEnlargement: true })
         .webp({ quality: 81 }).toFile(join(target, small)),
-    ])
+    ]).catch((error) => { throw invalidImage(entry, error) })
     return { ...asset, src: `${group}/${large}`, small: `${group}/${small}`, width: dimensions.width, height: dimensions.height }
-  })), (asset) => asset.id, `${input.id}/media`)
+  }))
+  return new Map(published.map((asset) => [asset.id, asset]))
 }
 
 async function writeJson(file: string, value: unknown) {
@@ -135,58 +191,127 @@ async function writeNotices(stage: string) {
   await writeFile(join(stage, 'public/third-party-notices.txt'), licenses.join('\n\n--------------------\n\n'))
 }
 
-async function loadInputs() {
-  return Promise.all((await bookInputs()).map(async ({ dir, input }) => ({
-    dir, input, chapters: await Promise.all(input.chapters.map((chapter) => readChapter(dir, chapter))),
+async function loadInputs(content = join(root, 'content')) {
+  return Promise.all((await bookInputs(join(content, 'books'))).map(async ({ dir, file, input }) => ({
+    dir, file, input, chapters: await Promise.all(input.chapters.map((chapter) => readChapter(dir, file, chapter))),
   })))
 }
 
-async function build() {
-  const [books, japanese] = await Promise.all([
-    loadInputs(),
-    json(join(root, 'content/japanese/glossary.json')).then((value) => japaneseSpec.parse(value)),
+async function prepareLibrary(content: string) {
+  const tagFile = join(content, 'tags.json')
+  const glossaryFile = join(content, 'japanese/glossary.json')
+  const [books, japanese, definitions] = await Promise.all([
+    loadInputs(content), readJson(glossaryFile, japaneseSpec), readJson(tagFile, tagSpec),
   ])
-  unique(japanese.glossary, (entry) => entry.term, 'glossary')
-  const compile = await createCompiler(japanese.readings, books.some((book) => book.chapters.some((chapter) => chapter.ja)))
+  unique(japanese.glossary, (entry) => entry.term, { file: glossaryFile, field: 'glossary' })
+  const tagIndex = createTagIndex(definitions, tagFile)
+  const legacyTags = new Map(books.filter(({ input }) => input.category !== undefined)
+    .map(({ file, input }) => [input.id, tagIndex.bookTags(input, file)]))
+  const chaptersByKey = new Map(books.flatMap(({ input, chapters }) =>
+    input.chapters.map((chapter, index) => [input.id + '/' + chapter.id, chapters[index]!] as const)))
+  const prepared = await Promise.all(books.map(async ({ dir, file, input, chapters }) => {
+    const tags = legacyTags.get(input.id) ?? tagIndex.bookTags(input, file)
+    const sources = unique(input.sources, (entry) => entry.id, { file, field: 'sources' })
+    const media = unique(input.assets, (entry) => entry.id, { file, field: 'assets' })
+    if (input.cover) lookup(media, input.cover, { file, field: 'cover' })
+    const imageBlocks = new Map<string, string>()
+    const preparedChapters = input.chapters.map((entry, index) => {
+      const record = chapters[index]!
+      const chapterKey = input.id + '/' + entry.id
+      const field = 'chapters[' + index + ']'
+      unique(entry.sources, (id) => id, { file, field: field + '.sources' })
+      const chapterSources = entry.sources.map((id) => lookup(sources, id, { file, field: field + '.sources' }))
+      const sourceIds = new Set(entry.sources)
+      for (const figure of entry.figures) {
+        lookup(media, figure.asset, { file, block: figure.block, field: field + '.figures' })
+        if (!imageBlocks.has(figure.asset)) imageBlocks.set(figure.asset, figure.block)
+      }
+      for (const link of entry.links) {
+        const location = { file, block: link.from, field: field + '.links' }
+        const destination = link.book + '/' + link.chapter
+        const target = lookup(chaptersByKey, destination, location)
+        if (link.block && !target.zhIds.has(link.block)) {
+          throw new ContentError('unknown-link-block', location,
+            '请将链接指向 ' + destination + ' 中存在的区块。找不到 ' + link.block + '。')
+        }
+      }
+      const translations = new Map(record.ja?.blocks.map((block) => [block.id, block]))
+      const passages = record.zh.blocks.map((zh) => {
+        const ja = translations.get(zh.id)
+        const version = sourceVersion(zh.markdown, record.zh.references)
+        const status = translationStatus(Boolean(ja), record.meta.source[zh.id], version)
+        if (status === 'stale' || status === 'untracked') {
+          reportContentIssue(new ContentError('translation-' + status, { file: record.jaFile, block: zh.id, line: ja?.line },
+            '请核对译文和当前中文母版，再由发布端登记本区块版本。'), 'warning')
+        }
+        return { zh, ja, status }
+      })
+      return { ...record, entry, chapterKey, chapterSources, sourceIds, passages }
+    })
+    const assets = await Promise.all(input.assets.map(async (asset, index): Promise<SourceImage> => {
+      const location = { file, block: imageBlocks.get(asset.id), field: 'assets[' + index + '].file' }
+      return { ...asset, location, path: await safeAsset(dir, asset.file, location) }
+    }))
+    return { file, input, assets, tags, chapters: preparedChapters }
+  }))
+  return { books: prepared, japanese, tags: [...tagIndex.tags.values()] }
+}
+
+async function check(content: string) {
+  const { books } = await prepareLibrary(content)
+  const { validate } = await createCompiler({}, false)
+  for (const { assets, chapters } of books) {
+    for (const image of assets) {
+      try { await imageInput(image.path).stats() }
+      catch (error) { throw invalidImage(image, error) }
+    }
+    for (const record of chapters) {
+      for (const { zh, ja } of record.passages) {
+        validate(zh, record.zh.references, 'zh', record.chapterKey, { file: record.zhFile, sources: record.sourceIds })
+        if (ja) validate(ja, record.ja?.references ?? '', 'ja', record.chapterKey, { file: record.jaFile, sources: record.sourceIds })
+      }
+    }
+  }
+  console.log('稿件校验通过。' + books.length + ' 个书目，' + books.reduce((count, book) => count + book.chapters.length, 0) + ' 章。')
+}
+
+async function build(content: string, output: string) {
+  const { books, japanese, tags } = await prepareLibrary(content)
+  const { compile } = await createCompiler(japanese.readings, books.some((book) => book.chapters.some((chapter) => chapter.ja)))
   const stage = await mkdtemp(join(root, '.generated-'))
   const search: SearchPassage[] = []
   const chaptersMap = new Map<string, Chapter>()
   try {
-    const catalog: Catalog = { books: [] }
-    for (const { dir, input, chapters } of books) {
-      const assets = await optimizeAssets(stage, dir, input)
-      const sources = unique(input.sources, (source) => source.id, `${input.id}/sources`)
-      const { assets: _assets, sources: _sources, chapters: _chapters, ...publicBook } = input
-      const book: Book = { ...publicBook, cover: lookup(assets, input.cover, input.id), chapters: [] }
-      for (const [index, chapter] of input.chapters.entries()) {
-        const { zh, ja, meta } = chapters[index]!
-        const key = `${input.id}/${chapter.id}`
-        const japaneseBlocks = new Map(ja?.blocks.map((block) => [block.id, block]))
-        const blocks = zh.blocks.map((block): Block => {
-          const zhPassage = compile(block, zh.references, 'zh', key.replace('/', '-'))
-          const japaneseBlock = japaneseBlocks.get(block.id)
-          const jaPassage = japaneseBlock && compile(japaneseBlock, ja?.references ?? '', 'ja', key.replace('/', '-'))
+    const catalog: Catalog = { books: [], tags, revision: process.env.GITHUB_SHA }
+    for (const { input, assets: sourceAssets, tags: bookTags, chapters } of books) {
+      const assets = await optimizeAssets(stage, input.id, sourceAssets)
+      const { assets: _assets, sources: _sources, chapters: _chapters, category: _category, ...publicBook } = input
+      const book: Book = { ...publicBook, tags: bookTags, cover: input.cover ? assets.get(input.cover) : undefined, chapters: [] }
+      for (const record of chapters) {
+        const { entry: chapter, chapterKey, sourceIds, meta } = record
+        const renderKey = chapterKey.replace('/', '-')
+        const blocks = record.passages.map(({ zh, ja, status }): Block => {
+          const zhPassage = compile(zh, record.zh.references, 'zh', renderKey, { file: record.zhFile, sources: sourceIds })
+          const jaPassage = ja && compile(ja, record.ja?.references ?? '', 'ja', renderKey, { file: record.jaFile, sources: sourceIds })
           for (const [language, passage] of [['zh', zhPassage], ['ja', jaPassage]] as const) {
             if (passage) search.push({
-              book: input.id, chapter: chapter.id, block: block.id, language,
+              book: input.id, chapter: chapter.id, block: zh.id, language,
               heading: passage.heading ?? chapter.title[language] ?? chapter.title.zh, text: cleanText(passage.text),
             })
           }
           return {
-            id: block.id, zh: zhPassage, ja: jaPassage,
-            translation: translationStatus(Boolean(jaPassage), meta.source[block.id], zhPassage.version),
-            figures: chapter.figures.filter((figure) => figure.block === block.id)
-              .map((figure) => lookup(assets, figure.asset, key)),
-            links: chapter.links.filter((link) => link.from === block.id).map(({ from: _from, ...link }) => link),
-            glossaryContext: meta.context[block.id] ?? {},
+            id: zh.id, zh: zhPassage, ja: jaPassage, translation: status,
+            figures: chapter.figures.filter((figure) => figure.block === zh.id)
+              .map((figure) => assets.get(figure.asset)!),
+            links: chapter.links.filter((link) => link.from === zh.id).map(({ from: _from, ...link }) => link),
+            glossaryContext: meta.context[zh.id] ?? {},
           }
         })
         const data: Chapter = {
           bookId: input.id, id: chapter.id, title: chapter.title, description: chapter.description,
-          sources: chapter.sources.map((id) => lookup(sources, id, key)),
-          blocks,
+          sources: record.chapterSources, blocks,
         }
-        chaptersMap.set(key, data)
+        chaptersMap.set(chapterKey, data)
         book.chapters.push({
           id: chapter.id, title: chapter.title, description: chapter.description,
           minutes: Math.max(1, Math.ceil(blocks.reduce((sum, block) => sum + cleanText(block.zh.text).length, 0) / 360)),
@@ -195,13 +320,10 @@ async function build() {
       }
       catalog.books.push(book)
     }
-    for (const [key, chapter] of chaptersMap) {
+    for (const chapter of chaptersMap.values()) {
       for (const block of chapter.blocks) {
         for (const link of block.links) {
-          const target = lookup(chaptersMap, `${link.book}/${link.chapter}`, key)
-          if (link.block && !target.blocks.some((candidate) => candidate.id === link.block)) {
-            throw new Error(`${key}: unknown destination block ${link.block}`)
-          }
+          const target = chaptersMap.get(link.book + '/' + link.chapter)!
           const inbound = target.backlinks ??= []
           if (!inbound.some((entry) => entry.book === chapter.bookId && entry.chapter === chapter.id && entry.block === block.id)) {
             inbound.push({ book: chapter.bookId, chapter: chapter.id, block: block.id, label: chapter.title.zh })
@@ -214,13 +336,17 @@ async function build() {
     const modified = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')
     let editionCount = 0
     for (const book of catalog.books) {
-      const chapters = book.chapters.map((chapter) => lookup(chaptersMap, book.id + '/' + chapter.id, book.id))
-      book.epubs = await writeEpubs(join(stage, 'public'), book, chapters, modified)
+      const chapters = book.chapters.map((chapter) => chaptersMap.get(book.id + '/' + chapter.id)!)
+      book.epubs = await writeEpubs(join(stage, 'public'), book, chapters, modified).catch((error) => {
+        throw new ContentError('epub-build', { file: join(content, 'books', book.id, 'book.json') },
+          'EPUB 打包失败，请核对出版程序。' + (error as Error).message)
+      })
       editionCount += Object.keys(book.epubs).length
     }
 
     await Promise.all([
       writeJson(join(stage, 'catalog.json'), catalog),
+      writeJson(join(stage, 'public/library/catalog.json'), catalog),
       writeJson(join(stage, 'public/library/search.json'), search),
       writeJson(join(stage, 'public/library/site.json'), { offline: true, sync: false, audioRevision: null }),
       writeJson(join(stage, 'public/library/glossary.json'), japanese.glossary),
@@ -228,7 +354,7 @@ async function build() {
     await writeNotices(stage)
     await rm(output, { recursive: true, force: true })
     await rename(stage, output)
-    console.log(`书库构建完成：${books.length} 本书，${chaptersMap.size} 章，${search.length} 个语种区块，${editionCount} 个 EPUB。`)
+    console.log('书库构建完成。' + books.length + ' 个书目，' + chaptersMap.size + ' 章，' + search.length + ' 个语种区块，' + editionCount + ' 个 EPUB。')
   } finally {
     await rm(stage, { recursive: true, force: true })
   }
@@ -285,12 +411,12 @@ async function replaceText(file: string, text: string) {
 
 async function applyTranslations(file: string | undefined) {
   if (!file) throw new Error('Usage: pnpm content:apply-translations revisions.json')
-  const batch = translationBatch.parse(await json(resolve(file)))
+  const batch = await readJson(resolve(file), translationBatch)
   const existing = new Map((await loadInputs()).flatMap(({ input, chapters }) =>
     input.chapters.map((chapter, index) => [input.id + '/' + chapter.id, chapters[index]!] as const)))
-  const revisions = unique(batch.chapters, (revision) => revision.chapter, 'translation batch')
+  const revisions = unique(batch.chapters, (revision) => revision.chapter, { file: resolve(file), field: 'chapters' })
   const updates = [...revisions.values()].map((revision) => {
-    const input = lookup(existing, revision.chapter, 'translation batch')
+    const input = lookup(existing, revision.chapter, { file: resolve(file), field: 'chapters' })
     return { input, ...applyTranslationChapter(input, revision) }
   })
   for (const { input, markdown, meta } of updates) {
@@ -303,11 +429,17 @@ async function applyTranslations(file: string | undefined) {
 
 const [command, chapter, ...blocks] = process.argv.slice(2)
 try {
-  if (command === 'build') await build()
-  else if (command === 'apply') await applyTranslations(chapter)
+  if (command === 'build' || command === 'check') {
+    const fixtures = chapter === '--fixtures'
+    if ((chapter && !fixtures) || blocks.length) throw new Error('Usage: content.ts build|check [--fixtures]')
+    const content = join(root, fixtures ? 'tests/fixtures/content' : 'content')
+    if (command === 'build') await build(content, join(root, fixtures ? '.generated-fixtures' : '.generated'))
+    else await check(content)
+  } else if (command === 'apply') await applyTranslations(chapter)
   else if (command === 'status' || command === 'stamp' || command === 'queue') await translations(command, chapter, blocks)
-  else throw new Error('Use build, status, stamp, queue or apply')
+  else throw new Error('Use build, check, status, stamp, queue or apply')
 } catch (error) {
-  console.error(error instanceof Error ? error.message : error)
+  if (error instanceof ContentError) reportContentIssue(error)
+  else console.error(error instanceof Error ? error.message : error)
   process.exitCode = 1
 }

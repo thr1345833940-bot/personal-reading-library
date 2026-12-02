@@ -76,11 +76,11 @@ pnpm test:e2e
 
 Linux 首次缺少系统浏览器依赖时，用 `pnpm exec playwright install --with-deps chromium webkit`。本地预览可用 `pnpm dev`，或在构建后单独运行 `pnpm preview --port 4180 --base /personal-reading-library/`。
 
-若 Shell 拒绝 `tsx` 的 IPC 监听并报告 `EPERM`，可用 `node --import tsx --test tests/*.test.ts` 执行单元测试。生产构建依次运行 `node --import tsx scripts/content.ts build`、`pnpm exec tsc --noEmit` 和 `pnpm exec vite build`。
+`pnpm test:e2e` 从固定书稿生成 `dist-fixtures/`，在端口 4181 运行测试站。`pnpm build` 生成上线用的 `dist/`。
 
 ### 改书稿或处理翻译
 
-新增或更新书稿后执行 `pnpm content:build`。以下为示例章节的翻译命令。回填前按内容规范生成并复核修订 JSON。
+普通上架按 [稿件格式](content/README.md#提交稿件) 提交源文件，由 CI 构建、校验 EPUB 和核对发布。发布端使用 `pnpm content:check` 可先核对稿件。以下为示例章节的翻译命令。回填前按内容规范生成并复核修订 JSON。
 
 ```sh
 pnpm content:translations subsea-networks/light-underwater

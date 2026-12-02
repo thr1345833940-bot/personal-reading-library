@@ -1,4 +1,4 @@
-import catalogData from '../../.generated/catalog.json'
+import catalogData from '@shuyu/catalog'
 import type { Book, Catalog, Chapter, GlossaryEntry, SearchPassage } from './content-types'
 import { normalizeSearch } from './text'
 
@@ -41,8 +41,9 @@ export function loadGlossary() {
 
 export function bookMatches(book: Book, terms: string[]) {
   const content = normalizeSearch([
-    book.title.zh, book.title.ja, book.description.zh, book.description.ja, book.category,
-    book.series, ...book.tags, ...book.chapters.flatMap((chapter) => [chapter.title.zh, chapter.title.ja]),
+    book.title.zh, book.title.ja, book.description.zh, book.description.ja, book.series,
+    ...book.tags.flatMap((tag) => [tag.label, ...(tag.aliases ?? [])]),
+    ...book.chapters.flatMap((chapter) => [chapter.title.zh, chapter.title.ja]),
   ].filter(Boolean).join(' '))
   return terms.every((term) => content.includes(term))
 }

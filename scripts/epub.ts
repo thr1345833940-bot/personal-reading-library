@@ -113,7 +113,8 @@ interface EpubImage {
 }
 
 async function readImages(publicDir: string, book: Book, chapters: Chapter[]) {
-  const media = new Map([[book.cover.id, book.cover]])
+  const media = new Map<string, Media>()
+  if (book.cover) media.set(book.cover.id, book.cover)
   for (const chapter of chapters) {
     for (const block of chapter.blocks) for (const figure of block.figures) media.set(figure.id, figure)
   }
@@ -197,7 +198,7 @@ export function epubLanguages(chapters: Chapter[]): Language[] {
 }
 
 function packageBook(book: Book, chapters: Chapter[], images: Map<string, EpubImage>, language: Language, modified: string) {
-  const cover = images.get(book.cover.id)!
+  const cover = book.cover && images.get(book.cover.id)
   const title = localized(book.title, language)
   const files: Zippable = {
     mimetype: [strToU8('application/epub+zip'), { level: 0 }],
@@ -208,7 +209,7 @@ function packageBook(book: Book, chapters: Chapter[], images: Map<string, EpubIm
     'EPUB/styles.css': strToU8(css),
     'EPUB/cover.xhtml': strToU8(xhtml(title, language, 'styles.css',
       `<section class="cover" epub:type="cover">
-<h1>${title}</h1><figure>${imageMarkup(cover, language, '')}<figcaption>${information(cover.media, language)}</figcaption></figure>
+<h1>${title}</h1>${cover ? `<figure>${imageMarkup(cover, language, '')}<figcaption>${information(cover.media, language)}</figcaption></figure>` : ''}
 <p>${localized(book.description, language)}</p></section>`)),
   }
 
@@ -238,8 +239,7 @@ function packageBook(book: Book, chapters: Chapter[], images: Map<string, EpubIm
 <dc:title>${title}</dc:title><dc:language>${locales[language]}</dc:language>
 <dc:description>${localized(book.description, language)}</dc:description><dc:publisher>书屿</dc:publisher>
 <dc:date>${book.published}</dc:date>
-<dc:subject>${escape(book.category)}</dc:subject>
-${book.tags.map((tag) => `<dc:subject>${escape(tag)}</dc:subject>`).join('\n')}
+${[...new Set(book.tags.map((tag) => tag.label))].map((label) => `<dc:subject>${escape(label)}</dc:subject>`).join('\n')}
 <meta property="dcterms:modified">${modified}</meta>
 </metadata>
 <manifest>

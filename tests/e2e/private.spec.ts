@@ -37,7 +37,7 @@ async function startPrivate(audio?: PrivateAudio) {
   await close(reservation)
   const origin = 'http://127.0.0.1:' + port
   const dataDir = await mkdtemp(join(tmpdir(), 'shuyu-private-test-'))
-  const server = await privateLibrary({ ...credentials, origin, root: resolve('dist'), dataDir, audio })
+  const server = await privateLibrary({ ...credentials, origin, root: resolve('dist-fixtures'), dataDir, audio })
   await listen(server, port)
   return { origin, close: async () => { await close(server); await rm(dataDir, { recursive: true, force: true }) } }
 }

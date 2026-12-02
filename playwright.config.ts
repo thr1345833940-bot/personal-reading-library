@@ -1,7 +1,7 @@
 import { defineConfig, devices } from '@playwright/test'
 
 const path = '/personal-reading-library/'
-const port = 4180
+const port = 4181
 
 export default defineConfig({
   testDir: './tests/e2e',
@@ -21,8 +21,8 @@ export default defineConfig({
     { name: 'tablet-webkit', use: { ...devices['iPad Mini'] } },
   ],
   webServer: {
-    command: `pnpm exec vite preview --host 127.0.0.1 --port ${port} --strictPort --base ${path}`,
+    command: `pnpm build:fixtures && pnpm exec vite preview --mode fixtures --host 127.0.0.1 --port ${port} --strictPort --base ${path}`,
     url: `http://127.0.0.1:${port}${path}`,
-    reuseExistingServer: !process.env.CI,
+    reuseExistingServer: false,
   },
 })

@@ -6,7 +6,7 @@
 
 ## 内容操作
 
-按 [内容规范](content/README.md) 新增书、修改正文、登记配图、翻译及维护语义区块 ID。用 [写作研究规范](content/EDITORIAL.md) 校对长篇非虚构内容。中文为母版，日语按区块保持对应。核对译文后才登记该区块的中文版本。预览时重建 `.generated/`，无需为每篇书稿编写程序。
+按 [内容规范](content/README.md) 提交 Markdown、书目 JSON 和配图。中文为母版，日语沿用语义区块 ID。内容作者负责定稿、图注、出处和标签选择。书屿的构建器负责版式、注音、朗读文本、索引和 EPUB。按 [写作研究规范](content/EDITORIAL.md) 复核非虚构内容，译文核对后由发布端登记对应的中文版本。
 
 处理用户导出的标注任务时，沿用任务编号和导出的更新时间，按 [研究结果交接](content/EDITORIAL.md#研究结果交接) 交付可回填的 JSON。私人标注及其研究文件保存在仓库之外。
 
@@ -14,9 +14,9 @@
 
 ## 检查与发布
 
-- 使用 Node 24 和 pnpm 11，运行 `pnpm install --frozen-lockfile`。
-- 运行 `pnpm test`、`pnpm build`。涉及界面及内容发布的改动也执行 `pnpm test:e2e`，首次执行需要安装 Playwright 的 Chromium 和 WebKit。EPUB 生成在 `pnpm content:build` 内完成，发布工作流用 EPUBCheck 校验文件。
-- `main` 会经 [GitHub Actions](.github/workflows/pages.yml) 自动部署。推送后查最新工作流和实际站点，直接打开至少一个章节深链接。
+- 普通上架只提交稿件目录及需要修改的 `content/tags.json`。由 CI 执行内容校验、生产构建、EPUBCheck、部署及上线资源核对。发布端已有 Node 依赖时可用 `pnpm content:check` 提前校验。解析失败时按报告的文件、区块和修正要求处理。网站开发依赖、网站预览、截图和全站浏览器回归用于工程改动。
+- 工程改动使用 Node 24 和 pnpm 11，运行 `pnpm install --frozen-lockfile`、`pnpm test` 和 `pnpm build`。影响阅读器、解析或出版的改动也执行 `pnpm test:e2e`，它会用独立的固定测试书构建测试站。首次执行需要 Playwright 的 Chromium 和 WebKit。
+- `main` 由 [GitHub Actions](.github/workflows/pages.yml) 出版。发布完成以同一提交的部署及线上核对均成功为准。工程发布另外抽查至少一个章节深链接。需要 GitHub 授权时优先沿用专用账号的 CLI 设备码流程。
 - 在 GitHub 发布正文、译文、图片、图注、资料来源和生成的 EPUB。个人笔记、高亮、书签、编辑批注、写作指引、个人备份和凭据留在公开仓库及发布目录之外。仅使用已确认的专用账号操作此仓库。
 - GitHub 笔记同步由读者主动选择，仅向独立私有仓库提交端侧加密的数据。同步测试使用合成笔记和测试凭据。[GitHub 笔记同步](GITHUB_SYNC.md)
 

@@ -1,0 +1,115 @@
+{
+  "id": "subsea-networks",
+  "title": {
+    "zh": "海底的互联网",
+    "ja": "海底を走るインターネット"
+  },
+  "description": {
+    "zh": "从一条跨洋消息出发，追踪光纤如何穿越深海，又是什么让相隔万里的网络始终相连。",
+    "ja": "海を越える一通のメッセージを手がかりに、光ファイバーが大洋を横断する仕組みと、それを支える仕事をたどる。"
+  },
+  "tags": [
+    "subsea-cables",
+    "technology-history"
+  ],
+  "series": "看不见的基础设施",
+  "published": "2026-11-29",
+  "cover": "cable-ship",
+  "featured": true,
+  "assets": [
+    {
+      "id": "cable-ship",
+      "file": "media/cable-ship.webp",
+      "alt": {
+        "zh": "深蓝海面上的白色海缆敷设船",
+        "ja": "深い青の海を進む白いケーブル敷設船"
+      },
+      "caption": {
+        "zh": "海缆敷设船的场景示意。船舶将岸上的制造工序与海底的工程现场连接起来。",
+        "ja": "ケーブル敷設船のイメージ。陸上の製造工程と海底の工事現場を船がつなぐ。"
+      },
+      "credit": "书屿 · ImageGen 场景示意",
+      "position": "49% 54%"
+    },
+    {
+      "id": "cable-ship-detail",
+      "file": "media/cable-ship.webp",
+      "alt": {
+        "zh": "深蓝海面上的白色海缆敷设船",
+        "ja": "深い青の海を進む白いケーブル敷設船"
+      },
+      "caption": {
+        "zh": "第二张测试配图。",
+        "ja": "二枚目のテスト画像。"
+      },
+      "credit": "书屿 · ImageGen 场景示意",
+      "position": "49% 54%"
+    }
+  ],
+  "sources": [
+    {
+      "id": "itu-system",
+      "title": "G.971 · General features of optical fibre submarine cable systems",
+      "publisher": "ITU-T",
+      "url": "https://www.itu.int/epublications/publication/itu-t-g-971-2024-12-general-features-of-optical-fibre-submarine-cable-systems/en",
+      "year": 2024
+    },
+    {
+      "id": "itu-resilience",
+      "title": "Submarine cable resilience",
+      "publisher": "International Telecommunication Union",
+      "url": "https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "light-underwater",
+      "title": {
+        "zh": "海面之下，一束光",
+        "ja": "海面の下を走る光"
+      },
+      "description": "一条消息经过的路，远比屏幕上的发送动画长。",
+      "sources": [
+        "itu-system",
+        "itu-resilience"
+      ],
+      "figures": [
+        {
+          "block": "route",
+          "asset": "cable-ship"
+        }
+      ]
+    },
+    {
+      "id": "network-resilience",
+      "title": {
+        "zh": "断线之后，网络如何绕路",
+        "ja": "ケーブルが切れたとき、通信はどこへ向かうか"
+      },
+      "description": "绕路、剩余容量与修复，把一条线路变成一张耐受故障的网络。",
+      "sources": [
+        "itu-resilience",
+        "itu-system"
+      ],
+      "links": [
+        {
+          "from": "redundancy",
+          "label": "延伸阅读 · 标准时间如何让异地协作成为可能",
+          "book": "standard-time",
+          "chapter": "station-clocks",
+          "block": "timetable"
+        }
+      ],
+      "figures": [
+        {
+          "block": "layout-examples",
+          "asset": "cable-ship"
+        },
+        {
+          "block": "layout-examples",
+          "asset": "cable-ship-detail"
+        }
+      ]
+    }
+  ]
+}

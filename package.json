@@ -12,12 +12,14 @@
     "build": "pnpm content:build && tsc --noEmit && vite build",
     "private:serve": "tsx scripts/private-server.ts",
     "preview": "vite preview --host 127.0.0.1",
-    "content:build": "tsx scripts/content.ts build",
+    "content:build": "node --import tsx scripts/content.ts build",
+    "content:check": "node --import tsx scripts/content.ts check",
     "content:translations": "tsx scripts/content.ts status",
     "content:translation-queue": "tsx scripts/content.ts queue",
     "content:apply-translations": "tsx scripts/content.ts apply",
     "content:stamp": "tsx scripts/content.ts stamp",
-    "test": "tsx --test tests/*.test.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "build:fixtures": "node --import tsx scripts/content.ts build --fixtures && vite build --mode fixtures",
     "test:e2e": "playwright test"
   },
   "dependencies": {

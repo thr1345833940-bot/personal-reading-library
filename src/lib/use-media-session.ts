@@ -3,7 +3,7 @@ import type { Book, Chapter, Media } from './content-types'
 import { resourceUrl } from './resources'
 import type { useSpeech } from './use-speech'
 
-export function useReaderMediaSession(open: boolean, speech: ReturnType<typeof useSpeech>, blockId: string, book: Book, chapter: Chapter, media: Media) {
+export function useReaderMediaSession(open: boolean, speech: ReturnType<typeof useSpeech>, blockId: string, book: Book, chapter: Chapter, media?: Media) {
   const active = useRef({ speech, blockId })
   active.current = { speech, blockId }
 
@@ -38,7 +38,7 @@ export function useReaderMediaSession(open: boolean, speech: ReturnType<typeof u
       title: chapter.title[language] ?? chapter.title.zh,
       artist: book.title[language] ?? book.title.zh,
       album: '书屿',
-      artwork: [{ src: new URL(resourceUrl(media.small), window.location.href).href, type: 'image/webp' }],
+      artwork: media ? [{ src: new URL(resourceUrl(media.small), window.location.href).href, type: 'image/webp' }] : [],
     })
   }, [book, chapter, media, open, speech.state.cursor?.language])
 

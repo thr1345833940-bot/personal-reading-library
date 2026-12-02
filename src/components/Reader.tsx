@@ -580,12 +580,12 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
       </main>
     </div>
     {listenOpen ? <Modal title="仅收听" className="listen-dialog" onClose={() => setListen(false)}>
-      <img className="listen-art" src={resourceUrl(listeningMedia.src)}
-        alt={listeningMedia.alt[listeningLanguage] ?? listeningMedia.alt.zh} />
+      {listeningMedia && <img className="listen-art" src={resourceUrl(listeningMedia.src)}
+        alt={listeningMedia.alt[listeningLanguage] ?? listeningMedia.alt.zh} />}
       <div className="listen-description">
         <p>{book.title[listeningLanguage] ?? book.title.zh}</p>
         <h3 lang={listeningLanguage}>{currentSpeechBlock?.[listeningLanguage]?.heading ?? chapter.title[listeningLanguage] ?? chapter.title.zh}</h3>
-        {currentSpeechBlock?.figures.length ? <p>{listeningMedia.caption[listeningLanguage] ?? listeningMedia.caption.zh}</p> : null}
+        {listeningMedia && !!currentSpeechBlock?.figures.length && <p>{listeningMedia.caption[listeningLanguage] ?? listeningMedia.caption.zh}</p>}
       </div>
       {player}
     </Modal> : player}

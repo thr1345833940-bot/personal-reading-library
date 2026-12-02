@@ -16,7 +16,7 @@ test('已保存书籍可以在网站网络中断后重新打开', async ({ page 
     const relative = pathname.startsWith(prefix) ? pathname.slice(prefix.length) || 'index.html' : ''
     if (!relative || relative.includes('..')) { response.writeHead(404).end(); return }
     try {
-      const file = await readFile(join('dist', relative))
+      const file = await readFile(join('dist-fixtures', relative))
       response.writeHead(200, { 'content-type': media[extname(relative)] ?? 'application/octet-stream' }).end(file)
     } catch { response.writeHead(404).end() }
   })

@@ -1,0 +1,19 @@
+{
+  "source": {
+    "crossing": "72261f20a2e6aa95bfeeb20f1e103cb7ab74ebc77b3b7b2f3989977102120f67",
+    "surfaces": "2a247d384cb96cd753fdf350b2c06148eec9285051d420b55448cff8fd665a30",
+    "shade": "7266fbbcf4060d7fdf933aedefb765b3348943272fc9d6039ef66aa9ce8aa6d8",
+    "decisions": "f3a5a0bffe276f1f63bdc772c8ef5ad6af693a2e690e894d54c4ec67da4295a0"
+  },
+  "context": {
+    "crossing": {
+      "ヒートアイランド": "这里指城市相对周边地区的高温现象，讨论时需要分别看地表、空气和行人的热感。"
+    },
+    "surfaces": {
+      "センサー": "这里分别讨论卫星上的热红外传感器和温度计内部测量空气温度的传感元件。"
+    },
+    "decisions": {
+      "バス": "这里的「バス停」是公交候车点。讨论重点是乘客在固定位置等车时需要有阴凉。"
+    }
+  }
+}

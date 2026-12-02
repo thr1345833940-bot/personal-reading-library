@@ -42,15 +42,21 @@ export interface EpubPaths {
   ja?: string
 }
 
+export interface Tag {
+  id: string
+  label: string
+  parent?: string
+  aliases?: string[]
+}
+
 export interface Book {
   id: string
   title: LocalizedText
   description: LocalizedText
-  category: string
-  tags: string[]
+  tags: Tag[]
   series?: string
   published: string
-  cover: Media
+  cover?: Media
   featured: boolean
   chapters: ChapterSummary[]
   epubs?: EpubPaths
@@ -58,6 +64,8 @@ export interface Book {
 
 export interface Catalog {
   books: Book[]
+  tags: Tag[]
+  revision?: string
 }
 
 export interface Passage {

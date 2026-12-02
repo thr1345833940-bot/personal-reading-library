@@ -1,0 +1,63 @@
+{
+  "id": "standard-time",
+  "title": {
+    "zh": "时间的边界",
+    "ja": "時間の境界線"
+  },
+  "description": {
+    "zh": "从各自报午的城镇到统一的铁路时刻表，一个共享时间如何成为现代生活的公共约定。",
+    "ja": "町ごとに違った正午から鉄道の標準時へ。共通の時間が暮らしの約束になるまでをたどる。"
+  },
+  "category": "历史",
+  "tags": [
+    "标准时间",
+    "铁路",
+    "制度"
+  ],
+  "published": "2026-11-27",
+  "sources": [
+    {
+      "id": "nist-time",
+      "title": "A Walk Through Time · World Time Scales",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-world-time-scales"
+    },
+    {
+      "id": "meridian-conference",
+      "title": "International Meridian Conference Proceedings",
+      "publisher": "U.S. Government Printing Office",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-02296_00_00-006-0014-0000/pdf/SERIALSET-02296_00_00-006-0014-0000.pdf",
+      "year": 1884
+    },
+    {
+      "id": "nict-jst",
+      "title": "Japan Standard Time",
+      "publisher": "National Institute of Information and Communications Technology",
+      "url": "https://www.nict.go.jp/en/sts/jst.html"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "station-clocks",
+      "links": [
+        {
+          "from": "timetable",
+          "label": "通勤时段与街道热暴露",
+          "book": "urban-heat",
+          "chapter": "two-summers",
+          "block": "decisions"
+        }
+      ],
+      "title": {
+        "zh": "为什么火车站的钟要一致",
+        "ja": "なぜ駅の時計は同じ時刻を示すのか"
+      },
+      "description": "当地的正午可以各自成立，时刻表上的十一点必须能互相转换。",
+      "sources": [
+        "nist-time",
+        "meridian-conference",
+        "nict-jst"
+      ]
+    }
+  ]
+}

@@ -20,7 +20,10 @@ export function IconButton({ label, children, className = '', ...props }: Button
   </button>
 }
 
-export function Cover({ media, large, eager }: { media: Media; large?: boolean; eager?: boolean }) {
+export function Cover({ media, title, large, eager }: { media?: Media; title: string; large?: boolean; eager?: boolean }) {
+  if (!media) return <div className="cover-image cover-typographic" aria-hidden="true">
+    <BookOpen size={30} strokeWidth={1.5} /><span>{title}</span>
+  </div>
   return <img
     className="cover-image"
     src={resourceUrl(large ? media.src : media.small)}

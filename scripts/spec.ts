@@ -5,15 +5,22 @@ const text = z.string().trim().min(1)
 const url = z.url({ protocol: /^https$/ })
 const localized = z.strictObject({ zh: text, ja: text.optional() })
 
+export const tagSpec = z.array(z.strictObject({
+  id,
+  label: text,
+  parent: id.optional(),
+  aliases: z.array(text).optional(),
+}))
+
 export const bookSpec = z.strictObject({
   id,
   title: localized,
   description: localized,
-  category: text,
+  category: text.optional(),
   tags: z.array(text).min(1),
   series: text.optional(),
   published: z.iso.date(),
-  cover: id,
+  cover: id.optional(),
   featured: z.boolean().default(false),
   assets: z.array(z.strictObject({
     id,
@@ -23,7 +30,7 @@ export const bookSpec = z.strictObject({
     credit: text,
     sourceUrl: url.optional(),
     position: z.string().regex(/^\d{1,3}% \d{1,3}%$/).optional(),
-  })).min(1),
+  })).default([]),
   sources: z.array(z.strictObject({
     id, title: text, publisher: text, url, year: z.number().int().optional(),
   })),
