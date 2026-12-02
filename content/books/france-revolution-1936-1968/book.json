@@ -1,0 +1,295 @@
+{
+  "id": "france-revolution-1936-1968",
+  "title": {
+    "zh": "从1936到1968：法国革命传统的现代形态"
+  },
+  "description": {
+    "zh": "从人民阵线的逆转与维希政权，到抵抗运动、战后社会共和国、冷战工运分裂、阿尔及利亚战争和五月风暴，追踪激烈群众行动、政治代表、国家权力与制度兑现的复杂关系。"
+  },
+  "series": "革命之后的法国：共和国如何成为一种社会秩序",
+  "tags": [
+    "history",
+    "social-history",
+    "institutions"
+  ],
+  "published": "2026-12-02",
+  "cover": "liberation-paris",
+  "sources": [
+    {
+      "id": "front",
+      "title": "人民阵线与共和国的社会立法（法国国民议会）",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique"
+    },
+    {
+      "id": "vichy",
+      "title": "1938—1940年：从达拉第法令到贝当全权表决（法国国民议会）",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/des-decrets-lois-du-gouvernement-daladier-au-vote-par-la-chambre-des-deputes-et-le-senat-des-pleins-pouvoirs-au-marechal-petain"
+    },
+    {
+      "id": "ordinance",
+      "title": "1944年8月9日恢复共和合法性法令（Légifrance）",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000320215/"
+    },
+    {
+      "id": "cnr",
+      "title": "全国抵抗委员会与1944年3月15日纲领（法国解放勋章博物馆）",
+      "url": "https://www.ordredelaliberation.fr/fr/lettre-dinformation-mars-2024"
+    },
+    {
+      "id": "liberation",
+      "title": "1940—1958：从一个共和国到另一个共和国（法国国民议会）",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1940-1958-d-une-republique-a-l-autre"
+    },
+    {
+      "id": "social-security",
+      "title": "社会保障的诞生（法国国家医疗保险博物馆）",
+      "url": "https://www.musee-assurance-maladie.fr/salle/la-naissance-de-la-securite-sociale"
+    },
+    {
+      "id": "economic-tyranny",
+      "title": "‘Economic Tyranny’ and Public Anger in France, 1945–1947",
+      "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/economic-tyranny-and-public-anger-in-france-19451947/4FB7CC320290C4168F1A0546ABEBF3C9"
+    },
+    {
+      "id": "communist-exclusion",
+      "title": "Léo Rosell, L’exclusion des ministres communistes du gouvernement en mai 1947",
+      "url": "https://tristan.ube.fr/CGC/publications/Transversales/Exclusion_Quels_processus/L_Rosell.html"
+    },
+    {
+      "id": "schuman",
+      "title": "Workers’ Politics, the Communist Challenge, and the Schuman Plan",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/workers-politics-the-communist-challenge-and-the-schuman-plan-a-comparative-history-of-the-french-socialist-and-german-social-democratic-parties-and-the-first-treaty-for-european-integration/2E38A1B9A2695DD721855BAAE690472E"
+    },
+    {
+      "id": "insee",
+      "title": "法国统计局：1968年以来的历史统计",
+      "url": "https://www.insee.fr/fr/information/2837787"
+    },
+    {
+      "id": "social-history",
+      "title": "Michelle Zancarini-Fournel, Les luttes et les rêves（书目及目录）",
+      "url": "https://www.editionsladecouverte.fr/les_luttes_et_les_reves-9782355221149"
+    },
+    {
+      "id": "algeria",
+      "title": "阿尔及利亚战争档案（法国国家档案馆）",
+      "url": "https://www.archives-nationales.culture.gouv.fr/guerre-dalgerie"
+    },
+    {
+      "id": "october",
+      "title": "1961年10月17日六十周年纪念声明（法国总统府）",
+      "url": "https://www.elysee.fr/emmanuel-macron/2021/10/16/ceremonie-de-commemoration-des-60-ans-du-17-octobre-1961"
+    },
+    {
+      "id": "constitution",
+      "title": "第五共和国宪法（法国总统府）",
+      "url": "https://www.elysee.fr/la-presidence/la-constitution-de-la-cinquieme-republique"
+    },
+    {
+      "id": "1958-archives",
+      "title": "1958年：从一个共和国到另一个共和国（法国国家档案馆）",
+      "url": "https://www.archives-nationales.culture.gouv.fr/dossiers-thematiques/1958-dune-republique-lautre"
+    },
+    {
+      "id": "investiture",
+      "title": "戴高乐1958年6月1日议会讲话（法国国民议会）",
+      "url": "https://www.assemblee-nationale.fr/histoire/de_gaulle.asp"
+    },
+    {
+      "id": "assembly-history",
+      "title": "法国国民议会历史",
+      "url": "https://www.assemblee-nationale.fr/histoire/7da.asp"
+    },
+    {
+      "id": "may-cnrs",
+      "title": "1968: a Turning Point in History?（CNRS，访谈米歇尔·赞卡里尼-富内尔）",
+      "url": "https://news.cnrs.fr/articles/1968-a-turning-point-in-history"
+    },
+    {
+      "id": "may-history",
+      "title": "Philippe Artières、Michelle Zancarini-Fournel 编，68, une histoire collective (1962–1981)（书目及目录）",
+      "url": "https://www.editionsladecouverte.fr/68_une_histoire_collective_1962_1981-9782348040443"
+    },
+    {
+      "id": "may-scholarship",
+      "title": "A Revival of Labor and Social Protest Research in France: Recent Scholarship on May 1968",
+      "url": "https://www.cambridge.org/core/journals/international-labor-and-working-class-history/article/abs/revival-of-labor-and-social-protest-research-in-france-recent-scholarship-on-may-1968/9F4F238962F20642781A090665F28152"
+    },
+    {
+      "id": "may-europe",
+      "title": "May 1968 and the Origins of the Single Currency: A Connected History of European Integration",
+      "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/may-1968-and-the-origins-of-the-single-currency-a-connected-history-of-european-integration/7860E298C7798903EF23F61BB193AA83"
+    },
+    {
+      "id": "assembly-election",
+      "title": "第五共和国历届议会及1968年6月选举结果（法国国民议会）",
+      "url": "https://www.assemblee-nationale.fr/histoire/leg5repnew.asp"
+    }
+  ],
+  "assets": [
+    {
+      "id": "paid-leave-law",
+      "file": "media/paid-leave-law.jpg",
+      "alt": {
+        "zh": "1936年带薪休假法律档案首页"
+      },
+      "caption": {
+        "zh": "1936年6月20日带薪休假法首页。它记录的是共和国将劳动者的休息时间转为法定权利的具体过程。"
+      },
+      "credit": "法国政府，法国国家档案馆 Archim；公版。https://commons.wikimedia.org/wiki/File:Loi_du_20_juin_1936,_p1.jpg"
+    },
+    {
+      "id": "liberation-paris",
+      "file": "media/liberation-paris.jpg",
+      "alt": {
+        "zh": "1944年巴黎解放后香榭丽舍大道上的群众与解放部队"
+      },
+      "caption": {
+        "zh": "1944年8月26日巴黎解放庆祝场景，群众在香榭丽舍大道迎接法国解放部队。"
+      },
+      "credit": "Jack Downey / U.S. Office of War Information，美国国会图书馆 fsac.1a55001；公版。https://commons.wikimedia.org/wiki/File:Paris1944.jpg"
+    },
+    {
+      "id": "sorbonne-leaflet",
+      "file": "media/sorbonne-leaflet.jpg",
+      "alt": {
+        "zh": "1968年5月16日索邦大学占领委员会传单的档案照片"
+      },
+      "caption": {
+        "zh": "索邦大学占领委员会1968年5月16日传单。它是运动中独立政治表达的原始材料，而非全体学生共同宣言。"
+      },
+      "credit": "Jean-Pierre Dalbéra 摄于2013年；CC BY 2.0，缩放。https://creativecommons.org/licenses/by/2.0/ ; https://commons.wikimedia.org/wiki/File:L%27occupation_de_la_Sorbonne_en_Mai_1968_(8963546374).jpg"
+    },
+    {
+      "id": "edf-poster",
+      "file": "media/edf-poster.jpg",
+      "alt": {
+        "zh": "1968年号召声援法国电力部门罢工的法文海报"
+      },
+      "caption": {
+        "zh": "五月运动中的电力部门罢工声援海报，显示行业性冲突如何通过公开传播成为社会团结议题。"
+      },
+      "credit": "作者未识别，法国国家图书馆 ENTQB-1 (1968/18)-FT6，Wikimedia Commons 标注 CC0 1.0；缩放。https://commons.wikimedia.org/wiki/File:Mai_1968._Soutien_populaire_de_la_gr%C3%A8ve_de_l%27EDF_(affiche_texte)_affiche,_non_identifi%C3%A9.jpg"
+    },
+    {
+      "id": "struggle-continues",
+      "file": "media/struggle-continues.jpg",
+      "alt": {
+        "zh": "1968年人民工场海报，文字为我们的斗争仍在继续"
+      },
+      "caption": {
+        "zh": "1968年人民工场海报《我们的斗争仍在继续》，保存了运动并未把一次谈判或选举视为全部终点的政治语言。"
+      },
+      "credit": "Atelier populaire，作者未识别；法国国家图书馆，Wikimedia Commons 标注 CC0 1.0；缩放。https://commons.wikimedia.org/wiki/File:Mai_1968._Notre_lutte_continue,_Atelier_populaire_affiche,_non_identifi%C3%A9.jpg"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "rupture-and-liberation",
+      "title": {
+        "zh": "从人民阵线到解放：共和国的死亡与重建"
+      },
+      "description": "1938年的逆转、维希、抵抗运动与共和合法性的恢复。",
+      "sources": [
+        "front",
+        "vichy",
+        "ordinance",
+        "cnr",
+        "liberation",
+        "social-security"
+      ],
+      "figures": [
+        {
+          "block": "front-inheritance",
+          "asset": "paid-leave-law"
+        },
+        {
+          "block": "liberation",
+          "asset": "liberation-paris"
+        }
+      ]
+    },
+    {
+      "id": "social-republic-and-cold-war",
+      "title": {
+        "zh": "社会共和国的建造与1947年的决裂"
+      },
+      "description": "战后社会保障、公共企业、共产党参政、工会冲突与冷战分裂。",
+      "sources": [
+        "cnr",
+        "social-security",
+        "liberation",
+        "economic-tyranny",
+        "communist-exclusion",
+        "schuman",
+        "insee",
+        "social-history"
+      ]
+    },
+    {
+      "id": "algeria-and-fifth-republic",
+      "title": {
+        "zh": "1958年：共和国内部为何仍会发生制度断裂"
+      },
+      "description": "殖民秩序、阿尔及利亚战争、第四共和国危机与新宪法。",
+      "sources": [
+        "algeria",
+        "october",
+        "constitution",
+        "1958-archives",
+        "investiture",
+        "assembly-history",
+        "social-history"
+      ]
+    },
+    {
+      "id": "may-june-1968",
+      "title": {
+        "zh": "1968年：从大学、工厂到全国社会的危机"
+      },
+      "description": "青年与工人运动如何扩散，组织与基层之间为何存在分歧。",
+      "sources": [
+        "may-cnrs",
+        "may-history",
+        "may-scholarship",
+        "may-europe",
+        "insee",
+        "social-history",
+        "assembly-election"
+      ],
+      "figures": [
+        {
+          "block": "students-and-workers",
+          "asset": "sorbonne-leaflet"
+        },
+        {
+          "block": "everyday-strike",
+          "asset": "edf-poster"
+        }
+      ]
+    },
+    {
+      "id": "grenelle-and-after",
+      "title": {
+        "zh": "格勒内勒之后：为什么政治危机回到选票"
+      },
+      "description": "谈判、基层拒绝、选举反转、改革余波及1936—1968的制度比较。",
+      "sources": [
+        "may-cnrs",
+        "may-history",
+        "may-europe",
+        "assembly-election",
+        "constitution",
+        "social-history",
+        "may-scholarship",
+        "front"
+      ],
+      "figures": [
+        {
+          "block": "after-the-election",
+          "asset": "struggle-continues"
+        }
+      ]
+    }
+  ]
+}
