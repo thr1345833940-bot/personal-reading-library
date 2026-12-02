@@ -1,0 +1,178 @@
+{
+  "id": "dreyfus-affair-republican-left",
+  "title": {
+    "zh": "德雷福斯事件如何改变法国左右派"
+  },
+  "description": {
+    "zh": "从一场军事冤案出发，追踪新闻、司法、军队、民族主义与社会主义之间的冲突，理解法国左翼如何重新认识个人权利与共和国，及右翼政治如何发生重组。"
+  },
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "series": "革命之后的法国 · 独立专题",
+  "published": "2026-12-03",
+  "cover": "jaccuse",
+  "assets": [
+    {
+      "id": "portrait",
+      "file": "media/portrait.jpg",
+      "alt": {
+        "zh": "德雷福斯军装肖像"
+      },
+      "caption": {
+        "zh": "约1894年的德雷福斯。其职业军官身份体现了革命后法国公民平等的制度成果，也使案件中的身份歧视格外尖锐。"
+      },
+      "credit": "Aron Gerschel（约1894），Wikimedia Commons，公版：https://commons.wikimedia.org/wiki/File:Alfred_Dreyfus_(1859-1935)_-_photo_originale.jpg"
+    },
+    {
+      "id": "degradation",
+      "file": "media/degradation.jpg",
+      "alt": {
+        "zh": "《小日报》画刊封面绘制的公开降级场面"
+      },
+      "caption": {
+        "zh": "1895年1月13日，亨利·迈耶绘制的《小日报》画刊封面以叛徒为题表现降级仪式。此图是当时媒体定罪叙事的史料，而非中立记录。"
+      },
+      "credit": "Henri Meyer（1895），法国国家图书馆 Gallica / Wikimedia Commons，公版：https://commons.wikimedia.org/wiki/File:Degradation_alfred_dreyfus.jpg"
+    },
+    {
+      "id": "jaccuse",
+      "file": "media/jaccuse.jpg",
+      "alt": {
+        "zh": "1898年1月13日《曙光报》头版《我控诉……！》"
+      },
+      "caption": {
+        "zh": "左拉在《曙光报》刊登致共和国总统的公开信，主动将军事司法争议带入公开政治与司法空间。"
+      },
+      "credit": "《曙光报》1898年1月13日，Wikimedia Commons，公版：https://commons.wikimedia.org/wiki/File:J%E2%80%99accuse.jpg"
+    },
+    {
+      "id": "rennes",
+      "file": "media/rennes.jpg",
+      "alt": {
+        "zh": "1899年雷恩军事法庭开庭时的照片"
+      },
+      "caption": {
+        "zh": "1899年8月7日雷恩军事法庭重审开庭。该照片曾被误标为1906年平反现场；此处采用修正后的时间与场景。"
+      },
+      "credit": "Valerian Gribayedoff（1899），Wikimedia Commons，公版：https://commons.wikimedia.org/wiki/File:Alfred_Dreyfus_Rennes_Trial_opening_session_1899-08-07.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "justice",
+      "title": "法国司法部：德雷福斯事件",
+      "publisher": "Ministère de la Justice",
+      "url": "https://www.justice.gouv.fr/actualites/actualite/laffaire-dreyfus"
+    },
+    {
+      "id": "assembly",
+      "title": "法国国民议会：1894—1906年德雷福斯事件",
+      "publisher": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/l-affaire-dreyfus"
+    },
+    {
+      "id": "ldh",
+      "title": "法国人权联盟简史",
+      "publisher": "Ligue des droits de l'Homme",
+      "url": "https://www.ldh-france.org/Histoire-de-la-Ligue-des-droits-de/"
+    },
+    {
+      "id": "guesde-study",
+      "title": "Jules Guesde, le combat manqué",
+      "publisher": "Persée",
+      "url": "https://www.persee.fr/doc/mcm_1146-1225_1993_num_11_1_1079"
+    },
+    {
+      "id": "jaures",
+      "title": "Jean Jaurès：《两种方法》（1900年11月26日）",
+      "publisher": "Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Les_Deux_M%C3%A9thodes_%28Jaur%C3%A8s%29"
+    },
+    {
+      "id": "guesde",
+      "title": "Jules Guesde：《两种方法》辩论发言",
+      "publisher": "Marxists Internet Archive",
+      "url": "https://www.marxists.org/francais/guesde/works/1900/11/guesde_19001126.htm"
+    },
+    {
+      "id": "foundation",
+      "title": "饶勒斯与盖德：两种方法",
+      "publisher": "Fondation Jean-Jaurès",
+      "url": "https://www.jean-jaures.org/videos-podcasts/jaures-et-guesde-les-deux-methodes/"
+    },
+    {
+      "id": "army",
+      "title": "La République devant l’armée : Les ministres de la Guerre pendant l’affaire Dreyfus (1894–1899)",
+      "publisher": "Éditions de la Sorbonne",
+      "url": "https://books.openedition.org/psorbonne/62047?lang=fr"
+    },
+    {
+      "id": "defense",
+      "title": "Vincent Duclert：La Défense républicaine I : juin 1899",
+      "publisher": "Esprit",
+      "url": "https://esprit.presse.fr/actualites/vincent-duclert/la-defense-republicaine-i-juin-1899-45422"
+    },
+    {
+      "id": "bio",
+      "title": "法国国民议会：让·饶勒斯生平",
+      "publisher": "Assemblée nationale",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/1914-1918/hommage-a-jean-jaures/elements-biographiques/biographie"
+    },
+    {
+      "id": "sorel",
+      "title": "Against the Caesarist Crowd: Georges Sorel's Early Democratic Socialism during the Dreyfus Affair",
+      "publisher": "Modern Intellectual History",
+      "url": "https://www.cambridge.org/core/journals/modern-intellectual-history/article/against-the-caesarist-crowd-georges-sorels-early-democratic-socialism-during-the-dreyfus-affair/F5411F0876E9C95F735CDC84FDA944E6"
+    },
+    {
+      "id": "republic",
+      "title": "第三共和国历史条目",
+      "publisher": "Larousse",
+      "url": "https://www.larousse.fr/archives/grande-encyclopedie/page/11665"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "从军事冤案到共和政治的重组"
+      },
+      "description": "1894—1906年的德雷福斯事件及其思想与制度后果。",
+      "sources": [
+        "justice",
+        "assembly",
+        "ldh",
+        "guesde-study",
+        "jaures",
+        "guesde",
+        "foundation",
+        "army",
+        "defense",
+        "bio",
+        "sorel",
+        "republic"
+      ],
+      "figures": [
+        {
+          "block": "captain",
+          "asset": "portrait"
+        },
+        {
+          "block": "first-trial",
+          "asset": "degradation"
+        },
+        {
+          "block": "zola",
+          "asset": "jaccuse"
+        },
+        {
+          "block": "renne",
+          "asset": "rennes"
+        }
+      ]
+    }
+  ]
+}
