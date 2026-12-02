@@ -1,0 +1,12 @@
+{
+  "source": {
+    "from-inflation": "6529d0189ba9d2180df6dc7da45c2c5735a54e7a0bd0e771d9ea1692d54f8ea4",
+    "dodge-policy": "a6f2770de18f73495eb40ad632d19aa29983b9364f3c708113bd57e8c56fdde3",
+    "workers-1949": "6e55bc51a54fb5ae32d687483be26a8ff9e528324f9172ce75a4985641d129d6",
+    "public-cuts": "df4c984e176748682a339948c8fede09fa38374d050e8cbfac09cb4dc7fec3ae",
+    "prices-vs-jobs": "86f958d59799ea6fd6af07a48c58cb5c74ede77eb748364edcfc47763ec8e292",
+    "exchange-rate": "85042e27c4c75495810f9a1fb7986ef3ab1a1cfb3b4bde96672d0fd21d5968c4",
+    "taxes-1950": "3fbc63f76b8146e242f5a077727d38a9c9701e74580336efeed75bce089e6355"
+  },
+  "context": {}
+}

@@ -1,0 +1,12 @@
+{
+  "source": {
+    "opening": "75d50e60b12c8c5ca129f032cad06809f944f26d5d6c275cf9c1de3997469631",
+    "before-transfer": "25c14b0d53e7572eb3e4589c3a085ed0f8ae763614837ef4e7610e3f98e1d61b",
+    "handout": "52ac19a6fda4d72e6bd75ed7917fe4cab20829adb9b20d4a3fac54bd4df08948",
+    "committee": "97576bcd9b2ace57227818609516cf6ca02204a147f07328ad0b2d9dc5f7592e",
+    "ceremony": "ab12f3918e8d9f44608396319e251c075d8b429db57421e31df57b667c2bf15d",
+    "resistance": "900fb52aade4fb494f75c206271982a6292a41ed87e816f43d24c3061e2aba2a",
+    "after-reform": "0876c8c72d94c93e212050cea32a6f2f790fad26215358a3f38156b3f90e5484"
+  },
+  "context": {}
+}

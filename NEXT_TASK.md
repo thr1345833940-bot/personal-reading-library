@@ -1,8 +1,43 @@
 # 下一项任务
 
-## 发布流程验收
+## 已上架文章日译补齐（已完成）
 
-完成 `publish` → `main` 的首批正式上架：在 `publish` 连续提交至少两次纯稿变更，确认不会触发 Pages；准备完成后一次性更新 `main`，核对只进行一轮正式网页构建、部署与线上正文/图片验证。随后手动运行一次 `Build EPUB`，分别验证单本选择和 `all` 的 EPUBCheck、`epub-latest` Release 覆盖更新，以及首次生成后书籍页出现持久下载入口。
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。24本已完整补齐；原缺译的74章、737个语义区块均已完成日译，剩余翻译任务为0。中文保持为母版；新建的 ja.md 沿用全部稳定区块 ID，书名、简介、章节名、图片替代文本和图注均补齐日文；来源原文与共享来源 ID 保持不变。所有翻译已登记区块源版本并通过 `pnpm content:check`。
+
+### 已完成
+
+- state-war-itinerant-performers/who-can-move：《谁能继续移动：战争、国家与流动艺人的断裂》，20个区块。
+- circus-children/children-on-the-road：《马戏里的孩子：保护、训练、自由与退出权》，17个区块。
+- circus-village-japan/moving-village：《帐篷村：1980年代日本的移动马戏生活》，14个区块。
+- postwar-japan-former-nobility（7章）：《贵族消失之后：日本旧华族的生活重组》，41个区块。
+- living-traditions/how-traditions-grow：《还会自己生长的传统：什么让一种表演艺术真正活着》，14个区块。
+- postwar-japan-stabilization（6章）：《稳定的形成：1949—1952年的日本》，41个区块。
+- postwar-japan-conservatism/main：《保守社会怎样接受民主化》，17个区块。
+- goose-society-and-migration/main：《大雁的社会：家庭、城市、迁徙与跨物种关系》，20个区块。
+- postwar-japan-collapse-and-survival（7章）：《崩溃之后：1945—1947年的日本》，49个区块。
+- france-popular-front-1920-1938（5章）：《不夺取国家的革命：人民阵线与1936年的法国》，34个区块。
+- itinerant-performers-china/lives-and-narratives：《被整理过的人生：中国流动艺人与一种时代叙事》，18个区块。
+- railroad-circus-city/city-in-a-day：《每天建一座城市：铁路时代的大马戏》，18个区块。
+- france-great-war-republic/main：《祖国、阶级与牺牲：第一次世界大战怎样改变法国》，24个区块。
+- france-republic-monarchy/main：《共和国怎样战胜国王，又怎样吸收保守主义》，21个区块。
+- france-suffrage-revolution-1848-1871/main：《普选如何改变革命——从二月革命到巴黎公社》，21个区块。
+- french-revolutionary-syndicalism/main：《共和国中的革命者：法国工人社会与革命工团主义》，24个区块。
+- ghq-inside/main：《在GHQ内部：改革者的理想、工作与分歧》，20个区块。
+- ghq-official-view/main：《GHQ眼中的日本：调查、政策与官方自我评价》，25个区块。
+- mobile-theatres/three-mobile-worlds：《移动的剧场：马达加斯加、爪哇与加纳的三种表演社会》，20个区块。
+- postwar-japan-education-children（8章）：《贫困年代的新学校：战后日本儿童的教育与文化》，69个区块。
+- postwar-japan-food（6章）：《从饥饿到饱食：战后日本的粮食与餐桌》，50个区块。
+- postwar-japan-land-reform（7章）：《没有内战的土地革命：日本农地改革及其社会冲突》，49个区块。
+- postwar-japan-rights-revolution（6章）：《重新分配权利：1947—1949年的日本社会革命》，59个区块。
+- postwar-rights-in-practice（7章）：《普通人怎样用上新权利》，52个区块。
+
+24本完整译文共737个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。全书目审计确认没有缺失日文正文、书名、简介、章节标题、图片替代文本或图注。commit `d5cd89f` 已快进至 main。GitHub Actions #30 的单元测试、生产构建、端到端测试、Pages 部署和发布后章节/图片/EPUB 资源核对均通过。
+
+本任务未生成朗读音频或 EPUB。新增文章仍按现有流程由内容校验和 CI 固定构建后出版；EPUB 按需单独生成。
+
+## 发布流程验收（网页发布已完成）
+
+已完成 `publish` → `main` 的正式上架链路验证：多次纯稿提交留在 `publish`，快进 `main` 后触发 Pages；Actions #30 的构建、部署和线上资源验证全部通过。EPUB 仍由 `Build EPUB` 单独触发；本任务未要求生成 EPUB，因此单本与 all 模式的 EPUBCheck、Release 覆盖更新待独立验收。
 
 ## 验收真机与微信读书
 

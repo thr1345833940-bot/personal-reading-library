@@ -1,0 +1,269 @@
+{
+  "id": "goose-society-and-migration",
+  "title": {
+    "zh": "大雁的社会：家庭、城市、迁徙与跨物种关系",
+    "ja": "ガン類の社会：家族、都市、渡り、種を越える関係"
+  },
+  "description": {
+    "zh": "从灰雁家庭的社会支持，到城市加拿大雁的越冬策略，再到瑞典濒危雁类的跨物种抚养工程，探究动物的社会关系如何塑造生存知识、行为传统与物种边界。",
+    "ja": "ハイイロガンの家族による社会的支援、都市のカナダガンがとる越冬戦略、スウェーデンの絶滅危惧ガン類をめぐる異種間の養育事業をたどり、社会関係が生存の知識、行動の伝統、種の境界をどう形づくるかを考える。"
+  },
+  "tags": [
+    "natural-science",
+    "cities",
+    "climate"
+  ],
+  "published": "2026-12-03",
+  "cover": "urban-canada",
+  "assets": [
+    {
+      "id": "greylag-family",
+      "file": "media/greylag-family.jpg",
+      "alt": {
+        "zh": "一只成年灰雁带着四只幼雁在水面上游动",
+        "ja": "水面を泳ぐ成鳥のハイイロガンと4羽の幼鳥"
+      },
+      "caption": {
+        "zh": "2015年5月24日，英国设得兰群岛安斯特岛的灰雁和幼雁。早成性幼雁虽能自行活动，仍在亲鸟附近生活。",
+        "ja": "2015年5月24日、英国シェトランド諸島アンスト島のハイイロガンと幼鳥。早成性の幼鳥は自力で動けるようになっても、親鳥の近くで過ごす。"
+      },
+      "credit": "Mike Pennington / Geograph，CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/；原图：https://commons.wikimedia.org/wiki/File:Greylag_Goose_(Anser_anser)_with_goslings,_Clugan_-_geograph.org.uk_-_4490700.jpg"
+    },
+    {
+      "id": "urban-canada",
+      "file": "media/urban-canada.jpg",
+      "alt": {
+        "zh": "城市公园池边，两只成年加拿大雁与一群较大的幼雁",
+        "ja": "都市公園の池のほとりにいる2羽の成鳥カナダガンと、成長した幼鳥の群れ"
+      },
+      "caption": {
+        "zh": "2023年5月30日，英国赫尔东公园的加拿大雁家庭。这里是人类休闲空间，也是雁类的繁殖与育幼环境。",
+        "ja": "2023年5月30日、英国ハルのイースト・パークにいるカナダガンの家族。ここは人々が余暇を過ごす場所であると同時に、ガン類が繁殖し、幼鳥を育てる環境でもある。"
+      },
+      "credit": "Bernard Sharp / Geograph，CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/；原图：https://www.geograph.org.uk/photo/7498291"
+    },
+    {
+      "id": "lesser-white-fronted",
+      "file": "media/lesser-white-fronted.jpg",
+      "alt": {
+        "zh": "一只具有白色额斑、黄色眼圈和橙色脚的小白额雁",
+        "ja": "白い額の斑紋、黄色いアイリング、橙色の脚を持つサカツラガン"
+      },
+      "caption": {
+        "zh": "小白额雁（Anser erythropus）。成年个体的白额和黄色眼圈是识别特征；照片并非瑞典项目中的特定放归个体。",
+        "ja": "サカツラガン（Anser erythropus）。成鳥の白い額と黄色いアイリングが識別の特徴。スウェーデンの事業で放鳥された特定の個体ではない。"
+      },
+      "credit": "BS Thurner Hof，2018 年 Archaeodontosaurus 修订版，CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/；原图：https://commons.wikimedia.org/wiki/File:Anser_erythropus.jpg"
+    },
+    {
+      "id": "barnacle",
+      "file": "media/barnacle.jpg",
+      "alt": {
+        "zh": "白颊黑雁在水面展开翅膀，黑颈与白脸清晰可见",
+        "ja": "水面で翼を広げるカオジロガン。黒い首と白い顔がはっきり見える"
+      },
+      "caption": {
+        "zh": "白颊黑雁（Branta leucopsis）在斯瓦尔巴群岛 Adventfjord 一带换羽期间洗浴。它与小白额雁分属不同属，却可承担其养亲角色。非瑞典项目的特定个体。",
+        "ja": "スヴァールバル諸島アドヴェントフィヨルド周辺で、換羽中に水浴びをするカオジロガン（Branta leucopsis）。サカツラガンとは別属だが、その養親となることがある。スウェーデンの事業に参加した特定の個体ではない。"
+      },
+      "credit": "Andreas Weith / Wikimedia Commons，CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/；原图：https://commons.wikimedia.org/wiki/File:Barnacle_goose_(Branta_leucopsis).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "support",
+      "title": "Active and passive social support in families of greylag geese (Anser anser)",
+      "publisher": "Behaviour",
+      "year": 2005,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3188404/"
+    },
+    {
+      "id": "reunion",
+      "title": "Benefits of family reunions: Social support in secondary greylag goose families",
+      "publisher": "Hormones and Behavior",
+      "year": 2009,
+      "url": "https://doi.org/10.1016/j.yhbeh.2008.09.006"
+    },
+    {
+      "id": "heart",
+      "title": "Heart rate modulation in bystanding geese watching social and non-social events",
+      "publisher": "Proceedings of the Royal Society B",
+      "year": 2008,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2602813/"
+    },
+    {
+      "id": "gang",
+      "title": "Gang Brooding in Canada Geese: Role of Parental Condition and Experience",
+      "publisher": "The Condor",
+      "year": 2009,
+      "url": "https://academic.oup.com/condor/article/111/2/276/5152394"
+    },
+    {
+      "id": "stuttgart",
+      "title": "Factors limiting reproductive success in urban Greylag Geese (Anser anser)",
+      "publisher": "PeerJ",
+      "year": 2022,
+      "url": "https://doi.org/10.7717/peerj.13685"
+    },
+    {
+      "id": "drd4",
+      "title": "DRD4 allele frequencies in greylag geese vary between urban and rural sites",
+      "publisher": "Ecology and Evolution",
+      "year": 2023,
+      "url": "https://doi.org/10.1002/ece3.9811"
+    },
+    {
+      "id": "chicago",
+      "title": "Survival and habitat selection of Canada Geese during autumn and winter in metropolitan Chicago, USA",
+      "publisher": "The Condor",
+      "year": 2017,
+      "url": "https://academic.oup.com/condor/article/119/4/787/5152931"
+    },
+    {
+      "id": "arakawa",
+      "title": "感潮域における都市河川の水・熱輸送特性と下水処理水が河川水温に与える影響",
+      "publisher": "水文・水資源学会誌",
+      "year": 2007,
+      "url": "https://www.jstage.jst.go.jp/article/jjshwr/20/4/20_4_291/_article/-char/ja/"
+    },
+    {
+      "id": "vancouver",
+      "title": "Canada geese",
+      "publisher": "City of Vancouver",
+      "url": "https://vancouver.ca/parks-recreation-culture/canada-geese.aspx"
+    },
+    {
+      "id": "canada",
+      "title": "Canada Geese: frequently asked questions",
+      "publisher": "Environment and Climate Change Canada",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/migratory-bird-conservation/managing-conflicts/frequently-asked-questions.html"
+    },
+    {
+      "id": "vflight",
+      "title": "Goose parents lead migration V",
+      "publisher": "Journal of Avian Biology",
+      "year": 2020,
+      "url": "https://doi.org/10.1111/jav.02392"
+    },
+    {
+      "id": "denmark",
+      "title": "GPS-tracking reveals winter short-stopping and large differences in individual migratory distance among Greylag Geese (Anser anser) breeding in Denmark",
+      "publisher": "Ornis Fennica",
+      "year": 2024,
+      "url": "https://pure.au.dk/portal/en/publications/gps-tracking-reveals-winter-short-stopping-and-large-differences-/"
+    },
+    {
+      "id": "winter-strategy",
+      "title": "Highly dynamic wintering strategies in migratory geese: Coping with environmental change",
+      "publisher": "Global Change Biology",
+      "year": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6032841/"
+    },
+    {
+      "id": "barnacle",
+      "title": "Long-distance dispersal is asymmetrical with respect to age, sex and breeding latitude in a long-lived monogamous bird",
+      "publisher": "Journal of Animal Ecology",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/1365-2656.70133"
+    },
+    {
+      "id": "novaya",
+      "title": "Rapid formation of new migration route and breeding area by Arctic geese",
+      "publisher": "Current Biology",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36863340/"
+    },
+    {
+      "id": "ungulate",
+      "title": "Is ungulate migration culturally transmitted? Evidence of social learning from translocated animals",
+      "publisher": "Science",
+      "year": 2018,
+      "url": "https://doi.org/10.1126/science.aau6835"
+    },
+    {
+      "id": "release",
+      "title": "Reinforcement of an endangered goose population: the effect of age and interspecific fostering on survival of released birds",
+      "publisher": "Restoration Ecology",
+      "year": 2024,
+      "url": "https://doi.org/10.1111/rec.14286"
+    },
+    {
+      "id": "hybrid-project",
+      "title": "Use of foster parents in species conservation may cause conflicting objectives: hybridization between Lesser White-fronted Goose Anser erythropus and Barnacle Goose Branta leucopsis",
+      "publisher": "Ornis Svecica",
+      "year": 2021,
+      "url": "https://doi.org/10.34080/os.v31.22430"
+    },
+    {
+      "id": "fabricius",
+      "title": "Interspecific Mate Choice Following Cross-fostering in a Mixed Colony of Greylag Geese and Canada Geese",
+      "publisher": "Ethology",
+      "year": 1991,
+      "url": "https://doi.org/10.1111/j.1439-0310.1991.tb00283.x"
+    },
+    {
+      "id": "hybrid-review",
+      "title": "Hybridization in geese: a review",
+      "publisher": "Frontiers in Zoology",
+      "year": 2016,
+      "url": "https://doi.org/10.1186/s12983-016-0153-1"
+    },
+    {
+      "id": "cms",
+      "title": "Animal Culture and Social Learning",
+      "publisher": "Convention on the Conservation of Migratory Species of Wild Animals",
+      "url": "https://www.cms.int/conservation-priorities/conservation-needs/animal-culture-and-social-learning"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "从家庭联盟到迁徙文化",
+        "ja": "家族の連携から渡りの文化まで"
+      },
+      "description": "以长期观察、定位追踪与交叉抚养实验揭示雁类的社会性及其生态意义。",
+      "sources": [
+        "support",
+        "reunion",
+        "heart",
+        "gang",
+        "stuttgart",
+        "drd4",
+        "chicago",
+        "arakawa",
+        "vancouver",
+        "canada",
+        "vflight",
+        "denmark",
+        "winter-strategy",
+        "barnacle",
+        "novaya",
+        "ungulate",
+        "release",
+        "hybrid-project",
+        "fabricius",
+        "hybrid-review",
+        "cms"
+      ],
+      "figures": [
+        {
+          "block": "family",
+          "asset": "greylag-family"
+        },
+        {
+          "block": "urban",
+          "asset": "urban-canada"
+        },
+        {
+          "block": "foster",
+          "asset": "lesser-white-fronted"
+        },
+        {
+          "block": "foster",
+          "asset": "barnacle"
+        }
+      ]
+    }
+  ]
+}

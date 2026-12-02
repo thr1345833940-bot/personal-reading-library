@@ -1,10 +1,12 @@
 {
   "id": "france-great-war-republic",
   "title": {
-    "zh": "祖国、阶级与牺牲：第一次世界大战怎样改变法国"
+    "zh": "祖国、阶级与牺牲：第一次世界大战怎样改变法国",
+    "ja": "祖国、階級、犠牲――第一次世界大戦はいかにフランスを変えたか"
   },
   "description": {
-    "zh": "从1914年的神圣联合、战时工人与士兵的抗争，到退伍军人、国家赔偿和战间期和平主义，追踪法国共和国与民族共同体的相互改造。"
+    "zh": "从1914年的神圣联合、战时工人与士兵的抗争，到退伍军人、国家赔偿和战间期和平主义，追踪法国共和国与民族共同体的相互改造。",
+    "ja": "1914年の神聖連合、戦時労働者と兵士の抗議から、退役軍人、国家補償、戦間期の平和主義までをたどり、フランス共和国と民族共同体が互いをどう変えたかを考える。"
   },
   "tags": [
     "history",
@@ -201,7 +203,8 @@
     {
       "id": "main",
       "title": {
-        "zh": "共和国与民族共同体的压力测试"
+        "zh": "共和国与民族共同体的压力测试",
+        "ja": "共和国と民族共同体の試練"
       },
       "description": "1914—1920年代，法国如何在总体战中重新理解国家、阶级、义务与社会权利。",
       "sources": [
@@ -275,10 +278,12 @@
       "id": "departure",
       "file": "media/departure.webp",
       "alt": {
-        "zh": "巴黎东站外的动员人群"
+        "zh": "巴黎东站外的动员人群",
+        "ja": "パリ東駅前に集まる動員時の人々。"
       },
       "caption": {
-        "zh": "1914年8月3日，动员期间的巴黎东站。新闻照片记录公共场所中的战争动员，但人群表情并不能直接证明全体法国人热衷战争。"
+        "zh": "1914年8月3日，动员期间的巴黎东站。新闻照片记录公共场所中的战争动员，但人群表情并不能直接证明全体法国人热衷战争。",
+        "ja": "1914年8月3日、動員中のパリ東駅。報道写真は公共空間での戦時動員を記録するが、群衆の表情だけでフランス人全体が戦争を熱望したと証明することはできない。"
       },
       "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mobilisation_08-1914.jpg"
     },
@@ -286,10 +291,12 @@
       "id": "jaures-rally",
       "file": "media/jaures-rally.webp",
       "alt": {
-        "zh": "饶勒斯在群众集会中演说"
+        "zh": "饶勒斯在群众集会中演说",
+        "ja": "大衆集会で演説するジャン・ジョレス。"
       },
       "caption": {
-        "zh": "1913年5月25日，饶勒斯在普雷圣热尔韦参加反对三年兵役法的示威集会。"
+        "zh": "1913年5月25日，饶勒斯在普雷圣热尔韦参加反对三年兵役法的示威集会。",
+        "ja": "1913年5月25日、ジョレスは三年兵役法に反対するデモ集会でサン＝ジェルヴェ＝プレ＝パリに立った。"
       },
       "credit": "Maurice-Louis Branger，1913，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Jean_Jaur%C3%A8s_1913.png"
     },
@@ -297,10 +304,12 @@
       "id": "mobilization-order",
       "file": "media/mobilization-order.webp",
       "alt": {
-        "zh": "巴黎街头张贴的总动员公告"
+        "zh": "巴黎街头张贴的总动员公告",
+        "ja": "パリの街頭に掲示された総動員の告知。"
       },
       "caption": {
-        "zh": "1914年8月，巴黎第八区市政机关在皇家街张贴的动员公告。国家动员通过地方行政机构进入日常生活。"
+        "zh": "1914年8月，巴黎第八区市政机关在皇家街张贴的动员公告。国家动员通过地方行政机构进入日常生活。",
+        "ja": "1914年8月、パリ8区の行政機関がロワイヤル通りに掲示した動員告知。地方行政を通じて国家動員が日常生活に入った。"
       },
       "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Affiche_de_la_mobilisation_1914.jpg"
     },
@@ -308,10 +317,12 @@
       "id": "women-workers",
       "file": "media/women-workers.webp",
       "alt": {
-        "zh": "法国军需工厂内的女性工人"
+        "zh": "法国军需工厂内的女性工人",
+        "ja": "フランスの軍需工場で働く女性たち。"
       },
       "caption": {
-        "zh": "1917年4月《国家地理》刊载的法国军需女工照片。总体战扩大了女性在工业劳动中的可见性，却没有使她们立即取得政治平等。"
+        "zh": "1917年4月《国家地理》刊载的法国军需女工照片。总体战扩大了女性在工业劳动中的可见性，却没有使她们立即取得政治平等。",
+        "ja": "1917年4月の『ナショナル・ジオグラフィック』に掲載されたフランス軍需女工の写真。総力戦は工業労働における女性の可視性を高めたが、ただちに政治的平等を実現したわけではない。"
       },
       "credit": "American Press Association／National Geographic，1917年4月，第326页，美国公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ammunition_Factory_NGM-v31-p326.jpg"
     },
@@ -319,10 +330,12 @@
       "id": "midinettes",
       "file": "media/midinettes.webp",
       "alt": {
-        "zh": "1917年巴黎服装女工罢工场面"
+        "zh": "1917年巴黎服装女工罢工场面",
+        "ja": "1917年、パリの衣料労働者によるストライキ。"
       },
       "caption": {
-        "zh": "1917年5月18日，巴黎服装女工罢工。战时生活成本和劳动条件推动了妇女自主行动。"
+        "zh": "1917年5月18日，巴黎服装女工罢工。战时生活成本和劳动条件推动了妇女自主行动。",
+        "ja": "1917年5月18日、パリの衣料女工ストライキ。戦時の生活費と労働条件が女性たちの自発的行動を促した。"
       },
       "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%2818%29_mai_1917_%28Paris%29%2C_gr%C3%A8ve_des_midinettes_%28couturi%C3%A8res%29_-_btv1b530031175.jpg"
     },
@@ -330,10 +343,12 @@
       "id": "colonial-soldiers",
       "file": "media/colonial-soldiers.webp",
       "alt": {
-        "zh": "出现在巴黎街头的塞内加尔步兵"
+        "zh": "出现在巴黎街头的塞内加尔步兵",
+        "ja": "パリの街路にいるセネガル狙撃兵。"
       },
       "caption": {
-        "zh": "1916年6月，巴黎林荫大道上的塞内加尔步兵。法国战争动员超出本土公民范围。"
+        "zh": "1916年6月，巴黎林荫大道上的塞内加尔步兵。法国战争动员超出本土公民范围。",
+        "ja": "1916年6月、パリの大通りに立つセネガル狙撃兵。フランスの戦時動員は本土の市民だけに限られなかった。"
       },
       "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:S%C3%A9n%C3%A9galais_sur_les_boulevards_-_btv1b6946549s.jpg"
     },
@@ -341,10 +356,12 @@
       "id": "wounded-veteran",
       "file": "media/wounded-veteran.webp",
       "alt": {
-        "zh": "香榭丽舍大街上出售纪念标志的伤残军人"
+        "zh": "香榭丽舍大街上出售纪念标志的伤残军人",
+        "ja": "シャンゼリゼ通りで記念バッジを売る戦傷者。"
       },
       "caption": {
-        "zh": "1919年7月14日胜利庆典期间，一名战争伤残者出售纪念标志。国家荣耀与退伍军人的谋生问题在同一场景中并存。"
+        "zh": "1919年7月14日胜利庆典期间，一名战争伤残者出售纪念标志。国家荣耀与退伍军人的谋生问题在同一场景中并存。",
+        "ja": "1919年7月14日の勝利記念式典で記念バッジを売る戦傷者。国家の栄光と復員兵の生計問題が同じ場面に並ぶ。"
       },
       "credit": "Maurice Grosclaude／ECPAD，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_mutil%C3%A9_de_guerre_14_juillet_1919.jpg"
     },
@@ -352,10 +369,12 @@
       "id": "memorial",
       "file": "media/memorial.webp",
       "alt": {
-        "zh": "敦刻尔克阵亡者纪念碑揭幕仪式"
+        "zh": "敦刻尔克阵亡者纪念碑揭幕仪式",
+        "ja": "ダンケルクの戦没者記念碑の除幕式。"
       },
       "caption": {
-        "zh": "1923年4月15日，敦刻尔克举行阵亡者纪念碑揭幕仪式。地方纪念将战争损失转化为公共记忆。"
+        "zh": "1923年4月15日，敦刻尔克举行阵亡者纪念碑揭幕仪式。地方纪念将战争损失转化为公共记忆。",
+        "ja": "1923年4月15日、ダンケルクで戦没者記念碑の除幕式が行われた。地方の追悼碑は戦争の損失を公共の記憶へ変えた。"
       },
       "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dunkerque%2C_15-4-23%2C_inauguration_du_monument_aux_morts_-_btv1b53103011c.jpg"
     }

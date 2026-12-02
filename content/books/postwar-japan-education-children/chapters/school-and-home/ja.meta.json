@@ -1,0 +1,14 @@
+{
+  "source": {
+    "lunch-not-normal": "1c610bca9ea1d1cada686ee1932eccd3600d722dab3c2ab7a98a25812ed56aa2",
+    "school-lunch-before": "3ce41473928a6bae0fcf0bd34eca1957cc2973aaadb983bfed7e860dd32dce68",
+    "meal-supply": "bd9c165dc0acdcaac4f7720a07a0f2d5f900576b5c5e2fd4ff093b436040cd16",
+    "complete-lunch": "6c298b5c3b20a58bc0127c4ea2fe279d8dba9c5421296f2db91c52b95ef254ee",
+    "milk-memory": "d8355a8ba6e548bb94318c397b9fd367fb030aaaf6a8e3c6dcb7a3ad3cbbb54b",
+    "classroom-heat": "c485a2904c1e42b899eaea5721ba7c8d51f3c5565976cdc9e1e3fc18e6488cbd",
+    "clothing-supplies": "9f682917642f7995679e92d883ffe45edf12ce1e63582f311c299cf73b037ae2",
+    "chores-and-work": "33cd7a0770a157f4165d3b1b1f1fde880dd7d2e7e1e8d248d6caddbd31cde400",
+    "outside-socialization": "e4130ed0e7163d3fabf9f4c1e36ad583068d880a4c588d87b239f3d6361c96b1"
+  },
+  "context": {}
+}

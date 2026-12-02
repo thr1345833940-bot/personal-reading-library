@@ -1,0 +1,12 @@
+{
+  "source": {
+    "opening": "0f7bc41211656d76e3a9872b3c03d39c07a4738acd77c05d491898e79aff2932",
+    "before-war-grains": "10b0e8a51c3c29b62a19af668bfda48e1dc84877454358e2fecd989cab21f045",
+    "wartime-controls": "80601dd48f390a918c71b0698b3c103416a76cc5f1420026b2f677b66c590e1c",
+    "scarcity-before-peace": "d5e400069b4cd2c164184dd1150041fae9fa35b9c2f90581ee917a55e02563a3",
+    "who-had-food": "57fe475796810f97649f18062d09971288a71502d0b8eec4952773b38a39baa1",
+    "what-hunger-meant": "b1f670768c597f03bdddf52460f775e41dbe5dd2d37e298aca0fbe4984160bd4",
+    "transition-to-ration": "aa068c96b1d976047eafe837e111811111d767be147cee3741652cf390aadb76"
+  },
+  "context": {}
+}

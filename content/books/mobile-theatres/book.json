@@ -1,10 +1,12 @@
 {
   "id": "mobile-theatres",
   "title": {
-    "zh": "移动的剧场：马达加斯加、爪哇与加纳的三种表演社会"
+    "zh": "移动的剧场：马达加斯加、爪哇与加纳的三种表演社会",
+    "ja": "移動する劇場――マダガスカル、ジャワ、ガーナの三つの上演社会"
   },
   "description": {
-    "zh": "从马达加斯加的 Hira Gasy、爪哇的 Ketoprak Tobong 到加纳 Concert Party，观察三种流动表演共同体怎样把村庄、家庭、道路和观众变成剧场，也追问传统为何有的冻结、有的仍会继续生长。"
+    "zh": "从马达加斯加的 Hira Gasy、爪哇的 Ketoprak Tobong 到加纳 Concert Party，观察三种流动表演共同体怎样把村庄、家庭、道路和观众变成剧场，也追问传统为何有的冻结、有的仍会继续生长。",
+    "ja": "マダガスカルのHira Gasy、ジャワのKetoprak Tobong、ガーナのConcert Partyから、三つの移動する上演共同体が村、家族、道路、観客をどのように劇場へ変えるのかを考える。さらに、なぜある伝統は凍結され、別の伝統は成長を続けるのかを問う。"
   },
   "tags": [
     "history",
@@ -181,7 +183,8 @@
     {
       "id": "three-mobile-worlds",
       "title": {
-        "zh": "村庄、剧场与道路"
+        "zh": "村庄、剧场与道路",
+        "ja": "村、劇場、道路"
       },
       "description": "三种流动结构如何形成不同的家庭、职业与公共文化，也如何以不同方式进入现代社会。",
       "sources": [
@@ -244,10 +247,12 @@
       "id": "hiragasy-musicians",
       "file": "media/hiragasy-musicians.jpg",
       "alt": {
-        "zh": "马达加斯加 Hira Gasy 团体的乐手在露天场地演奏鼓和小提琴，身穿红色长外套并戴草帽。"
+        "zh": "马达加斯加 Hira Gasy 团体的乐手在露天场地演奏鼓和小提琴，身穿红色长外套并戴草帽。",
+        "ja": "マダガスカルのHira Gasyの楽団員が、赤い長上着と麦わら帽子を身につけ、屋外で太鼓とバイオリンを演奏している。"
       },
       "caption": {
-        "zh": "Hira Gasy 乐手在露天场地演奏。鼓、小提琴、红色长外套与草帽共同构成这种中央高地表演的典型现场。"
+        "zh": "Hira Gasy 乐手在露天场地演奏。鼓、小提琴、红色长外套与草帽共同构成这种中央高地表演的典型现场。",
+        "ja": "屋外で演奏するHira Gasyの楽団員。太鼓、バイオリン、赤い長上着、麦わら帽子が、中央高地の芸能に典型的な光景を形づくる。"
       },
       "credit": "Rakotovaogael · CC BY-SA 4.0 · Wikimedia Commons（缩放版，未改变画面内容）"
     },
@@ -255,10 +260,12 @@
       "id": "hiragasy-singer",
       "file": "media/hiragasy-singer.jpg",
       "alt": {
-        "zh": "一名身穿粉色服装的 Hira Gasy 女性歌手在观众面前演唱，后方是穿红色长外套的团员。"
+        "zh": "一名身穿粉色服装的 Hira Gasy 女性歌手在观众面前演唱，后方是穿红色长外套的团员。",
+        "ja": "ピンク色の衣装を着たHira Gasyの女性歌手が観客の前で歌い、後方には赤い長上着を着た団員が立っている。"
       },
       "caption": {
-        "zh": "2012 年 Antananarivo 的 Hira Gasy 演出。女性歌手在前方演唱，团员和密集观众共同构成开放式公共剧场。"
+        "zh": "2012 年 Antananarivo 的 Hira Gasy 演出。女性歌手在前方演唱，团员和密集观众共同构成开放式公共剧场。",
+        "ja": "2012年、アンタナナリボでのHira Gasy公演。前方で歌う女性歌手、団員、そして大勢の観客が一体となって開かれた公共劇場を作っている。"
       },
       "credit": "Rakotovaogael · CC BY-SA 4.0 · Wikimedia Commons（缩放版，未改变画面内容）"
     },
@@ -266,10 +273,12 @@
       "id": "hiragasy-dancer",
       "file": "media/hiragasy-dancer.jpg",
       "alt": {
-        "zh": "马达加斯加 Hira Gasy 舞者在露天场地表演，身体动作占据画面主体。"
+        "zh": "马达加斯加 Hira Gasy 舞者在露天场地表演，身体动作占据画面主体。",
+        "ja": "マダガスカルのHira Gasyの踊り手が屋外で舞い、その身体の動きが画面の中心を占めている。"
       },
       "caption": {
-        "zh": "2011 年的 Hira Gasy 舞者。固定程式并不意味着固定内容，舞蹈、演说和歌曲都处在现场竞争与观众判断之中。"
+        "zh": "2011 年的 Hira Gasy 舞者。固定程式并不意味着固定内容，舞蹈、演说和歌曲都处在现场竞争与观众判断之中。",
+        "ja": "2011年のHira Gasyの踊り手。決まった演目の型が内容まで固定するわけではない。舞踊、演説、歌はその場の競争と観客の判断にさらされている。"
       },
       "credit": "Hery Zo Rakotondramanana (Saveoursmile) · CC BY-SA 2.0 · Wikimedia Commons/Flickr（缩放版，未改变画面内容）"
     },
@@ -277,10 +286,12 @@
       "id": "hiragasy-child",
       "file": "media/hiragasy-child.jpg",
       "alt": {
-        "zh": "一名 Hira Gasy 团体儿童在户外进行杂技舞蹈表演，周围有成年团员和观众。"
+        "zh": "一名 Hira Gasy 团体儿童在户外进行杂技舞蹈表演，周围有成年团员和观众。",
+        "ja": "Hira Gasyの子どもが屋外で曲芸を交えた踊りを披露し、周囲には大人の団員と観客がいる。"
       },
       "caption": {
-        "zh": "2015 年拍摄的 Hira Gasy 儿童杂技舞蹈。家庭内部的学习与随父母参加演出，至今仍是这一传统的重要传承方式。"
+        "zh": "2015 年拍摄的 Hira Gasy 儿童杂技舞蹈。家庭内部的学习与随父母参加演出，至今仍是这一传统的重要传承方式。",
+        "ja": "2015年に撮影されたHira Gasyの子どもの曲芸舞踊。家族の中で学び、親について公演に参加することは、今もこの伝統の重要な継承方法である。"
       },
       "credit": "Tolojanahary R · CC BY-SA 4.0 · Wikimedia Commons（缩放版，未改变画面内容）"
     },
@@ -288,10 +299,12 @@
       "id": "ketoprak-tobong-2009",
       "file": "media/ketoprak-tobong-2009.jpg",
       "alt": {
-        "zh": "2009 年 Kelana Bhakti Budaya Ketoprak Tobong 舞台上，两名演员站在木质布景前，一辆旧式自行车位于舞台中央。"
+        "zh": "2009 年 Kelana Bhakti Budaya Ketoprak Tobong 舞台上，两名演员站在木质布景前，一辆旧式自行车位于舞台中央。",
+        "ja": "2009年のKelana Bhakti BudayaのKetoprak Tobongの舞台。二人の俳優が木製の背景の前に立ち、舞台中央には古い自転車が置かれている。"
       },
       "caption": {
-        "zh": "2009 年 Bantul 的 Kelana Bhakti Budaya 演出。这个团体正是本文追踪的 Ketoprak Tobong 幸存案例之一。"
+        "zh": "2009 年 Bantul 的 Kelana Bhakti Budaya 演出。这个团体正是本文追踪的 Ketoprak Tobong 幸存案例之一。",
+        "ja": "2009年、BantulでのKelana Bhakti Budayaの公演。本篇が追うKetoprak Tobongの存続例の一つである。"
       },
       "credit": "dian_vasthu00 · CC BY-SA 2.0 · Wikimedia Commons/Flickr"
     },
@@ -299,10 +312,12 @@
       "id": "ketoprak-damarwulan-1953",
       "file": "media/ketoprak-damarwulan-1953.jpg",
       "alt": {
-        "zh": "1953 年日惹 Ketoprak《Damarwulan》演出黑白照片，演员在舞台布景前表演。"
+        "zh": "1953 年日惹 Ketoprak《Damarwulan》演出黑白照片，演员在舞台布景前表演。",
+        "ja": "1953年の日惹におけるKetoprak『Damarwulan』公演の白黒写真。俳優たちが舞台装置の前で演じている。"
       },
       "caption": {
-        "zh": "1953 年日惹的 Ketoprak《Damarwulan》演出，由 Radio Republik Indonesia 拍摄。它说明 Ketoprak 在二十世纪中叶已经形成成熟的舞台表演形态。"
+        "zh": "1953 年日惹的 Ketoprak《Damarwulan》演出，由 Radio Republik Indonesia 拍摄。它说明 Ketoprak 在二十世纪中叶已经形成成熟的舞台表演形态。",
+        "ja": "Radio Republik Indonesiaが撮影した、1953年の日惹におけるKetoprak『Damarwulan』公演。20世紀半ばにはKetoprakが成熟した舞台芸能の形を確立していたことを示す。"
       },
       "credit": "Radio Republik Indonesia / Ministry of Information, Republic of Indonesia · Public Domain · Wikimedia Commons"
     }

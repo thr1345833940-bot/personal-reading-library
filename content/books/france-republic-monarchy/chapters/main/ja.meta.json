@@ -1,0 +1,26 @@
+{
+  "source": {
+    "opening": "d12e142e38d2b0eaab412fc8a2c9e55c8a4cce4b2c1838f43dca6de7ff02766b",
+    "peace-election": "127042c4a2be73752e60c76ff710ded448379cbad35f0fc7845c21dd1069ddf7",
+    "commune": "61457fc3a989f2251327c93ebafae83611e276e9e4a97e9d5e1f25b2a5474650",
+    "royalist-factions": "63a6cc97bfdb93005c2d2ef98267c2bfab83df7cd1377c4ff643e69378ebc15a",
+    "restoration": "054186f2d6d0e9dddc44cb98e965f2a5db9b32b0b8a63da0e4ec22e8aec125fe",
+    "constitution": "c9d41014690a24514b64140c69d7e38420ca55ff6e23937e9dd5ba171c481c22",
+    "republicans": "b9f11238078ddec8609751be756023d5dfae84c9123f7e94e35a6104be3a77ba",
+    "may-crisis": "4eb3c4f383cb6b519fd098b6aeef840c0c5c6078b9f8bd4e74a1426ff320de92",
+    "amnesty": "d0710e879b7cdfc94264187c4f2a9461f59209afdd39f302c8f031c1090d76bc",
+    "ritual": "8a866d81ac8cdb80ac920baac9c09a6dc0d9477641ce53b57ceb6dd6cd33a2e2",
+    "schools": "3a1a9b4cc2106eadc383c5810b4dd0f2e31b250a95379b78ec7732cfb9b7233a",
+    "municipality": "80f71c86304f142b17d6b468630c0682d1e3397dc05d1a727fd962f2437e9951",
+    "public-space": "cef4cae6d2fe7cfb3c78426ebe5e4fa9607106ed824c8522405fea865cc8e892",
+    "unions": "17ad8ccb485cb362d25e7bae7e80feb92f2683a8fb8aa483361ce2e779081478",
+    "family": "92afe81d724cee6d5cdc72b9d522fbd4684341320f137327fab83041a471bb1c",
+    "empire": "0c1f4637e217057a513d9dd7fd8633cdd9648cdf3e1cab516a0287cf4a89ca1b",
+    "monarchy-decline": "f89a3e95872d6d5989cb73d703b60cba595a8f266b7ac736e1147aa04febe0b6",
+    "boulanger": "390d03adb833f59c6de262b4bf17a1dd6bf39b58b4897b1e2f8969b5c1a098d9",
+    "catholic-rally": "0f25d411d901b684087f6bd9127250bdd11a8f69a48940fd2b57857e17694b14",
+    "synthesis": "5972dccab52e8e1cc0698d61e77d824eac8e4f69371dd13246c7b2b3c364e26b",
+    "further-reading": "fed1b6f92b80bf68f9704b0403b8c225a67b276b740b05148f710650dd8289df"
+  },
+  "context": {}
+}

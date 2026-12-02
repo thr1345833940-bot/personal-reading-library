@@ -1,0 +1,25 @@
+{
+  "source": {
+    "opening": "0f822bccba7d7d914ff8b85f33e4f3d8e28f1d6c85cf0aa6795e1e9e66f75f16",
+    "circus-before-classification": "8f076eb608b96db807a3d132a7bbecdf8294deea4d8a133a030335db49145bcd",
+    "nazi-classification": "8ba951267125677908eaa6a154b997396411530605569f17620a1f2a7cc19216",
+    "strassburger": "a18a847e955ec136fc3137d875992b31613042c62ff29b995a475d7ec715731e",
+    "althoff-refuge": "1bd0968ee2fda012fd0f4d1887f773d79a6747989b7341e49f132de7d8074dd5",
+    "roma-sinti": "479b7782cd22f8ec8933d539bf3892096bc6367310c1036c68f0a0c122bc7c51",
+    "no-false-equivalence": "98edf86f3573de052992d0b5db9e9c5e22e72131fd49a028df1c5b9643308cb2",
+    "japan-total-war": "122203eea5396a68411e7160f773b70f475311a3591754ff8a42c6b67bbcf2da",
+    "japan-continuity": "aa9329f6abe8ade806177faee0d724087e8ead165370a44d28f3882a63f1138c",
+    "japan-images": "de8aa1b63e6e87b10d21aa1b9a238f1647fc3683640cc900403c46ad846ae19c",
+    "japan-postwar": "d466146ac7b5eb30a2f586bdd4d314ad4b51c417ea5eac4e50e8cbd6d1a76f1c",
+    "china-before-1949": "07bb348e93ae2183745a21d62c2a2deb3034efc78b822337230f13607e5ece49",
+    "jin-yeqin": "71cb606232aaca163f6a57ce5332f53772ef3a3f6111e31eb1bf818706f42c08",
+    "china-reorganization": "6850ab05cb98caca499021fcb886346c16071dc87fdbfd4e51668571c5c4ed69",
+    "china-not-total": "73d66d5c241cceca105d8c5cfa02443cc1fdfe590f494613eb6236a3e2c780eb",
+    "cultural-revolution": "4259e7d6b09de0b465cc4f5e20ea994b663469a646f955ca77598b7d49e5ef84",
+    "state-and-mobility": "379d08cba9ac1d1d76da37d449b690ea26120f578095ee085bd6b1d4061e90c8",
+    "what-survives": "11849dae6b87f70d256a83e74c0370712ef60bd26c4bcb4ff630565f02f4d312",
+    "archives-and-memory": "41c89b8367b606fadaef600f760bdfa89c4e71e9ba1e92c623c06786791b2c52",
+    "ending": "039c89edfeaa53028a01d8c38520dfad1dbd0245f8f15ab842e0991869a3a44c"
+  },
+  "context": {}
+}

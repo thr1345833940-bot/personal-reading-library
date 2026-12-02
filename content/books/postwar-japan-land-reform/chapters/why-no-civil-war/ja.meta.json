@@ -1,0 +1,13 @@
+{
+  "source": {
+    "puzzle": "175159cac5a90a75e059e14a698d4c00bf94d79f4bb9ac746df8a2a793da7db5",
+    "state-still-worked": "b29b8a8dd8be867669e44cfcb0ff578f23889af5fcf9b7551307bb6fc84c8c84",
+    "state-mediator": "bc2ef9ae61708680ba19f9501735f2a4a1cfa76c6c0b9b6d8c1343555e38fad3",
+    "landowners-not-one-class": "c13c23970362bd7eae2b572966d2d86eb6daa463359bd4789d1ebbaf856e7843",
+    "beneficiaries": "11622d15ebf1a8253b863ed7b0e4a81fc9eaa6ac52098ae1db89eb44ed3f6d93",
+    "village-bonds": "85f1027ea1693fe4f8d12fab12e07dcaa4460c5cb52ccf8291125667e1d64bf2",
+    "reform-from-within": "9389ecb5ac0dee82abb7417048680a40cce11f72631f26ce8d1bd75a015ea0ea",
+    "violence-limit": "e6c4a3a6b3e92342ffccd349983280baa273b728a8c8db093df426ae682a0365"
+  },
+  "context": {}
+}

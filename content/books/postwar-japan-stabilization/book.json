@@ -1,10 +1,12 @@
 {
   "id": "postwar-japan-stabilization",
   "title": {
-    "zh": "稳定的形成：1949—1952年的日本"
+    "zh": "稳定的形成：1949—1952年的日本",
+    "ja": "安定はいかに形づくられたか：1949〜1952年の日本"
   },
   "description": {
-    "zh": "从道奇路线的紧缩与失业、朝鲜战争特需的产业复苏，到保守政治、劳动权、学校、城市生活与1952年讲和，追踪日本如何在改革之后形成新的、并不均等的社会稳定。"
+    "zh": "从道奇路线的紧缩与失业、朝鲜战争特需的产业复苏，到保守政治、劳动权、学校、城市生活与1952年讲和，追踪日本如何在改革之后形成新的、并不均等的社会稳定。",
+    "ja": "ドッジ・ラインの緊縮と失業、朝鮮戦争特需による産業回復から、保守政治、労働権、学校、都市生活、1952年の講和までを追い、改革後の日本で新たな、しかし不均等な社会的安定がどう形成されたかを考える。"
   },
   "series": "战败之后：日本社会的瓦解、重建与稳定",
   "tags": [
@@ -164,7 +166,8 @@
     {
       "id": "preface",
       "title": {
-        "zh": "由混乱到可预期的生活"
+        "zh": "由混乱到可预期的生活",
+        "ja": "混乱から、見通しの立つ暮らしへ"
       },
       "description": "价格、工作与政治秩序并不同时稳定；厘清1948—1952年的不同恢复节奏。",
       "sources": [
@@ -186,7 +189,8 @@
     {
       "id": "stabilization",
       "title": {
-        "zh": "价格稳定与失业的代价"
+        "zh": "价格稳定与失业的代价",
+        "ja": "物価安定と失業の代償"
       },
       "description": "道奇路线、财政金融秩序、企业整顿和不同家庭的现实代价。",
       "sources": [
@@ -214,7 +218,8 @@
     {
       "id": "trade-rebound",
       "title": {
-        "zh": "战争特需与产业复苏"
+        "zh": "战争特需与产业复苏",
+        "ja": "朝鮮戦争特需と産業の回復"
       },
       "description": "外部订单如何进入港口、工厂和家庭，以及为何恢复并非特需单一成果。",
       "sources": [
@@ -238,7 +243,8 @@
     {
       "id": "politics-and-order",
       "title": {
-        "zh": "保守多数、劳动冲突与公共责任"
+        "zh": "保守多数、劳动冲突与公共责任",
+        "ja": "保守多数、労働争議、公共的責任"
       },
       "description": "保守政治在新制度中取得多数，自治、工会与新闻自由的边界重新划定。",
       "sources": [
@@ -260,7 +266,8 @@
     {
       "id": "daily-life",
       "title": {
-        "zh": "日常生活怎样重新开始"
+        "zh": "日常生活怎样重新开始",
+        "ja": "日常生活はいかに再開したか"
       },
       "description": "住房、学校、学校午餐、商店、读物与电影在贫困中恢复。",
       "sources": [
@@ -291,7 +298,8 @@
     {
       "id": "peace-and-legacy",
       "title": {
-        "zh": "从麦克阿瑟离任到讲和"
+        "zh": "从麦克阿瑟离任到讲和",
+        "ja": "マッカーサー離任から講和へ"
       },
       "description": "1951—1952年制度延续、恢复主权与尚未解决的社会问题。",
       "sources": [
@@ -314,10 +322,12 @@
       "id": "tokyo-ginza-aerial-1950",
       "file": "media/tokyo-ginza-aerial-1950.jpg",
       "alt": {
-        "zh": "1950年从空中拍摄的东京银座街区，道路、楼房与尚在恢复的城市空间。"
+        "zh": "1950年从空中拍摄的东京银座街区，道路、楼房与尚在恢复的城市空间。",
+        "ja": "1950年に空撮された東京・銀座の一画。道路、建物、復興途上の都市空間が写っている。"
       },
       "caption": {
-        "zh": "1950年东京银座航拍。街道和商业建筑已经恢复活动，但单凭城市外观不能判断住房和家庭生活已普遍改善。"
+        "zh": "1950年东京银座航拍。街道和商业建筑已经恢复活动，但单凭城市外观不能判断住房和家庭生活已普遍改善。",
+        "ja": "1950年、東京・銀座の空撮。街路や商業建築は再び動き始めていたが、都市の外観だけから住宅事情や家庭生活が広く改善したとは判断できない。"
       },
       "credit": "U.S. Navy, 1950 · Public domain, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_downtown_Tokyo,_Ginza_district,_in_1950.jpg"
@@ -326,10 +336,12 @@
       "id": "yoshida-cabinet-1950",
       "file": "media/yoshida-cabinet-1950.jpg",
       "alt": {
-        "zh": "1950年6月28日吉田茂内阁成员在首相官邸附近集体合影。"
+        "zh": "1950年6月28日吉田茂内阁成员在首相官邸附近集体合影。",
+        "ja": "1950年6月28日、首相官邸近くで集合写真に納まる吉田茂内閣の閣僚。"
       },
       "caption": {
-        "zh": "1950年6月28日的吉田内阁合影。战后保守派已通过普选和议会政治形成稳定执政多数。"
+        "zh": "1950年6月28日的吉田内阁合影。战后保守派已通过普选和议会政治形成稳定执政多数。",
+        "ja": "1950年6月28日の吉田内閣。戦後の保守派は、普通選挙と議会政治を通じて安定した政権多数を形成していた。"
       },
       "credit": "Government of Japan · CC BY 4.0, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shigeru_Yoshida_Cabinet_19500628.jpg"
@@ -338,10 +350,12 @@
       "id": "people-train-1949",
       "file": "media/people-train-1949.jpg",
       "alt": {
-        "zh": "1949年6月东京街头拥挤的日本国铁人民电车，车身被装饰，乘客聚集在旁。"
+        "zh": "1949年6月东京街头拥挤的日本国铁人民电车，车身被装饰，乘客聚集在旁。",
+        "ja": "1949年6月、東京の街頭で混み合う国鉄の人民電車。車体に装飾が施され、周囲に乗客が集まっている。"
       },
       "caption": {
-        "zh": "1949年6月的国铁人民电车。公共交通与劳资矛盾在经济紧缩期高度可见。"
+        "zh": "1949年6月的国铁人民电车。公共交通与劳资矛盾在经济紧缩期高度可见。",
+        "ja": "1949年6月の国鉄人民電車。緊縮期には、公共交通と労使対立が目に見える形で現れていた。"
       },
       "credit": "Japanese historical photograph (1949) · Public domain Japan, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peoples_train.JPG"
@@ -350,10 +364,12 @@
       "id": "tokyo-stock-exchange-1950",
       "file": "media/tokyo-stock-exchange-1950.jpg",
       "alt": {
-        "zh": "1950年9月东京证券交易所内的人们与交易场景。"
+        "zh": "1950年9月东京证券交易所内的人们与交易场景。",
+        "ja": "1950年9月、東京証券取引所の人々と取引風景。"
       },
       "caption": {
-        "zh": "1950年东京证券交易所。企业融资和市场交易逐渐恢复，紧缩与贸易复兴仍在重塑企业的资金来源。"
+        "zh": "1950年东京证券交易所。企业融资和市场交易逐渐恢复，紧缩与贸易复兴仍在重塑企业的资金来源。",
+        "ja": "1950年の東京証券取引所。企業金融と市場取引が徐々に回復する一方、緊縮と貿易再開が企業の資金調達を組み替えていた。"
       },
       "credit": "U.S. Army, 1950 · Public domain, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:TokyoStockExchange1950.jpg"
@@ -362,10 +378,12 @@
       "id": "tajimi-factories-1950",
       "file": "media/tajimi-factories-1950.jpg",
       "alt": {
-        "zh": "1950年岐阜县多治见市工厂地带全景，烟囱与厂房分布在市区。"
+        "zh": "1950年岐阜县多治见市工厂地带全景，烟囱与厂房分布在市区。",
+        "ja": "1950年、岐阜県多治見市の工場地帯を望む。市街地に煙突や工場建屋が広がっている。"
       },
       "caption": {
-        "zh": "1950年多治见的工厂区。地方工业恢复依赖既有设备、劳动力和运输条件，并非战争特需凭空创造。"
+        "zh": "1950年多治见的工厂区。地方工业恢复依赖既有设备、劳动力和运输条件，并非战争特需凭空创造。",
+        "ja": "1950年の多治見の工場地帯。地方工業の回復は既存の設備、労働力、輸送条件に支えられており、戦争特需が何もないところから作り出したわけではない。"
       },
       "credit": "多治見市刊行史料（1950年発表）· Public domain Japan, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:多治見市工場地帯全景1950年.jpg"
@@ -374,10 +392,12 @@
       "id": "sasebo-logistics-1950",
       "file": "media/sasebo-logistics-1950.jpg",
       "alt": {
-        "zh": "1950年12月日本佐世保港海面上停泊的美国海军舰艇群。"
+        "zh": "1950年12月日本佐世保港海面上停泊的美国海军舰艇群。",
+        "ja": "1950年12月、日本の佐世保港に停泊するアメリカ海軍の艦艇群。"
       },
       "caption": {
-        "zh": "1950年12月佐世保港的美军舰艇。港口、维修与后勤需求，是朝鲜战争特需传递至日本经济的一个渠道。"
+        "zh": "1950年12月佐世保港的美军舰艇。港口、维修与后勤需求，是朝鲜战争特需传递至日本经济的一个渠道。",
+        "ja": "1950年12月、佐世保港の米軍艦艇。港湾、修理、補給への需要は、朝鮮戦争特需が日本経済に伝わる経路の一つだった。"
       },
       "credit": "U.S. Navy / Naval History and Heritage Command, 1950 · Public domain, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_ships_at_Sasebo_in_December_1950.jpg"
@@ -386,10 +406,12 @@
       "id": "tajimi-street-1950",
       "file": "media/tajimi-street-1950.jpg",
       "alt": {
-        "zh": "1950年岐阜县多治见市繁华街道，商铺招牌、行人与建筑。"
+        "zh": "1950年岐阜县多治见市繁华街道，商铺招牌、行人与建筑。",
+        "ja": "1950年、岐阜県多治見市の繁華街。商店の看板、歩行者、建物が写っている。"
       },
       "caption": {
-        "zh": "1950年的多治见商业街。地方城市商业逐步恢复，但店铺重新开门并不等于所有家庭都有相同购买力。"
+        "zh": "1950年的多治见商业街。地方城市商业逐步恢复，但店铺重新开门并不等于所有家庭都有相同购买力。",
+        "ja": "1950年の多治見の商店街。地方都市の商業は徐々に回復したが、店が再開したからといって各家庭の購買力が同じだったわけではない。"
       },
       "credit": "多治見市刊行史料（1950年発表）· Public domain Japan, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:多治見市内繁華街1950年.jpg"
@@ -398,10 +420,12 @@
       "id": "ginza-stalls-1950",
       "file": "media/ginza-stalls-1950.jpg",
       "alt": {
-        "zh": "1950年东京银座街道两侧排列着临时摊位，行人穿行其间。"
+        "zh": "1950年东京银座街道两侧排列着临时摊位，行人穿行其间。",
+        "ja": "1950年、東京・銀座の通りの両側に並ぶ仮設露店と、その間を歩く人々。"
       },
       "caption": {
-        "zh": "1950年银座的街边摊。正式商店与临时摊贩并存，显示战后城市商业仍在恢复与调整。"
+        "zh": "1950年银座的街边摊。正式商店与临时摊贩并存，显示战后城市商业仍在恢复与调整。",
+        "ja": "1950年、銀座の路上の露店。正式な店舗と仮設の露店が並び、戦後の都市商業がなお回復と再編の途上にあったことを示す。"
       },
       "credit": "Historical photo, 1950 · Public domain Japan, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginza_lined_with_street_stalls_in_1950.jpg"
@@ -410,10 +434,12 @@
       "id": "school-children-1950",
       "file": "media/school-children-1950.jpg",
       "alt": {
-        "zh": "1950年日本学校儿童在教室或集体活动中的历史照片。"
+        "zh": "1950年日本学校儿童在教室或集体活动中的历史照片。",
+        "ja": "1950年、日本の子どもたちが教室または集団活動に参加している様子を写した歴史写真。"
       },
       "caption": {
-        "zh": "1950年前后的日本学校儿童。九年义务教育已建立，教学和学习条件却因学校、地区与家庭收入而异。"
+        "zh": "1950年前后的日本学校儿童。九年义务教育已建立，教学和学习条件却因学校、地区与家庭收入而异。",
+        "ja": "1950年前後の日本の子どもたち。9年間の義務教育制度は成立していたが、授業や学習の条件は学校、地域、家庭の所得によって異なっていた。"
       },
       "credit": "Mennonite Church USA Archives / Flickr Commons, 1950 · No known copyright restrictions, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:School_Children_In_Japan_(5660955913).jpg"
@@ -422,10 +448,12 @@
       "id": "rashomon-set-1950",
       "file": "media/rashomon-set-1950.png",
       "alt": {
-        "zh": "1950年电影《罗生门》制作期间的黑白剧照或拍摄现场照片。"
+        "zh": "1950年电影《罗生门》制作期间的黑白剧照或拍摄现场照片。",
+        "ja": "1950年、映画『羅生門』の制作時に撮影された白黒の場面写真または撮影現場の写真。"
       },
       "caption": {
-        "zh": "1950年《罗生门》的拍摄现场资料。战后电影工业的恢复建立在长期积累的摄影、表演与制作技术之上。"
+        "zh": "1950年《罗生门》的拍摄现场资料。战后电影工业的恢复建立在长期积累的摄影、表演与制作技术之上。",
+        "ja": "1950年の『羅生門』撮影現場の資料。戦後の映画産業の回復は、長年蓄積された撮影、演技、制作の技術に支えられていた。"
       },
       "credit": "1950年日本电影期刊公开照片 · Public domain Japan, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Movie_Rashomon_Offshot_1950.png"
@@ -434,10 +462,12 @@
       "id": "peace-treaty-1951",
       "file": "media/peace-treaty-1951.jpg",
       "alt": {
-        "zh": "1951年旧金山和平条约签字时吉田茂正在桌前签署文件的黑白照片。"
+        "zh": "1951年旧金山和平条约签字时吉田茂正在桌前签署文件的黑白照片。",
+        "ja": "1951年、サンフランシスコ平和条約の調印に際し、机に向かって署名する吉田茂を写した白黒写真。"
       },
       "caption": {
-        "zh": "1951年9月8日，吉田茂在旧金山签署和平条约。条约于1952年4月28日生效，占领正式结束。"
+        "zh": "1951年9月8日，吉田茂在旧金山签署和平条约。条约于1952年4月28日生效，占领正式结束。",
+        "ja": "1951年9月8日、サンフランシスコで平和条約に署名する吉田茂。条約は1952年4月28日に発効し、占領は正式に終わった。"
       },
       "credit": "Historical photograph published in Japan, 1951 · Public domain Japan, Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshida_signs_San_Francisco_Peace_Treaty.jpg"

@@ -1,0 +1,25 @@
+{
+  "source": {
+    "opening": "2ec2e7ee152da1a4e34de75046a79cb31de0cf0f44d5281eb635bd39d3573c41",
+    "family": "dccfeab2b0369a1af4d1f68d83f7d6dfe0aa02c74613c475843d89f06c1bd213",
+    "alliances": "c4caf037bdec3697e5404d15d02d8954747a8eaea87eab43f6188d767d6d30ef",
+    "emotions": "68b34c89766e41d937add2227d21c9df1ba4ba067762ae6c8dc7649c078cf662",
+    "shared-parenting": "83b1755f6cdbdef38beb48ceb0fee54617708d859de14bbbfc6992251d10e1d9",
+    "urban": "0e7c910c77ff9f83eb9d07591a62a00229f077942cef06d498073513a9390ca1",
+    "fear": "d7c430759646950d40050576150b61492d1daf9de1e3f2eefb92a1c58ebcc6d7",
+    "winter-city": "3a3743ec2d8a7772e36a9403e611dae87d4566c3009a2b01ed548a87566f8ccb",
+    "heat-refuge": "4416711c7d69cccd99f1d5717a93ff11a33be6b66df20b3bc5b32291af62bd01",
+    "coexistence": "4327d31f348d38abfb2869df362b27758a36552196816d1e1c2ed74f111942a6",
+    "formation": "c6202f9053eff3c37b4a996f66596b8e93f01272555be3aab82cada3c1b04969",
+    "plasticity": "e8b5f501b032a90598f08fd6eca5781940cb086e37d982f047ce4c842353f771",
+    "new-route": "ec343478a905f36efcb6d13d1728ddd45c7261791ceda3be1b44607812278725",
+    "forgetting": "acdc19fb277fefa3c5c99a5118eb30ee0846283c440470106532d918572c6b4d",
+    "foster": "973115ded3f08be1c3b760a9da7b287cb985440662c1f855570f65ee1f5574d1",
+    "hybrid-families": "a38f2e082224a4c8da0183b1eff55371a6afd80cb6664991c9f9a2857fece5e2",
+    "imprinting": "da0b9cfd289dcf25e05f07376af47fd60e9279d106c5a23786153ad2a2ce1acc",
+    "reproductive-isolation": "2f907219f6d3fbfc1216777ebd841c74d507998e196f3ae50d23977cba0493b4",
+    "mixed-societies": "0cde229024cbba41b6e48131a581a75e60fa2963843ce73f2edcf48d341dc3f1",
+    "conservation": "aeb871aeabd2baf7ccf300ef9e761673ea275ea0734ccb3b2a9502a708f2b4d3"
+  },
+  "context": {}
+}
