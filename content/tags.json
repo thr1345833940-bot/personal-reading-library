@@ -70,5 +70,10 @@
     "id": "japan-history",
     "label": "日本史",
     "parent": "history"
+  },
+  {
+    "id": "china-history",
+    "label": "中国史",
+    "parent": "history"
   }
 ]
