@@ -1,0 +1,26 @@
+name: Import images - european-socialism-without-soviet-union
+on:
+  push:
+    branches: [staging/european-socialism-without-soviet-union]
+    paths: ['.github/workflows/import-european-socialism-without-soviet-union.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify public-domain images
+        run: |
+          set -euo pipefail
+          d=content/books/european-socialism-without-soviet-union/media
+          mkdir -p "$d"
+          curl -fL --retry 3 -A 'ShuyuHistoryLibrary/1.0 (public domain educational images)' 'https://upload.wikimedia.org/wikipedia/commons/5/52/Rosa_Luxemburg.jpg' -o "$d/luxemburg.jpg"
+          curl -fL --retry 3 -A 'ShuyuHistoryLibrary/1.0 (public domain educational images)' 'https://upload.wikimedia.org/wikipedia/commons/c/cc/Karl_Marx_Hof_%28ca._1930%29.jpg' -o "$d/red-vienna.jpg"
+          curl -fL --retry 3 -A 'ShuyuHistoryLibrary/1.0 (public domain educational images)' 'https://upload.wikimedia.org/wikipedia/commons/archive/b/b0/20211022120107%21Congr%C3%A8s_de_Tours%2C_la_pr%C3%A9sidence._Citoyen_Paoli%2C_le_pr%C3%A9sident_Jules_Blanc%2C_la_citoyenne_Sadoul.jpeg' -o "$d/tours.jpg"
+          for f in "$d"/*.jpg; do test -s "$f"; file "$f" | grep 'JPEG image data'; done
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add "$d"
+          git commit -m 'Import three licensed historical images'
+          git push origin HEAD:refs/heads/staging/european-socialism-without-soviet-union
