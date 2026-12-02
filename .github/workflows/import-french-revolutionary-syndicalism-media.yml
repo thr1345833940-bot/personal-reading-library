@@ -15,6 +15,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: staging/french-revolutionary-syndicalism
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - run: pnpm install --frozen-lockfile
       - name: Fetch verified public-domain files and register them
         run: |
           python3 - <<'PY'
@@ -37,7 +42,7 @@ jobs:
                       assert len(data)>1000 and data.startswith(b'\xff\xd8\xff') and data.endswith(b'\xff\xd9'), item["id"]
                       path.write_bytes(data)
                       assert subprocess.check_output(["file","-b","--mime-type",str(path)]).decode().strip()=="image/jpeg"
-                      subprocess.run(["identify",str(path)],check=True)
+                      subprocess.run(["node","--input-type=module","-e","import sharp from 'sharp'; const p=process.argv[1]; const m=await sharp(p).metadata(); if(m.format!=='jpeg'||!m.width||!m.height||m.width*m.height>36000000) throw Error('invalid image'); await sharp(p).resize({width:1600,height:1800,fit:'inside',withoutEnlargement:true}).toBuffer(); console.log(p,m.width,m.height);",str(path)],check=True)
                       break
                   except Exception:
                       if attempt==3: raise
@@ -45,12 +50,17 @@ jobs:
               assert "<!-- block: "+item["block"]+" -->" in md
               assets.append({"id":item["id"],"file":"media/"+item["name"],"alt":{"zh":item["alt"]},"caption":{"zh":item["caption"]},"credit":item["credit"]})
               figures.append({"block":item["block"],"asset":item["id"]})
+          publishers={"amiens-debate":"Marxists Internet Archive","amiens-ihs":"Institut CGT d’histoire sociale","cgt-history":"Institut CGT d’histoire sociale","union-law":"Légifrance","pelloutier":"Wikisource","anarchy-culture":"International Review of Social History","lyon":"International Review of Social History","direct-action":"International Review of Social History","hennebont":"International Review of Social History","dreyfus":"Assemblée nationale","draveil":"Annales / Persée","british-origins":"University of Surrey Open Research","labor-time":"Temple University Press","weekly-rest":"Légifrance","chronology":"Marxists Internet Archive","courrieres-photo":"Wikimedia Commons"}
+          for source in book["sources"]:
+              source["publisher"]=publishers[source["id"]]
           book["assets"]=assets
           book["cover"]="miners-procession"
           book["chapters"][0]["figures"]=figures
           (root/"book.json").write_text(json.dumps(book,ensure_ascii=False,indent=2)+"\n")
           print("Verified",len(assets),"historical images")
           PY
+      - name: Validate repository content
+        run: pnpm content:check
       - name: Commit actual media and remove one-time trigger
         run: |
           test "$(git branch --show-current)" = staging/french-revolutionary-syndicalism
