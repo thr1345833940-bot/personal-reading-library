@@ -1,0 +1,224 @@
+{
+  "id": "peasants-into-frenchmen",
+  "title": {
+    "zh": "农民如何成为法国人：乡村、学校与现代民族国家"
+  },
+  "description": {
+    "zh": "从1848年普选到1914年动员，沿着乡村市场、语言、学校、市政、铁路、迁徙和兵役，理解现代法国共同体如何进入普通人的生活，并检验尤金·韦伯的经典解释。"
+  },
+  "tags": [
+    "history",
+    "social-history",
+    "institutions"
+  ],
+  "published": "2026-12-03",
+  "series": "法国革命与共和国：独立专题",
+  "cover": "school",
+  "assets": [
+    {
+      "id": "school",
+      "file": "media/school.jpg",
+      "alt": {
+        "zh": "约1907年安德雷泽尔的市政厅兼学校，师生在建筑前合影。"
+      },
+      "caption": {
+        "zh": "约1907年，安德雷泽尔（塞纳-马恩省）市政厅兼学校。地方行政与初等教育在同一处公共建筑中相遇。"
+      },
+      "credit": "摄影者不详；Wikimedia Commons，公版标记（PDM）。 https://commons.wikimedia.org/wiki/File:Andrezel_%C3%A9cole_vers_1907.jpg"
+    },
+    {
+      "id": "reader",
+      "file": "media/reader.jpg",
+      "alt": {
+        "zh": "《两个孩子的法国之旅》1878年版封面。"
+      },
+      "caption": {
+        "zh": "1878年版《两个孩子的法国之旅：义务与祖国》。读本初版于1877年，以旅行故事组织地理、历史与道德教育。"
+      },
+      "credit": "G. Bruno（奥古斯蒂娜·富耶）；Wikimedia Commons，公版作品复制件。 https://commons.wikimedia.org/wiki/File:Le_Tour_de_la_France_par_deux_enfants%2C_1878.jpg"
+    },
+    {
+      "id": "rail",
+      "file": "media/rail.jpg",
+      "alt": {
+        "zh": "20世纪初利昂库尔地方铁路车站的历史明信片。"
+      },
+      "caption": {
+        "zh": "20世纪初，利昂库尔的米轨地方铁路车站，位于朗斯至弗雷旺线路。小车站展示铁路如何进入非大都市地区。"
+      },
+      "credit": "V. Camus photo 发行；Wikimedia Commons，公版。 https://commons.wikimedia.org/wiki/File:Liencourt_La_Gare_d%C3%A9but_des_ann%C3%A9es_1900.jpg"
+    },
+    {
+      "id": "harvest",
+      "file": "media/harvest.jpg",
+      "alt": {
+        "zh": "1900—1910年间田野中小麦脱粒作业的历史照片。"
+      },
+      "caption": {
+        "zh": "约1900—1910年，田野里的小麦脱粒作业。它提示农业生产、家庭生计与季节性劳动在现代化时代仍占据重要地位。"
+      },
+      "credit": "法国国家图书馆 Gallica，btv1b105885971；Wikimedia Commons。 https://commons.wikimedia.org/wiki/File:Battage_du_bl%C3%A9_dans_un_champ_-_btv1b105885971.jpg"
+    },
+    {
+      "id": "mobilisation",
+      "file": "media/mobilisation.jpg",
+      "alt": {
+        "zh": "1914年8月3日巴黎东站前准备出发的法国动员士兵。"
+      },
+      "caption": {
+        "zh": "1914年8月3日，巴黎东站的动员景象。铁路、兵役、国家行政和普通家庭在战争中发生直接联系。"
+      },
+      "credit": "Agence Rol；法国国家图书馆 Gallica；Wikimedia Commons，公版。 https://commons.wikimedia.org/wiki/File:Mobilisation_08-1914.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "weber",
+      "title": "Eugen Weber, Peasants into Frenchmen: The Modernization of Rural France, 1870–1914",
+      "url": "https://www.fulcrum.org/concern/monographs/xp68kg30k",
+      "publisher": "Stanford University Press",
+      "year": 1976
+    },
+    {
+      "id": "review",
+      "title": "Eugen Weber, Peasants into Frenchmen（法文学术书评）",
+      "url": "https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_4_293975_t1_0843_0000_001",
+      "publisher": "Annales",
+      "year": 1978
+    },
+    {
+      "id": "review-roads",
+      "title": "La modernisation des campagnes au XIXe siècle（韦伯著作书评）",
+      "url": "https://www.persee.fr/doc/anami_0003-4398_1979_num_91_141_1747_t1_0110_0000_4?pageId=T1_112",
+      "publisher": "Annales du Midi",
+      "year": 1979
+    },
+    {
+      "id": "mcphee",
+      "title": "Peter McPhee, The Politics of Rural Life: Political Mobilization in the French Countryside 1846–1852",
+      "url": "https://academic.oup.com/book/4024",
+      "publisher": "Oxford University Press",
+      "year": 1992
+    },
+    {
+      "id": "ford",
+      "title": "Caroline Ford, The use and practice of tradition in the politicization of rural France during the nineteenth century",
+      "url": "https://www.persee.fr/doc/efr_0223-5099_2000_act_274_1_6948",
+      "publisher": "École française de Rome",
+      "year": 2000
+    },
+    {
+      "id": "chanet",
+      "title": "Jean-François Chanet访谈：Reconnaître la particularité ne signifie pas promouvoir le particularisme",
+      "url": "https://www.persee.fr/doc/diver_1769-8502_2015_hos_16_1_8293",
+      "publisher": "Diversité",
+      "year": 2015
+    },
+    {
+      "id": "ferry",
+      "title": "Les lois scolaires de Jules Ferry",
+      "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/les-lois-scolaires-de-jules-ferry/dossier-dhistoire-les-lois-scolaires-de-jules-ferry.html",
+      "publisher": "法国参议院"
+    },
+    {
+      "id": "review-modern",
+      "title": "The Long and Winding Road of Nationalization: Eugen Weber's Peasants into Frenchmen in Modern European History (1976–2006)",
+      "url": "https://journals.sagepub.com/doi/10.1177/0265691408101441",
+      "publisher": "European History Quarterly",
+      "year": 2009
+    },
+    {
+      "id": "reader",
+      "title": "G. Bruno, Le tour de la France par deux enfants, devoir et patrie（1878年版馆藏）",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb30453222p",
+      "publisher": "法国国家图书馆",
+      "year": 1878
+    },
+    {
+      "id": "rail",
+      "title": "La modernisation des campagnes au XIXe siècle：铁路与乡村交通",
+      "url": "https://www.persee.fr/doc/anami_0003-4398_1979_num_91_141_1747_t1_0110_0000_4?pageId=T1_112",
+      "publisher": "Annales du Midi",
+      "year": 1979
+    },
+    {
+      "id": "creuse",
+      "title": "Les maçons de la Creuse",
+      "url": "https://archives.creuse.fr/decouvrir/expositions-en-ligne/les-macons-de-la-creuse",
+      "publisher": "克勒兹省档案馆"
+    },
+    {
+      "id": "municipal",
+      "title": "Les grands principes de la loi municipale de 1884",
+      "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/la-loi-municipale-de-1884/les-grands-principes-de-la-loi-municipale-de-1884.html",
+      "publisher": "法国参议院"
+    },
+    {
+      "id": "conscription",
+      "title": "Les fondements du service militaire universel",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/1914-1918/la-loi-des-trois-ans/presentation/les-fondements-du-service-militaire-universel",
+      "publisher": "法国国民议会"
+    },
+    {
+      "id": "wine",
+      "title": "La crise d'une économie régionale : la monoculture viticole et la révolte du Midi (1907)",
+      "url": "https://www.persee.fr/doc/anami_0003-4398_1980_num_92_148_1923",
+      "publisher": "Annales du Midi",
+      "year": 1980
+    },
+    {
+      "id": "war",
+      "title": "Burgfrieden/Union sacrée",
+      "url": "https://encyclopedia.1914-1918-online.net/article/burgfriedenunion-sacree/",
+      "publisher": "1914-1918-online"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "从地方社会到全国共同体"
+      },
+      "description": "法国农村居民如何在保留地方生活的同时进入国家政治、经济与文化空间。",
+      "sources": [
+        "weber",
+        "review",
+        "review-roads",
+        "mcphee",
+        "ford",
+        "chanet",
+        "ferry",
+        "review-modern",
+        "reader",
+        "rail",
+        "creuse",
+        "municipal",
+        "conscription",
+        "wine",
+        "war"
+      ],
+      "figures": [
+        {
+          "block": "schools",
+          "asset": "school"
+        },
+        {
+          "block": "opening",
+          "asset": "reader"
+        },
+        {
+          "block": "railways",
+          "asset": "rail"
+        },
+        {
+          "block": "village-world",
+          "asset": "harvest"
+        },
+        {
+          "block": "war",
+          "asset": "mobilisation"
+        }
+      ]
+    }
+  ]
+}
