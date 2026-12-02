@@ -241,7 +241,7 @@
       "year": 1947
     },
     {
-      "id": "oiser-labor-history",
+      "id": "oisr-labor-history",
       "title": "战后日本社会与劳动运动大年表",
       "publisher": "法政大学大原社会问题研究所",
       "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/"
@@ -253,21 +253,21 @@
       "url": "https://www.jil.go.jp/institute/siryo/2018/documents/199-2.pdf"
     },
     {
-      "id": "oiser-toho",
+      "id": "oisr-toho",
       "title": "第一次东宝争议（1946）",
       "publisher": "法政大学大原社会问题研究所",
       "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9001265",
       "year": 1946
     },
     {
-      "id": "oiser-general-strike",
+      "id": "oisr-general-strike",
       "title": "1947年二一总罢工中止",
       "publisher": "法政大学大原社会问题研究所",
       "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9001370",
       "year": 1947
     },
     {
-      "id": "oiser-toho-1948",
+      "id": "oisr-toho-1948",
       "title": "1948年东宝争议：日本劳动年鉴",
       "publisher": "法政大学大原社会问题研究所",
       "url": "https://oisr-org.ws.hosei.ac.jp/images/research/dglb/rn/rn_list/rn1951-207.pdf",
@@ -447,11 +447,11 @@
       "description": "劳动三法、工会和经营权争论，追踪法定权利怎样改变雇佣关系、又怎样在1948年受到限制。",
       "sources": [
         "archives-labor-law",
-        "oiser-labor-history",
+        "oisr-labor-history",
         "jilpt-labor",
-        "oiser-toho",
-        "oiser-general-strike",
-        "oiser-toho-1948",
+        "oisr-toho",
+        "oisr-general-strike",
+        "oisr-toho-1948",
         "jacar-civil-service-letter",
         "frus-labor"
       ],
