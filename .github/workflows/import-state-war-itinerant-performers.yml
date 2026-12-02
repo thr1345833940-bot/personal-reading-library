@@ -1,0 +1,46 @@
+name: import-state-war-itinerant-performers-images
+
+on:
+  push:
+    branches:
+      - staging/state-war-itinerant-performers
+    paths:
+      - .github/workflows/import-state-war-itinerant-performers.yml
+
+permissions:
+  contents: write
+
+jobs:
+  import-state-war-itinerant-performers-images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/state-war-itinerant-performers
+      - name: Download verified historical images
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="content/books/state-war-itinerant-performers/media"
+          mkdir -p "$out"
+          curl --fail --location --retry 3 --output "$out/strassburger-1946.jpg"             "https://commons.wikimedia.org/wiki/Special:Redirect/file/Circus%20Strassburger%2C%20Bestanddeelnr%20901-8756.jpg"
+          curl --fail --location --retry 3 --output "$out/asperg-roma-deportation-1940.jpg"             "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bundesarchiv%20R%20165%20Bild-244-48%2C%20Asperg%2C%20Deportation%20von%20Sinti%20und%20Roma.jpg"
+          curl --fail --location --retry 3 --output "$out/yamane-circus-woman-1940.png"             "https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20woman%20of%20circus%2C%20from%20Yamane%20Circus%20-%201940%20-%20Yasui%20Nakaji.png"
+          curl --fail --location --retry 3 --output "$out/yamane-circus-scene-1940.png"             "https://commons.wikimedia.org/wiki/Special:Redirect/file/Title%20unknown%2C%20from%20Yamane%20Circus%20-%201%20-%20ca1940%20-%20Yasui%20Nakaji.png"
+          curl --fail --location --retry 3 --output "$out/beijing-street-musician-1930.jpg"             "https://commons.wikimedia.org/wiki/Special:Redirect/file/Blind%20Chinese%20Street%20Musician%20-%20Beijing%20%281930%29.jpg"
+          test -s "$out/strassburger-1946.jpg"
+          test -s "$out/asperg-roma-deportation-1940.jpg"
+          test -s "$out/yamane-circus-woman-1940.png"
+          test -s "$out/yamane-circus-scene-1940.png"
+          test -s "$out/beijing-street-musician-1930.jpg"
+          file "$out"/*
+          sha256sum "$out"/*
+      - name: Commit imported images to staging branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/state-war-itinerant-performers/media/
+          git commit -m "Add verified historical images for state-war-itinerant-performers"
+          git push origin HEAD:staging/state-war-itinerant-performers
