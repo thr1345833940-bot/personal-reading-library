@@ -10,10 +10,11 @@
 - circus-children/children-on-the-road：《马戏里的孩子：保护、训练、自由与退出权》，17个区块。
 - circus-village-japan/moving-village：《帐篷村：1980年代日本的移动马戏生活》，14个区块。
 - postwar-japan-former-nobility（7章）：《贵族消失之后：日本旧华族的生活重组》，41个区块。
+- living-traditions/how-traditions-grow：《还会自己生长的传统：什么让一种表演艺术真正活着》，14个区块。
 
-四本共92个区块已登记为当前译文。校验通过：27本、78章。当前本地分支 work/japanese-backfill 基于 origin/publish 的 7511f07；等待 GitHub CLI 设备授权后推送到长期 publish 分支。回填期间不要更新 main。
+五本共106个区块已登记为当前译文。校验通过：27本、78章。前四本已通过 GitHub 连接器推送到长期 publish 分支；main 仍为 7511f07。当前本地分支 work/japanese-backfill 保存第五本，继续在全部补齐后统一更新 main。
 
-### 剩余20本、64章、645个区块
+### 剩余19本、63章、631个区块
 
 - france-great-war-republic（1章）
 - france-popular-front-1920-1938（5章）
@@ -24,7 +25,6 @@
 - ghq-official-view（1章）
 - goose-society-and-migration（1章）
 - itinerant-performers-china（1章）
-- living-traditions（1章）
 - mobile-theatres（1章）
 - postwar-japan-collapse-and-survival（7章）
 - postwar-japan-conservatism（1章）

@@ -1,10 +1,12 @@
 {
   "id": "living-traditions",
   "title": {
-    "zh": "还会自己生长的传统：什么让一种表演艺术真正活着"
+    "zh": "还会自己生长的传统：什么让一种表演艺术真正活着",
+    "ja": "まだ自ら育ち続ける伝統：芸能を生かすもの"
   },
   "description": {
-    "zh": "从马达加斯加 Hira Gasy、爪哇 Ketoprak、加纳 Concert Party，到中国农村牌子锣与日本马戏，区分“被保存的传统”和仍能自己产生新作品、新艺人、新观众的传统，追问现实需求、开放语法、现场反馈、兼职经济、代际传承与新媒介如何共同决定一种艺术的生命力。"
+    "zh": "从马达加斯加 Hira Gasy、爪哇 Ketoprak、加纳 Concert Party，到中国农村牌子锣与日本马戏，区分“被保存的传统”和仍能自己产生新作品、新艺人、新观众的传统，追问现实需求、开放语法、现场反馈、兼职经济、代际传承与新媒介如何共同决定一种艺术的生命力。",
+    "ja": "マダガスカルのHira Gasy、ジャワのKetoprak、ガーナのConcert Partyから、中国農村の牌子锣や日本のサーカスまでを比較し、「保存された伝統」と、新しい作品、演者、観客を自ら生み出し続ける伝統を区別する。現実の需要、開かれた文法、現場の反応、兼業経済、世代間継承、新しいメディアが、芸能の生命力をどう支えるのかを問う。"
   },
   "tags": [
     "history",
@@ -184,7 +186,8 @@
     {
       "id": "how-traditions-grow",
       "title": {
-        "zh": "保存之外"
+        "zh": "保存之外",
+        "ja": "保存の先へ"
       },
       "description": "传统不是一套等待复制的节目，而是一套能够继续产生作品、艺人、观众和变体的社会机制。沿着几种流动表演生态，寻找“还会自己长”的条件。",
       "sources": [
@@ -243,10 +246,12 @@
       "id": "hiragasy-musicians",
       "file": "media/hiragasy-musicians.jpg",
       "alt": {
-        "zh": "马达加斯加 Hira Gasy 乐手在露天场地演奏鼓和小提琴，身穿红色长外套并戴草帽。"
+        "zh": "马达加斯加 Hira Gasy 乐手在露天场地演奏鼓和小提琴，身穿红色长外套并戴草帽。",
+        "ja": "マダガスカルのHira Gasyの演奏者が、赤い長衣と麦わら帽子を身につけ、屋外で太鼓とバイオリンを演奏している。"
       },
       "caption": {
-        "zh": "Hira Gasy 乐手在露天场地演奏。它的传统性不在于把一首旧曲原样保存，而在于保留一套可不断装入新题材的表演语法。"
+        "zh": "Hira Gasy 乐手在露天场地演奏。它的传统性不在于把一首旧曲原样保存，而在于保留一套可不断装入新题材的表演语法。",
+        "ja": "屋外で演奏するHira Gasyの楽団。古い曲をそのまま保存することではなく、新しい題材を取り込み続けられる上演の文法を保つことに、この芸能の伝統性がある。"
       },
       "credit": "Rakotovaogael · CC BY-SA 4.0 · Wikimedia Commons（缩放版，未改变画面内容）",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hira_Gasy_musicians_playing_drums_and_violins_in_Madagascar.jpg"
@@ -255,10 +260,12 @@
       "id": "hiragasy-singer",
       "file": "media/hiragasy-singer.jpg",
       "alt": {
-        "zh": "一名 Hira Gasy 女性歌手在密集观众面前演唱，后方为穿红色长外套的团员。"
+        "zh": "一名 Hira Gasy 女性歌手在密集观众面前演唱，后方为穿红色长外套的团员。",
+        "ja": "大勢の観客の前で歌うHira Gasyの女性歌手。後ろには赤い長衣を着た団員がいる。"
       },
       "caption": {
-        "zh": "2012年 Antananarivo 的 Hira Gasy 演出。固定服饰和程式与开放的现实题材可以同时存在，观众也仍是现场反馈的一部分。"
+        "zh": "2012年 Antananarivo 的 Hira Gasy 演出。固定服饰和程式与开放的现实题材可以同时存在，观众也仍是现场反馈的一部分。",
+        "ja": "2012年、アンタナナリボでのHira Gasy公演。定まった衣装や様式と、開かれた現実の題材は共存できる。観客もまた、現場の反応を返す一部である。"
       },
       "credit": "Rakotovaogael · CC BY-SA 4.0 · Wikimedia Commons（缩放版，未改变画面内容）",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Hira_Gasy_singer_performing_in_Antananarivo,_Madagascar.jpg"
@@ -267,10 +274,12 @@
       "id": "hiragasy-child",
       "file": "media/hiragasy-child.jpg",
       "alt": {
-        "zh": "一名 Hira Gasy 团体儿童在户外进行杂技舞蹈表演，周围有成年团员和观众。"
+        "zh": "一名 Hira Gasy 团体儿童在户外进行杂技舞蹈表演，周围有成年团员和观众。",
+        "ja": "屋外でアクロバットを交えた踊りを披露するHira Gasy一座の子ども。周囲に大人の団員と観客がいる。"
       },
       "caption": {
-        "zh": "2015年的 Hira Gasy 儿童表演。家庭内部观察、模仿、随团与逐步参与，仍是这套传统的重要传承机制。"
+        "zh": "2015年的 Hira Gasy 儿童表演。家庭内部观察、模仿、随团与逐步参与，仍是这套传统的重要传承机制。",
+        "ja": "2015年のHira Gasyの子どもたちによる演技。家族の中で見て、まねて、巡業に同行し、少しずつ参加することが、今も重要な継承の仕組みになっている。"
       },
       "credit": "Tolojanahary R · CC BY-SA 4.0 · Wikimedia Commons（缩放版，未改变画面内容）",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiragasy.jpg"
@@ -279,10 +288,12 @@
       "id": "ketoprak-tobong-2009",
       "file": "media/ketoprak-tobong-2009.jpg",
       "alt": {
-        "zh": "2009年 Kelana Bhakti Budaya Ketoprak Tobong 舞台上，两名演员站在木质布景前，一辆旧式自行车位于舞台中央。"
+        "zh": "2009年 Kelana Bhakti Budaya Ketoprak Tobong 舞台上，两名演员站在木质布景前，一辆旧式自行车位于舞台中央。",
+        "ja": "2009年、Kelana Bhakti BudayaのKetoprak Tobongの舞台。木製の背景の前に二人の俳優が立ち、中央に古い自転車がある。"
       },
       "caption": {
-        "zh": "2009年 Bantul 的 Kelana Bhakti Budaya。传统 tobong 的移动生活正在衰退，但 Ketoprak 的即兴、改编和角色体系仍能脱离旧组织继续生长。"
+        "zh": "2009年 Bantul 的 Kelana Bhakti Budaya。传统 tobong 的移动生活正在衰退，但 Ketoprak 的即兴、改编和角色体系仍能脱离旧组织继续生长。",
+        "ja": "2009年、バントゥルのKelana Bhakti Budaya。伝統的なtobongの移動生活は衰退しているが、Ketoprakの即興、翻案、役柄の体系は旧組織を離れても育ち続けている。"
       },
       "credit": "dian_vasthu00 · CC BY-SA 2.0 · Wikimedia Commons/Flickr",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kethoprak_Tobong_Kelana_Bhakti_Budaya_1.jpg"
@@ -291,10 +302,12 @@
       "id": "ketoprak-damarwulan-1953",
       "file": "media/ketoprak-damarwulan-1953.jpg",
       "alt": {
-        "zh": "1953年日惹 Ketoprak《Damarwulan》演出的黑白舞台照片。"
+        "zh": "1953年日惹 Ketoprak《Damarwulan》演出的黑白舞台照片。",
+        "ja": "1953年、ジョグジャカルタで上演されたKetoprak『Damarwulan』の白黒舞台写真。"
       },
       "caption": {
-        "zh": "1953年日惹的 Ketoprak《Damarwulan》。一种传统可以失去原来的巡回组织，却把叙事语法、演员训练和即兴能力迁移到新的舞台与媒介。"
+        "zh": "1953年日惹的 Ketoprak《Damarwulan》。一种传统可以失去原来的巡回组织，却把叙事语法、演员训练和即兴能力迁移到新的舞台与媒介。",
+        "ja": "1953年、ジョグジャカルタのKetoprak『Damarwulan』。伝統は元の巡業組織を失っても、物語の文法、俳優の訓練、即興の力を新しい舞台やメディアへ移すことができる。"
       },
       "credit": "Radio Republik Indonesia / Ministry of Information, Republic of Indonesia · Public Domain · Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ketoprak_performance_of_Damarwulan_photographed_by_RRI,_Daerah_Istimewa_Jogjakarta_(1953),_p862.jpg"
