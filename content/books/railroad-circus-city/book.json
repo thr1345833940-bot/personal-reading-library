@@ -1,0 +1,158 @@
+{
+  "id": "railroad-circus-city",
+  "title": {
+    "zh": "每天建一座城市：铁路时代的大马戏"
+  },
+  "description": {
+    "zh": "从1895年凌晨三点半的一块空地出发，进入美国铁路马戏的搭建、厨房、动物、游行、夜间拆场与专列调度。它不是现代化以前的残余，而是工业时代把铁路、标准化、广告和大众消费推到极致后制造出的移动城市。"
+  },
+  "tags": [
+    "history",
+    "railways",
+    "infrastructure",
+    "social-history",
+    "itinerant-performers"
+  ],
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "moffett-1895",
+      "title": "How the Circus is Put Up and Taken Down",
+      "publisher": "Circus Historical Society（转录自 McClure's Magazine, 1895）",
+      "url": "https://circushistory.org/logistics/",
+      "year": 1895
+    },
+    {
+      "id": "loc-circus-guide",
+      "title": "Circus: Topics in Chronicling America",
+      "publisher": "Library of Congress",
+      "url": "https://guides.loc.gov/chronicling-america-circus"
+    },
+    {
+      "id": "whs-ringling-quarters",
+      "title": "Ringling Brothers Circus Winter Quarters",
+      "publisher": "Wisconsin Historical Society",
+      "url": "https://wisconsinhistory.org/record/national-register/NR1972/bounded-roughly-by-water-briar-lynn-and-east-sts"
+    },
+    {
+      "id": "whs-ringling-history",
+      "title": "Ringling Brothers: The Beginnings of the ‘Greatest Show on Earth’",
+      "publisher": "Wisconsin Historical Society",
+      "url": "https://legacy.wisconsinhistory.org/Records/Article/CS547"
+    },
+    {
+      "id": "ringling-booking",
+      "title": "The Ringling Bros.’ World’s Greatest Shows Booking Correspondence, 1914–1916",
+      "publisher": "The John and Mable Ringling Museum of Art Archives",
+      "url": "https://www.ringling.org/wp-content/uploads/2024/07/Ringling-Bros.-Booking-Correspondence.pdf"
+    },
+    {
+      "id": "washington-times-1911",
+      "title": "Ringling Brothers World's Shows advertisement",
+      "publisher": "The Washington Times / Library of Congress",
+      "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_american_ver01/data/sn84026749/00294557623/1911042301/0276.pdf",
+      "year": 1911
+    },
+    {
+      "id": "whs-stake-crew",
+      "title": "Stake Driving Crew",
+      "publisher": "Wisconsin Historical Society",
+      "url": "https://www.wisconsinhistory.org/record/image/W0127FC",
+      "year": 1898
+    },
+    {
+      "id": "whs-orton-train",
+      "title": "Miles Orton Performers with Railroad Train Car",
+      "publisher": "Wisconsin Historical Society",
+      "url": "https://www.wisconsinhistory.org/record/image/W0129LW",
+      "year": 1891
+    },
+    {
+      "id": "whs-ringling-parade",
+      "title": "Ringling Brothers Circus parade, Black River Falls",
+      "publisher": "Wisconsin Historical Society",
+      "url": "https://www.wisconsinhistory.org/record/image/W012837",
+      "year": 1892
+    },
+    {
+      "id": "whs-ringling-elephants",
+      "title": "Ringling Brothers Elephants, Black River Falls",
+      "publisher": "Wisconsin Historical Society",
+      "url": "https://www.wisconsinhistory.org/record/image/W012854/ringling-brothers-circus",
+      "year": 1892
+    },
+    {
+      "id": "loc-twelve-tents",
+      "title": "The Barnum & Bailey greatest show on Earth: twelve colossal waterproof canvas pavilions",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/item/92522393/"
+    },
+    {
+      "id": "loc-ethnological-poster",
+      "title": "The Barnum & Bailey greatest show on earth: peerless prodigies of physical phenomena and marvelous living human curiosities",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/item/95501056/",
+      "year": 1899
+    },
+    {
+      "id": "hartford-fire",
+      "title": "How a Deadly Circus Fire on the ‘Day the Clowns Cried’ Traumatized a Community—and Led to Lasting Safety Reforms",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/how-a-deadly-circus-fire-on-the-day-the-clowns-cried-traumatized-a-community-and-led-to-lasting-safety-reforms-180986888/",
+      "year": 2025
+    },
+    {
+      "id": "billboard-1956",
+      "title": "Ringling-Barnum 1956 season reporting",
+      "publisher": "Billboard",
+      "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/50s/1956/"
+    },
+    {
+      "id": "bnf-end-era",
+      "title": "The end of an era",
+      "publisher": "Bibliothèque nationale de France / Centre national des arts du cirque",
+      "url": "https://cirque-cnac.bnf.fr/en/end-era"
+    },
+    {
+      "id": "rudy-bundy",
+      "title": "CWM Audio 75: Rudy Bundy Self-Recording, circa 1980",
+      "publisher": "Circus World Digital Collections",
+      "url": "https://www.cwmdigitacollections.com/cwm-audio-75-rudy-bundy.html"
+    },
+    {
+      "id": "medford-1957",
+      "title": "Ringling prepares to return without the big top",
+      "publisher": "Medford Mail Tribune / Historic Oregon Newspapers",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1957-02-21/ed-1/seq-17/",
+      "year": 1957
+    }
+  ],
+  "chapters": [
+    {
+      "id": "city-in-a-day",
+      "title": {
+        "zh": "一座二十四小时的城市"
+      },
+      "description": "跟随铁路马戏从凌晨卸车到午夜再出发，理解工业化如何把一场演出扩张成一整套移动城市基础设施。",
+      "sources": [
+        "moffett-1895",
+        "loc-circus-guide",
+        "whs-ringling-quarters",
+        "whs-ringling-history",
+        "ringling-booking",
+        "washington-times-1911",
+        "whs-stake-crew",
+        "whs-orton-train",
+        "whs-ringling-parade",
+        "whs-ringling-elephants",
+        "loc-twelve-tents",
+        "loc-ethnological-poster",
+        "hartford-fire",
+        "billboard-1956",
+        "bnf-end-era",
+        "rudy-bundy",
+        "medford-1957"
+      ]
+    }
+  ]
+}
