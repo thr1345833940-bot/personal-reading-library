@@ -14,9 +14,10 @@
 
 ## 检查与发布
 
-- 普通上架只提交稿件目录及需要修改的 `content/tags.json`。由 CI 执行内容校验、生产构建、EPUBCheck、部署及上线资源核对。发布端已有 Node 依赖时可用 `pnpm content:check` 提前校验。解析失败时按报告的文件、区块和修正要求处理。网站开发依赖、网站预览、截图和全站浏览器回归用于工程改动。
+- 待发布内容先提交到长期 `publish` 分支。该分支允许连续积累多篇书稿，不触发正式 Pages 出版。准备上架一批内容时，从最新 `main` 处理共享标签等冲突，并将 `publish` 合并或快进到 `main`；`main` 的一次更新对应一次正式网页发布。
+- 普通网页上架只提交稿件目录及需要修改的 `content/tags.json`。由 CI 执行内容校验、生产网页构建、部署及上线正文和图片核对。发布端已有 Node 依赖时可用 `pnpm content:check` 提前校验。解析失败时按报告的文件、区块和修正要求处理。网站开发依赖、网站预览、截图和全站浏览器回归用于工程改动。
 - 工程改动使用 Node 24 和 pnpm 11，运行 `pnpm install --frozen-lockfile`、`pnpm test` 和 `pnpm build`。影响阅读器、解析或出版的改动也执行 `pnpm test:e2e`，它会用独立的固定测试书构建测试站。首次执行需要 Playwright 的 Chromium 和 WebKit。
-- `main` 由 [GitHub Actions](.github/workflows/pages.yml) 出版。发布完成以同一提交的部署及线上核对均成功为准。工程发布另外抽查至少一个章节深链接。需要 GitHub 授权时优先沿用专用账号的 CLI 设备码流程。
+- `main` 由 [GitHub Actions](.github/workflows/pages.yml) 出版。发布完成以同一提交的部署及线上核对均成功为准。工程发布另外抽查至少一个章节深链接。EPUB 不随网页自动生成；需要电子书时手动运行 [EPUB 工作流](.github/workflows/epub.yml)，选择一本或 `all`，通过 EPUBCheck 后更新持久 Release 资产。需要 GitHub 授权时优先沿用专用账号的 CLI 设备码流程。
 - 在 GitHub 发布正文、译文、图片、图注、资料来源和生成的 EPUB。个人笔记、高亮、书签、编辑批注、写作指引、个人备份和凭据留在公开仓库及发布目录之外。仅使用已确认的专用账号操作此仓库。
 - GitHub 笔记同步由读者主动选择，仅向独立私有仓库提交端侧加密的数据。同步测试使用合成笔记和测试凭据。[GitHub 笔记同步](GITHUB_SYNC.md)
 
