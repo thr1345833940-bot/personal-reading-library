@@ -1,0 +1,16 @@
+{
+  "source": {
+    "opening": "a1561f66c193b050373990c5eb2f6f6917ed68b7f6bde25564f737b28fb829ab",
+    "survey-method": "515fcffd42b928c56759e144f33bfbb1b1a3ba78ec28c8fddf800c369d96c4c6",
+    "calories-over-time": "d7b242e7954a3be34f02d6c00d2de1d064cd75786f06b3034bafb7a8ddbf6b7b",
+    "urban-rural-nutrition": "2ceb5c2665acd3dbbc27fb13552750c2e32b45c138ec6723fff81a6a094c8bd4",
+    "missing-nutrients": "c64db4336f5a81d1162c2705a3b04ab78b56805b59dfc742b90d5b6f0733c6ba",
+    "school-lunch-return": "bb46b0a61ee107b96801e37038c73b708226fafcf5d75b940de0230f1daa7f56",
+    "milk-unicef": "7ab2f9b9bd0d42debaf00fdedc4b974d1f595d477de5410731eb9c83be187858",
+    "complete-meals": "a0b78cb1a0cbc3f9147922755b804513f7cda8c4b136782f9afa4668518af4ef",
+    "supply-cut-and-law": "52e34b1ec585fed34176bb0c10c6c40a5d6ea55da2dc6099afc986b6f0bf9461",
+    "school-meal-experience": "295e12e23343ca35d89a90de333c701f094e19cb90af20fb7dfde87951881372",
+    "recovery-limit": "d57162dddc0a496147efbccd1e089cdad5eb23bb4400795dda2174567d577657"
+  },
+  "context": {}
+}

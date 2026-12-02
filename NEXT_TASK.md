@@ -2,7 +2,7 @@
 
 ## 已上架文章日译补齐
 
-按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前20本已完整补齐；另在《从饥饿到饱食：战后日本的粮食与餐桌》中完成4章。累计52章、557个区块；尚余4本的22章、180个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前20本已完整补齐；另在《从饥饿到饱食：战后日本的粮食与餐桌》中完成5章。累计53章、568个区块；尚余4本的21章、169个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
 
 ### 已完成
 
@@ -33,12 +33,13 @@
 - postwar-japan-food/ration-and-hunger：《排队、迟配和真正的饥饿》，7个区块。
 - postwar-japan-food/informal-table：《黑市、买出列车与家庭的生存技巧》，8个区块。
 - postwar-japan-food/grain-and-state：《农田、征购、国际援助与供给制度》，8个区块。
+- postwar-japan-food/nutrition-and-school：《从避免饿死到重新获得营养》，11个区块。
 
-20本完整译文及当前已译章节共557个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。远端 publish 已逐批校验；main 仍为基线 7511f07，正式站点未更新。
+20本完整译文及当前已译章节共568个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。远端 publish 已逐批校验；main 仍为基线 7511f07，正式站点未更新。
 
-### 剩余4本、22章、180个区块
+### 剩余4本、21章、169个区块
 
-- postwar-japan-food（2章）
+- postwar-japan-food（1章）
 - postwar-japan-land-reform（7章）
 - postwar-japan-rights-revolution（6章）
 - postwar-rights-in-practice（7章）
