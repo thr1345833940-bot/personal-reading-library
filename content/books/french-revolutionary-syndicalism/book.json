@@ -18,93 +18,109 @@
       "id": "amiens-debate",
       "title": "CGT · Congrès d'Amiens sur les rapports entre les syndicats et les partis politiques",
       "url": "https://www.marxists.org/francais/cgt/works/1906/10/cgt_amiens2.htm",
-      "year": 1906
+      "year": 1906,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "amiens-ihs",
       "title": "A propos de la charte d’Amiens",
       "url": "https://www.ihs.cgt.fr/a-propos-de-la-charte-damiens/",
-      "year": 2024
+      "year": 2024,
+      "publisher": "Institut CGT d’histoire sociale"
     },
     {
       "id": "cgt-history",
       "title": "Elyane Bressol · Depuis 1895 : la CGT",
       "url": "https://www.ihs.cgt.fr/depuis-1895-la-cgt/",
-      "year": 2015
+      "year": 2015,
+      "publisher": "Institut CGT d’histoire sociale"
     },
     {
       "id": "union-law",
       "title": "Loi du 21 mars 1884 relative aux syndicats professionnels",
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000692165/",
-      "year": 1884
+      "year": 1884,
+      "publisher": "Légifrance"
     },
     {
       "id": "pelloutier",
       "title": "Fernand Pelloutier · Histoire des bourses du travail",
       "url": "https://fr.wikisource.org/wiki/Livre:Pelloutier_-_Histoire_des_bourses_du_travail,_1902.djvu",
-      "year": 1902
+      "year": 1902,
+      "publisher": "Wikisource"
     },
     {
       "id": "anarchy-culture",
       "title": "Anarchy and Culture: Fernand Pelloutier and the Dilemma of Revolutionary Syndicalism",
       "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/anarchy-and-culture-fernand-pelloutier-and-the-dilemma-of-revolutionary-syndicalism1/91D2E68ECFE54D96359A0DD86D517C96",
-      "year": 1963
+      "year": 1963,
+      "publisher": "International Review of Social History"
     },
     {
       "id": "lyon",
       "title": "Political Identity and Worker Politics: Silk and Metalworkers in Lyon, France 1900–1914",
       "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/political-identity-and-worker-politics-silk-and-metalworkers-in-lyon-france-19001914/8278110FAAC9CF098D3EA2B78D54602D",
-      "year": 2002
+      "year": 2002,
+      "publisher": "International Review of Social History"
     },
     {
       "id": "direct-action",
       "title": "Direct Action: The Invention of a Transnational Concept",
       "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/direct-action-the-invention-of-a-transnational-concept/12505D4E6288B6BC01859740280AA6D4",
-      "year": 2023
+      "year": 2023,
+      "publisher": "International Review of Social History"
     },
     {
       "id": "hennebont",
       "title": "Alphonse Merrheim and the Strike of Hennebont: the Struggle for the Eight-Hour Day in France",
-      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/alphonse-merrheim-and-the-strike-of-hennebont-the-struggle-for-the-eighthour-day-in-france/FFFFB73FCCD46206279E7386B327F32B"
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/alphonse-merrheim-and-the-strike-of-hennebont-the-struggle-for-the-eighthour-day-in-france/FFFFB73FCCD46206279E7386B327F32B",
+      "publisher": "International Review of Social History"
     },
     {
       "id": "dreyfus",
       "title": "Assemblée nationale · L'affaire Dreyfus (1894–1906)",
-      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/l-affaire-dreyfus"
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/l-affaire-dreyfus",
+      "publisher": "Assemblée nationale"
     },
     {
       "id": "draveil",
       "title": "Annales · Jacques Julliard, Clemenceau briseur de grèves. L'affaire de Draveil-Villeneuve-Saint-Georges (1908)",
       "url": "https://www.persee.fr/doc/ahess_0395-2649_1969_num_24_2_422071_t1_0538_0000_2",
-      "year": 1969
+      "year": 1969,
+      "publisher": "Annales / Persée"
     },
     {
       "id": "british-origins",
       "title": "From Trade Unionism to Syndicalisme Révolutionnaire to Syndicalism: The British Origins of French Syndicalism",
       "url": "https://openresearch.surrey.ac.uk/esploro/outputs/bookChapter/From-Trade-Unionism-to-Syndicalisme-R%C3%A9volutionnaire/99513879302346",
-      "year": 2010
+      "year": 2010,
+      "publisher": "University of Surrey Open Research"
     },
     {
       "id": "labor-time",
       "title": "Redefining Workers' Control: Rationalization, Labor Time, and Union Politics in France, 1900–1928",
-      "url": "https://temple.manifoldapp.org/read/2680e3d4-ba8a-4801-9f2e-a8ed6f9f7afa/section/37e7dcf1-f629-4b30-869b-f525b3c7a086"
+      "url": "https://temple.manifoldapp.org/read/2680e3d4-ba8a-4801-9f2e-a8ed6f9f7afa/section/37e7dcf1-f629-4b30-869b-f525b3c7a086",
+      "publisher": "Temple University Press"
     },
     {
       "id": "weekly-rest",
       "title": "Décret du 24 août 1906 : contrôle du repos hebdomadaire",
       "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000479190",
-      "year": 1906
+      "year": 1906,
+      "publisher": "Légifrance"
     },
     {
       "id": "chronology",
       "title": "Chronologie du mouvement ouvrier français, 1851–1939",
-      "url": "https://www.marxists.org/history/france/1851-1939.htm"
+      "url": "https://www.marxists.org/history/france/1851-1939.htm",
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "courrieres-photo",
       "title": "Catastrophe de Courrières — La grève des mineurs (photographie, mars 1906)",
       "url": "https://commons.wikimedia.org/wiki/File:Catastrophe_de_Courri%C3%A8res_-_La_gr%C3%A8ve_des_mineurs.jpg",
-      "year": 1906
+      "year": 1906,
+      "publisher": "Wikimedia Commons"
     }
   ],
   "chapters": [
@@ -131,7 +147,72 @@
         "weekly-rest",
         "chronology",
         "courrieres-photo"
+      ],
+      "figures": [
+        {
+          "block": "courrieres",
+          "asset": "courrieres-strike"
+        },
+        {
+          "block": "courrieres",
+          "asset": "miners-procession"
+        },
+        {
+          "block": "direct-action",
+          "asset": "pouget-portrait"
+        },
+        {
+          "block": "dreyfus",
+          "asset": "jaures-portrait"
+        }
       ]
     }
-  ]
+  ],
+  "assets": [
+    {
+      "id": "courrieres-strike",
+      "file": "media/courrieres-strike.jpg",
+      "alt": {
+        "zh": "1906年矿工罢工期间，工会活动者与支持者的合影"
+      },
+      "caption": {
+        "zh": "库里耶尔矿难后的罢工活动者合影。1906年3月，摄影者为杜埃的 E. Baron。"
+      },
+      "credit": "E. Baron，1906年3月；Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:Catastrophe_de_Courri%C3%A8res_-_La_gr%C3%A8ve_des_mineurs.jpg"
+    },
+    {
+      "id": "miners-procession",
+      "file": "media/miners-procession.jpg",
+      "alt": {
+        "zh": "报刊插画中举红旗的矿工队伍穿过矿区住宅"
+      },
+      "caption": {
+        "zh": "《小日报》1906年4月1日刊载的矿工罢工队伍插画。这是同期报刊的艺术表现，不是现场照片。"
+      },
+      "credit": "Le Petit Journal，1906年4月1日，作者不详；Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:Courri%C3%A8re_1906.jpg"
+    },
+    {
+      "id": "pouget-portrait",
+      "file": "media/pouget-portrait.jpg",
+      "alt": {
+        "zh": "《当代人物》杂志上埃米尔·普热的线描肖像"
+      },
+      "caption": {
+        "zh": "阿里斯蒂德·德拉努瓦绘制的埃米尔·普热肖像，刊于《当代人物》，1911年以前。"
+      },
+      "credit": "Aristide Delannoy（1874—1911），Les Hommes du jour；Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:%C3%89mile_Pouget.jpg"
+    },
+    {
+      "id": "jaures-portrait",
+      "file": "media/jaures-portrait.jpg",
+      "alt": {
+        "zh": "1898年纳达尔拍摄的让·饶勒斯半身肖像"
+      },
+      "caption": {
+        "zh": "让·饶勒斯，纳达尔摄于1898年，正值德雷福斯事件激烈争论之际。"
+      },
+      "credit": "Nadar，1898年；纽约公共图书馆数字馆藏，Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:Jean_Jaur%C3%A8s,_par_Nadar,_1898.jpg"
+    }
+  ],
+  "cover": "miners-procession"
 }
