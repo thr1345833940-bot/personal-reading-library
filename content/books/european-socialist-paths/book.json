@@ -1,0 +1,162 @@
+{
+  "id": "european-socialist-paths",
+  "title": {
+    "zh": "同一种社会主义，为何在欧洲长成不同形态？"
+  },
+  "description": {
+    "zh": "从英国工党、法国革命工团主义、德国社会民主党到红色维也纳、瑞典劳资协商与俄国革命，比较十九世纪后期至两次世界大战间的劳动者组织、选举制度、国家权力和社会冲突。"
+  },
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "series": "马克思与欧洲革命传统·独立专题",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "national-integration",
+      "title": "The National Integration of European Working Classes (1871–1914): Exploring the Causal Configuration",
+      "publisher": "International Review of Social History",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/national-integration-of-european-working-classes-18711914/34EEAB56142304EC9C3A72FEB87B9CF9"
+    },
+    {
+      "id": "british-labour",
+      "title": "The politics of labour: socialism and trade unionism",
+      "publisher": "Routledge",
+      "url": "https://routledgelearning.com/rhr-politicalhistory/subject-essays/the-politics-of-labour-socialism-and-trade-unionism/"
+    },
+    {
+      "id": "uk-franchise",
+      "title": "Representation of the People Act 1918",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/parliament-and-the-first-world-war/legislation-and-acts-of-war/acts-of-war---representation-of-the-people-act-1918--/"
+    },
+    {
+      "id": "amiens",
+      "title": "1906 : la Charte d’Amiens",
+      "publisher": "Institutions professionnelles",
+      "url": "https://institutions-professionnelles.fr/reperes/documents/127-1906-la-charte-d-amiens-enterine-la-creation-de-la-premiere-confederation-ouvriere"
+    },
+    {
+      "id": "direct-action",
+      "title": "Direct Action: The Invention of a Transnational Concept",
+      "publisher": "International Review of Social History",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/direct-action-the-invention-of-a-transnational-concept/12505D4E6288B6BC01859740280AA6D4"
+    },
+    {
+      "id": "german-parliament",
+      "title": "The Empire (1871–1918)",
+      "publisher": "German Bundestag",
+      "url": "https://www.bundestag.de/en/parliament/history/parliamentarism/empire"
+    },
+    {
+      "id": "anti-socialist-law",
+      "title": "Anti-Socialist Law (October 21, 1878)",
+      "publisher": "German History in Documents and Images",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/anti-socialist-law-october-21-1878"
+    },
+    {
+      "id": "spd-parliament",
+      "title": "Finding Meaning in the Rules of the Game? German Social Democrats and Parliamentary Debate, 1860–90",
+      "publisher": "Central European History",
+      "url": "https://www.cambridge.org/core/journals/central-european-history/article/finding-meaning-in-the-rules-of-the-game-german-social-democrats-and-parliamentary-debate-186090/771BC042FFA4242F8BD29F18848C65FF"
+    },
+    {
+      "id": "luxemburg",
+      "title": "The Mass Strike, the Political Party and the Trade Unions (1906)",
+      "publisher": "Rosa Luxemburg / Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/luxemburg/1906/mass-strike/index.htm"
+    },
+    {
+      "id": "vienna",
+      "title": "From Red Vienna to the Ständestaat (1918 to 1938)",
+      "publisher": "City of Vienna",
+      "url": "https://www.wien.gv.at/en/education/history-red-vienna"
+    },
+    {
+      "id": "vienna-architecture",
+      "title": "Municipal Socialism and Housing in Red Vienna (1919–1934)",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/rebuilding-cities-and-citizens/municipal-socialism-and-housing-in-red-vienna-19191934/9B60DB0A0D312006BC65F16E7F181575"
+    },
+    {
+      "id": "linz",
+      "title": "1926: Linz Programme of the Social Democratic Workers' Party",
+      "publisher": "Haus der Geschichte Österreich",
+      "url": "https://hdgoe.at/linz-programme_en"
+    },
+    {
+      "id": "sweden-democracy",
+      "title": "The development of democracy in Sweden",
+      "publisher": "Sveriges riksdag",
+      "url": "https://www.riksdagen.se/en/how-the-riksdag-works/the-history-of-the-riksdag/the-development-of-democracy-in-sweden2/"
+    },
+    {
+      "id": "sweden-workplace",
+      "title": "The Origins and Myths of the Swedish Model of Workplace Democracy",
+      "publisher": "Contemporary European History",
+      "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/origins-and-myths-of-the-swedish-model-of-workplace-democracy/9BC3465BED4345ABCC64289DF6B6ACB9"
+    },
+    {
+      "id": "sweden-party",
+      "title": "Vår historia",
+      "publisher": "Socialdemokraterna",
+      "url": "https://www.socialdemokraterna.se/vart-parti/om-partiet/var-historia/"
+    },
+    {
+      "id": "sweden-strikes",
+      "title": "Social Democracy and the Decline of Strikes",
+      "publisher": "Lund Papers in Economic History, no. 222",
+      "url": "https://swopec.hhs.se/luekhi/abs/luekhi0222.htm"
+    },
+    {
+      "id": "sweden-comparison",
+      "title": "The Swedish Sonderweg in Question: Democratization and Inequality in Comparative Perspective, c.1750–1920",
+      "publisher": "Past & Present",
+      "url": "https://academic.oup.com/past/article/244/1/123/5498958"
+    },
+    {
+      "id": "lenin",
+      "title": "What Is To Be Done? (1902)",
+      "publisher": "V. I. Lenin / Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/lenin/works/1901/witbd/index.htm"
+    },
+    {
+      "id": "russian-workers",
+      "title": "Roots of Rebellion: Workers' Politics and Organizations in St. Petersburg and Moscow, 1900–1914",
+      "publisher": "JSTOR",
+      "url": "https://www.jstor.org/stable/jj.5233051"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "六种道路的形成"
+      },
+      "description": "欧洲社会主义的共同问题与六国政治社会结构的分化。",
+      "sources": [
+        "national-integration",
+        "british-labour",
+        "uk-franchise",
+        "amiens",
+        "direct-action",
+        "german-parliament",
+        "anti-socialist-law",
+        "spd-parliament",
+        "luxemburg",
+        "vienna",
+        "vienna-architecture",
+        "linz",
+        "sweden-democracy",
+        "sweden-workplace",
+        "sweden-party",
+        "sweden-strikes",
+        "sweden-comparison",
+        "lenin",
+        "russian-workers"
+      ]
+    }
+  ]
+}
