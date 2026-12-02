@@ -1,0 +1,44 @@
+name: Validate european-socialism-without-soviet-union
+on:
+  push:
+    branches: [staging/european-socialism-without-soviet-union]
+    paths: ['.github/workflows/check-european-socialism-without-soviet-union.yml']
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - name: Validate content
+        id: check
+        shell: bash
+        run: |
+          set +e
+          pnpm install --frozen-lockfile > /tmp/shuyu-install-european-socialism.log 2>&1
+          rc=$?
+          if [ "$rc" -eq 0 ]; then
+            pnpm content:check > /tmp/shuyu-check-european-socialism.log 2>&1
+            rc=$?
+          fi
+          printf 'exit_code=%s\n' "$rc" > /tmp/shuyu-result-european-socialism.txt
+          tail -n 30 /tmp/shuyu-install-european-socialism.log >> /tmp/shuyu-result-european-socialism.txt
+          if [ -f /tmp/shuyu-check-european-socialism.log ]; then tail -n 100 /tmp/shuyu-check-european-socialism.log >> /tmp/shuyu-result-european-socialism.txt; fi
+          cat /tmp/shuyu-result-european-socialism.txt
+          exit "$rc"
+      - name: Save validation receipt
+        if: always()
+        shell: bash
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          p=content/books/european-socialism-without-soviet-union/.validation-receipt.txt
+          if [ -f /tmp/shuyu-result-european-socialism.txt ]; then cp /tmp/shuyu-result-european-socialism.txt "$p"; else echo 'validation did not run' > "$p"; fi
+          git add "$p"
+          git commit -m 'Record isolated content validation result'
+          git push origin HEAD:refs/heads/staging/european-socialism-without-soviet-union
