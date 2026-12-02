@@ -1,0 +1,264 @@
+{
+  "id": "western-views-of-marx",
+  "title": {
+    "zh": "西方社会如何认识马克思：从经典思想家到政治符号的不同命运"
+  },
+  "description": {
+    "zh": "从德国的马克思纪念展到美国社会主义民调，区分思想家、经济理论、政治纲领和共产党国家的历史记忆，比较西方各地区、学科与社会群体的不同理解。"
+  },
+  "tags": [
+    "history",
+    "social-history",
+    "institutions"
+  ],
+  "series": "马克思与革命思想",
+  "published": "2026-12-02",
+  "cover": "german-marx",
+  "assets": [
+    {
+      "id": "us-economy",
+      "file": "media/us-economy.png",
+      "alt": {
+        "zh": "美国2026年对小企业、资本主义、社会主义、大企业的正面评价比例分别为95%、55%、43%、35%的条形图"
+      },
+      "caption": {
+        "zh": "同一份盖洛普调查中，受访者可以同时喜欢小企业和社会主义，也可能认同市场而反对大企业。不同概念并非互斥选项。"
+      },
+      "credit": "书屿原创数据图；Gallup，2026年8月3—24日调查，9月23日发表。"
+    },
+    {
+      "id": "us-party",
+      "file": "media/us-party.png",
+      "alt": {
+        "zh": "美国民主党人、独立选民、共和党人对社会主义的正面评价分别为65%、45%、14%，全体43%"
+      },
+      "caption": {
+        "zh": "美国社会主义一词的党派分化。百分比为各组内部正面评价比例，并非各党支持者占人口比例。"
+      },
+      "credit": "书屿原创数据图；Gallup，2026年8月3—24日调查。"
+    },
+    {
+      "id": "uk-ideologies",
+      "file": "media/uk-ideologies.png",
+      "alt": {
+        "zh": "英国2024年自由主义、社会主义、保守主义、共产主义正面评价分别为41%、38%、32%、10%"
+      },
+      "caption": {
+        "zh": "社会主义与共产主义在英国并非同义政治标签。图中选取YouGov调查的四项意识形态。"
+      },
+      "credit": "书屿原创数据图；YouGov，2024年12月10日公布。"
+    },
+    {
+      "id": "german-marx",
+      "file": "media/german-marx.png",
+      "alt": {
+        "zh": "德国2018年调查中49%认为马克思历史作用偏正面、25%偏负面、57%认为其仍有意义、52%说不出马克思著作"
+      },
+      "caption": {
+        "zh": "马克思的象征地位和实际知识并不相同。图中四项数据来自不同问题，不能相加。"
+      },
+      "credit": "书屿原创数据图；RTL/n-tv委托forsa于2018年5月2日及4日调查，样本1004人。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sep-marx",
+      "title": "Karl Marx（2025年修订）",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2026/entries/marx/",
+      "year": 2025
+    },
+    {
+      "id": "sep-exploitation",
+      "title": "Exploitation",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2026/entries/exploitation/"
+    },
+    {
+      "id": "working-day",
+      "title": "Capital, Volume I, Chapter 10: The Working Day",
+      "publisher": "Karl Marx / Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm",
+      "year": 1867
+    },
+    {
+      "id": "gallup-2026",
+      "title": "Socialism's Positive Rating Tops 40% for First Time",
+      "publisher": "Gallup",
+      "url": "https://news.gallup.com/poll/714653/socialism-positive-rating-tops-first-time.aspx",
+      "year": 2026
+    },
+    {
+      "id": "gallup-2025",
+      "title": "Image of Capitalism Slips to 54% in U.S.",
+      "publisher": "Gallup",
+      "url": "https://news.gallup.com/poll/694835/democrats-drop-positive-rating-capitalism.aspx",
+      "year": 2025
+    },
+    {
+      "id": "gallup-open",
+      "title": "How Americans View Capitalism, Socialism and Free Enterprise",
+      "publisher": "Gallup",
+      "url": "https://news.gallup.com/poll/713144/americans-view-capitalism-socialism-free-enterprise.aspx",
+      "year": 2026
+    },
+    {
+      "id": "pew-us",
+      "title": "About a third of U.S. Democrats like political leaders who identify as democratic socialists",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/short-reads/2026/06/30/about-a-third-of-us-democrats-like-political-leaders-who-identify-as-democratic-socialists/",
+      "year": 2026
+    },
+    {
+      "id": "yougov-uk",
+      "title": "Which political ideologies do Britons have a positive view of?",
+      "publisher": "YouGov",
+      "url": "https://yougov.com/en-gb/articles/51086-which-political-ideologies-do-britons-have-a-positive-view-of",
+      "year": 2024
+    },
+    {
+      "id": "ipsos",
+      "title": "Socialist Ideas in 2018: Karl Marx's Legacy is Manifestly Complex",
+      "publisher": "Ipsos",
+      "url": "https://www.ipsos.com/en-us/news-polls/ipsos-study-karl-marx-legacy",
+      "year": 2018
+    },
+    {
+      "id": "pew-east",
+      "title": "Political and economic changes since the fall of communism",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/global/2019/10/15/political-and-economic-changes-since-the-fall-of-communism/",
+      "year": 2019
+    },
+    {
+      "id": "forsa",
+      "title": "RTL/n-tv-Trendbarometer: Deutsche bewerten Karl Marx positiv（调查新闻稿转载）",
+      "publisher": "RTL / n-tv / forsa",
+      "url": "https://www.politikexpress.de/rtl-n-tv-trendbarometer-forsa-aktuell-grune-verlieren-2-prozentpunkte-afd-schlagt-fdp-grune-und-linke-bei-frage-nach-politischer-kompetenz-deutsche-bewerten-karl-marx-positiv-1607973.html",
+      "year": 2018
+    },
+    {
+      "id": "trier",
+      "title": "Permanent Exhibition",
+      "publisher": "Friedrich-Ebert-Stiftung, Karl-Marx-Haus",
+      "url": "https://www.fes.de/en/museum-karl-marx-haus/permanent-exhibition"
+    },
+    {
+      "id": "trier-visits",
+      "title": "Karl-Marx-Jubiläumsausstellungen in Trier enden mit rund 160.000 Besuchen",
+      "publisher": "莱茵兰-普法尔茨州政府",
+      "url": "https://mwwg.rlp.de/service/pressemitteilungen/detail/karl-marx-jubilaeumsausstellungen-in-trier-enden-mit-rund-160000-besuchen",
+      "year": 2018
+    },
+    {
+      "id": "bbc-vote",
+      "title": "Marx voted top thinker",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/media/2005/jul/14/radio.books",
+      "year": 2005
+    },
+    {
+      "id": "spd",
+      "title": "Grundsatzprogramm und historische Parteiprogramme",
+      "publisher": "SPD",
+      "url": "https://www.spd.de/ueber-uns/online-konferenz/partei/grundsatzprogramm"
+    },
+    {
+      "id": "linke",
+      "title": "Programme of the Die Linke Party（埃尔福特纲领）",
+      "publisher": "Die Linke",
+      "url": "https://en.die-linke.de/party/documents/party-programme/",
+      "year": 2011
+    },
+    {
+      "id": "dsa",
+      "title": "What is Democratic Socialism?",
+      "publisher": "Democratic Socialists of America",
+      "url": "https://www.dsausa.org/about-us/what-is-democratic-socialism/"
+    },
+    {
+      "id": "pcf",
+      "title": "Une nouvelle République sociale, laïque et démocratique",
+      "publisher": "Parti communiste français",
+      "url": "https://www.pcf.fr/pacte_2025_republique",
+      "year": 2025
+    },
+    {
+      "id": "lfi",
+      "title": "L'Avenir en commun",
+      "publisher": "La France insoumise",
+      "url": "https://programme.lafranceinsoumise.fr/programme2025/livre/introduction/",
+      "year": 2025
+    },
+    {
+      "id": "sweden",
+      "title": "English — Social Democrats",
+      "publisher": "Socialdemokraterna",
+      "url": "https://www.socialdemokraterna.se/vart-parti/other-languages/english"
+    },
+    {
+      "id": "pcp",
+      "title": "The importance and validity of the PCP's Program",
+      "publisher": "Portuguese Communist Party",
+      "url": "https://pcp.pt/en/importance-and-validity-pcps-program",
+      "year": 2024
+    },
+    {
+      "id": "kke",
+      "title": "Programme",
+      "publisher": "Communist Party of Greece",
+      "url": "https://inter.kke.gr/en/principles-objectives/programme/"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "从经典思想家到政治符号"
+      },
+      "description": "马克思在不同政治社会环境中的思想遗产、公众评价与历史责任。",
+      "sources": [
+        "sep-marx",
+        "sep-exploitation",
+        "working-day",
+        "gallup-2026",
+        "gallup-2025",
+        "gallup-open",
+        "pew-us",
+        "yougov-uk",
+        "ipsos",
+        "pew-east",
+        "forsa",
+        "trier",
+        "trier-visits",
+        "bbc-vote",
+        "spd",
+        "linke",
+        "dsa",
+        "pcf",
+        "lfi",
+        "sweden",
+        "pcp",
+        "kke"
+      ],
+      "figures": [
+        {
+          "block": "us-words",
+          "asset": "us-economy"
+        },
+        {
+          "block": "us-parties",
+          "asset": "us-party"
+        },
+        {
+          "block": "britain",
+          "asset": "uk-ideologies"
+        },
+        {
+          "block": "germany",
+          "asset": "german-marx"
+        }
+      ]
+    }
+  ]
+}
