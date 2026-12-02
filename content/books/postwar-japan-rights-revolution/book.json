@@ -1,0 +1,508 @@
+{
+  "id": "postwar-japan-rights-revolution",
+  "title": {
+    "zh": "重新分配权利：1947—1949年的日本社会革命"
+  },
+  "description": {
+    "zh": "从新宪法施行与选举扩权开始，走进农地委员会、普通家庭、工厂、学校和地方行政机构，追踪战后日本如何将土地、婚姻、继承、劳动与教育中的权利重新分配。改革并不安静，也没有在法律颁布时完成；普通人的生计、既有权威与国家治理能力在1947—1949年不断碰撞，逐渐形成新的社会秩序。"
+  },
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "published": "2026-12-02",
+  "cover": "farmland-committee-1947",
+  "assets": [
+    {
+      "id": "diet-opening-1947",
+      "file": "media/diet-opening-1947.jpg",
+      "alt": {
+        "zh": "1947年6月23日新制国会开会式的黑白历史照片，可见国会议场及出席人员。"
+      },
+      "caption": {
+        "zh": "1947年6月23日新宪法下第一届国会举行开会式。旧议场空间继续使用，议员资格与议院制度已经改变。"
+      },
+      "credit": "Wikimedia Commons／日本历史照片，PD-Japan-oldphoto，依据 Wikimedia Commons 文件页许可使用。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_First_Post-war_Diet_opening_ceremony_23_June_1947.jpg"
+    },
+    {
+      "id": "first-women-legislators-1946",
+      "file": "media/first-women-legislators-1946.jpg",
+      "alt": {
+        "zh": "1946年首批日本女性众议院议员合影，穿着西服及和服的女性政治人物站成数排。"
+      },
+      "caption": {
+        "zh": "1946年日本选举产生首批39名女性众议员。照片记录新获得政治资格的女性精英，而非普通女性生活的直接样本。"
+      },
+      "credit": "Wikimedia Commons，历史照片（文件页 PD-Japan-oldphoto）。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Japanese_Congresswomen.jpg"
+    },
+    {
+      "id": "election-polling-1946",
+      "file": "media/election-polling-1946.jpg",
+      "alt": {
+        "zh": "1946年日本战后众议院总选举投票现场的黑白照片，有居民参与选举。"
+      },
+      "caption": {
+        "zh": "1946年4月10日众议院选举：女性第一次参加全国选举。照片用于交代1947年民主化进入日常政治前的权利起点。"
+      },
+      "credit": "Wikimedia Commons，日本战后选举历史照片（依据文件页公有领域状态使用）。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_general_election,_1946_(1).jpg"
+    },
+    {
+      "id": "farmland-committee-1947",
+      "file": "media/farmland-committee-1947.jpg",
+      "alt": {
+        "zh": "1947年6月24日埼玉县美笹村农地委员会成员在办公地点的合影，多名男子站在一起。"
+      },
+      "caption": {
+        "zh": "1947年6月24日，埼玉县美笹村农地委员会。农地改革最终落实到由本村代表共同处理地块的具体行政工作。"
+      },
+      "credit": "美国国家档案馆 NARA，美国陆军 Signal Corps SC-295638（美国联邦政府公务摄影，公有领域）；昭和馆数字档案展示。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90015380"
+    },
+    {
+      "id": "farmland-guide-1947",
+      "file": "media/farmland-guide-1947.jpg",
+      "alt": {
+        "zh": "日本政府1947年《農地改革早わかり》图文宣传材料原件，介绍土地收购和转卖安排。"
+      },
+      "caption": {
+        "zh": "1947年《农地改革早わかり》原始宣传材料。国家需要向普通农民解释新的土地权利与行政手续；这是一份历史文献，不是改革实际效果照片。"
+      },
+      "credit": "日本农林省1947年官方刊物；日本国立公文书馆原始档案，政府历史史料。",
+      "sourceUrl": "https://www.archives.go.jp/learning/archive_collection_6/collection_6/"
+    },
+    {
+      "id": "labor-rally-1947",
+      "file": "media/labor-rally-1947.jpg",
+      "alt": {
+        "zh": "1947年3月东京工人集会的黑白历史照片，可见大量群众、旗帜和横幅。"
+      },
+      "caption": {
+        "zh": "1947年3月4日东京皇居广场工会集会。战后新成立或恢复的工会已经拥有公开组织大规模政治劳动活动的能力。"
+      },
+      "credit": "美国国家档案馆 NARA，美国陆军 Signal Corps SC-284535（公有领域）；昭和馆数字档案展示。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90015347"
+    },
+    {
+      "id": "new-constitution-poster-1947",
+      "file": "media/new-constitution-poster-1947.jpg",
+      "alt": {
+        "zh": "1947年宣传新宪法的黑白照片，海报画面比较旧社会的身份等级与新制度下的平等。"
+      },
+      "caption": {
+        "zh": "1947年3月6日关于新宪法的宣传展示：传统等级被转化为平等的公众形象。图像表现政策愿景，并不意味着现实差异已消失。"
+      },
+      "credit": "美国国家档案馆 NARA，美国陆军 Signal Corps SC-284508（公有领域）；昭和馆数字档案展示。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90015340"
+    },
+    {
+      "id": "childrens-editors-1949",
+      "file": "media/childrens-editors-1949.jpg",
+      "alt": {
+        "zh": "1949年2月8日东京葛饰小学学生围在课桌边，一起编辑自写书籍的黑白照片。"
+      },
+      "caption": {
+        "zh": "1949年2月8日，东京葛饰小学学生编写《子どもの町》。新教育把写作、分工、编辑和面向实际读者的交流带进课堂。"
+      },
+      "credit": "美国国家档案馆 NARA（美国联邦政府公务摄影，公有领域）；昭和馆数字档案。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90016560"
+    },
+    {
+      "id": "opening-school-1947",
+      "file": "media/opening-school-1947.jpg",
+      "alt": {
+        "zh": "1947年春日本学童及成年家属在樱花树下行走的黑白照片。"
+      },
+      "caption": {
+        "zh": "1947年春，学童与家长走过樱花树下的街道。战后新学制在熟悉的季节性学校生活中开始实行。"
+      },
+      "credit": "美国国家档案馆 NARA（美国联邦政府公务摄影，公有领域）；昭和馆数字档案。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90017263"
+    }
+  ],
+  "sources": [
+    {
+      "id": "gender-cabinet",
+      "title": "日本女性选举权与战后政治史",
+      "publisher": "国立国会图书馆",
+      "url": "https://www.ndl.go.jp/modern/cha5/description05.html",
+      "year": 2026
+    },
+    {
+      "id": "ndl-constitution",
+      "title": "宪法的施行：日本国宪法の诞生",
+      "publisher": "国立国会图书馆",
+      "url": "https://www.ndl.go.jp/constitution/gaisetsu/05gaisetsu.html"
+    },
+    {
+      "id": "constitution-archives",
+      "title": "誕生 日本国憲法：1946年总选举与民主化",
+      "publisher": "国立公文书馆",
+      "url": "https://www.archives.go.jp/exhibition/digital/tanjo_kenpo/contents/2_04.html"
+    },
+    {
+      "id": "women-voters",
+      "title": "女性参政权与战前妇女运动的历史",
+      "publisher": "亚洲历史资料中心",
+      "url": "https://www.jacar.go.jp/exhibition/universalsuffrage/column/detail/?key=4"
+    },
+    {
+      "id": "archives-farmland",
+      "title": "农地改革：日本国立公文书馆学习专题",
+      "publisher": "国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_4/"
+    },
+    {
+      "id": "archives-committee",
+      "title": "农地制度改革与地方委员会档案",
+      "publisher": "国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_4/"
+    },
+    {
+      "id": "mie-farmland",
+      "title": "议论伯仲した三重県の農地改革",
+      "publisher": "三重县史",
+      "url": "https://www.bunka.pref.mie.lg.jp/rekishi/kenshi/asp/arekore/detail107.html"
+    },
+    {
+      "id": "diet-farmland-disputes",
+      "title": "第5回国会 参议院农林委员会第21号（1949-05-18）",
+      "publisher": "国会会议录",
+      "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100514988X02119490518",
+      "year": 1949
+    },
+    {
+      "id": "maff-land-history",
+      "title": "农地制度改革历史参考资料",
+      "publisher": "农林水产省",
+      "url": "https://www.maff.go.jp/j/nousin/noukei/totiriyo/tenyou_kisei/280624/pdf/05_sannkou_1.pdf"
+    },
+    {
+      "id": "land-compensation",
+      "title": "农地改革以后：原地主补偿立法审议资料",
+      "publisher": "国会会议录",
+      "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104805254X02119650323",
+      "year": 1965
+    },
+    {
+      "id": "archives-civil-law",
+      "title": "1947年民法修订与旧家制度废除",
+      "publisher": "国立公文书馆",
+      "url": "https://www.archives.go.jp/ayumi/kobetsu/s22_1947_08.html",
+      "year": 1947
+    },
+    {
+      "id": "diet-civil-hearing",
+      "title": "1947年8月21日众议院司法委员会民法改革公听会",
+      "publisher": "国会会议录",
+      "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100104391X00219470821",
+      "year": 1947
+    },
+    {
+      "id": "women-suffrage-archives",
+      "title": "女性参政权的实现",
+      "publisher": "国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_2/"
+    },
+    {
+      "id": "jacar-women",
+      "title": "普选之路：女性与政治",
+      "publisher": "亚洲历史资料中心",
+      "url": "https://www.jacar.go.jp/exhibition/universalsuffrage/column/detail/?key=4"
+    },
+    {
+      "id": "shufuren-history",
+      "title": "主妇连合会的创设与历史",
+      "publisher": "主妇连合会",
+      "url": "https://shufuren.net/introduction/aboutus/"
+    },
+    {
+      "id": "kazoku-archives",
+      "title": "明治国家制度中的华族",
+      "publisher": "国立公文书馆",
+      "url": "https://www.archives.go.jp/exhibition/digital/modean_state/contents/noble/index.html"
+    },
+    {
+      "id": "kazoku-estate-abolition",
+      "title": "华族世袭财产法废止法案审议",
+      "publisher": "帝国议会会议录",
+      "url": "https://teikokugikai-i.ndl.go.jp/simple/detail?minId=009210217X00119470226&spkNum=0",
+      "year": 1947
+    },
+    {
+      "id": "archives-labor-law",
+      "title": "1947年劳动基准法的制定",
+      "publisher": "国立公文书馆",
+      "url": "https://www.archives.go.jp/ayumi/kobetsu/s22_1947_02.html",
+      "year": 1947
+    },
+    {
+      "id": "oiser-labor-history",
+      "title": "战后日本社会与劳动运动大年表",
+      "publisher": "法政大学大原社会问题研究所",
+      "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/"
+    },
+    {
+      "id": "jilpt-labor",
+      "title": "战后日本劳动保护制度与雇佣系统",
+      "publisher": "JILPT",
+      "url": "https://www.jil.go.jp/institute/siryo/2018/documents/199-2.pdf"
+    },
+    {
+      "id": "oiser-toho",
+      "title": "第一次东宝争议（1946）",
+      "publisher": "法政大学大原社会问题研究所",
+      "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9001265",
+      "year": 1946
+    },
+    {
+      "id": "oiser-general-strike",
+      "title": "1947年二一总罢工中止",
+      "publisher": "法政大学大原社会问题研究所",
+      "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9001370",
+      "year": 1947
+    },
+    {
+      "id": "oiser-toho-1948",
+      "title": "1948年东宝争议：日本劳动年鉴",
+      "publisher": "法政大学大原社会问题研究所",
+      "url": "https://oisr-org.ws.hosei.ac.jp/images/research/dglb/rn/rn_list/rn1951-207.pdf",
+      "year": 1951
+    },
+    {
+      "id": "jacar-civil-service-letter",
+      "title": "麦克阿瑟1948年7月22日公务员制度信函",
+      "publisher": "亚洲历史资料中心",
+      "url": "https://www.jacar.archives.go.jp/das/meta-en/A15060078200",
+      "year": 1948
+    },
+    {
+      "id": "frus-labor",
+      "title": "美国外交关系文件：1948年政府雇员劳动争论",
+      "publisher": "美国国务院历史办公室",
+      "url": "https://history.state.gov/historicaldocuments/frus1948v06/d576",
+      "year": 1948
+    },
+    {
+      "id": "mext-junior",
+      "title": "新制中学的成立与义务教育延长",
+      "publisher": "文部科学省《学制百年史》",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317744.htm"
+    },
+    {
+      "id": "curriculum-1947",
+      "title": "1947年学习指导要领试案：社会科",
+      "publisher": "国立国会图书馆",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001582392",
+      "year": 1947
+    },
+    {
+      "id": "textbook-history",
+      "title": "教科书今昔：1947年的新课程改革",
+      "publisher": "大日本图书",
+      "url": "https://www.dainippon-tosho.co.jp/textbook_history/index.html"
+    },
+    {
+      "id": "showakan-editors",
+      "title": "东京葛饰小学的编辑室（1949年2月8日）",
+      "publisher": "昭和馆数字档案／NARA",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90016560",
+      "year": 1949
+    },
+    {
+      "id": "jacar-school-meals",
+      "title": "学校给食什么时候开始：公文书中的战后史",
+      "publisher": "亚洲历史资料中心",
+      "url": "https://www.jacar.go.jp/exhibition/glossary/tochikiko-henten/qa/qa14.html"
+    },
+    {
+      "id": "mhlw-welfare-history",
+      "title": "战后社会福利制度的发展年表",
+      "publisher": "全国社会福祉协议会",
+      "url": "https://www.shakyo.or.jp/tsuite/gaiyo/history/chronology.html"
+    },
+    {
+      "id": "ndljp-yamabiko",
+      "title": "山びこ学校：1951年农村生活作文集",
+      "publisher": "昭和馆数字档案",
+      "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=000025045",
+      "year": 1951
+    },
+    {
+      "id": "ndl-katayama",
+      "title": "1947年社会党联合内阁的成立",
+      "publisher": "国立国会图书馆",
+      "url": "https://www.ndl.go.jp/modern/cha5/description09.html",
+      "year": 1947
+    },
+    {
+      "id": "sangiin-cabinets",
+      "title": "历届内阁与国会对应表",
+      "publisher": "日本参议院",
+      "url": "https://www.sangiin.go.jp/japanese/san60/s60_shiryou/naikaku_kokkai.htm"
+    },
+    {
+      "id": "ndl-postwar-politics",
+      "title": "战后日本政党政治与宪法实施年表",
+      "publisher": "国立国会图书馆",
+      "url": "https://www.ndl.go.jp/constitution/etc/history05.html"
+    },
+    {
+      "id": "cao-economy",
+      "title": "战后产业调整、民主化改革与道奇路线",
+      "publisher": "内阁府",
+      "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je96/wp-je96-00201.html"
+    },
+    {
+      "id": "jacar-1949",
+      "title": "1948—1949年日本政治经济改革年表",
+      "publisher": "亚洲历史资料中心",
+      "url": "https://www.jacar.go.jp/exhibition/glossary/tochikiko-henten/table/history.html"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "a-new-political-language",
+      "title": {
+        "zh": "选票、宪法与公共生活：谁有资格参与决定"
+      },
+      "description": "从1947年选举和新国会写起，观察法定政治资格如何进入女性、普通居民与地方组织的生活。",
+      "sources": [
+        "gender-cabinet",
+        "ndl-constitution",
+        "constitution-archives",
+        "women-voters"
+      ],
+      "figures": [
+        {
+          "block": "election-polling-image",
+          "asset": "election-polling-1946"
+        },
+        {
+          "block": "constitutional-hierarchy-image",
+          "asset": "new-constitution-poster-1947"
+        },
+        {
+          "block": "first-diet-image",
+          "asset": "diet-opening-1947"
+        }
+      ]
+    },
+    {
+      "id": "land-and-village",
+      "title": {
+        "zh": "田地重新归谁：农民、地主和村庄的谈判"
+      },
+      "description": "国家收购、农地委员会、乡村熟人关系与改革阻力，解释一场庞大产权转移为何既激烈又主要保持在行政程序之内。",
+      "sources": [
+        "archives-farmland",
+        "archives-committee",
+        "mie-farmland",
+        "diet-farmland-disputes",
+        "maff-land-history",
+        "land-compensation"
+      ],
+      "figures": [
+        {
+          "block": "farm-committee-image",
+          "asset": "farmland-committee-1947"
+        },
+        {
+          "block": "farmland-guide",
+          "asset": "farmland-guide-1947"
+        }
+      ]
+    },
+    {
+      "id": "family-and-status",
+      "title": {
+        "zh": "从家长到个人：婚姻、继承、妇女与旧华族"
+      },
+      "description": "通过1947年民法改革听证与妇女参与公共生活的经历，观察家庭内部权力及世袭身份的解体。",
+      "sources": [
+        "archives-civil-law",
+        "diet-civil-hearing",
+        "women-suffrage-archives",
+        "jacar-women",
+        "shufuren-history",
+        "kazoku-archives",
+        "kazoku-estate-abolition"
+      ],
+      "figures": [
+        {
+          "block": "first-women-legislators-image",
+          "asset": "first-women-legislators-1946"
+        }
+      ]
+    },
+    {
+      "id": "factory-and-collective-rights",
+      "title": {
+        "zh": "工厂与街头：劳动者获得组织权以后"
+      },
+      "description": "劳动三法、工会和经营权争论，追踪法定权利怎样改变雇佣关系、又怎样在1948年受到限制。",
+      "sources": [
+        "archives-labor-law",
+        "oiser-labor-history",
+        "jilpt-labor",
+        "oiser-toho",
+        "oiser-general-strike",
+        "oiser-toho-1948",
+        "jacar-civil-service-letter",
+        "frus-labor"
+      ],
+      "figures": [
+        {
+          "block": "labor-photo",
+          "asset": "labor-rally-1947"
+        }
+      ]
+    },
+    {
+      "id": "school-welfare-and-streets",
+      "title": {
+        "zh": "新学校与普通生活：儿童、教师、福利和文化"
+      },
+      "description": "在校舍与营养不足中实行九年义务教育，同时建立儿童福利、生活保护和社会参与的新制度。",
+      "sources": [
+        "mext-junior",
+        "curriculum-1947",
+        "textbook-history",
+        "showakan-editors",
+        "jacar-school-meals",
+        "mhlw-welfare-history",
+        "ndljp-yamabiko"
+      ],
+      "figures": [
+        {
+          "block": "school-opening-photo",
+          "asset": "opening-school-1947"
+        },
+        {
+          "block": "childrens-editors-image",
+          "asset": "childrens-editors-1949"
+        }
+      ]
+    },
+    {
+      "id": "stability-and-unfinished-revolution",
+      "title": {
+        "zh": "从改革到治理：1948—1949年的转折"
+      },
+      "description": "观察联合政府更替、工会权利争论和道奇路线如何改变改革的重点，并解释为什么新制度并未消除贫困与社会冲突。",
+      "sources": [
+        "ndl-katayama",
+        "sangiin-cabinets",
+        "ndl-postwar-politics",
+        "cao-economy",
+        "jacar-1949",
+        "frus-labor"
+      ],
+      "figures": []
+    }
+  ]
+}
