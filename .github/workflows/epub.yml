@@ -1,0 +1,90 @@
+name: Build EPUB
+
+on:
+  workflow_dispatch:
+    inputs:
+      book:
+        description: Book ID to publish, or all
+        required: true
+        default: all
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: shuyu-epub-${{ inputs.book }}
+  cancel-in-progress: false
+
+jobs:
+  epub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BOOK: ${{ inputs.book }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - run: pnpm install --frozen-lockfile
+      - name: Build selected EPUB editions
+        run: pnpm content:epub -- "$BOOK"
+      - name: Validate EPUB packages
+        shell: bash
+        run: |
+          archive="$RUNNER_TEMP/epubcheck-5.4.0.zip"
+          curl --fail --silent --show-error --location --retry 3 --max-time 60 \
+            --output "$archive" https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip
+          printf '%s  %s\n' 33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c "$archive" | sha256sum --check
+          unzip -q "$archive" -d "$RUNNER_TEMP"
+          shopt -s nullglob
+          files=(.generated-epub/public/library/epub/*.epub)
+          if (( ${#files[@]} == 0 )); then
+            echo "::error::No EPUB files were generated."
+            exit 1
+          fi
+          for file in "${files[@]}"; do
+            java -jar "$RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar" --failonwarnings "$file"
+          done
+      - name: Publish persistent EPUB release assets
+        shell: bash
+        run: |
+          if ! gh release view epub-latest --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create epub-latest --repo "$GITHUB_REPOSITORY" \
+              --target "$GITHUB_SHA" --title "书屿 EPUB" \
+              --notes "手动生成并通过 EPUBCheck 的滚动 EPUB 发布资产。"
+          fi
+          shopt -s nullglob
+          files=(.generated-epub/public/library/epub/*.epub)
+          gh release upload epub-latest "${files[@]}" --repo "$GITHUB_REPOSITORY" --clobber
+      - name: Record EPUB availability
+        id: state
+        shell: bash
+        run: |
+          node scripts/epub-state.mjs "$BOOK"
+          if git diff --quiet -- content/books; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/*/book.json
+          git commit -m "Record published EPUB availability"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Refresh the public catalog
+        if: steps.state.outputs.changed == 'true'
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
+      - name: Summary
+        shell: bash
+        run: |
+          echo "### EPUB published" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Selection: `$BOOK`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Release: https://github.com/$GITHUB_REPOSITORY/releases/tag/epub-latest" >> "$GITHUB_STEP_SUMMARY"
