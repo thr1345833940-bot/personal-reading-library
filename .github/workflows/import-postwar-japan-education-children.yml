@@ -22,6 +22,7 @@ jobs:
       - name: Download and validate actual Commons image files
         shell: bash
         run: |
+          python - <<'PY'
           from pathlib import Path
           import io, requests, time
           from urllib.parse import quote
@@ -63,6 +64,7 @@ jobs:
                   image.save(folder/output,"WEBP",quality=83,method=6)
               assert (folder/output).stat().st_size>15000
               print("Verified",output,(folder/output).stat().st_size,url,flush=True)
+          PY
       - name: Commit photos and remove temporary importer itself
         shell: bash
         run: |
