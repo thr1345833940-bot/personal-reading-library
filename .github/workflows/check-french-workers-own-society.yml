@@ -49,3 +49,5 @@ jobs:
           git rm '.github/workflows/check-french-workers-own-society.yml'
           git commit -m 'Remove temporary staging validation workflow'
           git push origin HEAD:staging/french-workers-own-society
+
+# Recheck corrected source metadata.
