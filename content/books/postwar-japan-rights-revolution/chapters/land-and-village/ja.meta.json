@@ -1,0 +1,16 @@
+{
+  "source": {
+    "village-entry": "16e8d6b139c7b2720fada11ec429969538dc34b7f5ab8ac5677926876f28e6d6",
+    "before-land": "62965ead3b6cc36c7b860dde94e0dad75237523a273d03a15cc44ed8aa703972",
+    "mechanism-buy-and-sell": "89434840324f766909ed7ba3441cea1063ee33f9e69db709c76428dc86181bec",
+    "farm-committee": "cab262f0efb84a2b860a4b1eb4a14b2c7fd792a7a22940ffdd609ed790a55c06",
+    "farm-committee-image": "48d3fd4cc77cdc791b93abbb033d9ff5ad6cc6407c3ccc727eed4ffe63195baf",
+    "mie-harvest": "b0cc7c2876db99ce3c62c20562f5f935c3dca8b5c028e5e1796a2f46b7b7c110",
+    "resistance": "cc9c969952919f2ddb83c2cf15861c56306f73c07dc31e1dff2ca7aa3b7d45a5",
+    "scale-and-limits": "a383518bd0f7c18b6eb91c0d7b6f92fb5d4f8662f987d568b9e87ad6d0ae754d",
+    "farmland-guide": "7944b2530e247f9053683ad71f375f4bbcc56739f1ac755687c5ba13eb917f23",
+    "landlord-choices": "07ed919fadbbe4b30cdb1108b6c4edf3bb47a70209af3ec9ddf27d89317ed03e",
+    "no-war-reason": "1d89fd365bcfaaa6ee248aa9989c9d6a01cde87a32ac79772f14cfa6ba2f89a2"
+  },
+  "context": {}
+}
