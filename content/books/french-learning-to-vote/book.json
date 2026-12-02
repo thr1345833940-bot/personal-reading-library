@@ -1,0 +1,198 @@
+{
+  "id": "french-learning-to-vote",
+  "title": {
+    "zh": "普通人是怎样学会投票的？——从1848年男性普选到法国秘密投票"
+  },
+  "description": {
+    "zh": "从托克维尔率村民走向投票站的亲历记述，到第二帝国的官方候选人和1913年投票隔间制度，追踪选民、地方社会、组织竞争与选举技术如何共同塑造法国的现代民主实践。"
+  },
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "series": "革命之后的法国·独立专题",
+  "published": "2026-12-03",
+  "cover": "suffrage-1848",
+  "assets": [
+    {
+      "id": "suffrage-1848",
+      "file": "media/suffrage-1848.jpg",
+      "alt": {
+        "zh": "不同社会身份的男子走向象征普选的票箱，旁有共和国寓意人物"
+      },
+      "caption": {
+        "zh": "弗雷德里克·索里厄《献给勒德律-洛兰的普选》，约1850年。它是对1848年普选的政治寓意画，而非投票现场记录。"
+      },
+      "credit": "Frédéric Sorrieu · Wikimedia Commons · 公版",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suffrage_universel_1848.jpg"
+    },
+    {
+      "id": "vote-or-rifle",
+      "file": "media/vote-or-rifle.jpg",
+      "alt": {
+        "zh": "一名男子一手投票、一手握枪的十九世纪版画"
+      },
+      "caption": {
+        "zh": "路易·马里·博斯雷东，1848年《选票还是步枪》。图像将投票表现为解决国内政治分歧的公民手段。"
+      },
+      "credit": "Louis Marie Bosredon (1815–1881) · Wikimedia Commons · 公版",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louis_Marie_Bosredon_-_le_vote_ou_le_fusil.jpg"
+    },
+    {
+      "id": "plebiscite-1870",
+      "file": "media/plebiscite-1870.jpg",
+      "alt": {
+        "zh": "1870年5月8日拿破仑三世公民投票纪念章"
+      },
+      "caption": {
+        "zh": "1870年5月8日帝国最后一次公民投票的纪念章。全民投票也被用于塑造皇帝的群众授权与国家记忆。"
+      },
+      "credit": "Vieuxmaire · Paris Musées / Musée Carnavalet · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dernier_pl%C3%A9biscite_propos%C3%A9_par_Napol%C3%A9on_III_(1808-1873),_8_mai_1870,_ND10196.jpg"
+    },
+    {
+      "id": "campaign-1914",
+      "file": "media/campaign-1914.jpg",
+      "alt": {
+        "zh": "1914年法国议会选举期间投票站外头戴候选人姓名帽子的竞选者"
+      },
+      "caption": {
+        "zh": "1914年4月26日，巴黎议会选举投票站外的竞选活动者。秘密投票并未消灭公开的政治宣传，而是保护最终选择。"
+      },
+      "credit": "Agence Rol · Bibliothèque nationale de France / Gallica · 公版",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:26-4-14,_%C3%A9lections_l%C3%A9gislatives_(%C3%A0_l%27entr%C3%A9e_d%27un_bureau_de_vote,_des_militants_politiques_avec_le_nom_des_candidats_sur_leur_chapeau)_-_btv1b6929538c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "tocqueville",
+      "title": "Souvenirs, deuxième partie, chapitre IV",
+      "publisher": "Alexis de Tocqueville · 1893 年刊本，维基文库",
+      "url": "https://fr.wikisource.org/wiki/Souvenirs_(Tocqueville)/02/04",
+      "year": 1893
+    },
+    {
+      "id": "crook",
+      "title": "How the French Learned to Vote: A History of Electoral Practice in France",
+      "publisher": "Malcolm Crook · Oxford University Press",
+      "url": "https://academic.oup.com/book/39526",
+      "year": 2021
+    },
+    {
+      "id": "assembly1848",
+      "title": "1848 : la deuxième République met en place le suffrage universel masculin",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1848-la-deuxieme-republique-met-en-place-le-suffrage-universel-masculin"
+    },
+    {
+      "id": "crook1848",
+      "title": "Universal Suffrage as Counter-Revolution? Electoral Mobilisation under the Second Republic in France, 1848–1851",
+      "publisher": "Journal of Historical Sociology",
+      "url": "https://doi.org/10.1111/johs.12035",
+      "year": 2013
+    },
+    {
+      "id": "assemblyfacts",
+      "title": "1848–1852 : la IIe République, les faits",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/juniors/histoire/1848-1852-la-iie-republique/les-faits"
+    },
+    {
+      "id": "assemblyempire",
+      "title": "1852–1870 : le second empire, ou le dévoiement du suffrage universel",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1852-1870-le-second-empire-ou-le-devoiement-du-suffrage-universel"
+    },
+    {
+      "id": "candidatures",
+      "title": "The Voters’ Choice: The Question of Candidatures",
+      "publisher": "Malcolm Crook · Oxford University Press",
+      "url": "https://academic.oup.com/book/39526/chapter-abstract/339357844",
+      "year": 2021
+    },
+    {
+      "id": "garrigou",
+      "title": "Le secret de l'isoloir",
+      "publisher": "Alain Garrigou · Actes de la recherche en sciences sociales",
+      "url": "https://www.persee.fr/doc/arss_0335-5322_1988_num_71_1_2405",
+      "year": 1988
+    },
+    {
+      "id": "secret-comparison",
+      "title": "The Advent of the Secret Ballot in Britain and France, 1789–1914: From Public Assembly to Private Compartment",
+      "publisher": "History",
+      "url": "https://doi.org/10.1111/j.1468-229X.2007.00403.x",
+      "year": 2007
+    },
+    {
+      "id": "open-secrets",
+      "title": "Open Secrets: From Public to Private Polling",
+      "publisher": "Malcolm Crook · Oxford University Press",
+      "url": "https://academic.oup.com/book/39526/chapter-abstract/339358568",
+      "year": 2021
+    },
+    {
+      "id": "franchise",
+      "title": "Le suffrage universel",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel"
+    },
+    {
+      "id": "mobilization",
+      "title": "Getting Out the Vote: Electoral Mobilization",
+      "publisher": "Malcolm Crook · Oxford University Press",
+      "url": "https://academic.oup.com/book/39526/chapter-abstract/339358749",
+      "year": 2021
+    },
+    {
+      "id": "municipal",
+      "title": "Les grands principes de la loi municipale de 1884",
+      "publisher": "法国参议院",
+      "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/la-loi-municipale-de-1884/les-grands-principes-de-la-loi-municipale-de-1884.html",
+      "year": 1884
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "从村庄队伍到投票隔间"
+      },
+      "description": "1848—1914年法国选民形成的社会史。",
+      "sources": [
+        "tocqueville",
+        "crook",
+        "assembly1848",
+        "crook1848",
+        "assemblyfacts",
+        "assemblyempire",
+        "candidatures",
+        "garrigou",
+        "secret-comparison",
+        "open-secrets",
+        "franchise",
+        "mobilization",
+        "municipal"
+      ],
+      "figures": [
+        {
+          "block": "visual-revolution",
+          "asset": "suffrage-1848"
+        },
+        {
+          "block": "visual-revolution",
+          "asset": "vote-or-rifle"
+        },
+        {
+          "block": "plebiscite",
+          "asset": "plebiscite-1870"
+        },
+        {
+          "block": "booth-1913",
+          "asset": "campaign-1914"
+        }
+      ]
+    }
+  ]
+}
