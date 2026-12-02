@@ -1,0 +1,200 @@
+{
+  "id": "state-war-itinerant-performers",
+  "title": {
+    "zh": "谁能继续移动：战争、国家与流动艺人的断裂"
+  },
+  "description": {
+    "zh": "从纳粹欧洲的马戏家族、战时日本曲马团，到中国从天桥艺人向国家院团的转型，追踪二十世纪国家如何通过血统、许可、资源、单位和政治身份重新决定流动艺人的下一站。"
+  },
+  "tags": [
+    "history",
+    "institutions",
+    "social-history",
+    "itinerant-performers"
+  ],
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "diverging-project",
+      "title": "Diverging Fates: Travelling Circus People in Europe under National Socialism",
+      "publisher": "Diverging Fates / University of Helsinki-led research project",
+      "url": "https://www.divergingfates.eu/index.php/2017/02/22/project-description/"
+    },
+    {
+      "id": "diverging-context",
+      "title": "Historical Context",
+      "publisher": "Diverging Fates",
+      "url": "https://www.divergingfates.eu/index.php/2017/02/22/historical-context/"
+    },
+    {
+      "id": "strassburger",
+      "title": "Carl Strassburger (1899–1953): From a boycotted ‘Jewish circus’ to a successful Dutch company",
+      "publisher": "Diverging Fates",
+      "url": "https://www.divergingfates.eu/index.php/2018/10/29/carl-strassburger-1899-1953-from-a-boycotted-jewish-circus-to-a-successful-dutch-company/"
+    },
+    {
+      "id": "commons-strassburger",
+      "title": "Circus Strassburger, Bestanddeelnr 901-8756.jpg",
+      "publisher": "Wikimedia Commons / Nationaal Archief",
+      "url": "https://commons.wikimedia.org/wiki/File:Circus_Strassburger,_Bestanddeelnr_901-8756.jpg",
+      "year": 1946
+    },
+    {
+      "id": "irene-bento",
+      "title": "Irene Bento (1923–2006): Survived in hiding with Circus Adolf Althoff",
+      "publisher": "Diverging Fates",
+      "url": "https://www.divergingfates.eu/index.php/2018/02/19/irene-bento-1923-2006-uberlebt-im-versteck-beim-circus-adolf-althoff/"
+    },
+    {
+      "id": "yadvashem-althoff",
+      "title": "Adolf and Maria Althoff: Refuge in the Circus",
+      "publisher": "Yad Vashem",
+      "url": "https://wwv.yadvashem.org/yv/en/exhibitions/ready2print/pdf/ran-rollups.pdf#page=8"
+    },
+    {
+      "id": "ushmm-prewar-roma",
+      "title": "Persecution of Roma (Gypsies) in Prewar Germany, 1933–1939",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/persecution-of-roma-gypsies-in-prewar-germany-1933-1939"
+    },
+    {
+      "id": "ushmm-deportation-roma",
+      "title": "Himmler Orders Deportation of Roma and Sinti to Auschwitz",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/himmler-orders-deportation-of-roma-and-sinti-to-auschwitz"
+    },
+    {
+      "id": "ushmm-roma-genocide",
+      "title": "Genocide of European Roma (Gypsies), 1939–1945",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945"
+    },
+    {
+      "id": "showakan-animals",
+      "title": "戦中・戦後をともにした動物たち",
+      "publisher": "昭和館",
+      "url": "https://www.showakan.go.jp/kikakuten/%E6%88%A6%E4%B8%AD%E3%83%BB%E6%88%A6%E5%BE%8C%E3%82%92%E3%81%A8%E3%82%82%E3%81%AB%E3%81%97%E3%81%9F%E5%8B%95%E7%89%A9%E3%81%9F%E3%81%A1/"
+    },
+    {
+      "id": "japan-circus-exhibition",
+      "title": "日本のサーカス史をめぐる資料紹介",
+      "publisher": "新宿書房",
+      "url": "https://www.shinjuku-shobo.co.jp/column/data/manaita/016.html"
+    },
+    {
+      "id": "kinoshita-history",
+      "title": "木下サーカスの歴史",
+      "publisher": "木下サーカス",
+      "url": "https://www.kinoshita-circus.co.jp/htmls/prof/prof-02.htm"
+    },
+    {
+      "id": "tdb-kigure",
+      "title": "株式会社キグレサーカス",
+      "publisher": "帝国データバンク",
+      "url": "https://www.tdb.co.jp/report/bankruptcy/flash/3366/",
+      "year": 2010
+    },
+    {
+      "id": "commons-yamane",
+      "title": "A woman of circus, from Yamane Circus - 1940 - Yasui Nakaji.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_woman_of_circus,_from_Yamane_Circus_-_1940_-_Yasui_Nakaji.png",
+      "year": 1940
+    },
+    {
+      "id": "ozaki-circus",
+      "title": "日本のサーカス",
+      "publisher": "昭和館デジタルアーカイブ",
+      "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=000057168",
+      "year": 1958
+    },
+    {
+      "id": "kasetsu-union",
+      "title": "日本仮設興行協同組合",
+      "publisher": "平凡社『世界大百科事典（旧版）』・コトバンク",
+      "url": "https://kotobank.jp/word/%E6%97%A5%E6%9C%AC%E4%BB%AE%E8%A8%AD%E8%88%88%E8%A1%8C%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88-1385869"
+    },
+    {
+      "id": "wuqiao-rural",
+      "title": "吴桥杂技：江湖绝活",
+      "publisher": "河北省文化和旅游厅",
+      "url": "https://whly.hebei.gov.cn/c/2025-03-20/580212.html",
+      "year": 2025
+    },
+    {
+      "id": "jin-asahi",
+      "title": "祖父は北京・天橋から世界へ　雑技師・金業勤の人生と文革の記憶",
+      "publisher": "朝日新聞GLOBE+",
+      "url": "https://globe.asahi.com/article/13920306",
+      "year": 2020
+    },
+    {
+      "id": "china-circus-history",
+      "title": "中国杂技概况与中华杂技团的成立",
+      "publisher": "中华人民共和国驻立陶宛共和国大使馆",
+      "url": "https://lt.china-office.gov.cn/kjwh/wh/200405/t20040528_2910156.htm",
+      "year": 2004
+    },
+    {
+      "id": "1954-directive",
+      "title": "中央人民政府文化部关于加强对民间职业剧团的领导和管理的指示",
+      "publisher": "《人民日报》1954年5月23日",
+      "url": "https://www.laoziliao.net/rmrb/1954-05-23-3",
+      "year": 1954
+    },
+    {
+      "id": "shanghai-troupe",
+      "title": "1949-1958年上海民间剧团改造运动",
+      "publisher": "华东师范大学硕士论文题录",
+      "url": "https://www.xueweilunwen.com/doc/886725",
+      "year": 2005
+    },
+    {
+      "id": "yu-jianghu",
+      "title": "所谓“在家靠父母，出门靠朋友”——吴桥艺人于金生谈“江湖”",
+      "publisher": "长江网（转载新华网）",
+      "url": "https://news.cjn.cn/fyfy/200711/t518346.htm",
+      "year": 2007
+    },
+    {
+      "id": "ihchina-wuqiao",
+      "title": "吴桥杂技",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+      "url": "https://www.ihchina.cn/project_details/13774/"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "who-can-move",
+      "title": {
+        "zh": "谁能去下一站"
+      },
+      "description": "在欧洲、日本和中国三个性质迥异的历史情境中，观察现代国家怎样进入流动艺人的道路、家庭、组织和职业身份。",
+      "sources": [
+        "diverging-project",
+        "diverging-context",
+        "strassburger",
+        "commons-strassburger",
+        "irene-bento",
+        "yadvashem-althoff",
+        "ushmm-prewar-roma",
+        "ushmm-deportation-roma",
+        "ushmm-roma-genocide",
+        "showakan-animals",
+        "japan-circus-exhibition",
+        "kinoshita-history",
+        "tdb-kigure",
+        "commons-yamane",
+        "ozaki-circus",
+        "kasetsu-union",
+        "wuqiao-rural",
+        "jin-asahi",
+        "china-circus-history",
+        "1954-directive",
+        "shanghai-troupe",
+        "yu-jianghu",
+        "ihchina-wuqiao"
+      ]
+    }
+  ]
+}
