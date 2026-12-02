@@ -1,58 +1,62 @@
-name: Import images for ghq-official-view
+name: Import and verify archival images for ghq-official-view
 on:
   push:
-    branches: [staging/ghq-official-view]
+    branches: ['staging/ghq-official-view']
     paths: ['.github/workflows/import-ghq-official-view.yml']
 permissions:
   contents: write
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-      - name: Download and verify archival photograph and document scans
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: staging/ghq-official-view
+      - name: Download verified public-domain archival photographs
         run: |
-          python - <<'PY'
-          import urllib.request, urllib.parse, json, pathlib, hashlib, time
-          from PIL import Image
-          folder = pathlib.Path('content/books/ghq-official-view/media')
-          folder.mkdir(parents=True, exist_ok=True)
-          files = [
-            ('First Japanese Congresswomen.jpg','women-elected.jpg','aa6357ef8eeb55412f6ed6c84ce142a893a1f9af'),
-            ('NDL11905350 Report on Japanese Land Reform Program.pdf','shikoku-report.pdf',None),
-            ('NDL9898311 SWNCC 228-8- United States Policy in Regard to the Adoption of a New Japanese Constitution.pdf','constitution-policy.pdf',None),
-          ]
-          for name,out,sha in files:
-            n=name.replace(' ','_')
-            h=hashlib.md5(n.encode()).hexdigest()
-            url='https://upload.wikimedia.org/wikipedia/commons/'+h[0]+'/'+h[:2]+'/'+urllib.parse.quote(n)
-            target = folder/out if out.endswith('.jpg') else pathlib.Path('/tmp')/out
-            request=urllib.request.Request(url,headers={'User-Agent':'ShuyuHistoricalLibrary/1.0 (public-domain archive illustrations; GitHub repository thr1345833940-bot/personal-reading-library)'})
-            with urllib.request.urlopen(request,timeout=90) as f: data=f.read()
-            if sha: assert hashlib.sha1(data).hexdigest()==sha, out
-            target.write_bytes(data)
-            if out.endswith('.jpg'):
-              with Image.open(target) as im: im.verify()
-            else: assert data.startswith(b'%PDF-'), out
-            print(out,len(data))
-            time.sleep(2)
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/staging/ghq-official-view
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          base = pathlib.Path('content/books/ghq-official-view')
+          records = json.loads("[{\"id\":\"headquarters\",\"file\":\"media/headquarters.jpg\",\"url\":\"https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/P02497.009/screen/4026613.JPG\",\"alt\":{\"zh\":\"皇居护城河旁的第一生命大楼，楼前有车辆和行人。\"},\"caption\":{\"zh\":\"约1946年，东京第一生命大楼。GHQ总部设在这里，日常行政工作通过大量专业部门、指令和报告展开。\"},\"credit\":\"Australian War Memorial，P02497.009，公版；https://www.awm.gov.au/collection/C327990\",\"block\":\"opening\"},{\"id\":\"election-observers\",\"file\":\"media/election-observers.jpg\",\"url\":\"https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/126908/screen/4104198.JPG\",\"alt\":{\"zh\":\"两名澳大利亚女性选举观察员站在日本投票站标牌旁。\"},\"caption\":{\"zh\":\"1946年4月10日，广岛县广地区。澳大利亚陆军医疗妇女部队人员担任选举观察员。占领当局及盟军人员对改革的观察并不局限于东京。\"},\"credit\":\"Alan Queale / Australian War Memorial，126908，公版；https://www.awm.gov.au/collection/C234253\",\"block\":\"local-reports\"},{\"id\":\"election-queue\",\"file\":\"media/election-queue.jpg\",\"url\":\"https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/126899/screen/3945028.JPG\",\"alt\":{\"zh\":\"日本选民在三津镇公所外排队，附近有盟军选举观察员。\"},\"caption\":{\"zh\":\"1946年4月10日，三津镇公所外。澳大利亚战争纪念馆的原始说明特别指出队列中女性多于男性。这是一次地方选举现场记录，并非全国民意调查。\"},\"credit\":\"Australian War Memorial，126899，公版；https://www.awm.gov.au/collection/C232018\",\"block\":\"women\"},{\"id\":\"hiroshima-school\",\"file\":\"media/hiroshima-school.jpg\",\"url\":\"https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/P01205.036/screen/3980686.JPG\",\"alt\":{\"zh\":\"广岛的教师和儿童聚集在长形简易校舍外。\"},\"caption\":{\"zh\":\"1947年6月，广岛升町的临时校舍。教育使节团提出的课程、学校行政和教育机会改革，需要在这样有限的物质条件下实施。\"},\"credit\":\"Australian War Memorial，P01205.036，公版；https://www.awm.gov.au/collection/C277257\",\"block\":\"education-mission\"},{\"id\":\"women-elected\",\"file\":\"media/women-elected.jpg\",\"url\":\"https://upload.wikimedia.org/wikipedia/commons/4/41/First_Japanese_Congresswomen.jpg\",\"alt\":{\"zh\":\"1946年日本众议院的女性议员合影。\"},\"caption\":{\"zh\":\"1946年首次有女性当选众议院议员。官方报告能够统计当选人数，但家庭内的权力关系与女性实际参与公共生活的能力则需要其他资料。\"},\"credit\":\"Wikimedia Commons，First Japanese Congresswomen.jpg；https://commons.wikimedia.org/wiki/File:First_Japanese_Congresswomen.jpg（公版）\",\"block\":\"women\",\"optional\":true}]")
+          (base/'media').mkdir(exist_ok=True)
+          accepted=[]
+          for asset in records:
+              target = base/asset['file']
+              try:
+                  subprocess.run(['curl','--fail','--location','--retry','2','--max-time','45','-A','ShuyuHistoricalLibrary/1.0 (public-domain archival photographs)','-o',str(target),asset['url']],check=True)
+                  data=target.read_bytes()
+                  assert len(data)>1000 and data.startswith(b'\xff\xd8') and data.endswith(b'\xff\xd9'),str(target)
+                  print(target,len(data))
+                  accepted.append(asset)
+              except Exception:
+                  target.unlink(missing_ok=True)
+                  if not asset.get('optional'): raise
+                  print('Optional image could not be imported:',asset['id'])
+          meta=json.loads((base/'book.json').read_text())
+          meta['assets']=[{k:v for k,v in a.items() if k not in ('url','block','optional')} for a in accepted]
+          meta['cover']='headquarters'
+          meta['chapters'][0]['figures']=[{'block':a['block'],'asset':a['id']} for a in accepted]
+          (base/'book.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n')
           PY
-          for f in shikoku-report constitution-policy; do
-            pdftoppm -f 1 -l 1 -scale-to 1600 -jpeg -singlefile "/tmp/$f.pdf" "content/books/ghq-official-view/media/$f"
-          done
-          python - <<'PY'
-          from PIL import Image
-          from pathlib import Path
-          for p in Path('content/books/ghq-official-view/media').glob('*.jpg'):
-            with Image.open(p) as im:
-              print(p,im.size,p.stat().st_size)
-              im.verify()
-          PY
-      - name: Commit only this book's image files
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - run: pnpm install --frozen-lockfile
+      - name: Validate content and decode every photograph
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/books/ghq-official-view/media
-          git commit -m "Add verified archival images for ghq-official-view"
-          git push origin HEAD:staging/ghq-official-view
+          pnpm content:check
+          node --input-type=module -e 'import sharp from "sharp"; import fs from "node:fs"; const root="content/books/ghq-official-view/media/"; for(const f of fs.readdirSync(root)){const m=await sharp(root+f).metadata(); if(m.format!=="jpeg"||!m.width||!m.height)throw Error(f); await sharp(root+f).raw().toBuffer(); console.log(f,m.width,m.height);}'
+      - name: Commit verified book assets and remove temporary importer
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/staging/ghq-official-view
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/books/ghq-official-view/book.json content/books/ghq-official-view/media/
+          git rm .github/workflows/import-ghq-official-view.yml
+          git commit -m 'Import verified public domain archival photos for ghq-official-view; content validation passed'
+          git push origin HEAD:refs/heads/staging/ghq-official-view
