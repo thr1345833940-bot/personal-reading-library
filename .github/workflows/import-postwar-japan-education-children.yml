@@ -1,0 +1,75 @@
+name: Temporary image import postwar-japan-education-children
+on:
+  push:
+    branches:
+      - staging/postwar-japan-education-children
+    paths:
+      - .github/workflows/import-postwar-japan-education-children.yml
+permissions:
+  contents: write
+jobs:
+  import-images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --quiet pillow requests
+      - name: Download and validate actual Commons image files
+        shell: bash
+        run: |
+          from pathlib import Path
+          import io, requests, time
+          from urllib.parse import quote
+          from PIL import Image, ImageOps
+          files = {
+           "school-building-pre1950.webp": "Konosu City Shimooshi Elementary School (before 1950).jpg",
+           "schoolchildren-1950.webp": "School Children In Japan (5660955913).jpg",
+           "tokyo-sunday-school-1951.webp": "Sunday School Children In Tokyo (5661688550).jpg",
+           "classroom-model-1954.webp": "A scene from a Japanese elementary school class in the 1950's.png",
+           "tokushima-baseball-1949.webp": "Tokushima-Prefectural-Ikeda-High-School-1.jpg",
+           "bankara-students-1949.webp": "Bankara students in 1949.jpg",
+           "girls-school-1931.webp": "Saitama Prefectual Hanno Girls' High School.jpg",
+           "lunch-1944.webp": "School lunch 1944 Hajime National School, Hodogaya, Yokohama, Japan.jpg",
+          }
+          folder=Path("content/books/postwar-japan-education-children/media")
+          folder.mkdir(parents=True,exist_ok=True)
+          session=requests.Session()
+          session.headers.update({"User-Agent":"ShuyuNonfictionArchive/1.0 (noncommercial archival research, images from Commons only)"})
+          for output, filename in files.items():
+              title="File:"+filename
+              params={"action":"query","titles":title,"prop":"imageinfo","iiprop":"url","format":"json"}
+              response=session.get("https://commons.wikimedia.org/w/api.php",params=params,timeout=45)
+              response.raise_for_status()
+              data=response.json()["query"]["pages"]
+              info=list(data.values())[0].get("imageinfo")
+              if not info:
+                  raise RuntimeError("Image unavailable: "+title)
+              url=info[0]["url"]
+              imgresp=session.get(url,timeout=90,headers={"Referer":"https://commons.wikimedia.org/"})
+              imgresp.raise_for_status()
+              blob=imgresp.content
+              with Image.open(io.BytesIO(blob)) as image:
+                  image.verify()
+              with Image.open(io.BytesIO(blob)) as image:
+                  image=ImageOps.exif_transpose(image).convert("RGB")
+                  if image.width<400 or image.height<250:
+                      raise RuntimeError("Too-small archive photo: "+filename)
+                  image.thumbnail((1700,1300),Image.Resampling.LANCZOS)
+                  image.save(folder/output,"WEBP",quality=83,method=6)
+              assert (folder/output).stat().st_size>15000
+              print("Verified",output,(folder/output).stat().st_size,url,flush=True)
+      - name: Commit photos and remove temporary importer itself
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "shuyu-image-import"
+          git config user.email "shuyu-image-import@users.noreply.github.com"
+          git add content/books/postwar-japan-education-children/media/
+          git rm -f .github/workflows/import-postwar-japan-education-children.yml
+          git commit -m "Import eight public-domain historical school photographs and remove temporary workflow"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
