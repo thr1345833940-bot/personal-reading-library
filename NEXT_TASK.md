@@ -13,7 +13,7 @@
 - living-traditions/how-traditions-grow：《还会自己生长的传统：什么让一种表演艺术真正活着》，14个区块。
 - postwar-japan-stabilization（6章）：《稳定的形成：1949—1952年的日本》，41个区块。
 
-六本共147个区块已登记为当前译文。校验通过：27本、78章。前五本已通过 GitHub 连接器推送到长期 publish 分支；本批《稳定的形成》待推送。main 仍为 7511f07。当前本地分支 work/japanese-backfill 保存本批进度，继续在全部补齐后统一更新 main。
+六本共147个区块已登记为当前译文。校验通过：27本、78章。六本已通过 GitHub 连接器推送到长期 publish 分支，远端 publish 为 4532c59；main 仍为 7511f07。当前本地分支 work/japanese-backfill 保存后续进度，继续在全部补齐后统一更新 main。
 
 ### 剩余18本、57章、590个区块
 
