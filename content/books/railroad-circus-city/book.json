@@ -181,7 +181,7 @@
   "assets": [
     {
       "id": "barnum-bailey-twelve-tents",
-      "file": "barnum-bailey-twelve-tents.jpg",
+      "file": "media/barnum-bailey-twelve-tents.jpg",
       "alt": {
         "zh": "1899年前后的彩色马戏海报，前景是蒸汽机车和马戏专列，后方铺开十二座巨型白色帐篷。"
       },
@@ -193,7 +193,7 @@
     },
     {
       "id": "ringling-trains-1907",
-      "file": "ringling-brothers-trains-1907.jpg",
+      "file": "media/ringling-brothers-trains-1907.jpg",
       "alt": {
         "zh": "1907年Ringling Bros.马戏专列旁聚集的大象、工作人员和围观人群。"
       },
@@ -205,7 +205,7 @@
     },
     {
       "id": "ringling-parade-1902",
-      "file": "ringling-parade-film-1902.jpg",
+      "file": "media/ringling-parade-film-1902.jpg",
       "alt": {
         "zh": "1902年Ringling Brothers街头游行影片的历史画面，可见巡游队伍与城市街道。"
       },
@@ -217,7 +217,7 @@
     },
     {
       "id": "ringling-bellingham-1900",
-      "file": "ringling-parade-bellingham-1900.jpeg",
+      "file": "media/ringling-parade-bellingham-1900.jpeg",
       "alt": {
         "zh": "1900年华盛顿州贝灵厄姆的Ringling Brothers马戏游行，队伍沿街前进，路旁挤满观众。"
       },
@@ -229,7 +229,7 @@
     },
     {
       "id": "barnum-human-curiosities-1899",
-      "file": "barnum-human-curiosities-1899.jpg",
+      "file": "media/barnum-human-curiosities-1899.jpg",
       "alt": {
         "zh": "1899年Barnum & Bailey宣传“living human curiosities”的彩色海报，展示当时sideshow对人体差异的商业化陈列。"
       },
