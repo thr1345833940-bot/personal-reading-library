@@ -1,0 +1,79 @@
+name: Import postwar-japan-stabilization verified historical media (temporary)
+on:
+  push:
+    branches: [staging/postwar-japan-stabilization]
+    paths:
+      - '.github/workflows/import-postwar-japan-stabilization.yml'
+permissions:
+  contents: write
+jobs:
+  import-and-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Download and verify source images from Wikimedia Commons
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, pathlib, urllib.request, urllib.error, urllib.parse, time, subprocess, sys
+          target=pathlib.Path("content/books/postwar-japan-stabilization/media")
+          target.mkdir(parents=True,exist_ok=True)
+          images=[["Aerial_view_of_downtown_Tokyo,_Ginza_district,_in_1950.jpg","tokyo-ginza-aerial-1950.jpg"],["Shigeru_Yoshida_Cabinet_19500628.jpg","yoshida-cabinet-1950.jpg"],["Peoples_train.JPG","people-train-1949.jpg"],["TokyoStockExchange1950.jpg","tokyo-stock-exchange-1950.jpg"],["多治見市工場地帯全景1950年.jpg","tajimi-factories-1950.jpg"],["US_Navy_ships_at_Sasebo_in_December_1950.jpg","sasebo-logistics-1950.jpg"],["多治見市内繁華街1950年.jpg","tajimi-street-1950.jpg"],["Ginza_lined_with_street_stalls_in_1950.jpg","ginza-stalls-1950.jpg"],["School_Children_In_Japan_(5660955913).jpg","school-children-1950.jpg"],["Movie_Rashomon_Offshot_1950.png","rashomon-set-1950.png"],["Yoshida_signs_San_Francisco_Peace_Treaty.jpg","peace-treaty-1951.jpg"]]
+          for name,outname in images:
+              norm=name.replace(" ","_")
+              digest=hashlib.md5(norm.encode("utf-8")).hexdigest()
+              q=urllib.parse.quote(norm,safe="(),")
+              direct=f"https://upload.wikimedia.org/wikipedia/commons/{digest[0]}/{digest[:2]}/{q}"
+              redir="https://commons.wikimedia.org/wiki/Special:Redirect/file/"+urllib.parse.quote(norm,safe="(),")
+              errors=[]
+              dest=target/outname
+              for url in [direct,redir]:
+                  for retry in range(3):
+                      try:
+                          req=urllib.request.Request(url,headers={"User-Agent":"ShuyuHistoricalReading/1.0 (https://github.com/thr1345833940-bot/personal-reading-library; shuyu-reader)","Accept":"image/avif,image/webp,image/png,image/jpeg,image/*"})
+                          with urllib.request.urlopen(req,timeout=60) as resp:
+                              data=resp.read(30000000)
+                              ctype=resp.headers.get("Content-Type","")
+                          valid=(data[:3]==bytes([255,216,255]) if outname.lower().endswith('.jpg') else data[:8]==bytes([137,80,78,71,13,10,26,10]))
+                          if not valid or len(data)<5000 or len(data)>=30000000:
+                              raise ValueError(f"invalid file ({len(data)} bytes, {ctype}, prefix={data[:12]!r})")
+                          dest.write_bytes(data)
+                          print(f"IMPORTED {outname}: {len(data)} bytes; {ctype}",flush=True)
+                          break
+                      except Exception as e:
+                          errors.append(str(e))
+                          time.sleep(2*(retry+1))
+                  if dest.exists():
+                      break
+              if not dest.exists():
+                  raise RuntimeError(f"FAILED {name}: "+" | ".join(errors))
+          for name,outname in images:
+              p=target/outname
+              mime=subprocess.check_output(["file","-b","--mime-type",str(p)],text=True).strip()
+              assert mime in ("image/jpeg","image/png"),(outname,mime)
+          print("Imported validated historical images:",len(images))
+          PY
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Validate complete book with assets and source references
+        run: pnpm content:check
+      - name: Commit imported assets and delete this one-time workflow
+        shell: bash
+        run: |
+          git config user.name "shuyu-staging-importer"
+          git config user.email "shuyu-staging-importer@users.noreply.github.com"
+          git add content/books/postwar-japan-stabilization/media
+          git rm .github/workflows/import-postwar-japan-stabilization.yml
+          echo "Changed paths:"
+          git diff --cached --name-only
+          git commit -m "Import 11 verified photos for postwar Japan stabilization"
+          git push origin HEAD:staging/postwar-japan-stabilization

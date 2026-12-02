@@ -1,0 +1,446 @@
+{
+  "id": "postwar-japan-stabilization",
+  "title": {
+    "zh": "稳定的形成：1949—1952年的日本"
+  },
+  "description": {
+    "zh": "从道奇路线的紧缩与失业、朝鲜战争特需的产业复苏，到保守政治、劳动权、学校、城市生活与1952年讲和，追踪日本如何在改革之后形成新的、并不均等的社会稳定。"
+  },
+  "series": "战败之后：日本社会的瓦解、重建与稳定",
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "cao-2000",
+      "title": "戦後日本の経済発展と復興の経緯",
+      "publisher": "内閣府",
+      "url": "https://www5.cao.go.jp/j-j/wp/wp-je00/wp-je00-0020j.html"
+    },
+    {
+      "id": "jacar-timeline",
+      "title": "戦後経済安定・復興政策年表",
+      "publisher": "アジア歴史資料センター",
+      "url": "https://www.jacar.go.jp/exhibition/glossary/tochikiko-henten/table/history.html"
+    },
+    {
+      "id": "ndl-parties",
+      "title": "戦後の政党と国政選挙に関する統計資料",
+      "publisher": "国立国会図書館",
+      "url": "https://dl.ndl.go.jp/view/download/digidepo_999897_po_065104.pdf?contentNo=1"
+    },
+    {
+      "id": "cao-1996",
+      "title": "戦後経済復興過程と産業政策",
+      "publisher": "内閣府",
+      "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je96/wp-je96-00201.html"
+    },
+    {
+      "id": "boj-history",
+      "title": "日本銀行百年史：戦後の経済安定と単一為替レート",
+      "publisher": "日本銀行",
+      "url": "https://www.boj.or.jp/about/outline/history/hyakunen/data/hyaku5_3_3_1.pdf"
+    },
+    {
+      "id": "nta-policy",
+      "title": "戦後税財政改革の研究",
+      "publisher": "国税庁税務大学校",
+      "url": "https://www.nta.go.jp/about/organization/ntc/kenkyu/ronsou/32/234/ronsou.pdf"
+    },
+    {
+      "id": "labor-1949",
+      "title": "昭和24年 労働経済分析",
+      "publisher": "労働省",
+      "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/roudou/1949/dl/03.pdf"
+    },
+    {
+      "id": "seicho-incidents",
+      "title": "松本清張と昭和二十四年三大事件",
+      "publisher": "松本清張記念館",
+      "url": "https://jmapps.ne.jp/seicho_joho_library_jiken/det.html?data_id=10"
+    },
+    {
+      "id": "whitepaper-1950",
+      "title": "昭和25年 年次経済報告",
+      "publisher": "経済安定本部",
+      "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je50/wp-je50-010100.html"
+    },
+    {
+      "id": "customs-trade",
+      "title": "大阪税関にみる戦後貿易史",
+      "publisher": "大阪税関",
+      "url": "https://www.customs.go.jp/osaka/toukei/pdf/tokushu_202211_1.pdf"
+    },
+    {
+      "id": "mof-fiscal",
+      "title": "昭和財政史：終戦から講和まで",
+      "publisher": "財務省",
+      "url": "https://www.mof.go.jp/pri/publication/policy_history/series/syusenkouwa.htm"
+    },
+    {
+      "id": "whitepaper-1953",
+      "title": "昭和28年 年次経済報告：特需と日本経済",
+      "publisher": "経済審議庁",
+      "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je53/wp-je53-020103.html"
+    },
+    {
+      "id": "utokyo-procurement",
+      "title": "経済安定本部・朝鮮特需に関する1950年前後の資料",
+      "publisher": "東京大学デジタルアーカイブ",
+      "url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/753aa9a8-4003-5d19-a242-608e7ae10fbc"
+    },
+    {
+      "id": "showakan-rationing",
+      "title": "戦後復興までの道のり：配給制度と人々の暮らし",
+      "publisher": "昭和館",
+      "url": "https://www.showakan.go.jp/kikakuten/%E6%88%A6%E5%BE%8C%E5%BE%A9%E8%88%88%E3%81%BE%E3%81%A7%E3%81%AE%E9%81%93%E3%81%AE%E3%82%8A-%E9%85%8D%E7%B5%A6%E5%88%B6%E5%BA%A6%E3%81%A8%E4%BA%BA%E3%80%85%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97/"
+    },
+    {
+      "id": "ndl-redpurge",
+      "title": "レッド・パージと占領下の政治",
+      "publisher": "国立国会図書館",
+      "url": "https://www.ndl.go.jp/modern/cha5/description12.html"
+    },
+    {
+      "id": "oir-redpurge",
+      "title": "1950年のレッド・パージ",
+      "publisher": "法政大学大原社会問題研究所",
+      "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9001589"
+    },
+    {
+      "id": "ndl-prange",
+      "title": "プランゲ文庫と占領期検閲資料",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/rnavi/occupation/Prange"
+    },
+    {
+      "id": "welfare-timeline",
+      "title": "社会福祉制度のあゆみ：生活保護法",
+      "publisher": "全国社会福祉協議会",
+      "url": "https://www.shakyo.or.jp/tsuite/gaiyo/history/chronology.html"
+    },
+    {
+      "id": "photo-ginza-stalls",
+      "title": "Ginza lined with street stalls in 1950",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ginza_lined_with_street_stalls_in_1950.jpg"
+    },
+    {
+      "id": "yamabiko",
+      "title": "山びこ学校",
+      "publisher": "昭和館所蔵",
+      "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=000025045"
+    },
+    {
+      "id": "jacar-school-lunch",
+      "title": "戦後学校給食の再開と継続",
+      "publisher": "アジア歴史資料センター",
+      "url": "https://www.jacar.go.jp/exhibition/glossary/tochikiko-henten/qa/qa14.html"
+    },
+    {
+      "id": "nfaj-rashomon",
+      "title": "羅生門と日本映画の国際的評価",
+      "publisher": "国立映画アーカイブ",
+      "url": "https://www.nfaj.go.jp/exhibition/rashomon2020/"
+    },
+    {
+      "id": "showakan-macarthur",
+      "title": "読売国際ニュース：マッカーサー離任とリッジウェイ着任（1951年）",
+      "publisher": "昭和館",
+      "url": "https://search.showakan.go.jp/search/video/detail.php?id=90062917"
+    },
+    {
+      "id": "archives-treaty",
+      "title": "サンフランシスコ平和条約",
+      "publisher": "国立公文書館",
+      "url": "https://www.archives.go.jp/learning/archive_collection_7/collection_3/"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "preface",
+      "title": {
+        "zh": "由混乱到可预期的生活"
+      },
+      "description": "价格、工作与政治秩序并不同时稳定；厘清1948—1952年的不同恢复节奏。",
+      "sources": [
+        "cao-2000",
+        "jacar-timeline",
+        "ndl-parties"
+      ],
+      "figures": [
+        {
+          "block": "opening",
+          "asset": "tokyo-ginza-aerial-1950"
+        },
+        {
+          "block": "choice-government",
+          "asset": "yoshida-cabinet-1950"
+        }
+      ]
+    },
+    {
+      "id": "stabilization",
+      "title": {
+        "zh": "价格稳定与失业的代价"
+      },
+      "description": "道奇路线、财政金融秩序、企业整顿和不同家庭的现实代价。",
+      "sources": [
+        "cao-1996",
+        "boj-history",
+        "nta-policy",
+        "labor-1949",
+        "seicho-incidents",
+        "whitepaper-1950",
+        "customs-trade",
+        "mof-fiscal",
+        "jacar-timeline"
+      ],
+      "figures": [
+        {
+          "block": "public-cuts",
+          "asset": "people-train-1949"
+        },
+        {
+          "block": "exchange-rate",
+          "asset": "tokyo-stock-exchange-1950"
+        }
+      ]
+    },
+    {
+      "id": "trade-rebound",
+      "title": {
+        "zh": "战争特需与产业复苏"
+      },
+      "description": "外部订单如何进入港口、工厂和家庭，以及为何恢复并非特需单一成果。",
+      "sources": [
+        "whitepaper-1953",
+        "utokyo-procurement",
+        "customs-trade",
+        "cao-2000",
+        "showakan-rationing"
+      ],
+      "figures": [
+        {
+          "block": "war-demand-opening",
+          "asset": "sasebo-logistics-1950"
+        },
+        {
+          "block": "factory-revival",
+          "asset": "tajimi-factories-1950"
+        }
+      ]
+    },
+    {
+      "id": "politics-and-order",
+      "title": {
+        "zh": "保守多数、劳动冲突与公共责任"
+      },
+      "description": "保守政治在新制度中取得多数，自治、工会与新闻自由的边界重新划定。",
+      "sources": [
+        "ndl-parties",
+        "nta-policy",
+        "jacar-timeline",
+        "ndl-redpurge",
+        "oir-redpurge",
+        "ndl-prange",
+        "welfare-timeline"
+      ],
+      "figures": [
+        {
+          "block": "votes-1950",
+          "asset": "yoshida-cabinet-1950"
+        }
+      ]
+    },
+    {
+      "id": "daily-life",
+      "title": {
+        "zh": "日常生活怎样重新开始"
+      },
+      "description": "住房、学校、学校午餐、商店、读物与电影在贫困中恢复。",
+      "sources": [
+        "photo-ginza-stalls",
+        "yamabiko",
+        "jacar-school-lunch",
+        "nfaj-rashomon"
+      ],
+      "figures": [
+        {
+          "block": "city-1949",
+          "asset": "ginza-stalls-1950"
+        },
+        {
+          "block": "city-1949",
+          "asset": "tajimi-street-1950"
+        },
+        {
+          "block": "school-1950",
+          "asset": "school-children-1950"
+        },
+        {
+          "block": "film-rashomon",
+          "asset": "rashomon-set-1950"
+        }
+      ]
+    },
+    {
+      "id": "peace-and-legacy",
+      "title": {
+        "zh": "从麦克阿瑟离任到讲和"
+      },
+      "description": "1951—1952年制度延续、恢复主权与尚未解决的社会问题。",
+      "sources": [
+        "showakan-macarthur",
+        "archives-treaty",
+        "cao-2000",
+        "ndl-parties"
+      ],
+      "figures": [
+        {
+          "block": "peace-treaty",
+          "asset": "peace-treaty-1951"
+        }
+      ]
+    }
+  ],
+  "cover": "tokyo-ginza-aerial-1950",
+  "assets": [
+    {
+      "id": "tokyo-ginza-aerial-1950",
+      "file": "media/tokyo-ginza-aerial-1950.jpg",
+      "alt": {
+        "zh": "1950年从空中拍摄的东京银座街区，道路、楼房与尚在恢复的城市空间。"
+      },
+      "caption": {
+        "zh": "1950年东京银座航拍。街道和商业建筑已经恢复活动，但单凭城市外观不能判断住房和家庭生活已普遍改善。"
+      },
+      "credit": "U.S. Navy, 1950 · Public domain, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_downtown_Tokyo,_Ginza_district,_in_1950.jpg"
+    },
+    {
+      "id": "yoshida-cabinet-1950",
+      "file": "media/yoshida-cabinet-1950.jpg",
+      "alt": {
+        "zh": "1950年6月28日吉田茂内阁成员在首相官邸附近集体合影。"
+      },
+      "caption": {
+        "zh": "1950年6月28日的吉田内阁合影。战后保守派已通过普选和议会政治形成稳定执政多数。"
+      },
+      "credit": "Government of Japan · CC BY 4.0, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shigeru_Yoshida_Cabinet_19500628.jpg"
+    },
+    {
+      "id": "people-train-1949",
+      "file": "media/people-train-1949.jpg",
+      "alt": {
+        "zh": "1949年6月东京街头拥挤的日本国铁人民电车，车身被装饰，乘客聚集在旁。"
+      },
+      "caption": {
+        "zh": "1949年6月的国铁人民电车。公共交通与劳资矛盾在经济紧缩期高度可见。"
+      },
+      "credit": "Japanese historical photograph (1949) · Public domain Japan, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peoples_train.JPG"
+    },
+    {
+      "id": "tokyo-stock-exchange-1950",
+      "file": "media/tokyo-stock-exchange-1950.jpg",
+      "alt": {
+        "zh": "1950年9月东京证券交易所内的人们与交易场景。"
+      },
+      "caption": {
+        "zh": "1950年东京证券交易所。企业融资和市场交易逐渐恢复，紧缩与贸易复兴仍在重塑企业的资金来源。"
+      },
+      "credit": "U.S. Army, 1950 · Public domain, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TokyoStockExchange1950.jpg"
+    },
+    {
+      "id": "tajimi-factories-1950",
+      "file": "media/tajimi-factories-1950.jpg",
+      "alt": {
+        "zh": "1950年岐阜县多治见市工厂地带全景，烟囱与厂房分布在市区。"
+      },
+      "caption": {
+        "zh": "1950年多治见的工厂区。地方工业恢复依赖既有设备、劳动力和运输条件，并非战争特需凭空创造。"
+      },
+      "credit": "多治見市刊行史料（1950年発表）· Public domain Japan, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:多治見市工場地帯全景1950年.jpg"
+    },
+    {
+      "id": "sasebo-logistics-1950",
+      "file": "media/sasebo-logistics-1950.jpg",
+      "alt": {
+        "zh": "1950年12月日本佐世保港海面上停泊的美国海军舰艇群。"
+      },
+      "caption": {
+        "zh": "1950年12月佐世保港的美军舰艇。港口、维修与后勤需求，是朝鲜战争特需传递至日本经济的一个渠道。"
+      },
+      "credit": "U.S. Navy / Naval History and Heritage Command, 1950 · Public domain, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_ships_at_Sasebo_in_December_1950.jpg"
+    },
+    {
+      "id": "tajimi-street-1950",
+      "file": "media/tajimi-street-1950.jpg",
+      "alt": {
+        "zh": "1950年岐阜县多治见市繁华街道，商铺招牌、行人与建筑。"
+      },
+      "caption": {
+        "zh": "1950年的多治见商业街。地方城市商业逐步恢复，但店铺重新开门并不等于所有家庭都有相同购买力。"
+      },
+      "credit": "多治見市刊行史料（1950年発表）· Public domain Japan, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:多治見市内繁華街1950年.jpg"
+    },
+    {
+      "id": "ginza-stalls-1950",
+      "file": "media/ginza-stalls-1950.jpg",
+      "alt": {
+        "zh": "1950年东京银座街道两侧排列着临时摊位，行人穿行其间。"
+      },
+      "caption": {
+        "zh": "1950年银座的街边摊。正式商店与临时摊贩并存，显示战后城市商业仍在恢复与调整。"
+      },
+      "credit": "Historical photo, 1950 · Public domain Japan, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginza_lined_with_street_stalls_in_1950.jpg"
+    },
+    {
+      "id": "school-children-1950",
+      "file": "media/school-children-1950.jpg",
+      "alt": {
+        "zh": "1950年日本学校儿童在教室或集体活动中的历史照片。"
+      },
+      "caption": {
+        "zh": "1950年前后的日本学校儿童。九年义务教育已建立，教学和学习条件却因学校、地区与家庭收入而异。"
+      },
+      "credit": "Mennonite Church USA Archives / Flickr Commons, 1950 · No known copyright restrictions, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:School_Children_In_Japan_(5660955913).jpg"
+    },
+    {
+      "id": "rashomon-set-1950",
+      "file": "media/rashomon-set-1950.png",
+      "alt": {
+        "zh": "1950年电影《罗生门》制作期间的黑白剧照或拍摄现场照片。"
+      },
+      "caption": {
+        "zh": "1950年《罗生门》的拍摄现场资料。战后电影工业的恢复建立在长期积累的摄影、表演与制作技术之上。"
+      },
+      "credit": "1950年日本电影期刊公开照片 · Public domain Japan, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Movie_Rashomon_Offshot_1950.png"
+    },
+    {
+      "id": "peace-treaty-1951",
+      "file": "media/peace-treaty-1951.jpg",
+      "alt": {
+        "zh": "1951年旧金山和平条约签字时吉田茂正在桌前签署文件的黑白照片。"
+      },
+      "caption": {
+        "zh": "1951年9月8日，吉田茂在旧金山签署和平条约。条约于1952年4月28日生效，占领正式结束。"
+      },
+      "credit": "Historical photograph published in Japan, 1951 · Public domain Japan, Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshida_signs_San_Francisco_Peace_Treaty.jpg"
+    }
+  ]
+}
