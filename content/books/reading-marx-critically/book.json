@@ -1,0 +1,215 @@
+{
+  "id": "reading-marx-critically",
+  "title": {
+    "zh": "为什么值得阅读一个自己并不认同的思想家？"
+  },
+  "description": {
+    "zh": "从1851年法国政变、1848年欧洲革命、巴黎公社、哥达纲领和俄国农村公社通信进入马克思的原始论证，考察阶级、代表、国家与历史预测的解释力和限度，并学习怎样不依赖赞同而认真阅读一套思想。"
+  },
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "series": "马克思与革命思想",
+  "published": "2026-12-02",
+  "cover": "coup-poster",
+  "assets": [
+    {
+      "id": "suffrage-print",
+      "file": "media/suffrage-print.jpg",
+      "alt": {
+        "zh": "纪念1848年男性普选的彩色石版画"
+      },
+      "caption": {
+        "zh": "约1850年弗雷德里克·索里厄纪念普选及勒德律-罗兰的石版画。它表达普选的政治理想，而非投票现场的写实记录。"
+      },
+      "credit": "卡纳瓦莱博物馆；Wikimedia Commons，公版；https://commons.wikimedia.org/wiki/File:Suffrage_universel_1848.jpg"
+    },
+    {
+      "id": "coup-poster",
+      "file": "media/coup-poster.jpg",
+      "alt": {
+        "zh": "1851年12月2日路易·拿破仑告人民书印刷公告"
+      },
+      "caption": {
+        "zh": "政变当天的告人民书。总统解散议会并恢复此前被限制的男性普选，显示普选与议会民主并不总是同步。"
+      },
+      "credit": "路易·拿破仑·波拿巴；卡纳瓦莱博物馆；Wikimedia Commons，公版；https://commons.wikimedia.org/wiki/File:Appel_au_peuple_-_2_December_1851_proclamation.jpg"
+    },
+    {
+      "id": "commune-election",
+      "file": "media/commune-election.jpg",
+      "alt": {
+        "zh": "巴黎市政厅前宣布公社选举结果的历史版画"
+      },
+      "caption": {
+        "zh": "奥古斯特·拉米为《世界画报》1871年4月8日号创作的版画，表现3月28日宣布公社选举结果的集会。公社具有地方选举基础，但不等于拥有全国授权。"
+      },
+      "credit": "Auguste Lamy；Le Monde illustré；Wikimedia Commons，公版；https://commons.wikimedia.org/wiki/File:Commune_de_Paris_r%C3%A9sultats_des_%C3%A9lection_28_mars_1871.jpg"
+    },
+    {
+      "id": "commune-proclamation",
+      "file": "media/commune-proclamation.jpg",
+      "alt": {
+        "zh": "巴黎公社1871年3月29日公告"
+      },
+      "caption": {
+        "zh": "公社成立之初发布的政治与社会纲领公告。纲领反映组织的自我理解，不应与已经实施的制度或长期结果混同。"
+      },
+      "credit": "巴黎公社；Wikimedia Commons，公版；https://commons.wikimedia.org/wiki/File:Commune_de_Paris_Proclamation_du_29_mars_1871.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "brumaire-1",
+      "title": "马克思：《路易·波拿巴的雾月十八日》，第一章（1852）",
+      "url": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch01.htm",
+      "publisher": "Marxists Internet Archive"
+    },
+    {
+      "id": "brumaire-3",
+      "title": "《路易·波拿巴的雾月十八日》，第三章",
+      "url": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch03.htm",
+      "publisher": "Marxists Internet Archive"
+    },
+    {
+      "id": "brumaire-7",
+      "title": "《路易·波拿巴的雾月十八日》，第七章",
+      "url": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch07.htm",
+      "publisher": "Marxists Internet Archive"
+    },
+    {
+      "id": "bourgeoisie",
+      "title": "马克思：《资产阶级和反革命》（1848），MECW 第8卷",
+      "url": "https://marx-zh-cn.github.io/en/MECW/8/MECW08-060.html"
+    },
+    {
+      "id": "commune-text",
+      "title": "马克思：《法兰西内战》，第三篇宣言：巴黎公社（1871）",
+      "url": "https://www.marxists.org/archive/marx/works/1871/civil-war-france/ch05.htm",
+      "publisher": "Marxists Internet Archive"
+    },
+    {
+      "id": "gotha-1",
+      "title": "马克思：《哥达纲领批判》，第一部分（1875）",
+      "url": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm",
+      "publisher": "Marxists Internet Archive"
+    },
+    {
+      "id": "gotha-4",
+      "title": "《哥达纲领批判》，第四部分",
+      "url": "https://www.marxists.org/archive/marx/works/1875/gotha/ch04.htm",
+      "publisher": "Marxists Internet Archive"
+    },
+    {
+      "id": "zasulich-question",
+      "title": "维拉·查苏利奇致马克思，1881年2月16日",
+      "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/zasulich.htm"
+    },
+    {
+      "id": "zasulich-reply",
+      "title": "马克思致查苏利奇，1881年3月8日",
+      "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/reply.htm"
+    },
+    {
+      "id": "zasulich-drafts",
+      "title": "查苏利奇通信及复信草稿",
+      "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/index.htm"
+    },
+    {
+      "id": "manifesto-preface",
+      "title": "马克思、恩格斯：《共产党宣言》各版序言（含1882年俄文版）",
+      "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm"
+    },
+    {
+      "id": "engels-1895",
+      "title": "恩格斯：1895年《法兰西阶级斗争》导言",
+      "url": "https://www.marxists.org/archive/marx/works/1895/03/06.htm"
+    },
+    {
+      "id": "suffrage",
+      "title": "1848年普选与第二共和国",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1848-la-deuxieme-republique-met-en-place-le-suffrage-universel-masculin"
+    },
+    {
+      "id": "coup",
+      "title": "1851年12月2日政变",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-republique/coup-d-etat-de-louis-napoleon-bonaparte"
+    },
+    {
+      "id": "mcphee",
+      "title": "Peter McPhee, The Politics of Rural Life: Political Mobilization in the French Countryside 1846–1852",
+      "publisher": "Oxford University Press",
+      "year": 1992,
+      "url": "https://academic.oup.com/book/4024"
+    },
+    {
+      "id": "commune-history",
+      "title": "巴黎公社",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-commune-de-paris"
+    },
+    {
+      "id": "commune-archives",
+      "title": "公社革命档案",
+      "publisher": "巴黎市档案馆",
+      "url": "https://archives.paris.fr/offre-pedagogique/ressources-pedagogiques/la-commune-de-paris/la-revolution-communale"
+    },
+    {
+      "id": "marx-sep",
+      "title": "Karl Marx",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "马克思原著作为历史与思维训练材料"
+      },
+      "description": "把原著作为可以检验的历史解释，而不是需要接受或拒绝的答案。",
+      "sources": [
+        "brumaire-1",
+        "brumaire-3",
+        "brumaire-7",
+        "bourgeoisie",
+        "commune-text",
+        "gotha-1",
+        "gotha-4",
+        "zasulich-question",
+        "zasulich-reply",
+        "zasulich-drafts",
+        "manifesto-preface",
+        "engels-1895",
+        "suffrage",
+        "coup",
+        "mcphee",
+        "commune-history",
+        "commune-archives",
+        "marx-sep"
+      ],
+      "figures": [
+        {
+          "block": "suffrage",
+          "asset": "suffrage-print"
+        },
+        {
+          "block": "coup",
+          "asset": "coup-poster"
+        },
+        {
+          "block": "commune",
+          "asset": "commune-election"
+        },
+        {
+          "block": "commune-evidence",
+          "asset": "commune-proclamation"
+        }
+      ]
+    }
+  ]
+}
