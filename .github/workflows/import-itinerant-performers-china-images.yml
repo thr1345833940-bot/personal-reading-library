@@ -1,0 +1,68 @@
+name: Import images for itinerant-performers-china
+on:
+  push:
+    branches:
+      - staging/itinerant-performers-china
+    paths:
+      - .github/workflows/import-itinerant-performers-china-images.yml
+
+permissions:
+  contents: write
+
+jobs:
+  import-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/itinerant-performers-china
+          fetch-depth: 0
+
+      - name: Download licensed source images
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir="content/books/itinerant-performers-china/media"
+          mkdir -p "$dir"
+
+          curl -L --fail --retry 3             'https://commons.wikimedia.org/wiki/Special:Redirect/file/Beijing%20Acrobatic%20Performance%20%2810553642935%29.jpg'             -o "$dir/beijing-acrobatics-1991.jpg"
+
+          curl -L --fail --retry 3             'https://commons.wikimedia.org/wiki/Special:Redirect/file/Revolutionary%20opera.jpg'             -o "$dir/revolutionary-opera-1972.jpg"
+
+          curl -L --fail --retry 3             'https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c37000/3c37081r.jpg'             -o "$dir/qianmen-street-1900.jpg"
+
+          for f in "$dir"/*; do
+            test -s "$f"
+            test "$(stat -c%s "$f")" -gt 20000
+            file "$f"
+            file "$f" | grep -Eiq 'JPEG image data|PNG image data|Web/P image'
+          done
+
+      - name: Set up Node and pnpm
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'pnpm'
+
+      - name: Enable pnpm
+        shell: bash
+        run: |
+          corepack enable
+          corepack prepare pnpm@11 --activate
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Validate content
+        run: pnpm content:check
+
+      - name: Commit images and remove temporary workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm '.github/workflows/import-itinerant-performers-china-images.yml'
+          git add content/books/itinerant-performers-china/media
+          git commit -m 'Import licensed images for itinerant performers article'
+          git push origin HEAD:staging/itinerant-performers-china
