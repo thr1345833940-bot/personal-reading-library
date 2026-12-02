@@ -18,142 +18,167 @@
       "id": "sieyes",
       "title": "西哀士：《第三等级是什么？》（1789）",
       "url": "https://fr.wikisource.org/wiki/Qu%E2%80%99est-ce_que_le_tiers_%C3%A9tat_%3F",
-      "year": 1789
+      "year": 1789,
+      "publisher": "维基文库"
     },
     {
       "id": "barnave-bnf",
       "title": "法国国家图书馆：巴纳夫《法国革命导论》作品记录",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb11974524n",
-      "year": 1843
+      "year": 1843,
+      "publisher": "法国国家图书馆"
     },
     {
       "id": "barnave-review",
       "title": "《法国革命导论》校注本评介，Revue belge de philologie et d’histoire",
       "url": "https://www.persee.fr/doc/rbph_0035-0818_1975_num_53_4_5536_t1_1344_0000_3",
-      "year": 1975
+      "year": 1975,
+      "publisher": "Revue belge de philologie et d’histoire / Persée"
     },
     {
       "id": "crossley",
       "title": "Ceri Crossley, French Historians and Romanticism",
       "url": "https://www.routledge.com/French-Historians-and-Romanticism-Thierry-Guizot-the-Saint-Simonians/Crossley/p/book/9780415021180",
-      "year": 1993
+      "year": 1993,
+      "publisher": "Routledge"
     },
     {
       "id": "national-history",
       "title": "The Shaping of French National Identity: Debating the Nation’s History",
-      "url": "https://www.cambridge.org/core/books/abs/shaping-of-french-national-identity/debating-the-nations-history/E4387D61357CC88A226B645BC85C37AD"
+      "url": "https://www.cambridge.org/core/books/abs/shaping-of-french-national-identity/debating-the-nations-history/E4387D61357CC88A226B645BC85C37AD",
+      "publisher": "Cambridge University Press"
     },
     {
       "id": "mignet-academy",
       "title": "法兰西学士院：François-Auguste Mignet 生平及著作",
-      "url": "https://www.academie-francaise.fr/les-immortels/francois-auguste-mignet"
+      "url": "https://www.academie-francaise.fr/les-immortels/francois-auguste-mignet",
+      "publisher": "Académie française"
     },
     {
       "id": "mignet-intro",
       "title": "米涅：《法国革命史》导论（1838年版）",
       "url": "https://fr.wikisource.org/wiki/Mignet_-_Histoire_de_la_R%C3%A9volution_fran%C3%A7aise,_1838/0",
-      "year": 1838
+      "year": 1838,
+      "publisher": "维基文库（Riga 1838年版）"
     },
     {
       "id": "mignet-assembly",
       "title": "米涅：《法国革命史》制宪议会时期（1838年版）",
       "url": "https://fr.wikisource.org/wiki/Mignet_-_Histoire_de_la_R%C3%A9volution_fran%C3%A7aise,_1838/1/2",
-      "year": 1838
+      "year": 1838,
+      "publisher": "维基文库（Riga 1838年版）"
     },
     {
       "id": "mignet-convention",
       "title": "米涅：《法国革命史》国民公会时期（1838年版）",
       "url": "https://fr.wikisource.org/wiki/Mignet_-_Histoire_de_la_R%C3%A9volution_fran%C3%A7aise,_1838/3/8",
-      "year": 1838
+      "year": 1838,
+      "publisher": "维基文库（Riga 1838年版）"
     },
     {
       "id": "mignet-thermidor",
       "title": "米涅：《法国革命史》热月时期（1838年版）",
       "url": "https://fr.wikisource.org/wiki/Mignet_-_Histoire_de_la_R%C3%A9volution_fran%C3%A7aise,_1838/3/10",
-      "year": 1838
+      "year": 1838,
+      "publisher": "维基文库（Riga 1838年版）"
     },
     {
       "id": "mignet-edition",
       "title": "法国国家图书馆：《法国革命史》第八版书目",
-      "url": "https://catalogue.bnf.fr/ark:/12148/cb309457017"
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb309457017",
+      "publisher": "法国国家图书馆"
     },
     {
       "id": "mignet-english",
       "title": "Mignet, History of the French Revolution from 1789 to 1814，英语版本与书目",
-      "url": "https://www.gutenberg.org/ebooks/9602"
+      "url": "https://www.gutenberg.org/ebooks/9602",
+      "publisher": "Project Gutenberg"
     },
     {
       "id": "mignet-german",
       "title": "米涅：《法国革命史》德译本，巴伐利亚州立图书馆数字化档案",
-      "url": "https://commons.wikimedia.org/wiki/File:Geschichte_der_Franz%C3%B6sischen_Revolution-_von_1789_bis_1814_(IA_10425005bsb).pdf"
+      "url": "https://commons.wikimedia.org/wiki/File:Geschichte_der_Franz%C3%B6sischen_Revolution-_von_1789_bis_1814_(IA_10425005bsb).pdf",
+      "publisher": "巴伐利亚州立图书馆 / Internet Archive / Wikimedia Commons"
     },
     {
       "id": "mill",
       "title": "John Stuart Mill, Mignet’s French Revolution，1826年书评；《密尔全集》第20卷",
       "url": "https://dev.oll.libertyfund.org/titles/robson-the-collected-works-of-john-stuart-mill-volume-xx-essays-on-french-history-and-historians/read",
-      "year": 1826
+      "year": 1826,
+      "publisher": "Liberty Fund（Online Library of Liberty）"
     },
     {
       "id": "sainte-beuve",
       "title": "圣伯夫：《法国现代史家：米涅》",
-      "url": "https://fr.wikisource.org/wiki/Historiens_modernes_de_la_France/M._Mignet"
+      "url": "https://fr.wikisource.org/wiki/Historiens_modernes_de_la_France/M._Mignet",
+      "publisher": "维基文库"
     },
     {
       "id": "thierry-archive",
       "title": "法国国家科学研究中心 ArchAT：梯也里作品与研究计划",
-      "url": "https://archat.irht.cnrs.fr/oeuvres-et-projets/"
+      "url": "https://archat.irht.cnrs.fr/oeuvres-et-projets/",
+      "publisher": "法国国家科学研究中心 / IRHT"
     },
     {
       "id": "thierry-essay",
       "title": "梯也里：《第三等级形成和发展史论》第一部分，《两世界评论》",
       "url": "https://fr.wikisource.org/wiki/Essai_sur_l%E2%80%99histoire_de_la_formation_et_des_progr%C3%A8s_du_Tiers-%C3%89tat/01",
-      "year": 1846
+      "year": 1846,
+      "publisher": "Revue des Deux Mondes / 维基文库"
     },
     {
       "id": "thierry-book",
       "title": "法国国家图书馆：梯也里《第三等级形成和发展史论》书目",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb450564582",
-      "year": 1853
+      "year": 1853,
+      "publisher": "法国国家图书馆"
     },
     {
       "id": "guizot-seven",
       "title": "基佐：《欧洲文明史》第七讲（1838年版）",
       "url": "https://fr.wikisource.org/wiki/Histoire_g%C3%A9n%C3%A9rale_de_la_civilisation_en_Europe/07",
-      "year": 1838
+      "year": 1838,
+      "publisher": "维基文库（Langlet et Cie 1838年版）"
     },
     {
       "id": "guizot-eight",
       "title": "基佐：《欧洲文明史》第八讲（1838年版）",
       "url": "https://fr.wikisource.org/wiki/Histoire_g%C3%A9n%C3%A9rale_de_la_civilisation_en_Europe/08",
-      "year": 1838
+      "year": 1838,
+      "publisher": "维基文库（Langlet et Cie 1838年版）"
     },
     {
       "id": "thiers",
       "title": "法国国民议会：阿道夫·梯也尔人物档案",
-      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/7032"
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/7032",
+      "publisher": "法国国民议会"
     },
     {
       "id": "marx-1848",
       "title": "马克思：《资产阶级和反革命》德文原文",
       "url": "https://marxismo.school/archivo/marx-engels/originales/1848%20Die%20Bourgeoisie%20und%20die%20Kontrerevolution",
-      "year": 1848
+      "year": 1848,
+      "publisher": "Escuela de marxismo（德文文本转录）"
     },
     {
       "id": "weydemeyer",
       "title": "马克思：致魏德迈，1852年3月5日",
       "url": "https://www.marxists.org/francais/marx/works/1852/03/km18520305.htm",
-      "year": 1852
+      "year": 1852,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "revisionism",
       "title": "Henry Heller, The Bourgeois Revolution in France (1789–1815), Questioning Revisionism",
       "url": "https://www.degruyterbrill.com/document/doi/10.1515/9780857455697-004/html",
-      "year": 2006
+      "year": 2006,
+      "publisher": "Berghahn Books / De Gruyter Brill"
     },
     {
       "id": "bourgeois-nation",
       "title": "Michael Mann, The French Revolution and the bourgeois nation, The Sources of Social Power",
-      "url": "https://www.cambridge.org/core/books/abs/sources-of-social-power/french-revolution-and-the-bourgeois-nation/C0FF9FCDB674947F9A1405BF6DE62EDD"
+      "url": "https://www.cambridge.org/core/books/abs/sources-of-social-power/french-revolution-and-the-bourgeois-nation/C0FF9FCDB674947F9A1405BF6DE62EDD",
+      "publisher": "Cambridge University Press"
     }
   ],
   "chapters": [
