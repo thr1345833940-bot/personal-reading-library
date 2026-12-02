@@ -23,6 +23,10 @@ jobs:
           pnpm install --frozen-lockfile > /tmp/shuyu-install-european-socialism.log 2>&1
           rc=$?
           if [ "$rc" -eq 0 ]; then
+            node --input-type=module -e 'import sharp from "sharp"; import {renameSync} from "node:fs"; const p="content/books/european-socialism-without-soviet-union/media/luxemburg.jpg"; await sharp(p,{limitInputPixels:false}).rotate().resize({width:1800,height:2400,fit:"inside",withoutEnlargement:true}).jpeg({quality:90}).toFile(p+".tmp.jpg"); renameSync(p+".tmp.jpg",p); console.log(await sharp(p).metadata());'
+            rc=$?
+          fi
+          if [ "$rc" -eq 0 ]; then
             pnpm content:check > /tmp/shuyu-check-european-socialism.log 2>&1
             rc=$?
           fi
@@ -39,6 +43,6 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           p=content/books/european-socialism-without-soviet-union/.validation-receipt.txt
           if [ -f /tmp/shuyu-result-european-socialism.txt ]; then cp /tmp/shuyu-result-european-socialism.txt "$p"; else echo 'validation did not run' > "$p"; fi
-          git add "$p"
-          git commit -m 'Record isolated content validation result'
+          git add "$p" content/books/european-socialism-without-soviet-union/media/luxemburg.jpg
+          git commit -m 'Resize archive photograph and record validation result'
           git push origin HEAD:refs/heads/staging/european-socialism-without-soviet-union
