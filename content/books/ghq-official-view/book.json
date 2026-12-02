@@ -1,0 +1,226 @@
+{
+  "id": "ghq-official-view",
+  "title": {
+    "zh": "GHQ眼中的日本：调查、政策与官方自我评价"
+  },
+  "description": {
+    "zh": "从1945年的对日初期政策、土地改革指令与教育使节团报告，到地方调查、劳工争议、新闻审查和GHQ自行编纂的55篇专题史，追踪占领当局怎样认识日本、推动制度改变，又怎样解释改革的结果。"
+  },
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "series": "战败之后：日本社会的瓦解、重建与稳定",
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "gs",
+      "title": "GHQ/SCAP Records, Government Section：民政局档案与《Political Reorientation of Japan》",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://ndlsearch.ndl.go.jp/rnavi/occupation/GS"
+    },
+    {
+      "id": "hna",
+      "title": "History of the Non-Military Activities of the Occupation of Japan, 1945–1951：55篇专题史与编纂说明",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://ndlsearch.ndl.go.jp/en/rnavi/occupation/HNA_1",
+      "year": 1951
+    },
+    {
+      "id": "swncc",
+      "title": "United States Initial Post-Surrender Policy for Japan（SWNCC 150/4）",
+      "publisher": "日本国立国会图书馆／美国国家档案馆",
+      "url": "https://www.ndl.go.jp/constitution/e/shiryo/01/022shoshi.html",
+      "year": 1945
+    },
+    {
+      "id": "land411",
+      "title": "SCAPIN 411: Rural Land Reform, 9 December 1945",
+      "publisher": "日本国立国会图书馆／美国国家档案馆",
+      "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000006847511",
+      "year": 1945
+    },
+    {
+      "id": "maff",
+      "title": "农地制度相关历史资料",
+      "publisher": "日本农林水产省",
+      "url": "https://www.maff.go.jp/j/nousin/noukei/totiriyo/tenyou_kisei/280624/pdf/05_sannkou_1.pdf"
+    },
+    {
+      "id": "land1855",
+      "title": "SCAPIN 1855: Rural Land Reform, 4 February 1948",
+      "publisher": "名古屋大学法学研究科 SCAPIN 数据库",
+      "url": "https://jahis.law.nagoya-u.ac.jp/scapindb/docs/scapin-1855",
+      "year": 1948
+    },
+    {
+      "id": "land-frus",
+      "title": "美国驻日政治顾问致国务卿：农地改革指令及阻挠问题",
+      "publisher": "美国国务院外交史办公室",
+      "url": "https://history.state.gov/historicaldocuments/frus1948v06/d499",
+      "year": 1948
+    },
+    {
+      "id": "cas",
+      "title": "GHQ/SCAP Records, Civil Affairs Section：民事局及地方报告",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://ndlsearch.ndl.go.jp/rnavi/occupation/CAS"
+    },
+    {
+      "id": "shikoku",
+      "title": "Report on Japanese Land Reform Program, Shikoku, 1949",
+      "publisher": "日本国立国会图书馆／美国国家档案馆",
+      "url": "https://dl.ndl.go.jp/pid/11905350",
+      "year": 1949
+    },
+    {
+      "id": "constitution",
+      "title": "日本国宪法的诞生：制定过程",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://www.ndl.go.jp/constitution/gaisetsu/00gaisetsu.html"
+    },
+    {
+      "id": "swncc228",
+      "title": "SWNCC 228/8: United States Policy in Regard to the Adoption of a New Japanese Constitution",
+      "publisher": "日本国立国会图书馆／美国国家档案馆",
+      "url": "https://dl.ndl.go.jp/pid/9898311",
+      "year": 1946
+    },
+    {
+      "id": "autonomy",
+      "title": "日本国宪法的诞生：地方自治专题",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://www.ndl.go.jp/constitution/ronten/06ronten.html"
+    },
+    {
+      "id": "education",
+      "title": "第一、第二次美国教育使节团报告书",
+      "publisher": "日本文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317998.htm"
+    },
+    {
+      "id": "education-history",
+      "title": "学制百年史：战后教育改革概说",
+      "publisher": "日本文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318255.htm"
+    },
+    {
+      "id": "language",
+      "title": "学制百年史：文化行政与文化财保护",
+      "publisher": "日本文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318287.htm"
+    },
+    {
+      "id": "cie",
+      "title": "GHQ/SCAP Records, Civil Information and Education Section",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://ndlsearch.ndl.go.jp/en/rnavi/occupation/CIE"
+    },
+    {
+      "id": "killen",
+      "title": "The Acting Political Adviser in Japan (Sebald) to the Secretary of State, 13 August 1948",
+      "publisher": "美国国务院外交史办公室",
+      "url": "https://history.state.gov/historicaldocuments/frus1948v06/d576",
+      "year": 1948
+    },
+    {
+      "id": "press",
+      "title": "SCAPIN 33: Press Code for Japan, 19 September 1945",
+      "publisher": "日本国立国会图书馆／美国国家档案馆",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I9885095",
+      "year": 1945
+    },
+    {
+      "id": "prange",
+      "title": "Gordon W. Prange Collection：占领时期出版物与检阅资料",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://ndlsearch.ndl.go.jp/rnavi/occupation/Prange"
+    },
+    {
+      "id": "posr",
+      "title": "POSR档案：民间信息教育局舆论与社会调查资料目录",
+      "publisher": "日本世论调查协会",
+      "url": "https://japor.or.jp/posr.html"
+    },
+    {
+      "id": "japanese-poll",
+      "title": "内阁情报局世论调查课《宪法修改有关舆论调查报告》，1945年12月19日",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://www.ndl.go.jp/constitution/shiryo/02/048shoshi.html",
+      "year": 1945
+    },
+    {
+      "id": "chs",
+      "title": "GHQ/SCAP Records, Civil Historical Section：民间史料局档案、月报与专题史",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://ndlsearch.ndl.go.jp/rnavi/occupation/CHS"
+    },
+    {
+      "id": "ghq-photo",
+      "title": "第一生命大楼，P02497.009",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/collection/C327990",
+      "year": 1946
+    },
+    {
+      "id": "election-observers",
+      "title": "选举观察员，126908",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/collection/C234253",
+      "year": 1946
+    },
+    {
+      "id": "election-queue",
+      "title": "三津投票站外的选民及观察员，126899",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/collection/C232018",
+      "year": 1946
+    },
+    {
+      "id": "hiroshima-school",
+      "title": "广岛升町临时校舍，P01205.036",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/collection/C277257",
+      "year": 1947
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "从政策蓝图到官方占领史"
+      },
+      "description": "1945—1952年GHQ的制度设计、地方监督、社会调查、部门分歧及机构历史。",
+      "sources": [
+        "gs",
+        "hna",
+        "swncc",
+        "land411",
+        "maff",
+        "land1855",
+        "land-frus",
+        "cas",
+        "shikoku",
+        "constitution",
+        "swncc228",
+        "autonomy",
+        "education",
+        "education-history",
+        "language",
+        "cie",
+        "killen",
+        "press",
+        "prange",
+        "posr",
+        "japanese-poll",
+        "chs",
+        "ghq-photo",
+        "election-observers",
+        "election-queue",
+        "hiroshima-school"
+      ]
+    }
+  ]
+}
