@@ -20,6 +20,7 @@ export const bookSpec = z.strictObject({
   tags: z.array(text).min(1),
   series: text.optional(),
   published: z.iso.date(),
+  epub: z.boolean().default(false),
   cover: id.optional(),
   featured: z.boolean().default(false),
   assets: z.array(z.strictObject({
