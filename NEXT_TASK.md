@@ -2,7 +2,7 @@
 
 ## 已上架文章日译补齐
 
-按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前23本已完整补齐。累计73章、729个区块；尚余1本的1章、8个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前24本已完整补齐。原缺译的74章、737个语义区块均已完成日译；剩余翻译任务为0。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
 
 ### 已完成
 
@@ -29,20 +29,11 @@
 - postwar-japan-food（6章）：《从饥饿到饱食：战后日本的粮食与餐桌》，50个区块。
 - postwar-japan-land-reform（7章）：《没有内战的土地革命：日本农地改革及其社会冲突》，49个区块。
 - postwar-japan-rights-revolution（6章）：《重新分配权利：1947—1949年的日本社会革命》，59个区块。
-- postwar-rights-in-practice/ballot-and-voice：《第一次投票：女性与公共生活》，7个区块。
-- postwar-rights-in-practice/land-and-tenant-farmers：《从佃农到土地所有者》，7个区块。
-- postwar-rights-in-practice/family-and-inheritance：《家长、女儿与继承人的新权利》，7个区块。
-- postwar-rights-in-practice/union-and-work：《工资、工会与工作中的决定权》，8个区块。
-- postwar-rights-in-practice/school-and-opportunity：《多出来的三年：普通儿童的教育机会》，8个区块。
-- postwar-rights-in-practice/welfare-and-children：《贫困与儿童保护：请求救济的权利》，7个区块。
+- postwar-rights-in-practice（7章）：《普通人怎样用上新权利》，52个区块。
 
-23本完整译文及新书前六章共729个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。远端 publish 已逐批校验；main 仍为基线 7511f07，正式站点未更新。
+24本完整译文共737个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。远端 publish 已逐批校验；main 仍为基线 7511f07，正式站点未更新。
 
-### 剩余1本、1章、8个区块
-
-- postwar-rights-in-practice（1章）
-
-全部完成后，把 publish 快进到当时最新的 main，一次性触发正式网页构建与部署；核对 Actions、线上目录、日文正文和配图。EPUB 继续按需单独触发，不生成朗读音频。
+翻译和内容校验全部完成后，若 main 有新提交，先将 publish 快进到最新 main，再让 main 快进到 publish，一次性触发正式网页构建与部署；核对 Actions、线上目录、日文正文和配图。EPUB 继续按需单独触发，不生成朗读音频。
 
 ## 发布流程验收
 ## 发布流程验收

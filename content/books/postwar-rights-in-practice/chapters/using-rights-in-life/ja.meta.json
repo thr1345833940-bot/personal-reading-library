@@ -1,0 +1,13 @@
+{
+  "source": {
+    "opening": "8d46bba6b6b00e85dd3baa32d514757788ba51ebfdd87cbcef5706df28c726c4",
+    "thresholds": "58b90f96953f463aa52bf3a0ac61a4e9932e719c6a5f11353a196fd35d5c0e3b",
+    "household-crossing": "fd5d90037ebcf6d4f591d27e16b0d99611537085b0e00d6cd429bd1eebf7abf5",
+    "public-arguments": "0fb9ff4eb8e045e31c07c86953dbc117e7345727f45054842278e4d6bdefa8c5",
+    "politics-new-farmers": "411008083df766849b99c199823902f4770604074b1558aab17815faccd92ec1",
+    "gender-time": "0ed161c39131172f733a9e3c3cb4d7cf93843c773a9079a60a92bdfd9a676cdb",
+    "exclusion": "b5d8edfbf676e2d2de010507a098e9bc7bc6cd31ae429eca774aa85dffd86180",
+    "quiet-normalcy": "dec51714a82f2d3dd9b418db7c5a9fda938f3159c17fc69924ade1aeebdb201f"
+  },
+  "context": {}
+}
