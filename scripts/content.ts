@@ -10,7 +10,7 @@ import { ContentError, reportContentIssue } from './content-issue'
 import type { ContentLocation } from './content-issue'
 import { applyTranslationChapter, sourceVersion, translationBatch, translationQueue, translationStatus } from './translation'
 import { createCompiler } from './markdown'
-import { writeEpubs } from './epub'
+import { epubLanguages, writeEpubs } from './epub'
 import { bookSpec, japaneseSpec, tagSpec, translationSpec } from './spec'
 import type { BookSpec } from './spec'
 import { createTagIndex } from './tags'
@@ -18,6 +18,13 @@ import type { Block, Book, Catalog, Chapter, Media, SearchPassage } from '../src
 import { cleanText } from '../src/lib/text'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
+const epubReleaseBase = 'https://github.com/thr1345833940-bot/personal-reading-library/releases/download/epub-latest/'
+
+function publishedEpubs(book: string, chapters: Chapter[]) {
+  const paths: { zh: string; ja?: string } = { zh: epubReleaseBase + book + '-zh.epub' }
+  if (epubLanguages(chapters).includes('ja')) paths.ja = epubReleaseBase + book + '-ja.epub'
+  return paths
+}
 
 function readSource(file: string): Promise<string>
 function readSource(file: string, allowMissing: true): Promise<string | undefined>
@@ -275,7 +282,7 @@ async function check(content: string) {
   console.log('稿件校验通过。' + books.length + ' 个书目，' + books.reduce((count, book) => count + book.chapters.length, 0) + ' 章。')
 }
 
-async function build(content: string, output: string) {
+async function build(content: string, output: string, epubBook?: string) {
   const { books, japanese, tags } = await prepareLibrary(content)
   const { compile } = await createCompiler(japanese.readings, books.some((book) => book.chapters.some((chapter) => chapter.ja)))
   const stage = await mkdtemp(join(root, '.generated-'))
@@ -285,7 +292,7 @@ async function build(content: string, output: string) {
     const catalog: Catalog = { books: [], tags, revision: process.env.GITHUB_SHA }
     for (const { input, assets: sourceAssets, tags: bookTags, chapters } of books) {
       const assets = await optimizeAssets(stage, input.id, sourceAssets)
-      const { assets: _assets, sources: _sources, chapters: _chapters, category: _category, ...publicBook } = input
+      const { assets: _assets, sources: _sources, chapters: _chapters, category: _category, epub: _epub, ...publicBook } = input
       const book: Book = { ...publicBook, tags: bookTags, cover: input.cover ? assets.get(input.cover) : undefined, chapters: [] }
       for (const record of chapters) {
         const { entry: chapter, chapterKey, sourceIds, meta } = record
@@ -318,6 +325,10 @@ async function build(content: string, output: string) {
           count: blocks.length, hasJapanese: blocks.some((block) => block.ja),
         })
       }
+      if (input.epub) {
+        const publishedChapters = input.chapters.map((chapter) => chaptersMap.get(input.id + '/' + chapter.id)!)
+        book.epubs = publishedEpubs(input.id, publishedChapters)
+      }
       catalog.books.push(book)
     }
     for (const chapter of chaptersMap.values()) {
@@ -333,15 +344,19 @@ async function build(content: string, output: string) {
     }
     await Promise.all([...chaptersMap.values()].map((chapter) =>
       writeJson(join(stage, 'public/library/books', chapter.bookId, chapter.id + '.json'), chapter)))
-    const modified = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')
     let editionCount = 0
-    for (const book of catalog.books) {
-      const chapters = book.chapters.map((chapter) => chaptersMap.get(book.id + '/' + chapter.id)!)
-      book.epubs = await writeEpubs(join(stage, 'public'), book, chapters, modified).catch((error) => {
-        throw new ContentError('epub-build', { file: join(content, 'books', book.id, 'book.json') },
-          'EPUB 打包失败，请核对出版程序。' + (error as Error).message)
-      })
-      editionCount += Object.keys(book.epubs).length
+    if (epubBook) {
+      const selected = epubBook === 'all' ? catalog.books : catalog.books.filter((book) => book.id === epubBook)
+      if (!selected.length) throw new Error('Unknown book for EPUB: ' + epubBook)
+      const modified = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')
+      for (const book of selected) {
+        const chapters = book.chapters.map((chapter) => chaptersMap.get(book.id + '/' + chapter.id)!)
+        const editions = await writeEpubs(join(stage, 'public'), book, chapters, modified).catch((error) => {
+          throw new ContentError('epub-build', { file: join(content, 'books', book.id, 'book.json') },
+            'EPUB 打包失败，请核对出版程序。' + (error as Error).message)
+        })
+        editionCount += Object.keys(editions).length
+      }
     }
 
     await Promise.all([
@@ -435,9 +450,12 @@ try {
     const content = join(root, fixtures ? 'tests/fixtures/content' : 'content')
     if (command === 'build') await build(content, join(root, fixtures ? '.generated-fixtures' : '.generated'))
     else await check(content)
+  } else if (command === 'epub') {
+    if (blocks.length) throw new Error('Usage: content.ts epub [book-id|all]')
+    await build(join(root, 'content'), join(root, '.generated-epub'), chapter ?? 'all')
   } else if (command === 'apply') await applyTranslations(chapter)
   else if (command === 'status' || command === 'stamp' || command === 'queue') await translations(command, chapter, blocks)
-  else throw new Error('Use build, check, status, stamp, queue or apply')
+  else throw new Error('Use build, check, epub, status, stamp, queue or apply')
 } catch (error) {
   if (error instanceof ContentError) reportContentIssue(error)
   else console.error(error instanceof Error ? error.message : error)
