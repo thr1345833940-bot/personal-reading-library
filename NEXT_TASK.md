@@ -2,7 +2,7 @@
 
 ## 已上架文章日译补齐
 
-按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前23本已完整补齐。累计71章、714个区块；尚余1本的3章、23个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前23本已完整补齐。累计72章、722个区块；尚余1本的2章、15个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
 
 ### 已完成
 
@@ -33,12 +33,13 @@
 - postwar-rights-in-practice/land-and-tenant-farmers：《从佃农到土地所有者》，7个区块。
 - postwar-rights-in-practice/family-and-inheritance：《家长、女儿与继承人的新权利》，7个区块。
 - postwar-rights-in-practice/union-and-work：《工资、工会与工作中的决定权》，8个区块。
+- postwar-rights-in-practice/school-and-opportunity：《多出来的三年：普通儿童的教育机会》，8个区块。
 
-23本完整译文及新书前四章共714个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。远端 publish 已逐批校验；main 仍为基线 7511f07，正式站点未更新。
+23本完整译文及新书前五章共722个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。远端 publish 已逐批校验；main 仍为基线 7511f07，正式站点未更新。
 
-### 剩余1本、3章、23个区块
+### 剩余1本、2章、15个区块
 
-- postwar-rights-in-practice（3章）
+- postwar-rights-in-practice（2章）
 
 全部完成后，把 publish 快进到当时最新的 main，一次性触发正式网页构建与部署；核对 Actions、线上目录、日文正文和配图。EPUB 继续按需单独触发，不生成朗读音频。
 
