@@ -1,0 +1,39 @@
+name: Check only postwar-japan-rights-revolution staging content
+on:
+  push:
+    branches: [staging/postwar-japan-rights-revolution]
+    paths: [.github/workflows/check-postwar-japan-rights-revolution.yml]
+permissions:
+  contents: write
+jobs:
+  content-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/postwar-japan-rights-revolution
+          persist-credentials: true
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11
+          run_install: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'pnpm'
+      - name: Install and check books only (no publishing)
+        shell: bash
+        run: |
+          set -euo pipefail
+          pnpm install --frozen-lockfile
+          pnpm content:check
+      - name: Remove temporary validation workflow on success
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/check-postwar-japan-rights-revolution.yml
+          git commit -m 'Remove temporary postwar-japan-rights-revolution content-check workflow after passing validation'
+          git pull --rebase origin staging/postwar-japan-rights-revolution
+          git push origin HEAD:staging/postwar-japan-rights-revolution
