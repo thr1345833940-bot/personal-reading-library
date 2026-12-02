@@ -1,0 +1,25 @@
+name: Import bonapartism-without-emperor media
+on:
+  push:
+    branches: ['staging/bonapartism-without-emperor']
+    paths: ['content/books/bonapartism-without-emperor/import-media.py']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: python content/books/bonapartism-without-emperor/import-media.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/books/bonapartism-without-emperor/media
+          git rm content/books/bonapartism-without-emperor/import-media.py
+          git rm .github/workflows/import-bonapartism-without-emperor.yml
+          git commit -m 'Import verified archival images and remove temporary importer'
+          git push origin HEAD:staging/bonapartism-without-emperor
