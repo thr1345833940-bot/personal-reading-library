@@ -1,0 +1,315 @@
+{
+  "id": "bourgeois-revolutions",
+  "title": {
+    "zh": "资产阶级真的领导了资产阶级革命吗？——英国革命、法国大革命与阶级史观的经验检验"
+  },
+  "description": {
+    "zh": "从三王国危机、乡绅与商人、新模范军，到三级会议、巴黎手工业者、农民、女性和海地革命，逐层检验革命的行动主体、政治代表、制度转型与长期受益者是否能够等同，并讨论希尔、拉塞尔、布伦纳、勒费弗尔、科班与傅勒的历史解释。"
+  },
+  "tags": [
+    "history",
+    "social-history",
+    "institutions"
+  ],
+  "published": "2026-12-02",
+  "cover": "deputies-offices",
+  "assets": [
+    {
+      "id": "england-timeline",
+      "file": "media/england-timeline.png",
+      "alt": {
+        "zh": "英格兰1640至1689年六个政治节点的英文时间线"
+      },
+      "caption": {
+        "zh": "英格兰革命并未停在1649年建立共和国：长期议会、内战、普特尼辩论、共和国、1660年复辟与1689年权利法案组成一系列相互修正的政治结算。"
+      },
+      "credit": "书屿原创时间线示意，非历史原图。依据英国议会历史年表与正文。",
+      "sourceUrl": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/key-dates/1640-1660/"
+    },
+    {
+      "id": "france-timeline",
+      "file": "media/france-timeline.png",
+      "alt": {
+        "zh": "法国1789至1799年六个政治节点的英文时间线"
+      },
+      "caption": {
+        "zh": "国民议会、君主立宪、共和国、1793年废除剩余封建性负担、热月政变和执政府，显示不同政治联盟连续更替。时间线节点并非按比例排列。"
+      },
+      "credit": "书屿原创时间线示意，非历史原图。依据法国国民议会革命史。",
+      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise"
+    },
+    {
+      "id": "deputies-offices",
+      "file": "media/deputies-offices.png",
+      "alt": {
+        "zh": "1789至1791年1315名曾任议员中483人有卖官职位相关直接经历，占36.7%；其余832人未进一步分类"
+      },
+      "caption": {
+        "zh": "多伊尔统计：1789至1791年曾任议员的1315人中，483人有可以买卖官职的直接经历，约36.7%。其余832人仅为差额，不能归类为商人或非资产阶级。"
+      },
+      "credit": "书屿原创统计图，数据来自William Doyle《Ambiguities of Abolition: The Revolution and Venality》，1996年；百分比由483除以1315计算。",
+      "sourceUrl": "https://academic.oup.com/book/26164/chapter-abstract/194267949"
+    }
+  ],
+  "sources": [
+    {
+      "id": "marx",
+      "title": "马克思：《资产阶级和反革命》，1848年12月15日，英译收入《新莱茵报》文章集",
+      "publisher": "Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/subject/newspapers/nrz.pdf",
+      "year": 1848
+    },
+    {
+      "id": "long-parliament",
+      "title": "The Long Parliament",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/longparliament/"
+    },
+    {
+      "id": "civil-war",
+      "title": "Presbyterians, Independents and the New Model Army",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/presbyterians/"
+    },
+    {
+      "id": "putney",
+      "title": "The Putney Debates and the Levellers",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/get-involved1/2015-parliament-in-the-making-events/the-putney-debates-and-the-levellers-/"
+    },
+    {
+      "id": "ireland",
+      "title": "Civil war: Parliament and Ireland",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliamentandireland/overview/civil-war/"
+    },
+    {
+      "id": "hill",
+      "title": "Christopher Hill, The English Revolution 1640",
+      "publisher": "Marxists Internet Archive（1940年原著转录）",
+      "url": "https://www.marxists.org/archive/hill-christopher/english-revolution/",
+      "year": 1940
+    },
+    {
+      "id": "russell",
+      "title": "Conrad Russell, The Causes of the English Civil War",
+      "publisher": "Oxford University Press",
+      "url": "https://academic.oup.com/book/48212",
+      "year": 1990
+    },
+    {
+      "id": "brenner",
+      "title": "Robert Brenner, Merchants and Revolution: Commercial Change, Political Conflict, and London's Overseas Traders, 1550–1653",
+      "publisher": "Verso Books（2003年版）",
+      "url": "https://www.versobooks.com/products/1856-merchants-and-revolution",
+      "year": 2003
+    },
+    {
+      "id": "estates",
+      "title": "La désignation des délégués aux États généraux de 1789",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1788-1848-les-premieres-reflexions-autour-du-suffrage/la-designation-des-delegues-aux-etats-generaux-de-1789"
+    },
+    {
+      "id": "venality",
+      "title": "William Doyle, Venality: The Sale of Offices in Eighteenth-Century France",
+      "publisher": "Oxford University Press",
+      "url": "https://academic.oup.com/book/26164",
+      "year": 1996
+    },
+    {
+      "id": "offices",
+      "title": "William Doyle, Ambiguities of Abolition: The Revolution and Venality",
+      "publisher": "Oxford University Press",
+      "url": "https://academic.oup.com/book/26164/chapter-abstract/194267949",
+      "year": 1996
+    },
+    {
+      "id": "assembly",
+      "title": "Révolution française",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise"
+    },
+    {
+      "id": "sewell",
+      "title": "William H. Sewell Jr., Work and Revolution in France: From Gens de Métier to Sans-Culottes",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/work-and-revolution-in-france/from-gens-de-metier-to-sansculottes/C65730717091E78ED06EDE4A9EA6EA99",
+      "year": 1980
+    },
+    {
+      "id": "property",
+      "title": "Property and Dispossession: Introduction",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/property-and-dispossession/introduction/D205FE10B6B4DED3106DF6A4730F0944"
+    },
+    {
+      "id": "august-speeches",
+      "title": "Target, Noailles et Aiguillon：1789年8月4日废除封建权利的议会发言",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/les-grands-discours-parlementaires/revolution-francaise/target-noailles-et-aiguillon-nuit-du-4-aout-1789",
+      "year": 1789
+    },
+    {
+      "id": "lefebvre",
+      "title": "Georges Lefebvre, The Coming of the French Revolution",
+      "publisher": "Princeton University Press（英文重版）",
+      "url": "https://press.princeton.edu/books/paperback/9780691168463/the-coming-of-the-french-revolution",
+      "year": 2015
+    },
+    {
+      "id": "women-testimony",
+      "title": "Women Testify Concerning Their Participation in the October Days (1789)",
+      "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution",
+      "url": "https://www.revolution.chnm.org/d/474/",
+      "year": 1789
+    },
+    {
+      "id": "tackett",
+      "title": "Timothy Tackett, Becoming a Revolutionary: The Deputies of the French National Assembly and the Emergence of a Revolutionary Culture, 1789–1790（书评及书目信息）",
+      "publisher": "Annales / Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/annales-histoire-sciences-sociales/article/abs/timothy-tackett-becoming-a-revolutionary-the-deputies-of-the-french-national-assembly-and-the-emergence-of-a-revolutionary-culture-17891790-princeton-princeton-university-press-1996-355-p/85FD19C04CCDFA002C24329475561E98"
+    },
+    {
+      "id": "rights",
+      "title": "La Déclaration des droits de l'homme et du citoyen",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-declaration-des-droits-de-l-homme-et-du-citoyen",
+      "year": 1789
+    },
+    {
+      "id": "lechapelier",
+      "title": "Le Chapelier Law",
+      "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution",
+      "url": "https://www.revolution.chnm.org/d/370/",
+      "year": 1791
+    },
+    {
+      "id": "slavery",
+      "title": "Decree of the National Convention of 4 February 1794, Abolishing Slavery in all the Colonies",
+      "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution",
+      "url": "https://www.revolution.chnm.org/d/291/",
+      "year": 1794
+    },
+    {
+      "id": "cobban",
+      "title": "Alfred Cobban, The Social Interpretation of the French Revolution",
+      "publisher": "Cambridge University Press（1964年首版）",
+      "url": "https://www.cambridge.org/core/books/social-interpretation-of-the-french-revolution/62756F64ED4915B533A82FEBDC4C899F",
+      "year": 1964
+    },
+    {
+      "id": "furet",
+      "title": "The Debate on the French Revolution: Hard revisionism（傅勒及政治文化解释）",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/debate-on-the-french-revolution/hard-revisionism/18429E7BC9BD3B890CC482EB90BC2F34"
+    },
+    {
+      "id": "economic-effects",
+      "title": "Daron Acemoglu, Davide Cantoni, Simon Johnson, James A. Robinson, The Consequences of Radical Reform: The French Revolution",
+      "publisher": "American Economic Review 101(7)",
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.101.7.3286",
+      "year": 2011
+    },
+    {
+      "id": "english-dates",
+      "title": "Key dates of the Civil War: 1640–1660",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/key-dates/1640-1660/"
+    },
+    {
+      "id": "french-dates",
+      "title": "Timeline of the Revolution",
+      "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution",
+      "url": "https://www.revolution.chnm.org/neatline-time/timelines/show/1/"
+    },
+    {
+      "id": "women-history",
+      "title": "Women and the Revolution",
+      "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution",
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/women-and-the-revolution/"
+    },
+    {
+      "id": "paris-history",
+      "title": "Paris and the Politics of Rebellion",
+      "publisher": "Liberty, Equality, Fraternity: Exploring the French Revolution",
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/paris-and-the-politics-of-rebe/"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "england",
+      "title": {
+        "zh": "英国革命：乡绅、商人与军队的政治联盟"
+      },
+      "description": "从三王国的危机出发，追踪内战和革命政治的不同社会主体及其后果。",
+      "sources": [
+        "marx",
+        "long-parliament",
+        "civil-war",
+        "putney",
+        "ireland",
+        "hill",
+        "russell",
+        "brenner",
+        "english-dates"
+      ],
+      "figures": [
+        {
+          "block": "english-settlement",
+          "asset": "england-timeline"
+        }
+      ]
+    },
+    {
+      "id": "france",
+      "title": {
+        "zh": "法国大革命：不是单一阶级的行动"
+      },
+      "description": "进入代表会议、城市、乡村、妇女和殖民地的实际革命经验，检验阶级范畴。",
+      "sources": [
+        "estates",
+        "venality",
+        "offices",
+        "assembly",
+        "sewell",
+        "property",
+        "august-speeches",
+        "lefebvre",
+        "women-testimony",
+        "tackett",
+        "rights",
+        "lechapelier",
+        "slavery",
+        "cobban",
+        "furet",
+        "french-dates",
+        "women-history",
+        "paris-history"
+      ],
+      "figures": [
+        {
+          "block": "deputies",
+          "asset": "deputies-offices"
+        },
+        {
+          "block": "radicalization",
+          "asset": "france-timeline"
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": {
+        "zh": "从阶级标签到可以检验的历史命题"
+      },
+      "description": "区分行动者、政治代表、制度转型和长期结果，比较两场革命。",
+      "sources": [
+        "economic-effects",
+        "marx",
+        "hill",
+        "cobban"
+      ]
+    }
+  ]
+}
