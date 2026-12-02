@@ -16,6 +16,8 @@ jobs:
         with:
           node-version: '24.22.3'
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - name: Install image verification dependency
+        run: python -m pip install --user Pillow
       - name: Import documented public-domain and CC0 archival portraits
         run: |
           python - <<'PY'
