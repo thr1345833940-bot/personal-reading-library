@@ -1,0 +1,60 @@
+name: Import media postwar-japan-rights-revolution
+on:
+  push:
+    branches:
+      - staging/postwar-japan-rights-revolution
+    paths:
+      - .github/workflows/import-media-postwar-japan-rights-revolution.yml
+permissions:
+  contents: write
+concurrency:
+  group: import-postwar-japan-rights-revolution
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/postwar-japan-rights-revolution
+          persist-credentials: true
+      - name: Download verified public-domain primary-source images
+        shell: bash
+        run: |
+          set -euo pipefail
+          d="content/books/postwar-japan-rights-revolution/media"
+          mkdir -p "$d"
+          curl_img() {
+            local dest="$d/$1"; shift
+            curl --fail --location --silent --show-error --retry 3 --retry-delay 2 --max-time 75 -A 'Mozilla/5.0 (compatible; ShuyuHistoryImport/1.0)' "$1" -o "$dest"
+            test "$(wc -c < "$dest")" -gt 9000
+            file -b --mime-type "$dest" | grep -q '^image/jpeg$'
+            printf "Verified %s %s bytes\n" "$dest" "$(wc -c < "$dest")"
+          }
+          curl_img diet-opening-1947.jpg 'https://upload.wikimedia.org/wikipedia/commons/2/2e/The_First_Post-war_Diet_opening_ceremony_23_June_1947.jpg'
+          curl_img first-women-legislators-1946.jpg 'https://upload.wikimedia.org/wikipedia/commons/4/41/First_Japanese_Congresswomen.jpg'
+          curl_img election-polling-1946.jpg 'https://upload.wikimedia.org/wikipedia/commons/9/98/Japanese_general_election%2C_1946_%281%29.jpg'
+          curl_img farmland-committee-1947.jpg 'https://search.showakan.go.jp/media_files/02/image/large/80/90015380/1062.jpg'
+          curl_img farmland-guide-1947.jpg 'https://www.archives.go.jp/learning/archive_collection_6/collection_6/img/pic_1_1.jpg'
+          curl_img labor-rally-1947.jpg 'https://search.showakan.go.jp/media_files/02/image/large/47/90015347/1029.jpg'
+          curl_img new-constitution-poster-1947.jpg 'https://search.showakan.go.jp/media_files/02/image/large/40/90015340/1022.jpg'
+          curl_img childrens-editors-1949.jpg 'https://search.showakan.go.jp/media_files/02/image/large/60/90016560/2242.jpg'
+          curl_img opening-school-1947.jpg 'https://search.showakan.go.jp/media_files/02/image/large/63/90017263/2945.jpg'
+          python3 - <<'PY'
+          import os, glob
+          paths=glob.glob('content/books/postwar-japan-rights-revolution/media/*.jpg')
+          assert len(paths)==9, len(paths)
+          for p in paths:
+            with open(p,'rb') as f: assert f.read(3)==b'\xff\xd8\xff',p
+          print('Verified all 9 image files')
+          PY
+      - name: Commit only this book media and remove temporary workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "content/books/postwar-japan-rights-revolution/media/"
+          git rm -- ".github/workflows/import-media-postwar-japan-rights-revolution.yml"
+          git commit -m 'Import nine verified historical images for postwar-japan-rights-revolution and clean temporary importer'
+          git push origin HEAD:staging/postwar-japan-rights-revolution
