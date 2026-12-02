@@ -18,112 +18,153 @@
     {
       "id": "front",
       "title": "人民阵线与共和国的社会立法（法国国民议会）",
-      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique"
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique",
+      "publisher": "法国国民议会"
     },
     {
       "id": "vichy",
       "title": "1938—1940年：从达拉第法令到贝当全权表决（法国国民议会）",
-      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/des-decrets-lois-du-gouvernement-daladier-au-vote-par-la-chambre-des-deputes-et-le-senat-des-pleins-pouvoirs-au-marechal-petain"
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/des-decrets-lois-du-gouvernement-daladier-au-vote-par-la-chambre-des-deputes-et-le-senat-des-pleins-pouvoirs-au-marechal-petain",
+      "publisher": "法国国民议会"
     },
     {
       "id": "ordinance",
       "title": "1944年8月9日恢复共和合法性法令（Légifrance）",
-      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000320215/"
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000320215/",
+      "publisher": "法国政府 / Légifrance"
     },
     {
       "id": "cnr",
       "title": "全国抵抗委员会与1944年3月15日纲领（法国解放勋章博物馆）",
-      "url": "https://www.ordredelaliberation.fr/fr/lettre-dinformation-mars-2024"
+      "url": "https://www.ordredelaliberation.fr/fr/lettre-dinformation-mars-2024",
+      "publisher": "法国解放勋章博物馆"
     },
     {
       "id": "liberation",
       "title": "1940—1958：从一个共和国到另一个共和国（法国国民议会）",
-      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1940-1958-d-une-republique-a-l-autre"
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1940-1958-d-une-republique-a-l-autre",
+      "publisher": "法国国民议会"
     },
     {
       "id": "social-security",
       "title": "社会保障的诞生（法国国家医疗保险博物馆）",
-      "url": "https://www.musee-assurance-maladie.fr/salle/la-naissance-de-la-securite-sociale"
+      "url": "https://www.musee-assurance-maladie.fr/salle/la-naissance-de-la-securite-sociale",
+      "publisher": "法国国家医疗保险博物馆"
     },
     {
       "id": "economic-tyranny",
       "title": "‘Economic Tyranny’ and Public Anger in France, 1945–1947",
-      "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/economic-tyranny-and-public-anger-in-france-19451947/4FB7CC320290C4168F1A0546ABEBF3C9"
+      "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/economic-tyranny-and-public-anger-in-france-19451947/4FB7CC320290C4168F1A0546ABEBF3C9",
+      "publisher": "Contemporary European History / Cambridge University Press"
     },
     {
       "id": "communist-exclusion",
       "title": "Léo Rosell, L’exclusion des ministres communistes du gouvernement en mai 1947",
-      "url": "https://tristan.ube.fr/CGC/publications/Transversales/Exclusion_Quels_processus/L_Rosell.html"
+      "url": "https://tristan.ube.fr/CGC/publications/Transversales/Exclusion_Quels_processus/L_Rosell.html",
+      "publisher": "Université de Bourgogne / Centre Georges Chevrier"
     },
     {
       "id": "schuman",
       "title": "Workers’ Politics, the Communist Challenge, and the Schuman Plan",
-      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/workers-politics-the-communist-challenge-and-the-schuman-plan-a-comparative-history-of-the-french-socialist-and-german-social-democratic-parties-and-the-first-treaty-for-european-integration/2E38A1B9A2695DD721855BAAE690472E"
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/workers-politics-the-communist-challenge-and-the-schuman-plan-a-comparative-history-of-the-french-socialist-and-german-social-democratic-parties-and-the-first-treaty-for-european-integration/2E38A1B9A2695DD721855BAAE690472E",
+      "publisher": "International Review of Social History / Cambridge University Press"
     },
     {
       "id": "insee",
       "title": "法国统计局：1968年以来的历史统计",
-      "url": "https://www.insee.fr/fr/information/2837787"
+      "url": "https://www.insee.fr/fr/information/2837787",
+      "publisher": "法国国家统计与经济研究所（INSEE）"
     },
     {
       "id": "social-history",
       "title": "Michelle Zancarini-Fournel, Les luttes et les rêves（书目及目录）",
-      "url": "https://www.editionsladecouverte.fr/les_luttes_et_les_reves-9782355221149"
+      "url": "https://www.editionsladecouverte.fr/les_luttes_et_les_reves-9782355221149",
+      "publisher": "Éditions La Découverte"
     },
     {
       "id": "algeria",
       "title": "阿尔及利亚战争档案（法国国家档案馆）",
-      "url": "https://www.archives-nationales.culture.gouv.fr/guerre-dalgerie"
+      "url": "https://www.archives-nationales.culture.gouv.fr/guerre-dalgerie",
+      "publisher": "法国国家档案馆"
     },
     {
       "id": "october",
       "title": "1961年10月17日六十周年纪念声明（法国总统府）",
-      "url": "https://www.elysee.fr/emmanuel-macron/2021/10/16/ceremonie-de-commemoration-des-60-ans-du-17-octobre-1961"
+      "url": "https://www.elysee.fr/emmanuel-macron/2021/10/16/ceremonie-de-commemoration-des-60-ans-du-17-octobre-1961",
+      "publisher": "法国总统府"
     },
     {
       "id": "constitution",
       "title": "第五共和国宪法（法国总统府）",
-      "url": "https://www.elysee.fr/la-presidence/la-constitution-de-la-cinquieme-republique"
+      "url": "https://www.elysee.fr/la-presidence/la-constitution-de-la-cinquieme-republique",
+      "publisher": "法国总统府"
     },
     {
       "id": "1958-archives",
       "title": "1958年：从一个共和国到另一个共和国（法国国家档案馆）",
-      "url": "https://www.archives-nationales.culture.gouv.fr/dossiers-thematiques/1958-dune-republique-lautre"
+      "url": "https://www.archives-nationales.culture.gouv.fr/dossiers-thematiques/1958-dune-republique-lautre",
+      "publisher": "法国国家档案馆"
     },
     {
       "id": "investiture",
       "title": "戴高乐1958年6月1日议会讲话（法国国民议会）",
-      "url": "https://www.assemblee-nationale.fr/histoire/de_gaulle.asp"
+      "url": "https://www.assemblee-nationale.fr/histoire/de_gaulle.asp",
+      "publisher": "法国国民议会"
     },
     {
       "id": "assembly-history",
       "title": "法国国民议会历史",
-      "url": "https://www.assemblee-nationale.fr/histoire/7da.asp"
+      "url": "https://www.assemblee-nationale.fr/histoire/7da.asp",
+      "publisher": "法国国民议会"
     },
     {
       "id": "may-cnrs",
       "title": "1968: a Turning Point in History?（CNRS，访谈米歇尔·赞卡里尼-富内尔）",
-      "url": "https://news.cnrs.fr/articles/1968-a-turning-point-in-history"
+      "url": "https://news.cnrs.fr/articles/1968-a-turning-point-in-history",
+      "publisher": "CNRS News"
     },
     {
       "id": "may-history",
       "title": "Philippe Artières、Michelle Zancarini-Fournel 编，68, une histoire collective (1962–1981)（书目及目录）",
-      "url": "https://www.editionsladecouverte.fr/68_une_histoire_collective_1962_1981-9782348040443"
+      "url": "https://www.editionsladecouverte.fr/68_une_histoire_collective_1962_1981-9782348040443",
+      "publisher": "Éditions La Découverte"
     },
     {
       "id": "may-scholarship",
       "title": "A Revival of Labor and Social Protest Research in France: Recent Scholarship on May 1968",
-      "url": "https://www.cambridge.org/core/journals/international-labor-and-working-class-history/article/abs/revival-of-labor-and-social-protest-research-in-france-recent-scholarship-on-may-1968/9F4F238962F20642781A090665F28152"
+      "url": "https://www.cambridge.org/core/journals/international-labor-and-working-class-history/article/abs/revival-of-labor-and-social-protest-research-in-france-recent-scholarship-on-may-1968/9F4F238962F20642781A090665F28152",
+      "publisher": "International Labor and Working-Class History / Cambridge University Press"
     },
     {
       "id": "may-europe",
       "title": "May 1968 and the Origins of the Single Currency: A Connected History of European Integration",
-      "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/may-1968-and-the-origins-of-the-single-currency-a-connected-history-of-european-integration/7860E298C7798903EF23F61BB193AA83"
+      "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/may-1968-and-the-origins-of-the-single-currency-a-connected-history-of-european-integration/7860E298C7798903EF23F61BB193AA83",
+      "publisher": "Contemporary European History / Cambridge University Press"
     },
     {
       "id": "assembly-election",
       "title": "第五共和国历届议会及1968年6月选举结果（法国国民议会）",
-      "url": "https://www.assemblee-nationale.fr/histoire/leg5repnew.asp"
+      "url": "https://www.assemblee-nationale.fr/histoire/leg5repnew.asp",
+      "publisher": "法国国民议会"
+    },
+    {
+      "id": "women-vote",
+      "title": "1944年4月21日：女性取得选举权",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/l-accession-des-femmes-au-droit-de-vote"
+    },
+    {
+      "id": "grenelle-text",
+      "title": "工会研究：格勒内勒谈判记录",
+      "publisher": "法国劳动部",
+      "url": "https://travail-emploi.gouv.fr/etudes-realisees-sur-les-syndicats"
+    },
+    {
+      "id": "union-law",
+      "title": "1968年12月27日企业内行使工会权利法（第68-1179号）",
+      "publisher": "法国政府 / Légifrance",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000317291",
+      "year": 1968
     }
   ],
   "assets": [
@@ -196,7 +237,8 @@
         "ordinance",
         "cnr",
         "liberation",
-        "social-security"
+        "social-security",
+        "women-vote"
       ],
       "figures": [
         {
@@ -282,7 +324,9 @@
         "constitution",
         "social-history",
         "may-scholarship",
-        "front"
+        "front",
+        "grenelle-text",
+        "union-law"
       ],
       "figures": [
         {
