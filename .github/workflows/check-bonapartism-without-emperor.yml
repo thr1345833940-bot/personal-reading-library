@@ -1,0 +1,25 @@
+name: Check bonapartism-without-emperor staging
+on:
+  push:
+    branches: ['staging/bonapartism-without-emperor']
+    paths: ['.github/workflows/check-bonapartism-without-emperor.yml']
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@v4
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
+      - if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/check-bonapartism-without-emperor.yml
+          git commit -m 'Remove isolated content validation workflow'
+          git push origin HEAD:staging/bonapartism-without-emperor
