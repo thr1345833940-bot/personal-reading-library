@@ -1,0 +1,54 @@
+name: Import postwar-japan-conservatism photographs and check
+on:
+  push:
+    branches: [staging/postwar-japan-conservatism]
+    paths: ['.github/workflows/import-postwar-japan-conservatism.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.ref == 'refs/heads/staging/postwar-japan-conservatism'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - name: Download public-domain archive images
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=content/books/postwar-japan-conservatism/media
+          mkdir -p "$dest"
+          curl -fL --retry 3 -A 'ShuyuReadingLibrary/1.0 (historical research)' 'https://upload.wikimedia.org/wikipedia/commons/4/41/First_Japanese_Congresswomen.jpg' -o "$dest/women-diet.jpg"
+          curl -fL --retry 3 'https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/126875/screen/3994744.JPG' -o "$dest/yamaguchi-electors.jpg"
+          curl -fL --retry 3 'https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/P01205.026/screen/3790657.JPG' -o "$dest/katsuyama-election.jpg"
+          curl -fL --retry 3 'https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/P01205.034/screen/3978094.JPG' -o "$dest/hiroshima-kindergarten.jpg"
+          python - <<'PY'
+          from pathlib import Path
+          d=Path('content/books/postwar-japan-conservatism/media')
+          files=list(d.glob('*.jpg'))
+          assert len(files)==4
+          for p in files:
+              x=p.read_bytes()
+              assert len(x)>1000 and x[:3]==b'\xff\xd8\xff', p
+              print(p,len(x))
+          PY
+          file "$dest"/*
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
+      - name: Verify each photograph is decodable
+        run: |
+          node --input-type=module -e "import sharp from 'sharp'; import fs from 'node:fs'; const d='content/books/postwar-japan-conservatism/media'; for(const f of fs.readdirSync(d)){const m=await sharp(d+'/'+f).metadata(); if(m.format!=='jpeg'||!m.width||!m.height)throw Error(f); console.log(f,m.width,m.height);}"
+      - name: Commit photographs and remove temporary workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/books/postwar-japan-conservatism/media
+          git rm .github/workflows/import-postwar-japan-conservatism.yml
+          git commit -m 'Import four archival photographs and remove temporary importer'
+          git push origin HEAD:refs/heads/staging/postwar-japan-conservatism
