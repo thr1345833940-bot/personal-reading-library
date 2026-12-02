@@ -1,0 +1,15 @@
+{
+  "source": {
+    "factory-gate": "9a9f8f18e8507ddc1d8deef28e715230fed056c4f2165ca92f9de04c194e3734",
+    "wage-and-food": "c6f3e7da3707eceaef292c5096196c32f06d5f9f6b31ed806227cdd926744dc5",
+    "labor-baseline": "948f259be77cf13160ee117fa260bcc0d2179079739f363c01f79494051597b3",
+    "tohos-trial": "f8e83e208f27e4a7d57cd3c8b33cb2d9b7b6e43bad6ed6717029b76a39489c20",
+    "rail-union": "11b4dbc58ad67afc90fe1278532609ebf112fc2b0ef7311c1f63f540668f41bb",
+    "labor-photo": "ef2f5b4bab3c464beb306009b4e6964e59ff0b152359349f8768443d129c0a89",
+    "strike-1947": "be4bd315b19898db1978aa0fbd4d2e629d65c67ee96412797d2bc0afc7e35dd1",
+    "employees-and-bosses": "86a1b68cb72c77c676d60be938a75bb3ded38db0fc6cf020be81a6394d1db7a4",
+    "1948-civil-service": "79021a1de171fe28d2f1fca439b0361ce2631831ea53b5d4cc6341ce7ec9440f",
+    "women-workers": "5d47e7b688cd26b5e0b93b42b56961bdd47bb2cf3f0ca62e603a5d41d2072f93"
+  },
+  "context": {}
+}
