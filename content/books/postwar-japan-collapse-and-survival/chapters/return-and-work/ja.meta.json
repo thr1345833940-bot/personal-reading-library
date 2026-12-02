@@ -1,0 +1,12 @@
+{
+  "source": {
+    "railway-platform": "1ccc75861a46a37f7c4aaf406e3a6201c714a605be06ef26b3f8e1e1b96ccbca",
+    "returnee-poverty": "ba98264e7cb89a3ebc4f2a11aee2aac447cdaac696982f65db6395d6a014952d",
+    "crowded-homes": "e9ed46911d8b193cace4a99650365070a103b03178a6adeeb3a58c44fba467d6",
+    "women-and-labor": "a5947155439c61debd3dba269e12741a87b0f3d23fe3456643ac3cfe812366d8",
+    "children-without-home": "1df56fba75a2272cdba87e7c03cf5740cb9b42992308833b5ed12623909363fb",
+    "colonies-and-margins": "d8501615340489ce59dc5abe430e4ab76a7cb9525aa28c8632819fa86cc7482b",
+    "labor-market-reorganization": "e8425655e74e21beca5cf0212ac064846280fa3d3eae65a629b6d6e6201f535b"
+  },
+  "context": {}
+}

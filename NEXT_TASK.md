@@ -2,7 +2,7 @@
 
 ## 已上架文章日译补齐
 
-按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前已补齐8本、19章、184个区块；尚余16本、55章、553个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前已补齐9本、26章、233个区块；尚余15本、48章、504个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
 
 ### 已完成
 
@@ -14,10 +14,11 @@
 - postwar-japan-stabilization（6章）：《稳定的形成：1949—1952年的日本》，41个区块。
 - postwar-japan-conservatism/main：《保守社会怎样接受民主化》，17个区块。
 - goose-society-and-migration/main：《大雁的社会：家庭、城市、迁徙与跨物种关系》，20个区块。
+- postwar-japan-collapse-and-survival（7章）：《崩溃之后：1945—1947年的日本》，49个区块。
 
-《保守社会怎样接受民主化》17区块和《大雁的社会：家庭、城市、迁徙与跨物种关系》20区块已补译；与此前六本合计184个区块，版本戳均为 current。校验通过：27本、78章。上述8本及进度记录已推送到长期 publish 分支，main 仍为基线 7511f07；正式站点未更新。当前本地分支 work/japanese-backfill 与 origin/publish 对齐，继续在全部补齐后统一更新 main。
+《保守社会怎样接受民主化》17区块、《大雁的社会：家庭、城市、迁徙与跨物种关系》20区块、《崩溃之后：1945—1947年的日本》49区块已补译；与此前六本合计233个区块，版本戳均为 current。校验通过：27本、78章。目前9本内容在 work/japanese-backfill 分支完成校验，工作副本与 publish 按检查点同步；main 仍为基线 7511f07，正式站点未更新。剩余译文全部完成后统一更新 main。
 
-### 剩余16本、55章、553个区块
+### 剩余15本、48章、504个区块
 
 - france-great-war-republic（1章）
 - france-popular-front-1920-1938（5章）
@@ -28,7 +29,6 @@
 - ghq-official-view（1章）
 - itinerant-performers-china（1章）
 - mobile-theatres（1章）
-- postwar-japan-collapse-and-survival（7章）
 - postwar-japan-education-children（8章）
 - postwar-japan-food（6章）
 - postwar-japan-land-reform（7章）

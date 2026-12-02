@@ -1,10 +1,12 @@
 {
   "id": "postwar-japan-collapse-and-survival",
   "title": {
-    "zh": "崩溃之后：1945—1947年的日本"
+    "zh": "崩溃之后：1945—1947年的日本",
+    "ja": "崩壊のあと――1945～1947年の日本"
   },
   "description": {
-    "zh": "从战败后的街道和配给队伍出发，追踪城市、农村、归国者、工人、妇女与孩子如何在粮食危机、经济失序和旧权力瓦解中重新组织生活，并解释新宪法、农地、家族和学校改革为何得以在国家机器仍然运转的条件下推进。战后日本社会变迁系列第一篇。"
+    "zh": "从战败后的街道和配给队伍出发，追踪城市、农村、归国者、工人、妇女与孩子如何在粮食危机、经济失序和旧权力瓦解中重新组织生活，并解释新宪法、农地、家族和学校改革为何得以在国家机器仍然运转的条件下推进。战后日本社会变迁系列第一篇。",
+    "ja": "敗戦後の街路や配給の列から出発し、食料危機、経済の混乱、旧来の権力の崩壊のなかで、都市住民、農村、引揚者、労働者、女性、子どもがどう生活を組み立て直したのかを追う。国家機構が動き続ける条件のもとで、新憲法、農地、家族、学校の改革がなぜ進んだのかを考察する。戦後日本社会変動シリーズ第1篇。"
   },
   "tags": [
     "history",
@@ -186,7 +188,8 @@
     {
       "id": "after-defeat",
       "title": {
-        "zh": "战败之后的街道"
+        "zh": "战败之后的街道",
+        "ja": "敗戦後の街路"
       },
       "description": "城市废墟、国家机器的连续性，以及普通人在1945年最初的生存选择",
       "sources": [
@@ -206,7 +209,8 @@
     {
       "id": "food-and-city",
       "title": {
-        "zh": "粮食、黑市与失去购买力的货币"
+        "zh": "粮食、黑市与失去购买力的货币",
+        "ja": "食料、闇市、購買力を失う貨幣"
       },
       "description": "粮食配给、城市与农村的交换、黑市、通货膨胀与1946年粮食示威",
       "sources": [
@@ -235,7 +239,8 @@
     {
       "id": "return-and-work",
       "title": {
-        "zh": "归来者、失去的住所与重新寻找的工作"
+        "zh": "归来者、失去的住所与重新寻找的工作",
+        "ja": "帰還者、失った住まい、仕事探し"
       },
       "description": "数百万人复员归国，家庭重聚，战争孤儿以及职业与社会身份的重新安排",
       "sources": [
@@ -255,7 +260,8 @@
     {
       "id": "public-politics",
       "title": {
-        "zh": "重新走上街头的人们"
+        "zh": "重新走上街头的人们",
+        "ja": "再び街頭に立つ人々"
       },
       "description": "工会、妇女选举、宪法审议和公开政治竞争，以及新自由的限度",
       "sources": [
@@ -288,7 +294,8 @@
     {
       "id": "reforming-everyday-power",
       "title": {
-        "zh": "法律怎样改变土地、家族与财产"
+        "zh": "法律怎样改变土地、家族与财产",
+        "ja": "法律が土地、家族、財産を変える"
       },
       "description": "农地、财富、华族与家督继承：社会改革深入私人生活的过程",
       "sources": [
@@ -301,7 +308,8 @@
     {
       "id": "new-school-and-culture",
       "title": {
-        "zh": "贫困年代的新学校"
+        "zh": "贫困年代的新学校",
+        "ja": "貧困の時代の新しい学校"
       },
       "description": "涂黑课本、新制中学、教师、学校供餐、儿童杂志和文化复兴",
       "sources": [
@@ -312,7 +320,8 @@
     {
       "id": "on-the-threshold",
       "title": {
-        "zh": "走向1948年的门口"
+        "zh": "走向1948年的门口",
+        "ja": "1948年へ向かう入り口"
       },
       "description": "新宪法施行、联合内阁、煤钢生产与尚未结束的社会危机",
       "sources": [
@@ -337,10 +346,12 @@
       "id": "tokyo-shibuya-1945",
       "file": "media/tokyo-shibuya-1945.webp",
       "alt": {
-        "zh": "1945年东京涩谷的街道与空袭破坏后的建筑。"
+        "zh": "1945年东京涩谷的街道与空袭破坏后的建筑。",
+        "ja": "1945年、東京・渋谷の街路と空襲で損壊した建物。"
       },
       "caption": {
-        "zh": "1945年的东京涩谷。烧毁或受损的城市空间与仍在行走的人构成战败后生活的背景。"
+        "zh": "1945年的东京涩谷。烧毁或受损的城市空间与仍在行走的人构成战败后生活的背景。",
+        "ja": "1945年の東京・渋谷。焼失・損壊した都市空間と、なお通りを行き交う人々が敗戦後の暮らしの背景をなしている。"
       },
       "credit": "1945年历史照片 / Wikimedia Commons · PD-Japan-oldphoto",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibuya_Tokyo_in_1945.jpg"
@@ -349,10 +360,12 @@
       "id": "ginza-food-queue-1946",
       "file": "media/ginza-food-queue-1946.webp",
       "alt": {
-        "zh": "1946年东京银座的粮食配给队列。"
+        "zh": "1946年东京银座的粮食配给队列。",
+        "ja": "1946年、東京・銀座で食料配給を待つ人々の列。"
       },
       "caption": {
-        "zh": "1946年，林忠彦拍摄的银座粮食配给队列。食品短缺使等待成为城市居民生活的重要部分。"
+        "zh": "1946年，林忠彦拍摄的银座粮食配给队列。食品短缺使等待成为城市居民生活的重要部分。",
+        "ja": "1946年、林忠彦が撮影した銀座の食料配給の列。食料不足によって、待つことが都市住民の暮らしの大きな部分を占めていた。"
       },
       "credit": "林忠彦（Hayashi Tadahiko）, 1946 / Wikimedia Commons · PD-Japan-oldphoto",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_long_line_for_food_distribution_-_Ginza,_Tokyo_1946.png"
@@ -361,10 +374,12 @@
       "id": "shinagawa-returnees-1946",
       "file": "media/shinagawa-returnees-1946.webp",
       "alt": {
-        "zh": "1946年品川站复员人员和行李的场景。"
+        "zh": "1946年品川站复员人员和行李的场景。",
+        "ja": "1946年、品川駅で復員する人々と荷物。"
       },
       "caption": {
-        "zh": "1946年，林忠彦拍摄的品川站复员场景。返回本土并不意味着失去的工作和住所会立即恢复。"
+        "zh": "1946年，林忠彦拍摄的品川站复员场景。返回本土并不意味着失去的工作和住所会立即恢复。",
+        "ja": "1946年、林忠彦が撮影した品川駅の復員風景。本土へ戻っても、失った仕事や住まいがすぐに戻るわけではなかった。"
       },
       "credit": "林忠彦（Hayashi Tadahiko）, 1946 / Wikimedia Commons · PD-Japan-oldphoto",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scene_of_demobilization_-_2_-_Shinagawa_Station_-_1946_-_Hayashi_Tadahiko.png"
@@ -373,10 +388,12 @@
       "id": "shinbashi-market-1946",
       "file": "media/shinbashi-market-1946.webp",
       "alt": {
-        "zh": "1946年东京新桥站附近拥挤的战后临时市场。"
+        "zh": "1946年东京新桥站附近拥挤的战后临时市场。",
+        "ja": "1946年、東京・新橋駅近くの混雑した戦後の仮設市場。"
       },
       "caption": {
-        "zh": "1946年2月，东京新桥的战后黑市。临时交易市场与正规配给并行。"
+        "zh": "1946年2月，东京新桥的战后黑市。临时交易市场与正规配给并行。",
+        "ja": "1946年2月、東京・新橋の戦後闇市。仮設の取引市場は公的配給と並行していた。"
       },
       "credit": "U.S. military historical photograph, 1946 / Wikimedia Commons · Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_market_in_Shinbashi.JPG"
@@ -385,10 +402,12 @@
       "id": "food-mayday-1946",
       "file": "media/food-mayday-1946.webp",
       "alt": {
-        "zh": "1946年日本粮食示威中的大量集会群众。"
+        "zh": "1946年日本粮食示威中的大量集会群众。",
+        "ja": "1946年、日本の食料要求デモに集まった大勢の人々。"
       },
       "caption": {
-        "zh": "1946年5月的粮食要求示威。粮食短缺已经成为公开的社会与政治议题。"
+        "zh": "1946年5月的粮食要求示威。粮食短缺已经成为公开的社会与政治议题。",
+        "ja": "1946年5月の食料要求デモ。食料不足は公然とした社会・政治問題になっていた。"
       },
       "credit": "1946年历史新闻照片 / Wikimedia Commons · PD-Japan-oldphoto",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayday_for_food_supplies_in_Japan_01.jpg"
@@ -397,10 +416,12 @@
       "id": "labor-mayday-1946",
       "file": "media/labor-mayday-1946.webp",
       "alt": {
-        "zh": "1946年日本战后恢复的劳动节游行队伍。"
+        "zh": "1946年日本战后恢复的劳动节游行队伍。",
+        "ja": "1946年、日本で復活したメーデーの行進。"
       },
       "caption": {
-        "zh": "1946年5月1日，日本恢复举行劳动节活动，工会与劳动组织重新走上公共空间。"
+        "zh": "1946年5月1日，日本恢复举行劳动节活动，工会与劳动组织重新走上公共空间。",
+        "ja": "1946年5月1日、日本でメーデーが再開され、労働組合や労働団体が再び公共空間に姿を現した。"
       },
       "credit": "1946年历史照片 / Wikimedia Commons · PD-Japan-oldphoto",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:17th_Labor_Day_in_Japan.jpg"
@@ -409,10 +430,12 @@
       "id": "first-women-legislators-1946",
       "file": "media/first-women-legislators-1946.webp",
       "alt": {
-        "zh": "1946年当选日本众议院的女性议员合影。"
+        "zh": "1946年当选日本众议院的女性议员合影。",
+        "ja": "1946年に日本の衆議院議員に当選した女性たちの集合写真。"
       },
       "caption": {
-        "zh": "1946年，首次有女性取得日本众议院选举资格，39名女性当选。照片记录了首批女性议员。"
+        "zh": "1946年，首次有女性取得日本众议院选举资格，39名女性当选。照片记录了首批女性议员。",
+        "ja": "1946年、初めて女性が日本の衆議院選挙に参加し、39人が当選した。写真は最初の女性議員たちを記録している。"
       },
       "credit": "1946年历史照片 / Wikimedia Commons · PD-Japan-oldphoto",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Japanese_Congresswomen.jpg"
@@ -421,10 +444,12 @@
       "id": "womens-democratic-club-1946",
       "file": "media/womens-democratic-club-1946.webp",
       "alt": {
-        "zh": "1946年3月18日妇人民主俱乐部成立时，女性文学家、政治和社会活动家在户外合影。"
+        "zh": "1946年3月18日妇人民主俱乐部成立时，女性文学家、政治和社会活动家在户外合影。",
+        "ja": "1946年3月18日、婦人民主クラブの結成時に屋外で撮影された女性の文学者、政治家、社会活動家たち。"
       },
       "caption": {
-        "zh": "1946年3月18日，妇人民主俱乐部成立时的活动家合影。前排可见加藤静枝、宫本百合子、佐多稻子等人。照片说明出自保存影像的历史资料。"
+        "zh": "1946年3月18日，妇人民主俱乐部成立时的活动家合影。前排可见加藤静枝、宫本百合子、佐多稻子等人。照片说明出自保存影像的历史资料。",
+        "ja": "1946年3月18日、婦人民主クラブ結成時の活動家たち。前列には加藤静枝、宮本百合子、佐多稲子らが見える。写真の説明は、画像を保存している歴史資料に基づく。"
       },
       "credit": "1946年妇人民主俱乐部合影 / Women of Japan, Vol.1 No.4 · Wikimedia Commons · PD-Japan-oldphoto",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women-of-Japan-Volume-1-4.jpg"
@@ -433,10 +458,12 @@
       "id": "constitution-committee-1946",
       "file": "media/constitution-committee-1946.webp",
       "alt": {
-        "zh": "1946年日本帝国议会讨论宪法修正法案的委员会。"
+        "zh": "1946年日本帝国议会讨论宪法修正法案的委员会。",
+        "ja": "1946年、帝国議会で憲法改正案を審議する委員会。"
       },
       "caption": {
-        "zh": "1946年帝国议会围绕宪法修正展开审议。制度改革经历具体的法案和会议程序。"
+        "zh": "1946年帝国议会围绕宪法修正展开审议。制度改革经历具体的法案和会议程序。",
+        "ja": "1946年、帝国議会が憲法改正を審議している。制度改革は具体的な法案と議会手続きを経て進んだ。"
       },
       "credit": "1946年国会历史照片 / Wikimedia Commons · PD-Japan-oldphoto",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The-Committee-on-Bill-for-Revision-of-the-Imperial-Constitution-1.jpg"
@@ -445,10 +472,12 @@
       "id": "constitution-original-1946",
       "file": "media/constitution-original-1946.webp",
       "alt": {
-        "zh": "1946年公布的《日本国宪法》原件第一页。"
+        "zh": "1946年公布的《日本国宪法》原件第一页。",
+        "ja": "1946年に公布された『日本国憲法』原本の1ページ目。"
       },
       "caption": {
-        "zh": "1946年11月3日公布的《日本国宪法》原件。宪法于1947年5月3日施行。"
+        "zh": "1946年11月3日公布的《日本国宪法》原件。宪法于1947年5月3日施行。",
+        "ja": "1946年11月3日に公布された『日本国憲法』の原本。憲法は1947年5月3日に施行された。"
       },
       "credit": "日本官方历史文献 / Wikimedia Commons · Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nihon_Kenpo01.jpg"
