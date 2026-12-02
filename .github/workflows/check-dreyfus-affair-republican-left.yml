@@ -1,0 +1,30 @@
+name: Validate Dreyfus staging (temporary)
+on:
+  push:
+    branches:
+      - staging/dreyfus-affair-republican-left
+    paths:
+      - .github/workflows/check-dreyfus-affair-republican-left.yml
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/dreyfus-affair-republican-left
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: pnpm/action-setup@v4
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
+      - name: Remove temporary validator
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/check-dreyfus-affair-republican-left.yml
+          git commit -m 'Remove temporary Dreyfus staging validator'
+          git push origin HEAD:refs/heads/staging/dreyfus-affair-republican-left
