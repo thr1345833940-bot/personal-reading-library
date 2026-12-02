@@ -135,7 +135,57 @@
         "boulanger",
         "rally",
         "nord"
+      ],
+      "figures": [
+        {
+          "asset": "royalist-poster",
+          "block": "royalist-factions"
+        },
+        {
+          "asset": "macmahon",
+          "block": "restoration"
+        },
+        {
+          "asset": "national-day",
+          "block": "ritual"
+        }
       ]
     }
-  ]
+  ],
+  "assets": [
+    {
+      "id": "royalist-poster",
+      "file": "media/royalist-poster.jpg",
+      "alt": {
+        "zh": "正统派宣传画中尚博伯爵、历代国王、王室纹章与法国地图"
+      },
+      "caption": {
+        "zh": "约1870年前后的正统派宣传画《法国由它的国王建成》。王朝继承、领土形成及对帝国战败的批评被连接起来。"
+      },
+      "credit": "Pannier & Cie 出版；巴黎卡纳瓦莱博物馆藏，Wikimedia Commons 公版；来源：https://commons.wikimedia.org/wiki/File:Affiche_l%C3%A9gitimiste_-_La_France_faite_par_ses_Rois._Henri_comte_de_Chambord.jpg"
+    },
+    {
+      "id": "macmahon",
+      "file": "media/macmahon.jpg",
+      "alt": {
+        "zh": "麦克马洪元帅身着便服的坐姿肖像"
+      },
+      "caption": {
+        "zh": "约1860—1870年的麦克马洪摄影肖像。他于1873年担任总统，1877年与众议院共和派发生宪政冲突。"
+      },
+      "credit": "Le Jeune 摄影；法国国家图书馆藏，Wikimedia Commons 公版；来源：https://commons.wikimedia.org/wiki/File:Mar%C3%A9chal_de_Mac-Mahon.jpg"
+    },
+    {
+      "id": "national-day",
+      "file": "media/national-day.jpg",
+      "alt": {
+        "zh": "1880年国庆庆典的油画，人群、三色旗与共和国纪念碑"
+      },
+      "caption": {
+        "zh": "阿尔弗雷德·菲利普·罗尔1881年油画，表现1880年7月14日共和国纪念碑揭幕庆典。这是历史绘画而非现场照片。"
+      },
+      "credit": "Alfred Philippe Roll；Petit Palais / Paris Musées；Wikimedia Commons；来源：https://commons.wikimedia.org/wiki/File:Alfred_Philippe_Roll_-_14_juillet_1880,_inauguration_du_monument_%C3%A0_la_R%C3%A9publique_-_PPP829_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg"
+    }
+  ],
+  "cover": "national-day"
 }
