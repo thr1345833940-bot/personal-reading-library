@@ -2,7 +2,7 @@
 
 ## 已上架文章日译补齐
 
-按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前22本已完整补齐。累计65章、664个区块；尚余2本的9章、73个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前22本已完整补齐。累计66章、674个区块；尚余2本的8章、63个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
 
 ### 已完成
 
@@ -30,17 +30,17 @@
 - postwar-japan-land-reform（7章）：《没有内战的土地革命：日本农地改革及其社会冲突》，49个区块。
 - postwar-japan-rights-revolution/family-and-status：《从家长到个人：婚姻、继承、妇女与旧华族》，9个区块。
 - postwar-japan-rights-revolution/factory-and-collective-rights：《工厂与街头：劳动者获得组织权以后》，10个区块。
+- postwar-japan-rights-revolution/school-welfare-and-streets：《新学校与普通生活：儿童、教师、福利和文化》，10个区块。
 
-22本完整译文及当前已译章节共664个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。远端 publish 已逐批校验；main 仍为基线 7511f07，正式站点未更新。
+22本完整译文及当前已译章节共674个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。远端 publish 已逐批校验；main 仍为基线 7511f07，正式站点未更新。
 
 ### 正在处理
 
-- postwar-japan-rights-revolution/school-welfare-and-streets：《新学校与普通生活：儿童、教师、福利和文化》
 - postwar-japan-rights-revolution/stability-and-unfinished-revolution：《从改革到治理：1948—1949年的转折》
 
-### 剩余2本、9章、73个区块
+### 剩余2本、8章、63个区块
 
-- postwar-japan-rights-revolution（2章）
+- postwar-japan-rights-revolution（1章）
 - postwar-rights-in-practice（7章）
 
 全部完成后，把 publish 快进到当时最新的 main，一次性触发正式网页构建与部署；核对 Actions、线上目录、日文正文和配图。EPUB 继续按需单独触发，不生成朗读音频。
