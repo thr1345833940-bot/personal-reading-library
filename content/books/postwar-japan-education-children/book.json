@@ -1,0 +1,516 @@
+{
+  "id": "postwar-japan-education-children",
+  "title": {
+    "zh": "贫困年代的新学校：战后日本儿童的教育与文化"
+  },
+  "description": {
+    "zh": "从1945年涂黑的教科书、临时教室与粮食不足，到九年义务教育、新社会科、自由研究、给食和儿童杂志的复兴。以学校运营、普通家庭及学生亲笔记录为中心，追踪1945—1955年日本学校与儿童文化怎样在贫困中重建。"
+  },
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "published": "2026-12-02",
+  "cover": "schoolchildren-1950",
+  "assets": [
+    {
+      "id": "schoolchildren-1950",
+      "file": "media/schoolchildren-1950.webp",
+      "alt": {
+        "zh": "1950年4月26日，日本一群学童的合影，衣着各异"
+      },
+      "caption": {
+        "zh": "1950年4月26日的日本学童。影像来自美国门诺会档案；是战后学校生活的同期照片。"
+      },
+      "credit": "Mennonite Church USA Archives，Flickr Commons“无已知版权限制”；https://commons.wikimedia.org/wiki/File:School_Children_In_Japan_(5660955913).jpg"
+    },
+    {
+      "id": "school-building-pre1950",
+      "file": "media/school-building-pre1950.webp",
+      "alt": {
+        "zh": "1950年前埼玉县下忍小学的校舍建筑"
+      },
+      "caption": {
+        "zh": "1950年前的埼玉县下忍小学；旧校舍曾与新制中学共用空间。后收入1951年地方村史。"
+      },
+      "credit": "维基共享资源；公版日本历史照片；https://commons.wikimedia.org/wiki/File:Konosu_City_Shimooshi_Elementary_School_(before_1950).jpg"
+    },
+    {
+      "id": "classroom-model-1954",
+      "file": "media/classroom-model-1954.webp",
+      "alt": {
+        "zh": "1954年东京千寿旭小学学生围绕城镇模型展示学习成果"
+      },
+      "caption": {
+        "zh": "1954年，东京足立区千寿旭小学模型社学生制作的城镇模型，用于社会科教学。作为1947年新教育实践的后续实例。"
+      },
+      "credit": "小学館《图说社会科年鉴 昭和30年版》1954年，第3页；公版历史影像；https://commons.wikimedia.org/wiki/File:A_scene_from_a_Japanese_elementary_school_class_in_the_1950%27s.png"
+    },
+    {
+      "id": "lunch-1944",
+      "file": "media/lunch-1944.webp",
+      "alt": {
+        "zh": "1944年横滨肇国民学校儿童吃学校供餐的历史画面"
+      },
+      "caption": {
+        "zh": "1944年3月横滨肇国民学校给食照片，作为战前学校给食制度的比较资料；并非战后午餐影像。"
+      },
+      "credit": "梅本忠男摄影，《写真週報》第313号（1944年3月15日）；公版；https://commons.wikimedia.org/wiki/File:School_lunch_1944_Hajime_National_School,_Hodogaya,_Yokohama,_Japan.jpg"
+    },
+    {
+      "id": "tokyo-sunday-school-1951",
+      "file": "media/tokyo-sunday-school-1951.webp",
+      "alt": {
+        "zh": "1951年东京一群儿童参加宗教团体组织的主日学活动"
+      },
+      "caption": {
+        "zh": "1951年1月15日东京，儿童首次参加门诺会主日学。这是学校以外的社会教育活动，并非普通公立小学课堂。"
+      },
+      "credit": "Mennonite Church USA Archives，Flickr Commons“无已知版权限制”；https://commons.wikimedia.org/wiki/File:Sunday_School_Children_In_Tokyo_(5661688550).jpg"
+    },
+    {
+      "id": "girls-school-1931",
+      "file": "media/girls-school-1931.webp",
+      "alt": {
+        "zh": "1931年埼玉县饭能高等女学校的旧制女校历史照片"
+      },
+      "caption": {
+        "zh": "1931年的埼玉县饭能高等女学校。作为战前男女分设教育的比较资料，不冒充1947年后的校园。"
+      },
+      "credit": "维基共享资源；公版历史影像；https://commons.wikimedia.org/wiki/File:Saitama_Prefectual_Hanno_Girls%27_High_School.jpg"
+    },
+    {
+      "id": "tokushima-baseball-1949",
+      "file": "media/tokushima-baseball-1949.webp",
+      "alt": {
+        "zh": "1949年德岛县立池田高中棒球队成员合影"
+      },
+      "caption": {
+        "zh": "1949年德岛县立池田高等学校棒球队。显示新学制过渡时期仍然活跃的校队体育文化。"
+      },
+      "credit": "维基共享资源；公版历史影像；https://commons.wikimedia.org/wiki/File:Tokushima-Prefectural-Ikeda-High-School-1.jpg"
+    },
+    {
+      "id": "bankara-students-1949",
+      "file": "media/bankara-students-1949.webp",
+      "alt": {
+        "zh": "1949年日本旧制高校文化中穿着刻意粗朴的男学生"
+      },
+      "caption": {
+        "zh": "1949年的バンカラ学生，衣帽刻意朴素粗犷，是旧制高等学校自治与青年文化的历史余绪。"
+      },
+      "credit": "《毎日グラフ》1949年历史照片；维基共享资源公版；https://commons.wikimedia.org/wiki/File:Bankara_students_in_1949.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "showakan-editorial",
+      "title": "東京の葛飾小学校の編集室（1949年2月8日）",
+      "publisher": "昭和館",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90016560",
+      "year": 1949
+    },
+    {
+      "id": "awm-hiroshima",
+      "title": "1947年广岛临时学校教室照片（Australian War Memorial）",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/collection/C277255",
+      "year": 1947
+    },
+    {
+      "id": "ndl-kuni",
+      "title": "《くにのあゆみ》上册（1946年）及战后历史教育说明",
+      "publisher": "広島大学図書館",
+      "url": "https://doi.org/10.15027/da5877",
+      "year": 1946
+    },
+    {
+      "id": "ndl-edu-research",
+      "title": "1945年战后学生自治与校政改革的历史整理",
+      "publisher": "戦後学生運動史資料",
+      "url": "https://rendaico.jp/gakuseiundo/history/history1.htm"
+    },
+    {
+      "id": "mext-junior",
+      "title": "《学制百年史》：新制中学校の発足",
+      "publisher": "文部省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317744.htm",
+      "year": 1972
+    },
+    {
+      "id": "mext-implement",
+      "title": "《学制百年史》：战后新学制实施",
+      "publisher": "文部省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317552.htm",
+      "year": 1972
+    },
+    {
+      "id": "mext-facilities",
+      "title": "《学制百年史》：学校设施整备",
+      "publisher": "文部省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317792.htm",
+      "year": 1972
+    },
+    {
+      "id": "mext-secondary",
+      "title": "《学制百二十年史》：战后中等教育",
+      "publisher": "文部省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318260.htm",
+      "year": 1992
+    },
+    {
+      "id": "mext-history",
+      "title": "《学制百年史》全书",
+      "publisher": "文部省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317552.htm",
+      "year": 1972
+    },
+    {
+      "id": "mext-guidance",
+      "title": "1947年《学习指导要领》一般编（试案）",
+      "publisher": "文部省／国立教育政策研究所",
+      "url": "https://www.nier.go.jp/guideline/s22ej/index.htm",
+      "year": 1947
+    },
+    {
+      "id": "showakan-sewing",
+      "title": "小学校の児童：1947年男女同堂缝纫课照片",
+      "publisher": "昭和館",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90016578",
+      "year": 1947
+    },
+    {
+      "id": "commons-model",
+      "title": "1954年东京千寿旭小学的社会科城镇模型照片",
+      "publisher": "小学館／Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_scene_from_a_Japanese_elementary_school_class_in_the_1950%27s.png",
+      "year": 1954
+    },
+    {
+      "id": "ndl-constitution",
+      "title": "《あたらしい憲法のはなし》1947年原书",
+      "publisher": "文部省／国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I1113070",
+      "year": 1947
+    },
+    {
+      "id": "mext-textbooks",
+      "title": "《学制百年史》：教科书制度的整备",
+      "publisher": "文部省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317797.htm",
+      "year": 1972
+    },
+    {
+      "id": "mext-lunch-history",
+      "title": "《学制百年史》：学校给食的普及及奨励",
+      "publisher": "文部省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317788.htm",
+      "year": 1972
+    },
+    {
+      "id": "commons-lunch-1944",
+      "title": "1944年横滨肇国民学校给食照片",
+      "publisher": "写真週報／Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:School_lunch_1944_Hajime_National_School,_Hodogaya,_Yokohama,_Japan.jpg",
+      "year": 1944
+    },
+    {
+      "id": "showakan-1947-lunch",
+      "title": "戦後の日本の学校での給食：1947年永田町国民学校",
+      "publisher": "昭和館",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90016571",
+      "year": 1947
+    },
+    {
+      "id": "showakan-stove",
+      "title": "日本の教室に届いたストーブ：1950年中野小学校",
+      "publisher": "昭和館",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90016572",
+      "year": 1950
+    },
+    {
+      "id": "commons-schoolchildren",
+      "title": "School Children in Japan：1950年4月26日照片",
+      "publisher": "Mennonite Church USA Archives／Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:School_Children_In_Japan_(5660955913).jpg",
+      "year": 1950
+    },
+    {
+      "id": "ndl-child-literature",
+      "title": "战后日本儿童文学：国立国会图书馆国际儿童图书馆展",
+      "publisher": "国立国会図書館",
+      "url": "https://www.kodomo.go.jp/jcl/section3/index.html"
+    },
+    {
+      "id": "osaka-child-exhibit",
+      "title": "日本児童文学 戦後80年のあゆみ",
+      "publisher": "大阪府立中央図書館 国際児童文学館",
+      "url": "https://www.library.pref.osaka.jp/110134",
+      "year": 2025
+    },
+    {
+      "id": "shogakukan-sho1",
+      "title": "《小学一年生》战前与战后的封面沿革",
+      "publisher": "小学館",
+      "url": "https://sho.jp/sho1/23988"
+    },
+    {
+      "id": "showakan-shonen-club",
+      "title": "《少年クラブ》1950年12月号目录",
+      "publisher": "昭和館",
+      "url": "https://search.showakan.go.jp/search/magazine/detail.php?material_cord=100023734",
+      "year": 1950
+    },
+    {
+      "id": "hirosaki-kato",
+      "title": "加藤谦一文库及《漫画少年》创刊史",
+      "publisher": "弘前大学附属図書館",
+      "url": "https://ul.hirosaki-u.ac.jp/collection/collection-list/katokenichi/"
+    },
+    {
+      "id": "tezuka-1950",
+      "title": "手冢治虫《森林大帝》1950年代作品年表",
+      "publisher": "手塚治虫公式サイト",
+      "url": "https://tezukaosamu.net/jp/about/1950.html"
+    },
+    {
+      "id": "showakan-manga",
+      "title": "《漫画少年》1950年12月号目录",
+      "publisher": "昭和館",
+      "url": "https://search.showakan.go.jp/search/magazine/detail.php?material_cord=100026246",
+      "year": 1950
+    },
+    {
+      "id": "okayama-yamabiko",
+      "title": "《山びこ学校》的成立与反响：战后生活作文教育史研究",
+      "publisher": "岡山大学教育学部研究集録",
+      "url": "https://ousar.lib.okayama-u.ac.jp/ja/search/item/13296",
+      "year": 2007
+    },
+    {
+      "id": "showakan-yamabiko",
+      "title": "《山びこ学校》1951年版原书目录",
+      "publisher": "昭和館",
+      "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=000025045",
+      "year": 1951
+    },
+    {
+      "id": "ndl-yamabiko-debate",
+      "title": "1951年《教育》杂志讨论《山びこ学校》的论文",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I5194733",
+      "year": 1951
+    },
+    {
+      "id": "tooi-yamabiko",
+      "title": "《遠い「山びこ」：无着成恭及学生们的四十年》书目",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA71859885"
+    },
+    {
+      "id": "commons-hanno",
+      "title": "1931年饭能高等女学校照片",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Saitama_Prefectual_Hanno_Girls%27_High_School.jpg",
+      "year": 1931
+    },
+    {
+      "id": "mext-highschool",
+      "title": "《学制百年史》：新制高等学校の発足",
+      "publisher": "文部省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317746.htm",
+      "year": 1972
+    },
+    {
+      "id": "commons-baseball",
+      "title": "1949年德岛县立池田高等学校棒球队照片",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tokushima-Prefectural-Ikeda-High-School-1.jpg",
+      "year": 1949
+    },
+    {
+      "id": "matsumoto-old-high",
+      "title": "旧制高等学校纪念馆：学生自治与弊衣破帽",
+      "publisher": "旧制高等学校記念館",
+      "url": "https://matsu-haku.com/koutougakkou/shisetsu"
+    },
+    {
+      "id": "mext-universities",
+      "title": "日本高等教育的历史发展",
+      "publisher": "文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/toushin/attach/1409870.htm"
+    },
+    {
+      "id": "showakan-students",
+      "title": "学生たちの戦中・戦後：忘れえぬ青春の記憶",
+      "publisher": "昭和館",
+      "url": "https://www.showakan.go.jp/kikakuten/%E7%94%9F%E3%81%9F%E3%81%A1%E3%81%AE%E6%88%A6%E4%B8%AD%E6%88%A6%E5%BE%8C-%E5%BF%98%E3%82%8C%E3%81%88%E3%81%AC%E9%9D%92%E6%98%A5%E3%81%AE%E8%A8%98%E6%86%B6/"
+    },
+    {
+      "id": "mext-guidance-history",
+      "title": "文部省：战后初等教育课程的建立与1951年修订",
+      "publisher": "文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318259.htm",
+      "year": 1992
+    }
+  ],
+  "chapters": [
+    {
+      "id": "return-to-school",
+      "title": {
+        "zh": "从废墟重返教室"
+      },
+      "description": "战争结束、校舍破坏与涂黑的教科书。",
+      "figures": [
+        {
+          "block": "postwar-schoolchildren-photo",
+          "asset": "schoolchildren-1950"
+        }
+      ],
+      "sources": [
+        "showakan-editorial",
+        "awm-hiroshima",
+        "ndl-kuni",
+        "ndl-edu-research"
+      ]
+    },
+    {
+      "id": "nine-year-school",
+      "title": {
+        "zh": "九年义务教育与一座装不下学生的学校"
+      },
+      "description": "六三制、新制初中、经费缺口和教师组织。",
+      "figures": [
+        {
+          "block": "older-system",
+          "asset": "school-building-pre1950"
+        }
+      ],
+      "sources": [
+        "mext-junior",
+        "mext-implement",
+        "mext-facilities",
+        "mext-secondary",
+        "mext-history"
+      ]
+    },
+    {
+      "id": "new-classroom",
+      "title": {
+        "zh": "新教室怎样讲课：社会科、自由研究与儿童自治"
+      },
+      "description": "1947年课程试案及实际教学中的尝试和边界。",
+      "figures": [
+        {
+          "block": "published-students",
+          "asset": "classroom-model-1954"
+        }
+      ],
+      "sources": [
+        "mext-guidance",
+        "showakan-sewing",
+        "showakan-editorial",
+        "commons-model",
+        "ndl-constitution",
+        "mext-textbooks"
+      ]
+    },
+    {
+      "id": "school-and-home",
+      "title": {
+        "zh": "午饭、取暖、家庭劳动：学校生活的物质条件"
+      },
+      "description": "学校给食与贫困家庭怎样共同安排儿童的日常。",
+      "figures": [
+        {
+          "block": "school-lunch-before",
+          "asset": "lunch-1944"
+        },
+        {
+          "block": "outside-socialization",
+          "asset": "tokyo-sunday-school-1951"
+        }
+      ],
+      "sources": [
+        "mext-lunch-history",
+        "commons-lunch-1944",
+        "showakan-1947-lunch",
+        "showakan-stove",
+        "commons-schoolchildren",
+        "mext-secondary"
+      ]
+    },
+    {
+      "id": "childrens-reading",
+      "title": {
+        "zh": "教科书以外：儿童杂志、漫画、广播与报纸"
+      },
+      "description": "从战后文学复兴到面向孩子的商业出版与投稿文化。",
+      "sources": [
+        "ndl-child-literature",
+        "osaka-child-exhibit",
+        "shogakukan-sho1",
+        "showakan-shonen-club",
+        "hirosaki-kato",
+        "tezuka-1950",
+        "showakan-manga"
+      ]
+    },
+    {
+      "id": "yamabiko-school",
+      "title": {
+        "zh": "《山びこ学校》：农村孩子把生活写成书"
+      },
+      "description": "1951年的山形山村作文集、贫困调查与儿童声音。",
+      "sources": [
+        "okayama-yamabiko",
+        "showakan-yamabiko",
+        "ndl-yamabiko-debate",
+        "tooi-yamabiko"
+      ]
+    },
+    {
+      "id": "paths-and-differences",
+      "title": {
+        "zh": "并不相同的青春：女学生、夜校、棒球与旧制高校"
+      },
+      "description": "中等教育、高等教育与性别、地方及家庭阶层差异。",
+      "figures": [
+        {
+          "block": "girls-in-old-system",
+          "asset": "girls-school-1931"
+        },
+        {
+          "block": "high-school-sports",
+          "asset": "tokushima-baseball-1949"
+        },
+        {
+          "block": "student-cultures",
+          "asset": "bankara-students-1949"
+        }
+      ],
+      "sources": [
+        "commons-hanno",
+        "mext-highschool",
+        "commons-baseball",
+        "matsumoto-old-high",
+        "mext-universities",
+        "showakan-students"
+      ]
+    },
+    {
+      "id": "legacy-and-tensions",
+      "title": {
+        "zh": "学校走出战后：1951—1955年的延续与修正"
+      },
+      "description": "课程修订、教育自治、给食制度化及仍未消失的不平等。",
+      "sources": [
+        "mext-guidance-history",
+        "mext-history",
+        "mext-lunch-history"
+      ]
+    }
+  ]
+}
