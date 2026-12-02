@@ -72,15 +72,19 @@ jobs:
           path.write_text(json.dumps(b,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
           assert len(assets)==len(figures)>=3
           PY
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm content:check
-      - run: pnpm build
-      - name: Commit verified media and remove one-time workflow
+      - name: Save decoded archival images to isolated staging
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add content/books/bourgeois-revolution-origins/book.json content/books/bourgeois-revolution-origins/media/
-          git rm .github/workflows/import-bourgeois-revolution-origins.yml
           git diff --cached --stat
-          git commit -m "Import verified historical portraits and remove one-time staging workflow"
+          git commit -m "Register and save verified archival portraits"
+          git push origin HEAD:refs/heads/staging/bourgeois-revolution-origins
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
+      - run: pnpm build
+      - name: Remove one-time staging workflow after checks
+        run: |
+          git rm .github/workflows/import-bourgeois-revolution-origins.yml
+          git commit -m "Remove temporary media import workflow after validation"
           git push origin HEAD:refs/heads/staging/bourgeois-revolution-origins
