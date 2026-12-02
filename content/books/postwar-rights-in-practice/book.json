@@ -1,0 +1,676 @@
+{
+  "id": "postwar-rights-in-practice",
+  "title": {
+    "zh": "普通人怎样用上新权利"
+  },
+  "description": {
+    "zh": "1945—1955年的日本，佃农获得土地，妇女第一次投票，家庭成员重新商议婚姻与继承，工人组织工会，贫困儿童获得继续教育与公共保障的制度资格。本书从当时的档案、乡村回忆、学校作文、工厂争议和法律文本出发，追踪普通人如何把新权利转化为实际生活，又在哪些地方遭遇限制。"
+  },
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "series": "战败之后：日本社会的瓦解、重建与稳定·专题",
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "election-newsreel",
+      "title": "《新日本ニュース》第14号：妇女首次参加国政选举",
+      "publisher": "昭和馆",
+      "url": "https://search.showakan.go.jp/search/video/detail.php?id=90064130",
+      "year": 1946
+    },
+    {
+      "id": "morosawa-interview",
+      "title": "诸泽洋子回顾1946年第一次投票的访谈",
+      "publisher": "HugKum（小学馆）",
+      "url": "https://hugkum.sho.jp/295158",
+      "year": 2021
+    },
+    {
+      "id": "women-democracy-photo",
+      "title": "1946年妇人民主俱乐部成立的历史合影",
+      "publisher": "Wikimedia Commons／《写真・絵画集成 日本の女たち》",
+      "url": "https://commons.wikimedia.org/wiki/File:Women-of-Japan-Volume-1-4.jpg",
+      "year": 1946
+    },
+    {
+      "id": "women-league-photo",
+      "title": "1945年《新日本妇人同盟会报》临时号",
+      "publisher": "Wikimedia Commons／新日本妇人同盟",
+      "url": "https://commons.wikimedia.org/wiki/File:The-League-of-Women-Voters-of-Japan-1.jpg",
+      "year": 1945
+    },
+    {
+      "id": "shufuren",
+      "title": "主妇联合会沿革与劣质火柴抗议",
+      "publisher": "主婦連合会",
+      "url": "https://shufuren.net/introduction/aboutus/",
+      "year": 1948
+    },
+    {
+      "id": "fukui-land",
+      "title": "《福井县史》：1947年农地出售通知交付仪式",
+      "publisher": "福井县文书馆／福井县史",
+      "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T6/T6-3-01-03-01-08.htm"
+    },
+    {
+      "id": "farmland-law",
+      "title": "《自作农创设特别措施法》与第二次农地改革",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_5/",
+      "year": 1946
+    },
+    {
+      "id": "farmland-pamphlet",
+      "title": "《农地改革早わかり》1947年政府宣传材料",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_6/",
+      "year": 1947
+    },
+    {
+      "id": "farmland-committees",
+      "title": "农地委员会制度与农地改革程序",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_4/",
+      "year": 1947
+    },
+    {
+      "id": "mie-history",
+      "title": "《议论伯仲的三重县农地改革》",
+      "publisher": "三重县史",
+      "url": "https://www.bunka.pref.mie.lg.jp/rekishi/kenshi/asp/arekore/detail107.html"
+    },
+    {
+      "id": "mlit-land",
+      "title": "土地政策史中的农地改革统计",
+      "publisher": "日本国土交通省",
+      "url": "https://www.mlit.go.jp/common/001237700.pdf",
+      "year": 2018
+    },
+    {
+      "id": "civil-archives",
+      "title": "1947年12月民法修改：日本的历程",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/ayumi/kobetsu/s22_1947_08.html",
+      "year": 1947
+    },
+    {
+      "id": "civil-constitution",
+      "title": "《民法与刑法》战后日本重建展",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/exhibition/digital/saiken/shousai/2_20_21_22.html"
+    },
+    {
+      "id": "family-hearing",
+      "title": "1947年8月21日众议院司法委员会民法改革公听会",
+      "publisher": "日本国会会议录",
+      "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100104391X00219470821",
+      "year": 1947
+    },
+    {
+      "id": "inheritance-history",
+      "title": "1980年民法继承份额改革法（将配偶与子女共同继承时的配偶份额由三分之一提高至二分之一）",
+      "publisher": "日本众议院《法律》第51号",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09119800517051.htm",
+      "year": 1980
+    },
+    {
+      "id": "nonmarital-inheritance",
+      "title": "2013年非婚生子女继承份额修法",
+      "publisher": "日本法务省",
+      "url": "https://www.moj.go.jp/MINJI/minji07_00143.html",
+      "year": 2013
+    },
+    {
+      "id": "labor-jilpt",
+      "title": "战后工会与劳动运动统计资料",
+      "publisher": "日本劳动政策研究研修机构",
+      "url": "https://www.jil.go.jp/institute/siryo/2018/documents/199-2_01.pdf",
+      "year": 2018
+    },
+    {
+      "id": "union-statistics",
+      "title": "劳动组合基础调查历年统计",
+      "publisher": "日本厚生劳动省",
+      "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/roushi/kiso/02/fuhyo1.html"
+    },
+    {
+      "id": "labor-mayday-photo",
+      "title": "1946年5月1日第17次劳动节集会照片",
+      "publisher": "Wikimedia Commons／共同通信社",
+      "url": "https://commons.wikimedia.org/wiki/File:17th_Labor_Day_in_Japan.jpg",
+      "year": 1946
+    },
+    {
+      "id": "food-mayday-photo",
+      "title": "1946年粮食集会历史照片",
+      "publisher": "Wikimedia Commons／每日新闻",
+      "url": "https://commons.wikimedia.org/wiki/File:Mayday_for_food_supplies_in_Japan_01.jpg",
+      "year": 1946
+    },
+    {
+      "id": "toho-1946",
+      "title": "1946年第一次东宝争议经过",
+      "publisher": "法政大学大原社会问题研究所",
+      "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9001265",
+      "year": 1946
+    },
+    {
+      "id": "toho-photo",
+      "title": "1948年东宝劳动争议现场照片",
+      "publisher": "Wikimedia Commons／《每日Graphic》",
+      "url": "https://commons.wikimedia.org/wiki/File:Toho_Labor_dispute_01.jpg",
+      "year": 1948
+    },
+    {
+      "id": "toho-research",
+      "title": "《文化と闘争：東宝争議1946–1948》书目",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA81230237"
+    },
+    {
+      "id": "labor-standards",
+      "title": "劳动基准法与劳动保护制度的历史",
+      "publisher": "日本厚生劳动省",
+      "url": "https://www.mhlw.go.jp/shingi/2004/01/s0119-8e.html"
+    },
+    {
+      "id": "women-union-photo",
+      "title": "1947年女服务员成立女性工会照片",
+      "publisher": "昭和馆",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90016636",
+      "year": 1947
+    },
+    {
+      "id": "ndl-labor",
+      "title": "战后劳动运动与劳动法制度变迁",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://www.ndl.go.jp/modern/cha5/description11.html"
+    },
+    {
+      "id": "school-century",
+      "title": "《学制百年史》：新制中学与九年义务教育",
+      "publisher": "文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317744.htm"
+    },
+    {
+      "id": "course-1947",
+      "title": "1947年《学习指导要领（试案）》及课程改革",
+      "publisher": "日本国立教育政策研究所",
+      "url": "https://erid.nier.go.jp/files/COFS/s22ej/index.htm",
+      "year": 1947
+    },
+    {
+      "id": "childrens-town",
+      "title": "1949年葛饰小学学生编辑《子どもの町》的照片说明",
+      "publisher": "昭和馆／美国国家档案馆",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90016560",
+      "year": 1949
+    },
+    {
+      "id": "yamabiko",
+      "title": "1951年《山びこ学校》原书目录",
+      "publisher": "昭和馆",
+      "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=000025045",
+      "year": 1951
+    },
+    {
+      "id": "school-lunch-photo",
+      "title": "1947年2月学校给食历史照片",
+      "publisher": "昭和馆／美国国家档案馆",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90016571",
+      "year": 1947
+    },
+    {
+      "id": "school-meals-history",
+      "title": "战后日本学校给食制度沿革",
+      "publisher": "日本文部科学省",
+      "url": "https://www.mext.go.jp/a_menu/sports/syokuiku/1299359.htm"
+    },
+    {
+      "id": "childrens-literature",
+      "title": "战后儿童文学与《赤とんぼ》等儿童杂志",
+      "publisher": "国立国会图书馆国际儿童图书馆",
+      "url": "https://www.kodomo.go.jp/jcl/section3/index.html"
+    },
+    {
+      "id": "manga-shonen",
+      "title": "《漫画少年》1950年12月号目录",
+      "publisher": "昭和馆",
+      "url": "https://search.showakan.go.jp/search/magazine/detail.php?material_cord=100026246",
+      "year": 1950
+    },
+    {
+      "id": "welfare-1950-circular",
+      "title": "1950年5月20日《生活保护法施行相关通知》",
+      "publisher": "日本厚生省（现厚生劳动省）",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta8426&dataType=1&pageNo=1",
+      "year": 1950
+    },
+    {
+      "id": "welfare-law",
+      "title": "1950年《生活保护法》法令",
+      "publisher": "日本厚生省（现厚生劳动省）",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82048000",
+      "year": 1950
+    },
+    {
+      "id": "child-welfare-history",
+      "title": "1947年《儿童福利法》与战后儿童福利制度沿革",
+      "publisher": "日本厚生劳动省",
+      "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/kousei/1999/dl/10.pdf",
+      "year": 1999
+    },
+    {
+      "id": "women-voters-archive",
+      "title": "日本妇人有权者同盟的早期组织文件与1947年主食配给请愿",
+      "publisher": "日本妇人有权者同盟档案",
+      "url": "https://www.fujinyukensha.jp/",
+      "year": 1947
+    },
+    {
+      "id": "nwec-chronology",
+      "title": "近现代日本妇女史年表（含1948年东京教职员男女同酬）",
+      "publisher": "日本国立女性教育会馆女性数字档案",
+      "url": "https://w-archive.nwec.go.jp/contents/nwec/chronological.html"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ballot-and-voice",
+      "title": {
+        "zh": "第一次投票：女性与公共生活"
+      },
+      "description": "从1946年第一次妇女投票到主妇运动，考察新政治资格如何进入家庭和地方公共生活。",
+      "sources": [
+        "election-newsreel",
+        "morosawa-interview",
+        "women-democracy-photo",
+        "women-league-photo",
+        "shufuren",
+        "women-voters-archive"
+      ],
+      "figures": [
+        {
+          "block": "first-vote",
+          "asset": "election-polling-1946"
+        },
+        {
+          "block": "first-vote",
+          "asset": "first-women-legislators-1946"
+        },
+        {
+          "block": "organized-women",
+          "asset": "womens-democratic-club-1946"
+        },
+        {
+          "block": "beyond-election",
+          "asset": "katsuyama-election"
+        }
+      ]
+    },
+    {
+      "id": "land-and-tenant-farmers",
+      "title": {
+        "zh": "从佃农到土地所有者"
+      },
+      "description": "跟随农地改革的法令、村庄委员会与地方记录，理解佃农成为自耕农的过程和限制。",
+      "sources": [
+        "fukui-land",
+        "farmland-law",
+        "farmland-pamphlet",
+        "farmland-committees",
+        "mie-history",
+        "mlit-land"
+      ],
+      "figures": [
+        {
+          "block": "handout",
+          "asset": "farmland-guide-1947"
+        },
+        {
+          "block": "committee",
+          "asset": "farmland-committee-1947"
+        }
+      ]
+    },
+    {
+      "id": "family-and-inheritance",
+      "title": {
+        "zh": "家长、女儿与继承人的新权利"
+      },
+      "description": "从1947年民法公听会和家族成员的不同利益，解释婚姻、继承与传统家长权力的重组。",
+      "sources": [
+        "civil-archives",
+        "civil-constitution",
+        "morosawa-interview",
+        "family-hearing",
+        "inheritance-history",
+        "nonmarital-inheritance"
+      ],
+      "figures": [
+        {
+          "block": "change-of-law",
+          "asset": "new-constitution-poster-1947"
+        }
+      ]
+    },
+    {
+      "id": "union-and-work",
+      "title": {
+        "zh": "工资、工会与工作中的决定权"
+      },
+      "description": "以战后工会发展和东宝争议为中心，观察普通职工怎样争取工资、工时和组织权利。",
+      "sources": [
+        "labor-jilpt",
+        "union-statistics",
+        "labor-mayday-photo",
+        "food-mayday-photo",
+        "toho-1946",
+        "toho-photo",
+        "toho-research",
+        "labor-standards",
+        "women-union-photo",
+        "ndl-labor",
+        "nwec-chronology"
+      ],
+      "figures": [
+        {
+          "block": "union-rise",
+          "asset": "labor-mayday-1946"
+        },
+        {
+          "block": "union-rise",
+          "asset": "labor-rally-1947"
+        },
+        {
+          "block": "kitchen-and-wages",
+          "asset": "food-mayday-1946"
+        },
+        {
+          "block": "kitchen-and-wages",
+          "asset": "mayday-children-1946"
+        },
+        {
+          "block": "kitchen-and-wages",
+          "asset": "ration-queue-1946"
+        }
+      ]
+    },
+    {
+      "id": "school-and-opportunity",
+      "title": {
+        "zh": "多出来的三年：普通儿童的教育机会"
+      },
+      "description": "从新制中学、山村学生作文与学校给食，理解教育权扩展如何与贫困相遇。",
+      "sources": [
+        "school-century",
+        "course-1947",
+        "childrens-town",
+        "yamabiko",
+        "school-lunch-photo",
+        "school-meals-history",
+        "childrens-literature",
+        "manga-shonen"
+      ],
+      "figures": [
+        {
+          "block": "junior-high",
+          "asset": "opening-school-1947"
+        },
+        {
+          "block": "junior-high",
+          "asset": "school-building-pre1950"
+        },
+        {
+          "block": "classroom",
+          "asset": "childrens-editors-1949"
+        },
+        {
+          "block": "girls",
+          "asset": "schoolchildren-1950"
+        }
+      ]
+    },
+    {
+      "id": "welfare-and-children",
+      "title": {
+        "zh": "贫困与儿童保护：请求救济的权利"
+      },
+      "description": "比较1946年与1950年的生活保护法，考察儿童、失业者与无收入家庭怎样依法请求帮助。",
+      "sources": [
+        "welfare-1950-circular",
+        "welfare-law",
+        "child-welfare-history"
+      ],
+      "figures": [
+        {
+          "block": "children-law",
+          "asset": "hiroshima-kindergarten"
+        }
+      ]
+    },
+    {
+      "id": "using-rights-in-life",
+      "title": {
+        "zh": "新权利怎样成为日常生活"
+      },
+      "description": "将法律资格、组织能力和物质条件放在一起，看改革怎样在不同家庭中逐渐成为可使用的权利。",
+      "sources": [
+        "family-hearing",
+        "welfare-law",
+        "morosawa-interview"
+      ]
+    }
+  ],
+  "cover": "election-polling-1946",
+  "assets": [
+    {
+      "id": "election-polling-1946",
+      "file": "media/election-polling-1946.jpg",
+      "alt": {
+        "zh": "1946年4月10日东京四谷区役所的投票所，居民在战后首届男女平等普选中投票。"
+      },
+      "caption": {
+        "zh": "东京四谷区役所的投票现场，摄于1946年4月10日。成年妇女首次参与全国众议院选举，这是政治资格改变的直接场景。"
+      },
+      "credit": "美国国家档案馆 NARA，RG111-SC235850，美国联邦政府公务摄影，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90099383"
+    },
+    {
+      "id": "first-women-legislators-1946",
+      "file": "media/first-women-legislators-1946.jpg",
+      "alt": {
+        "zh": "1946年日本首批女性众议员身穿和服和西式服装集体合影。"
+      },
+      "caption": {
+        "zh": "1946年39名女性首次当选日本众议院议员；照片呈现取得公职的女性，并非一般女性选民的随机样本。"
+      },
+      "credit": "1946年历史照片；Wikimedia Commons，PD-Japan-oldphoto（日本和美国公有领域）。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Japanese_Congresswomen.jpg"
+    },
+    {
+      "id": "womens-democratic-club-1946",
+      "file": "media/womens-democratic-club-1946.webp",
+      "alt": {
+        "zh": "1946年妇人民主俱乐部成立时，女性作家与社会活动家的集体合影。"
+      },
+      "caption": {
+        "zh": "1946年妇人民主俱乐部的成员和参与者合影。日本女性战前已有组织和思想传统，战后开始在新政治空间内重新活动。"
+      },
+      "credit": "1946年历史照片，后收入《写真・絵画集成 日本の女たち》；Wikimedia Commons，PD-Japan-oldphoto。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women-of-Japan-Volume-1-4.jpg"
+    },
+    {
+      "id": "katsuyama-election",
+      "file": "media/katsuyama-election.jpg",
+      "alt": {
+        "zh": "1947年4月5日冈山县胜山町的居民在投票所外排队。"
+      },
+      "caption": {
+        "zh": "1947年4月5日，冈山县胜山町居民参加都道府县知事选举。地方首长公选把原由中央任命的职位交由选民决定。"
+      },
+      "credit": "Australian War Memorial，P01205.026，公版历史影像。",
+      "sourceUrl": "https://www.awm.gov.au/collection/C277247"
+    },
+    {
+      "id": "farmland-guide-1947",
+      "file": "media/farmland-guide-1947.jpg",
+      "alt": {
+        "zh": "1947年农林省《农地改革早わかり》图文材料，解释农地收购和转卖规则。"
+      },
+      "caption": {
+        "zh": "1947年日本农林省的农地改革说明材料。政府通过通俗的宣传册告知农民如何取得新产权；它记录政策承诺而非实施效果。"
+      },
+      "credit": "日本农林省，1947年；日本国立公文书馆，政府历史宣传物。",
+      "sourceUrl": "https://www.archives.go.jp/learning/archive_collection_6/collection_6/"
+    },
+    {
+      "id": "farmland-committee-1947",
+      "file": "media/farmland-committee-1947.jpg",
+      "alt": {
+        "zh": "1947年6月24日埼玉县美笹村农地委员会成员站在村公所外合影。"
+      },
+      "caption": {
+        "zh": "1947年6月24日埼玉县北足立郡美笹村的农地委员会。改革必须依靠地方组织处理土地登记、收购和购买纠纷。"
+      },
+      "credit": "美国国家档案馆 NARA，Signal Corps SC-295638，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90015380"
+    },
+    {
+      "id": "new-constitution-poster-1947",
+      "file": "media/new-constitution-poster-1947.jpg",
+      "alt": {
+        "zh": "1947年宣传新宪法的展示画面，将旧有身份等级与公民平等作视觉对照。"
+      },
+      "caption": {
+        "zh": "1947年宣传新宪法的材料，强调个人平等。宣传中描绘的理想不能直接等同于家庭和经济生活已经完全平等。"
+      },
+      "credit": "美国国家档案馆 NARA，Signal Corps SC-284508，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90015340"
+    },
+    {
+      "id": "labor-mayday-1946",
+      "file": "media/labor-mayday-1946.webp",
+      "alt": {
+        "zh": "1946年5月1日日本劳动节活动上的工会队伍和标语。"
+      },
+      "caption": {
+        "zh": "1946年5月1日的战后劳动节，工会和劳动组织重新进入城市公共空间。"
+      },
+      "credit": "1946年历史摄影，原载共同通信社《战后20年写真集》；Wikimedia Commons，PD-Japan-oldphoto。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:17th_Labor_Day_in_Japan.jpg"
+    },
+    {
+      "id": "labor-rally-1947",
+      "file": "media/labor-rally-1947.jpg",
+      "alt": {
+        "zh": "1947年3月4日东京皇居广场大批工人与标语的集会现场。"
+      },
+      "caption": {
+        "zh": "1947年3月4日的东京工会集会。公开组织劳动诉求，是新劳动关系进入社会生活的具体表现。"
+      },
+      "credit": "美国国家档案馆 NARA，Signal Corps SC-284535，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90015347"
+    },
+    {
+      "id": "food-mayday-1946",
+      "file": "media/food-mayday-1946.jpg",
+      "alt": {
+        "zh": "1946年粮食要求示威中的群众与标语。"
+      },
+      "caption": {
+        "zh": "1946年公开的食品供应抗议。缺粮使工资和配给问题紧密连接，也让家庭日常困难成为公共政治诉求。"
+      },
+      "credit": "每日新闻1946年历史照片；Wikimedia Commons，PD-Japan-oldphoto。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayday_for_food_supplies_in_Japan_01.jpg"
+    },
+    {
+      "id": "mayday-children-1946",
+      "file": "media/mayday-children-1946.jpg",
+      "alt": {
+        "zh": "1946年参与粮食示威的儿童，现场可见孩子与标语。"
+      },
+      "caption": {
+        "zh": "田村茂摄于1946年的粮食抗议儿童；饥饿不仅是成人的工资问题，也直接关系到孩子与家庭照顾。"
+      },
+      "credit": "田村茂，1946年；Wikimedia Commons，PD-Japan-oldphoto。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Children_who_were_participating_on_the_Mayday_for_food_supplies_in_Japan.jpg"
+    },
+    {
+      "id": "ration-queue-1946",
+      "file": "media/ration-queue-1946.png",
+      "alt": {
+        "zh": "1946年东京银座居民为领取粮食配给而排起长队。"
+      },
+      "caption": {
+        "zh": "林忠彦摄于1946年东京银座的配给队列；在物资匮乏和价格上涨时期，工人的名义工资变化无法单独说明家庭真实生活。"
+      },
+      "credit": "林忠彦，1946年；Wikimedia Commons，PD-Japan-oldphoto。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_long_line_for_food_distribution_-_Ginza,_Tokyo_1946.png"
+    },
+    {
+      "id": "opening-school-1947",
+      "file": "media/opening-school-1947.jpg",
+      "alt": {
+        "zh": "1947年春季日本学童与家人走过樱花树下的街道。"
+      },
+      "caption": {
+        "zh": "1947年春天的学童与家长；九年义务教育在原有的季节性校园生活与战后物资短缺中开始实施。"
+      },
+      "credit": "美国国家档案馆 NARA，公务摄影，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90017263"
+    },
+    {
+      "id": "school-building-pre1950",
+      "file": "media/school-building-pre1950.webp",
+      "alt": {
+        "zh": "1950年前埼玉县下忍小学木造校舍的历史照片。"
+      },
+      "caption": {
+        "zh": "1950年前埼玉县下忍小学校舍。此图展示战后学校设施的旧有建筑背景，不是某一项新学制改革的特定现场。"
+      },
+      "credit": "1951年地方村史历史照片；Wikimedia Commons，公有领域。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konosu_City_Shimooshi_Elementary_School_(before_1950).jpg"
+    },
+    {
+      "id": "childrens-editors-1949",
+      "file": "media/childrens-editors-1949.jpg",
+      "alt": {
+        "zh": "1949年2月8日东京葛饰小学的学生围在课桌边编辑自己的文集。"
+      },
+      "caption": {
+        "zh": "1949年2月8日，葛饰小学学生编辑自己撰写的《子どもの町》。这是一所学校的具体课堂活动，不能代表全国所有学校。"
+      },
+      "credit": "美国国家档案馆 NARA，公务摄影，公有领域；昭和馆馆藏。",
+      "sourceUrl": "https://search.showakan.go.jp/search/photo/detail.php?id=90016560"
+    },
+    {
+      "id": "schoolchildren-1950",
+      "file": "media/schoolchildren-1950.webp",
+      "alt": {
+        "zh": "1950年4月26日日本一群身穿不同衣服的学童合影。"
+      },
+      "caption": {
+        "zh": "1950年4月26日的日本学童；战后基础教育扩大，学生之间的家庭物质条件仍然存在差别。"
+      },
+      "credit": "Mennonite Church USA Archives，Flickr Commons／Wikimedia Commons“无已知版权限制”，出处见原图页。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:School_Children_In_Japan_(5660955913).jpg"
+    },
+    {
+      "id": "hiroshima-kindergarten",
+      "file": "media/hiroshima-kindergarten.jpg",
+      "alt": {
+        "zh": "1947年6月广岛升町遭战争破坏的教堂内，儿童在临时桌椅旁活动。"
+      },
+      "caption": {
+        "zh": "1947年6月广岛升町的临时幼儿园设在一座受损教堂中。这张照片反映战后儿童照顾设施的物质困难，不应误作专业儿童救济所。"
+      },
+      "credit": "Australian War Memorial，P01205.034，公版历史影像。",
+      "sourceUrl": "https://www.awm.gov.au/collection/C277255"
+    }
+  ]
+}

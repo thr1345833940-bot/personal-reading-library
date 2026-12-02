@@ -1,0 +1,421 @@
+{
+  "id": "postwar-japan-former-nobility",
+  "title": {
+    "zh": "贵族消失之后：日本旧华族的生活重组"
+  },
+  "description": {
+    "zh": "从1947年废除华族身份出发，追踪公家、旧大名和中下层子爵男爵如何应对战争损失、财产税、农地改革与家庭制度变化。以账簿、官府档案、个人回忆和当时的文化作品，观察身份终结之后不同家庭的职业、生计、社会关系与文化遗产。"
+  },
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "series": "战败之后：日本社会变迁专题",
+  "published": "2026-12-02",
+  "cover": "mibu-family",
+  "assets": [
+    {
+      "id": "house-of-peers",
+      "file": "media/house-of-peers.jpg",
+      "alt": {
+        "zh": "1910年贵族院议场中的玉座，呈现制度赋予华族的政治空间。"
+      },
+      "caption": {
+        "zh": "1910年出版的日本贵族院议场照片（望月小太郎《Japan to-day》）。"
+      },
+      "credit": "望月小太郎，1910，公有领域；https://commons.wikimedia.org/wiki/File:The_Imperial_Throne,_The_House_Of_Peers.jpg"
+    },
+    {
+      "id": "count-hayashi-house",
+      "file": "media/count-hayashi-house.jpg",
+      "alt": {
+        "zh": "1923年以前东京林博太郎伯爵府的外观。"
+      },
+      "caption": {
+        "zh": "1923年以前东京代々幡村林博太郎伯爵宅邸；仅反映上层家族住宅，并不代表所有华族。"
+      },
+      "credit": "《建築画報》1923年刊载，作者不详，公有领域；https://commons.wikimedia.org/wiki/File:The_Mansion_of_Count_Hayashi_Hirotar%C5%8D_in_Yoyohata,Tokyo.jpg"
+    },
+    {
+      "id": "maeda-residence",
+      "file": "media/maeda-residence.jpg",
+      "alt": {
+        "zh": "2009年拍摄的东京驹场旧前田侯爵邸外观。"
+      },
+      "caption": {
+        "zh": "2009年旧前田侯爵邸实地照片；这不是1947年当年的历史摄影。"
+      },
+      "credit": "hiroshi ataka，2009，CC BY 2.0，未修改原图；https://commons.wikimedia.org/wiki/File:Former_Maeda_Family_Residence_20090416.jpg；许可 https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "baron-tokugawa-house",
+      "file": "media/baron-tokugawa-house.jpg",
+      "alt": {
+        "zh": "约1922年东京初台德川诚男爵宅邸的历史照片。"
+      },
+      "caption": {
+        "zh": "1922年以前德川诚男爵家宅邸，说明低爵位内部也有显著经济差异。"
+      },
+      "credit": "《住宅》1922年7月，作者不详，公有领域；https://commons.wikimedia.org/wiki/File:Residence_of_Baron_Tokugawa_Makoto_in_Hatsudai_-_exterior.jpg"
+    },
+    {
+      "id": "maeda-maid-room",
+      "file": "media/maeda-maid-room.jpg",
+      "alt": {
+        "zh": "2024年拍摄的旧前田侯爵邸女佣房间。"
+      },
+      "caption": {
+        "zh": "前田侯爵家洋馆二楼旧女佣房间实地照片，2024年拍摄。并非德川庆喜家雇员所在房间。"
+      },
+      "credit": "Kachonomiyatei，2024，CC0 1.0；https://commons.wikimedia.org/wiki/File:Maid%27s_room,The_former_residence_of_marquis_Maeda.jpg"
+    },
+    {
+      "id": "yamashina-portrait",
+      "file": "media/yamashina-portrait.jpg",
+      "alt": {
+        "zh": "1934年刊载的山阶芳麿侯爵肖像。"
+      },
+      "caption": {
+        "zh": "山阶芳麿1934年肖像，战后他通过出售土地保存鸟类标本。"
+      },
+      "credit": "《皇族画報》1934年，摄影者不详，公有领域；https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E9%9A%8E%E8%8A%B3%E9%BA%BF_Yamashina_Yoshimaro_1900-1989.jpg"
+    },
+    {
+      "id": "reizei-residence",
+      "file": "media/reizei-residence.jpg",
+      "alt": {
+        "zh": "2007年拍摄的京都冷泉家宅邸庭院与建筑。"
+      },
+      "caption": {
+        "zh": "冷泉家住宅2007年的实地照片。家族藏书与历史建筑的维护负担延续到战后数十年。"
+      },
+      "credit": "Banku，2007，CC BY-SA 3.0，未修改原图；https://commons.wikimedia.org/wiki/File:Reizeike_residence.jpg；许可 https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "mibu-family",
+      "file": "media/mibu-family.jpg",
+      "alt": {
+        "zh": "1934年伯爵壬生基义与家人的合影。"
+      },
+      "caption": {
+        "zh": "1934年壬生基义伯爵家合影；照片展现家族身份的日常面貌，非1947年现场。"
+      },
+      "credit": "《皇族画報》1934年，摄影者不详，公有领域；https://commons.wikimedia.org/wiki/File:%E5%A3%AC%E7%94%9F%E5%9F%BA%E7%BE%A9%E3%81%A8%E5%AE%B6%E6%97%8F_Mibu_Motoyoshi_and_family.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "archives-nobility",
+      "title": "国立公文书馆：华族制度",
+      "publisher": "国立公文书馆",
+      "url": "https://www.archives.go.jp/exhibition/digital/modean_state/contents/noble/index.html"
+    },
+    {
+      "id": "income-study",
+      "title": "高额所得者的分布：战前与战后比较（1992年）",
+      "publisher": "《日本经济研究》",
+      "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F11590032"
+    },
+    {
+      "id": "maeda-history",
+      "title": "旧前田家本邸的历史沿革",
+      "publisher": "东京都",
+      "url": "https://www.syougai.metro.tokyo.lg.jp/sesaku/maedatei/history.html"
+    },
+    {
+      "id": "kaga-debt",
+      "title": "明治时期加贺藩旧重臣华族的经济与家产研究",
+      "publisher": "神奈川大学学术机构库",
+      "url": "https://kanagawa-u.repo.nii.ac.jp/record/11851/files/45%284%29-7.pdf"
+    },
+    {
+      "id": "fifteenth-bank",
+      "title": "第十五银行危机与小华族（1927年报刊史料）",
+      "publisher": "日本财务省",
+      "url": "https://www.mof.go.jp/public_relations/finance/202601/202601e.html"
+    },
+    {
+      "id": "kunaicho-1943",
+      "title": "《华族杂录》昭和十八年",
+      "publisher": "宫内厅书陵部",
+      "url": "https://shoryobu.kunaicho.go.jp/Kobunsho/Detail/4000258120001?index=22832&searchtype=Freeword&sort=Title"
+    },
+    {
+      "id": "kunaicho-1945",
+      "title": "《华族杂录》昭和二十年",
+      "publisher": "宫内厅书陵部",
+      "url": "https://shoryobu.kunaicho.go.jp/Kobunsho/Detail/4000258140003?archive=Kobunsho&index=9260&searchtype=Freeword&sort=Title"
+    },
+    {
+      "id": "kunaicho-1946",
+      "title": "《华族杂录》昭和二十一年",
+      "publisher": "宫内厅书陵部",
+      "url": "https://shoryobu.kunaicho.go.jp/Toshoryo/Detail/4000258150002?index=22919&searchtype=Freeword&sort=Title"
+    },
+    {
+      "id": "tax-mof",
+      "title": "1946年财产税与战时补偿特别税",
+      "publisher": "日本财务省",
+      "url": "https://www.mof.go.jp/pri/research/seminar/fy2022/lm20220519.pdf"
+    },
+    {
+      "id": "tax-law",
+      "title": "财产税法（昭和21年法律52号）",
+      "publisher": "日本法令索引",
+      "url": "https://jahis.law.nagoya-u.ac.jp/lawdb/l/321a0052"
+    },
+    {
+      "id": "repeal-law",
+      "title": "华族世袭财产法废止案及相关历史公文",
+      "publisher": "国立公文书馆",
+      "url": "https://www.digital.archives.go.jp/item/1712604"
+    },
+    {
+      "id": "1947-diet",
+      "title": "1947年2月华族世袭财产法废止审议",
+      "publisher": "帝国议会会议录",
+      "url": "https://teikokugikai-i.ndl.go.jp/simple/detail?minId=009210217X00119470226&spkNum=0"
+    },
+    {
+      "id": "akimoto-speech",
+      "title": "秋元春朝在华族世袭财产法废止审议中的发言",
+      "publisher": "帝国议会会议录",
+      "url": "https://seiji-db.jp/prewar/members/akimotoharutomo/statements/"
+    },
+    {
+      "id": "matsudo",
+      "title": "德川庆喜家最后的家令及战后家产变动展览",
+      "publisher": "松户市户定历史馆",
+      "url": "https://www.city.matsudo.chiba.jp/tojo/tojo_event/tenji-event_r3/2023_exhibition1007.html"
+    },
+    {
+      "id": "yamashina-memory",
+      "title": "山阶芳麿《我的履历书》第18篇：战后的生活",
+      "publisher": "山阶鸟类研究所（转载《日本经济新闻》1979年原文）",
+      "url": "https://www.yamashina.or.jp/hp/yomimono/rirekisho/rirekisho18.html"
+    },
+    {
+      "id": "yamashina-institute",
+      "title": "山阶鸟类研究所创办人山阶芳麿的经历",
+      "publisher": "山阶鸟类研究所",
+      "url": "https://www.yamashina.or.jp/hp/gaiyo/sousetsusya.html"
+    },
+    {
+      "id": "kuga-film",
+      "title": "久我美子生平与演员经历",
+      "publisher": "KINENOTE",
+      "url": "https://www.kinenote.com/main/public/cinema/person.aspx?person_id=97207"
+    },
+    {
+      "id": "sakai-interview",
+      "title": "保阪正康对酒井美意子的采访追忆",
+      "publisher": "《文艺春秋》",
+      "url": "https://bunshun.jp/bungeishunju/articles/h10255"
+    },
+    {
+      "id": "sakai-book",
+      "title": "酒井美意子《元华族们的战后史》出版信息",
+      "publisher": "讲谈社",
+      "url": "https://www.kodansha.co.jp/book/products/0000208081"
+    },
+    {
+      "id": "reizei-interview",
+      "title": "冷泉贵实子访谈：旧公家与祖宅文化财产的保存",
+      "publisher": "《女性自身》",
+      "url": "https://jisin.jp/koushitsu/1709839/"
+    },
+    {
+      "id": "1946-peer-debate",
+      "title": "1946年9月16日贵族院宪法修改特别委员会会议",
+      "publisher": "帝国议会会议录",
+      "url": "https://teikokugikai-i.ndl.go.jp/simple/detail?minId=009002531X01419460916&spkNum=179"
+    },
+    {
+      "id": "ndlbl-constitution",
+      "title": "日本国宪法制定过程史",
+      "publisher": "国立国会图书馆",
+      "url": "https://www.ndl.go.jp/constitution/etc/history04.html"
+    },
+    {
+      "id": "shayo-history",
+      "title": "太宰治《斜阳》与斜阳族的战后文化史",
+      "publisher": "国立国会图书馆",
+      "url": "https://dl.ndl.go.jp/view/download/digidepo_998370_po_107.pdf?contentNo=1"
+    },
+    {
+      "id": "anjo-film",
+      "title": "《安城家的舞会》电影史资料",
+      "publisher": "日本国立电影档案馆",
+      "url": "https://www.nfaj.go.jp/program/shochiku202006-13/"
+    },
+    {
+      "id": "household-debate",
+      "title": "1947年8月21日民法改革公开听证",
+      "publisher": "国会会议录",
+      "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100104391X00219470821"
+    },
+    {
+      "id": "gakushuin-history",
+      "title": "学习院战后私立学校制度沿革",
+      "publisher": "学习院",
+      "url": "https://www.gakushuin.ac.jp/houjin/kikaku/history/"
+    },
+    {
+      "id": "kasumi-history",
+      "title": "霞会馆沿革",
+      "publisher": "霞会馆",
+      "url": "https://www.kasumi-kaikan.jp/about/"
+    },
+    {
+      "id": "four-generations",
+      "title": "旧华族女性四代的教育与婚姻访谈（2006年）",
+      "publisher": "国立国会图书馆数字馆藏",
+      "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F10620254"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "origins",
+      "title": {
+        "zh": "爵位之下：并不统一的贵族阶层"
+      },
+      "description": "华族如何组成，为什么不能把身份与财富划等号。",
+      "sources": [
+        "archives-nobility",
+        "income-study",
+        "maeda-history"
+      ],
+      "figures": [
+        {
+          "block": "political-place",
+          "asset": "house-of-peers"
+        },
+        {
+          "block": "house-assets",
+          "asset": "count-hayashi-house"
+        },
+        {
+          "block": "different-houses",
+          "asset": "maeda-residence"
+        }
+      ]
+    },
+    {
+      "id": "small-houses",
+      "title": {
+        "zh": "小华族：没有巨富的子爵与男爵"
+      },
+      "description": "战前贫困、银行风波、职业生计与史料中的失踪。",
+      "sources": [
+        "income-study",
+        "kaga-debt",
+        "fifteenth-bank",
+        "kunaicho-1943",
+        "kunaicho-1945",
+        "kunaicho-1946"
+      ],
+      "figures": [
+        {
+          "block": "archival-silence",
+          "asset": "baron-tokugawa-house"
+        }
+      ]
+    },
+    {
+      "id": "asset-shocks",
+      "title": {
+        "zh": "税收、土地与旧家产：战败后的连环冲击"
+      },
+      "description": "区分战灾、财产税、农地改革、世袭财产制度废止。",
+      "sources": [
+        "tax-mof",
+        "tax-law",
+        "repeal-law",
+        "1947-diet",
+        "akimoto-speech",
+        "matsudo",
+        "kunaicho-1945"
+      ],
+      "figures": [
+        {
+          "block": "last-steward",
+          "asset": "maeda-maid-room"
+        }
+      ]
+    },
+    {
+      "id": "lives",
+      "title": {
+        "zh": "不同人生：工作、科学、商业与文化遗产"
+      },
+      "description": "四组旧华族家庭的不同转型与个人选择。",
+      "sources": [
+        "yamashina-memory",
+        "yamashina-institute",
+        "kuga-film",
+        "sakai-interview",
+        "sakai-book",
+        "reizei-interview"
+      ],
+      "figures": [
+        {
+          "block": "yamashina-prior",
+          "asset": "yamashina-portrait"
+        },
+        {
+          "block": "tokugawa-reizei",
+          "asset": "reizei-residence"
+        }
+      ]
+    },
+    {
+      "id": "public-opinion",
+      "title": {
+        "zh": "社会眼中的斜阳贵族"
+      },
+      "description": "1946年的议会争论、1947年的小说与电影，以及家庭法改革。",
+      "sources": [
+        "1946-peer-debate",
+        "ndlbl-constitution",
+        "shayo-history",
+        "anjo-film",
+        "household-debate"
+      ],
+      "figures": [
+        {
+          "block": "household-law",
+          "asset": "mibu-family"
+        }
+      ]
+    },
+    {
+      "id": "afterlives",
+      "title": {
+        "zh": "华族制度之后：学校、家族与地方社会"
+      },
+      "description": "文化资本、旧会馆、代际变化和史料的沉默。",
+      "sources": [
+        "gakushuin-history",
+        "kasumi-history",
+        "four-generations",
+        "reizei-interview"
+      ],
+      "figures": []
+    },
+    {
+      "id": "epilogue",
+      "title": {
+        "zh": "一种法律身份的终结"
+      },
+      "description": "如何从官方、个人和文化史料理解华族解体。",
+      "sources": [
+        "income-study",
+        "yamashina-memory",
+        "1947-diet"
+      ],
+      "figures": []
+    }
+  ]
+}

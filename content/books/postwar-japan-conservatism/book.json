@@ -1,0 +1,217 @@
+{
+  "id": "postwar-japan-conservatism",
+  "title": {
+    "zh": "保守社会怎样接受民主化"
+  },
+  "description": {
+    "zh": "从1947年民法听证会出发，考察日本保守政治家、农民、家庭、经营者与教育行政人员如何回应战后的平等、自治和权力重新分配。"
+  },
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "series": "战败之后：日本社会的瓦解、重建与稳定",
+  "published": "2026-12-02",
+  "cover": "katsuyama-election",
+  "assets": [
+    {
+      "id": "women-diet",
+      "file": "media/women-diet.jpg",
+      "alt": {
+        "zh": "日本首批女性众议员坐在议场中"
+      },
+      "caption": {
+        "zh": "1946年，战后首次众议院选举产生了39名女性议员。这张照片记录了其中部分女性议员在议场中的情形。"
+      },
+      "credit": "作者不详，1946年；Wikimedia Commons，PD-Japan-oldphoto / PD-1996（https://commons.wikimedia.org/wiki/File:First_Japanese_Congresswomen.jpg）"
+    },
+    {
+      "id": "yamaguchi-electors",
+      "file": "media/yamaguchi-electors.jpg",
+      "alt": {
+        "zh": "山口的选民在市政厅附近阅读选举告示"
+      },
+      "caption": {
+        "zh": "1946年4月8日，山口的选民在市政厅附近与盟军选举观察员交谈。拍摄者记录的当地反应不能代表全国。"
+      },
+      "credit": "Australian War Memorial，126875，公版（https://www.awm.gov.au/collection/C231975）"
+    },
+    {
+      "id": "katsuyama-election",
+      "file": "media/katsuyama-election.jpg",
+      "alt": {
+        "zh": "冈山县胜山的选民排队进入投票所"
+      },
+      "caption": {
+        "zh": "1947年4月5日，冈山县胜山町的选民在投票所外排队，当日举行战后首次都道府县知事选举。"
+      },
+      "credit": "Australian War Memorial，P01205.026，公版（https://www.awm.gov.au/collection/C277247）"
+    },
+    {
+      "id": "hiroshima-kindergarten",
+      "file": "media/hiroshima-kindergarten.jpg",
+      "alt": {
+        "zh": "广岛升町受损教堂内的孩子和临时桌椅"
+      },
+      "caption": {
+        "zh": "1947年6月，广岛升町一座遭到严重破坏的教堂被用作幼儿园，孩子们在临时桌椅旁活动。照片说明教育改革面对的物质条件，而非新制初中课堂。"
+      },
+      "credit": "Australian War Memorial，P01205.034，公版（https://www.awm.gov.au/collection/C277255）"
+    }
+  ],
+  "sources": [
+    {
+      "id": "hearing",
+      "title": "第1回国会 衆議院司法委員会公聴会 第2号（1947年8月21日）",
+      "publisher": "国立国会图书馆",
+      "url": "https://kokkai.ndl.go.jp/simple/txt/100104391X00219470821",
+      "year": 1947
+    },
+    {
+      "id": "sato",
+      "title": "佐藤忠夫的发言",
+      "publisher": "日本众议院司法委员会",
+      "url": "https://kokkai.ndl.go.jp/simple/txt/100104391X00219470821/33",
+      "year": 1947
+    },
+    {
+      "id": "questioning",
+      "title": "佐藤忠夫就调查问题答复",
+      "publisher": "日本众议院司法委员会",
+      "url": "https://kokkai.ndl.go.jp/simple/txt/100104391X00219470821/59",
+      "year": 1947
+    },
+    {
+      "id": "sugiyama",
+      "title": "杉山俊夫的发言",
+      "publisher": "日本众议院司法委员会",
+      "url": "https://kokkai.ndl.go.jp/simple/txt/100104391X00219470821/21",
+      "year": 1947
+    },
+    {
+      "id": "egawa",
+      "title": "江川芳光的发言",
+      "publisher": "日本众议院司法委员会",
+      "url": "https://kokkai.ndl.go.jp/simple/txt/100104391X00219470821/29",
+      "year": 1947
+    },
+    {
+      "id": "tanabe",
+      "title": "田辺繁子的发言",
+      "publisher": "日本众议院司法委员会",
+      "url": "https://kokkai.ndl.go.jp/simple/txt/100104391X00219470821/23",
+      "year": 1947
+    },
+    {
+      "id": "election",
+      "title": "戦後初の総選挙",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/exhibition/digital/tanjo_kenpo/contents/2_04.html"
+    },
+    {
+      "id": "land-first",
+      "title": "第1次農地改革",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_3/"
+    },
+    {
+      "id": "land-second",
+      "title": "第2次農地改革",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/collection_5/"
+    },
+    {
+      "id": "aso",
+      "title": "麻生正藏：1946年10月5日众议院本会议发言",
+      "publisher": "政治データベース（帝国议会发言索引）",
+      "url": "https://seiji-db.jp/prewar/members/asoushouzou/statements/",
+      "year": 1946
+    },
+    {
+      "id": "labor",
+      "title": "雇用システムの生成と変貌―政策との関連―Ⅱ 戦後復興期からバブル期の雇用システム",
+      "publisher": "劳动政策研究研修机构（JILPT），资料系列199号，第35页",
+      "url": "https://www.jil.go.jp/institute/siryo/2018/documents/199-2.pdf#page=42",
+      "year": 2018
+    },
+    {
+      "id": "education-debate",
+      "title": "第2回国会 衆議院本会議 第79号（教育委员会法案报告）",
+      "publisher": "国立国会图书馆",
+      "url": "https://kokkai.ndl.go.jp/simple/txt/100205254X07919480705/8",
+      "year": 1948
+    },
+    {
+      "id": "school-history",
+      "title": "学制百年史",
+      "publisher": "文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317552.htm"
+    },
+    {
+      "id": "local-autonomy",
+      "title": "日本国憲法の誕生：地方自治",
+      "publisher": "国立国会图书馆",
+      "url": "https://www.ndl.go.jp/constitution/ronten/06ronten.html"
+    },
+    {
+      "id": "timeline",
+      "title": "再建日本の出発：年表",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/exhibition/digital/saiken/table.html"
+    },
+    {
+      "id": "ldp",
+      "title": "自由民主党立党宣言・綱領（1955年）",
+      "publisher": "自由民主党",
+      "url": "https://www.jimin.jp/aboutus/declaration/",
+      "year": 1955
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "秩序、权利与传统的重新协商"
+      },
+      "description": "1945—1956年，从选举、家督继承到农地、劳资关系、教育委员会和地方自治。",
+      "sources": [
+        "hearing",
+        "sato",
+        "questioning",
+        "sugiyama",
+        "egawa",
+        "tanabe",
+        "election",
+        "land-first",
+        "land-second",
+        "aso",
+        "labor",
+        "education-debate",
+        "school-history",
+        "local-autonomy",
+        "timeline",
+        "ldp"
+      ],
+      "figures": [
+        {
+          "block": "suffrage",
+          "asset": "women-diet"
+        },
+        {
+          "block": "suffrage",
+          "asset": "yamaguchi-electors"
+        },
+        {
+          "block": "education-authority",
+          "asset": "hiroshima-kindergarten"
+        },
+        {
+          "block": "local-government",
+          "asset": "katsuyama-election"
+        }
+      ]
+    }
+  ]
+}

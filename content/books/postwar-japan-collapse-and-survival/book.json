@@ -1,0 +1,457 @@
+{
+  "id": "postwar-japan-collapse-and-survival",
+  "title": {
+    "zh": "崩溃之后：1945—1947年的日本"
+  },
+  "description": {
+    "zh": "从战败后的街道和配给队伍出发，追踪城市、农村、归国者、工人、妇女与孩子如何在粮食危机、经济失序和旧权力瓦解中重新组织生活，并解释新宪法、农地、家族和学校改革为何得以在国家机器仍然运转的条件下推进。战后日本社会变迁系列第一篇。"
+  },
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "photo-shibuya",
+      "title": "1945年涩谷街景（Shibuya Tokyo in 1945）",
+      "publisher": "Wikimedia Commons · historical photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Shibuya_Tokyo_in_1945.jpg",
+      "year": 1945
+    },
+    {
+      "id": "showakan-market",
+      "title": "昭和馆藏：战后东京新桥黑市",
+      "publisher": "昭和馆",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90255177"
+    },
+    {
+      "id": "archives-reconstruction",
+      "title": "再建日本の出発：1947年5月日本国宪法的施行",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/exhibition/digital/saiken/shousai.html"
+    },
+    {
+      "id": "ndl-constitution-overview",
+      "title": "日本国宪法制定过程概说",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://www.ndl.go.jp/constitution/gaisetsu/00gaisetsu.html"
+    },
+    {
+      "id": "showakan-orphans",
+      "title": "战后战灾孤儿与流浪儿童写真资料",
+      "publisher": "昭和馆",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90255250"
+    },
+    {
+      "id": "showakan-ration",
+      "title": "战后粮食配给队伍的历史照片",
+      "publisher": "昭和馆",
+      "url": "https://search.showakan.go.jp/search/photo/detail.php?id=90015649"
+    },
+    {
+      "id": "archives-food-crisis",
+      "title": "食糧危機の実情と問題の重点（1946年5月9日）",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/exhibition/digital/saiken/shousai/3_52_53.html?num=52",
+      "year": 1946
+    },
+    {
+      "id": "photo-shinbashi",
+      "title": "Black market in Shinbashi（1946）",
+      "publisher": "Wikimedia Commons / U.S. Military Photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Black_market_in_Shinbashi.JPG",
+      "year": 1946
+    },
+    {
+      "id": "mof-inflation",
+      "title": "战后日本通货膨胀和金融紧急措施研究",
+      "publisher": "日本财务省",
+      "url": "https://www.mof.go.jp/pri/publication/research_paper_staff_report/staff25.pdf"
+    },
+    {
+      "id": "photo-food-mayday",
+      "title": "Mayday for food supplies in Japan（1946）",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mayday_for_food_supplies_in_Japan_01.jpg",
+      "year": 1946
+    },
+    {
+      "id": "photo-shinagawa",
+      "title": "Scene of demobilization, Shinagawa Station, 1946（林忠彦）",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Scene_of_demobilization_-_2_-_Shinagawa_Station_-_1946_-_Hayashi_Tadahiko.png",
+      "year": 1946
+    },
+    {
+      "id": "mhlw-repatriation",
+      "title": "战后日本海外人员归国统计与引揚援护政策",
+      "publisher": "日本厚生劳动省",
+      "url": "https://www.mhlw.go.jp/shingi/2007/05/s0530-11.html"
+    },
+    {
+      "id": "mhlw-maizuru",
+      "title": "舞鹤引扬纪念馆：归国历史与证言",
+      "publisher": "日本厚生劳动省",
+      "url": "https://www.mhlw.go.jp/web_magazine/feature/20250801.html"
+    },
+    {
+      "id": "ndl-timeline",
+      "title": "日本国宪法制定与战后政治详细年表",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://www.ndl.go.jp/constitution/etc/history.html"
+    },
+    {
+      "id": "photo-women-legislators",
+      "title": "First Japanese Congresswomen（1946）",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:First_Japanese_Congresswomen.jpg",
+      "year": 1946
+    },
+    {
+      "id": "photo-labor-mayday",
+      "title": "17th Labor Day in Japan（1946）",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:17th_Labor_Day_in_Japan.jpg",
+      "year": 1946
+    },
+    {
+      "id": "archives-land-reform",
+      "title": "战后日本农地改革制度与原始档案",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/learning/archive_collection_6/"
+    },
+    {
+      "id": "maff-land-statistics",
+      "title": "战后农地改革的收购面积、佃作地率与农业结构变化",
+      "publisher": "日本农林水产省",
+      "url": "https://www.maff.go.jp/j/nousin/noukei/totiriyo/tenyou_kisei/280624/pdf/05_sannkou_1.pdf"
+    },
+    {
+      "id": "ndl-constitution-effective",
+      "title": "宪法施行与相关法律制度改正",
+      "publisher": "日本国立国会图书馆",
+      "url": "https://www.ndl.go.jp/constitution/gaisetsu/05gaisetsu.html"
+    },
+    {
+      "id": "mext-education",
+      "title": "学制百年史：战后教育重建与教材调整",
+      "publisher": "日本文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317739.htm"
+    },
+    {
+      "id": "mext-junior",
+      "title": "学制百年史：新制中学的建设和设施不足",
+      "publisher": "日本文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317744.htm"
+    },
+    {
+      "id": "photo-constitution",
+      "title": "日本国宪法原件（1946年公布）",
+      "publisher": "Wikimedia Commons / Japanese official document",
+      "url": "https://commons.wikimedia.org/wiki/File:Nihon_Kenpo01.jpg",
+      "year": 1946
+    },
+    {
+      "id": "archives-labor",
+      "title": "劳动基准法制定及战后劳动制度",
+      "publisher": "日本国立公文书馆",
+      "url": "https://www.archives.go.jp/ayumi/kobetsu/s22_1947_02.html",
+      "year": 1947
+    },
+    {
+      "id": "boj-recovery",
+      "title": "战后复兴金融与倾斜生产方式",
+      "publisher": "日本银行金融研究所",
+      "url": "https://www.imes.boj.or.jp/research/abstracts/japanese/kk16-1-6.html"
+    },
+    {
+      "id": "photo-constitution-committee",
+      "title": "The Committee on Bill for Revision of the Imperial Constitution（1946）",
+      "publisher": "Wikimedia Commons / House of Representatives",
+      "url": "https://commons.wikimedia.org/wiki/File:The-Committee-on-Bill-for-Revision-of-the-Imperial-Constitution-1.jpg",
+      "year": 1946
+    },
+    {
+      "id": "photo-womens-democratic-club",
+      "title": "1946年3月18日妇人民主俱乐部成立合影（Women of Japan, Vol.1 No.4）",
+      "publisher": "Wikimedia Commons / 1946年妇女运动档案",
+      "url": "https://commons.wikimedia.org/wiki/File:Women-of-Japan-Volume-1-4.jpg",
+      "year": 1946
+    }
+  ],
+  "chapters": [
+    {
+      "id": "after-defeat",
+      "title": {
+        "zh": "战败之后的街道"
+      },
+      "description": "城市废墟、国家机器的连续性，以及普通人在1945年最初的生存选择",
+      "sources": [
+        "photo-shibuya",
+        "showakan-market",
+        "archives-reconstruction",
+        "ndl-constitution-overview",
+        "showakan-orphans"
+      ],
+      "figures": [
+        {
+          "block": "opening",
+          "asset": "tokyo-shibuya-1945"
+        }
+      ]
+    },
+    {
+      "id": "food-and-city",
+      "title": {
+        "zh": "粮食、黑市与失去购买力的货币"
+      },
+      "description": "粮食配给、城市与农村的交换、黑市、通货膨胀与1946年粮食示威",
+      "sources": [
+        "showakan-ration",
+        "archives-food-crisis",
+        "photo-shinbashi",
+        "mof-inflation",
+        "photo-food-mayday",
+        "showakan-market"
+      ],
+      "figures": [
+        {
+          "block": "ration-line",
+          "asset": "ginza-food-queue-1946"
+        },
+        {
+          "block": "the-dark-market",
+          "asset": "shinbashi-market-1946"
+        },
+        {
+          "block": "food-demonstration",
+          "asset": "food-mayday-1946"
+        }
+      ]
+    },
+    {
+      "id": "return-and-work",
+      "title": {
+        "zh": "归来者、失去的住所与重新寻找的工作"
+      },
+      "description": "数百万人复员归国，家庭重聚，战争孤儿以及职业与社会身份的重新安排",
+      "sources": [
+        "photo-shinagawa",
+        "mhlw-repatriation",
+        "mhlw-maizuru",
+        "ndl-timeline",
+        "showakan-orphans"
+      ],
+      "figures": [
+        {
+          "block": "railway-platform",
+          "asset": "shinagawa-returnees-1946"
+        }
+      ]
+    },
+    {
+      "id": "public-politics",
+      "title": {
+        "zh": "重新走上街头的人们"
+      },
+      "description": "工会、妇女选举、宪法审议和公开政治竞争，以及新自由的限度",
+      "sources": [
+        "photo-labor-mayday",
+        "photo-women-legislators",
+        "ndl-timeline",
+        "ndl-constitution-overview",
+        "photo-constitution-committee",
+        "photo-womens-democratic-club"
+      ],
+      "figures": [
+        {
+          "block": "new-voices",
+          "asset": "labor-mayday-1946"
+        },
+        {
+          "block": "women-vote",
+          "asset": "first-women-legislators-1946"
+        },
+        {
+          "block": "women-vote",
+          "asset": "womens-democratic-club-1946"
+        },
+        {
+          "block": "constitution-making",
+          "asset": "constitution-committee-1946"
+        }
+      ]
+    },
+    {
+      "id": "reforming-everyday-power",
+      "title": {
+        "zh": "法律怎样改变土地、家族与财产"
+      },
+      "description": "农地、财富、华族与家督继承：社会改革深入私人生活的过程",
+      "sources": [
+        "archives-land-reform",
+        "maff-land-statistics",
+        "ndl-constitution-effective",
+        "mof-inflation"
+      ]
+    },
+    {
+      "id": "new-school-and-culture",
+      "title": {
+        "zh": "贫困年代的新学校"
+      },
+      "description": "涂黑课本、新制中学、教师、学校供餐、儿童杂志和文化复兴",
+      "sources": [
+        "mext-education",
+        "mext-junior"
+      ]
+    },
+    {
+      "id": "on-the-threshold",
+      "title": {
+        "zh": "走向1948年的门口"
+      },
+      "description": "新宪法施行、联合内阁、煤钢生产与尚未结束的社会危机",
+      "sources": [
+        "ndl-timeline",
+        "ndl-constitution-effective",
+        "photo-constitution",
+        "boj-recovery",
+        "archives-labor",
+        "archives-reconstruction"
+      ],
+      "figures": [
+        {
+          "block": "constitution-as-paper-and-structure",
+          "asset": "constitution-original-1946"
+        }
+      ]
+    }
+  ],
+  "cover": "tokyo-shibuya-1945",
+  "assets": [
+    {
+      "id": "tokyo-shibuya-1945",
+      "file": "media/tokyo-shibuya-1945.webp",
+      "alt": {
+        "zh": "1945年东京涩谷的街道与空袭破坏后的建筑。"
+      },
+      "caption": {
+        "zh": "1945年的东京涩谷。烧毁或受损的城市空间与仍在行走的人构成战败后生活的背景。"
+      },
+      "credit": "1945年历史照片 / Wikimedia Commons · PD-Japan-oldphoto",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibuya_Tokyo_in_1945.jpg"
+    },
+    {
+      "id": "ginza-food-queue-1946",
+      "file": "media/ginza-food-queue-1946.webp",
+      "alt": {
+        "zh": "1946年东京银座的粮食配给队列。"
+      },
+      "caption": {
+        "zh": "1946年，林忠彦拍摄的银座粮食配给队列。食品短缺使等待成为城市居民生活的重要部分。"
+      },
+      "credit": "林忠彦（Hayashi Tadahiko）, 1946 / Wikimedia Commons · PD-Japan-oldphoto",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_long_line_for_food_distribution_-_Ginza,_Tokyo_1946.png"
+    },
+    {
+      "id": "shinagawa-returnees-1946",
+      "file": "media/shinagawa-returnees-1946.webp",
+      "alt": {
+        "zh": "1946年品川站复员人员和行李的场景。"
+      },
+      "caption": {
+        "zh": "1946年，林忠彦拍摄的品川站复员场景。返回本土并不意味着失去的工作和住所会立即恢复。"
+      },
+      "credit": "林忠彦（Hayashi Tadahiko）, 1946 / Wikimedia Commons · PD-Japan-oldphoto",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scene_of_demobilization_-_2_-_Shinagawa_Station_-_1946_-_Hayashi_Tadahiko.png"
+    },
+    {
+      "id": "shinbashi-market-1946",
+      "file": "media/shinbashi-market-1946.webp",
+      "alt": {
+        "zh": "1946年东京新桥站附近拥挤的战后临时市场。"
+      },
+      "caption": {
+        "zh": "1946年2月，东京新桥的战后黑市。临时交易市场与正规配给并行。"
+      },
+      "credit": "U.S. military historical photograph, 1946 / Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_market_in_Shinbashi.JPG"
+    },
+    {
+      "id": "food-mayday-1946",
+      "file": "media/food-mayday-1946.webp",
+      "alt": {
+        "zh": "1946年日本粮食示威中的大量集会群众。"
+      },
+      "caption": {
+        "zh": "1946年5月的粮食要求示威。粮食短缺已经成为公开的社会与政治议题。"
+      },
+      "credit": "1946年历史新闻照片 / Wikimedia Commons · PD-Japan-oldphoto",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayday_for_food_supplies_in_Japan_01.jpg"
+    },
+    {
+      "id": "labor-mayday-1946",
+      "file": "media/labor-mayday-1946.webp",
+      "alt": {
+        "zh": "1946年日本战后恢复的劳动节游行队伍。"
+      },
+      "caption": {
+        "zh": "1946年5月1日，日本恢复举行劳动节活动，工会与劳动组织重新走上公共空间。"
+      },
+      "credit": "1946年历史照片 / Wikimedia Commons · PD-Japan-oldphoto",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:17th_Labor_Day_in_Japan.jpg"
+    },
+    {
+      "id": "first-women-legislators-1946",
+      "file": "media/first-women-legislators-1946.webp",
+      "alt": {
+        "zh": "1946年当选日本众议院的女性议员合影。"
+      },
+      "caption": {
+        "zh": "1946年，首次有女性取得日本众议院选举资格，39名女性当选。照片记录了首批女性议员。"
+      },
+      "credit": "1946年历史照片 / Wikimedia Commons · PD-Japan-oldphoto",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Japanese_Congresswomen.jpg"
+    },
+    {
+      "id": "womens-democratic-club-1946",
+      "file": "media/womens-democratic-club-1946.webp",
+      "alt": {
+        "zh": "1946年3月18日妇人民主俱乐部成立时，女性文学家、政治和社会活动家在户外合影。"
+      },
+      "caption": {
+        "zh": "1946年3月18日，妇人民主俱乐部成立时的活动家合影。前排可见加藤静枝、宫本百合子、佐多稻子等人。照片说明出自保存影像的历史资料。"
+      },
+      "credit": "1946年妇人民主俱乐部合影 / Women of Japan, Vol.1 No.4 · Wikimedia Commons · PD-Japan-oldphoto",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women-of-Japan-Volume-1-4.jpg"
+    },
+    {
+      "id": "constitution-committee-1946",
+      "file": "media/constitution-committee-1946.webp",
+      "alt": {
+        "zh": "1946年日本帝国议会讨论宪法修正法案的委员会。"
+      },
+      "caption": {
+        "zh": "1946年帝国议会围绕宪法修正展开审议。制度改革经历具体的法案和会议程序。"
+      },
+      "credit": "1946年国会历史照片 / Wikimedia Commons · PD-Japan-oldphoto",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The-Committee-on-Bill-for-Revision-of-the-Imperial-Constitution-1.jpg"
+    },
+    {
+      "id": "constitution-original-1946",
+      "file": "media/constitution-original-1946.webp",
+      "alt": {
+        "zh": "1946年公布的《日本国宪法》原件第一页。"
+      },
+      "caption": {
+        "zh": "1946年11月3日公布的《日本国宪法》原件。宪法于1947年5月3日施行。"
+      },
+      "credit": "日本官方历史文献 / Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nihon_Kenpo01.jpg"
+    }
+  ]
+}
