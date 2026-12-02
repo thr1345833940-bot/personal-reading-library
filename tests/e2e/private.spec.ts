@@ -49,13 +49,12 @@ test('私人入口保护站点文件，两端浏览器可以合并个人状态',
   const second = await browser.newContext(options)
   try {
     const endpoint = fixture.origin + '/api/personal'
-    const epub = '/library/epub/subsea-networks-zh.epub'
-    for (const path of ['/', '/library/search.json', '/library/books/subsea-networks/light-underwater.json', epub, '/api/personal']) {
+    for (const path of ['/', '/library/search.json', '/library/books/subsea-networks/light-underwater.json', '/library/catalog.json', '/api/personal']) {
       const unauthenticated = await fetch(fixture.origin + path, { method: 'HEAD', headers: { Range: 'bytes=0-99' } })
       expect(unauthenticated.status).toBe(401)
       expect(unauthenticated.headers.get('cache-control')).toBe('private, no-store')
     }
-    expect((await fetch(fixture.origin + epub, { headers: { Authorization: authorization } })).status).toBe(200)
+    expect((await fetch(fixture.origin + '/library/catalog.json', { headers: { Authorization: authorization } })).status).toBe(200)
     expect((await fetch(fixture.origin + '/sw.js', { headers: { Authorization: authorization } })).status).toBe(404)
     const initial = await fetch(endpoint, { headers: { Authorization: authorization } })
     expect(await initial.json()).toBe(null)
