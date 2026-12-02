@@ -1,0 +1,192 @@
+{
+  "id": "itinerant-performers-china",
+  "title": {
+    "zh": "被整理过的人生：中国流动艺人与一种时代叙事"
+  },
+  "description": {
+    "zh": "从北京天桥、吴桥家族班社到国营杂技团、文化大革命与改革后的民营演出，追踪几代流动艺人的真实生活，也追问这些复杂人生为什么常被整理成高度相似的历史故事。"
+  },
+  "tags": [
+    "history",
+    "social-history",
+    "itinerant-performers",
+    "china-history"
+  ],
+  "published": "2026-12-02",
+  "cover": "beijing-acrobatics-1991",
+  "assets": [
+    {
+      "id": "beijing-acrobatics-1991",
+      "file": "media/beijing-acrobatics-1991.jpg",
+      "alt": {
+        "zh": "1991年北京一场专业杂技演出的舞台照片，演员在剧场灯光下完成集体技巧。"
+      },
+      "caption": {
+        "zh": "1991年北京的专业杂技演出。到改革开放后的剧场体系中，杂技已呈现高度舞台化、专业化的视觉语言。"
+      },
+      "credit": "Gary Lee Todd / Wikimedia Commons。CC0 1.0 公共领域奉献。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beijing_Acrobatic_Performance_(10553642935).jpg"
+    },
+    {
+      "id": "qianmen-street-1900",
+      "file": "media/qianmen-street-1900.jpg",
+      "alt": {
+        "zh": "约1900年的北京前门街，街道上有行人、人力车和车辆。"
+      },
+      "caption": {
+        "zh": "约1900年的北京前门街。照片不是天桥演出现场，但显示了旧北京街道商业与公共生活尚高度混杂的城市环境。"
+      },
+      "credit": "J. D. Zumbrun / Library of Congress。Rights Advisory: No known restrictions on publication.",
+      "sourceUrl": "https://www.loc.gov/item/2006691460/"
+    },
+    {
+      "id": "revolutionary-opera-1972",
+      "file": "media/revolutionary-opera-1972.jpg",
+      "alt": {
+        "zh": "1972年人民大会堂《红色娘子军》演出现场，舞台上演员身穿统一服装并持有红旗等政治视觉符号。"
+      },
+      "caption": {
+        "zh": "1972年尼克松访华期间人民大会堂的《红色娘子军》演出。它不是杂技史料，而用于呈现文化大革命后期公开表演空间高度政治化、标准化的文化环境。"
+      },
+      "credit": "Byron E. Schumaker, White House Photo Office / U.S. National Archives。美国联邦政府职务作品，公有领域。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Revolutionary_opera.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "zhuang-tianqiao",
+      "title": "All Things Return to Spring (wanwu guichun 万物归春): Xiangsheng as a Spatial Production of Tianqiao (1900–1966)",
+      "publisher": "UCLA eScholarship",
+      "url": "https://escholarship.org/uc/item/4r90s0d6",
+      "year": 2026
+    },
+    {
+      "id": "huang-tianqiao",
+      "title": "Spatial informality, urban regularization, and social resistance: Tianqiao as a public space for the poor, 1911–1937",
+      "publisher": "Planning Perspectives",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/02665433.2024.2373880",
+      "year": 2024
+    },
+    {
+      "id": "stellato-thesis",
+      "title": "“变天下”：一位中国古彩戏法演员——房印庭的艺术生涯与中国民间戏法的未来发展方向",
+      "publisher": "The Ohio State University",
+      "url": "https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=osu1275258757",
+      "year": 2010
+    },
+    {
+      "id": "asahi-jin",
+      "title": "中国雑技団の「生きた化石」　激動の近現代史を生き抜いた祖父",
+      "publisher": "朝日新聞GLOBE＋",
+      "url": "https://globe.asahi.com/article/13920306",
+      "year": 2020
+    },
+    {
+      "id": "jin-official",
+      "title": "金业勤：没有新中国就没有我的一切",
+      "publisher": "中国杂技家协会",
+      "url": "https://www.21caa.org.cn/zfrw/202009/t20200908_500666.html",
+      "year": 2019
+    },
+    {
+      "id": "yu-jianghu",
+      "title": "所谓“在家靠父母，出门靠朋友”",
+      "publisher": "新华网（长江网转载）",
+      "url": "https://news.cjn.cn/fyfy/200711/t518346.htm",
+      "year": 2007
+    },
+    {
+      "id": "yu-1979",
+      "title": "一段跨越30年的中非杂技情",
+      "publisher": "衡水新闻网",
+      "url": "https://www.hsrb.com.cn/detail/167627896544858.html",
+      "year": 2023
+    },
+    {
+      "id": "yu-profile",
+      "title": "于金生",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+      "url": "https://www.ihchina.cn/ccr_detail/2555.html"
+    },
+    {
+      "id": "wang-baohe",
+      "title": "王保合",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+      "url": "https://www.ihchina.cn/ccr_detail/2508.html"
+    },
+    {
+      "id": "people-wuqiao",
+      "title": "吴桥百姓最自豪的名片（艺近人和）",
+      "publisher": "人民日报",
+      "url": "https://ent.people.com.cn/n1/2024/0404/c1012-40209711.html",
+      "year": 2024
+    },
+    {
+      "id": "wang-lifang",
+      "title": "区域文化品牌塑造下民间文化艺术的传承——以吴桥杂技为例",
+      "publisher": "中国艺术科技研究所数据库",
+      "url": "https://ku.artnchina.com/page/periodical/thesis/congressThesisDetail.html?id=e222e4600c684065971fc56603b3d2a9",
+      "year": 2011
+    },
+    {
+      "id": "image-qianmen",
+      "title": "Ch'ien Men Street",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/item/2006691460/",
+      "year": 1900
+    },
+    {
+      "id": "image-revolutionary-opera",
+      "title": "Revolutionary opera.jpg",
+      "publisher": "Wikimedia Commons / U.S. National Archives",
+      "url": "https://commons.wikimedia.org/wiki/File:Revolutionary_opera.jpg",
+      "year": 1972
+    },
+    {
+      "id": "image-beijing-acrobatics",
+      "title": "Beijing Acrobatic Performance (10553642935).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Beijing_Acrobatic_Performance_(10553642935).jpg",
+      "year": 1991
+    }
+  ],
+  "chapters": [
+    {
+      "id": "lives-and-narratives",
+      "title": {
+        "zh": "江湖、单位与被整理的人生"
+      },
+      "description": "从旧天桥的撂地市场到单位化、政治运动和改革后的民营演出，观察流动艺人生活的真实变化，以及这些变化如何被后来叙述。",
+      "sources": [
+        "zhuang-tianqiao",
+        "huang-tianqiao",
+        "stellato-thesis",
+        "asahi-jin",
+        "jin-official",
+        "yu-jianghu",
+        "yu-1979",
+        "yu-profile",
+        "wang-baohe",
+        "people-wuqiao",
+        "wang-lifang",
+        "image-qianmen",
+        "image-revolutionary-opera",
+        "image-beijing-acrobatics"
+      ],
+      "figures": [
+        {
+          "block": "image-three-times",
+          "asset": "qianmen-street-1900"
+        },
+        {
+          "block": "image-three-times",
+          "asset": "revolutionary-opera-1972"
+        },
+        {
+          "block": "image-three-times",
+          "asset": "beijing-acrobatics-1991"
+        }
+      ]
+    }
+  ]
+}
