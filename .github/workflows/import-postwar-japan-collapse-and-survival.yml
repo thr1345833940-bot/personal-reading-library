@@ -22,7 +22,7 @@ jobs:
         shell: bash
         run: |
           python - <<'PY'
-          import io, json, os, time, urllib.request, urllib.parse
+          import io, json, os, time, hashlib, urllib.request, urllib.parse
           from PIL import Image, ImageOps
           photos = [
             ("tokyo-shibuya-1945.webp", "Shibuya Tokyo in 1945.jpg"),
@@ -40,15 +40,13 @@ jobs:
           os.makedirs(folder, exist_ok=True)
           headers={"User-Agent":"ShuyuHistoricalResearch/1.0 (contact: github.com/thr1345833940-bot/personal-reading-library; educational attribution)", "Accept":"application/json,image/*,*/*"}
           for filename, name in photos:
-            qs=urllib.parse.urlencode({"action":"query","format":"json","prop":"imageinfo","iiprop":"url|mime|size","titles":"File:"+name})
-            api="https://commons.wikimedia.org/w/api.php?"+qs
+            wiki=name.replace(" ","_")
+            digest=hashlib.md5(wiki.encode("utf-8")).hexdigest()
+            url="https://upload.wikimedia.org/wikipedia/commons/"+digest[0]+"/"+digest[:2]+"/"+urllib.parse.quote(wiki,safe="(),_-")
+            print("request", filename, url,flush=True)
             data=None
             for attempt in range(4):
               try:
-                with urllib.request.urlopen(urllib.request.Request(api,headers=headers),timeout=35) as r:
-                  response=json.loads(r.read())
-                page=next(iter(response["query"]["pages"].values()))
-                url=page["imageinfo"][0]["url"]
                 with urllib.request.urlopen(urllib.request.Request(url, headers={**headers, "Accept":"image/*"}),timeout=90) as r:
                   data=r.read()
                 im=Image.open(io.BytesIO(data))
@@ -57,7 +55,7 @@ jobs:
               except Exception as e:
                 print("attempt",filename,attempt+1,str(e)[:160],flush=True)
                 if attempt==3: raise
-                time.sleep(2+attempt*3)
+                time.sleep(15+attempt*25)
             im=Image.open(io.BytesIO(data))
             im=ImageOps.exif_transpose(im).convert("RGB")
             if min(im.size)<140: raise RuntimeError(f"Image too small: {filename} {im.size}")
@@ -67,6 +65,7 @@ jobs:
             size=os.path.getsize(target)
             if size<2500: raise RuntimeError(f"Empty/corrupted image {target}")
             print("OK", filename, im.size, size, "source", name,flush=True)
+            time.sleep(3)
           PY
       - name: Commit real image bytes to this staging branch
         shell: bash
