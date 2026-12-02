@@ -2,7 +2,7 @@
 
 ## 已上架文章日译补齐
 
-按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前19本已完整补齐；另在《贫困年代的新学校：战后日本儿童的教育与文化》中完成4章。累计已译59章、492个区块；尚余5本的15章、245个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
+按远端 main 的 7511f07 盘点，现有27本、78章中有24本、74章没有日文，共737个语义区块、约39.6万中文字符。目前19本已完整补齐；另在《贫困年代的新学校：战后日本儿童的教育与文化》中完成5章。累计已译45章、501个区块；尚余5本的29章、236个区块。中文继续作为母版；给每个缺译章节补建 ja.md，沿用全部稳定区块 ID。同步补齐书名、书籍简介、章节名、图片替代文本和图注中的日文；来源原文与共享来源 ID 保持不变。完成后运行区块翻译版本登记和 pnpm content:check。
 
 ### 已完成
 
@@ -32,12 +32,13 @@
 - postwar-japan-education-children/return-to-school：《从废墟重返教室》，6个区块。
 - postwar-japan-education-children/nine-year-school：《九年义务教育与一座装不下学生的学校》，7个区块。
 - postwar-japan-education-children/new-classroom：《新教室怎样讲课：社会科、自由研究与儿童自治》，10个区块。
+- postwar-japan-education-children/school-and-home：《午饭、取暖、家庭劳动：学校生活的物质条件》，9个区块。
 
-19本完整译文及当前四章的492个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。目前内容在 work/japanese-backfill 分支完成校验，工作副本与 publish 按检查点同步；main 仍为基线 7511f07，正式站点未更新。剩余译文全部完成后统一更新 main。
+19本完整译文及当前五章的501个区块，版本戳均为 current；pnpm content:check 通过（27本、78章）。目前内容在 work/japanese-backfill 分支完成校验，工作副本与 publish 按检查点同步；main 仍为基线 7511f07，正式站点未更新。剩余译文全部完成后统一更新 main。
 
-### 剩余5本、15章、245个区块
+### 剩余5本、29章、236个区块
 
-- postwar-japan-education-children（8章）
+- postwar-japan-education-children（余3章，共8章）
 - postwar-japan-food（6章）
 - postwar-japan-land-reform（7章）
 - postwar-japan-rights-revolution（6章）
