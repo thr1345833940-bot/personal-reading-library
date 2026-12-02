@@ -1,0 +1,56 @@
+name: Replace election image postwar-japan-rights-revolution
+on:
+  push:
+    branches: [staging/postwar-japan-rights-revolution]
+    paths: [.github/workflows/replace-election-postwar-japan-rights-revolution.yml]
+permissions:
+  contents: write
+jobs:
+  update-image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/postwar-japan-rights-revolution
+          persist-credentials: true
+      - name: Replace uncertain election photo with NARA US federal photograph
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import urllib.request,re,html,os
+          base='https://search.showakan.go.jp'
+          link=base+'/search/photo/detail.php?id=90099383'
+          hdr={'User-Agent':'Mozilla/5.0'}
+          req=urllib.request.Request(link,headers=hdr)
+          page=urllib.request.urlopen(req,timeout=45).read().decode('utf-8','replace')
+          vals=re.findall(r'(?:src|href|content)=["\\']([^"\\']+)["\\']',page)
+          candidates=[base+'/media_files/02/image/large/83/90099383/85065.jpg']
+          for v in vals:
+            if '90099383' in v and ('.jpg' in v or '.jpeg' in v):
+              candidates.append(urllib.request.urljoin(base,html.unescape(v)))
+          print('found candidates',candidates[:25])
+          found=None
+          for u in dict.fromkeys(candidates):
+            try:
+              d=urllib.request.urlopen(urllib.request.Request(u,headers=hdr),timeout=55).read()
+              if len(d)>9000 and d.startswith(b'\\xff\\xd8\\xff'):
+                found=(u,d);break
+              print('reject',u,len(d),d[:8])
+            except Exception as e: print('failure',u,str(e))
+          if not found: raise RuntimeError('NARA source photo not found; no replacement was made')
+          p='content/books/postwar-japan-rights-revolution/media/election-polling-1946.jpg'
+          open(p,'wb').write(found[1])
+          print('Replaced',p,'size',len(found[1]),'url',found[0])
+          PY
+      - name: Commit image and clean one-shot workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/books/postwar-japan-rights-revolution/media/election-polling-1946.jpg
+          git rm .github/workflows/replace-election-postwar-japan-rights-revolution.yml
+          git commit -m 'Replace election photo with NARA public-domain archive and remove importer'
+          git pull --rebase origin staging/postwar-japan-rights-revolution
+          git push origin HEAD:staging/postwar-japan-rights-revolution
