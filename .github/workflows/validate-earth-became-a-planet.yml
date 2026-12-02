@@ -5,7 +5,7 @@ on:
     branches:
       - staging/earth-became-a-planet
     paths:
-      - .github/workflows/validate-earth-became-a-planet.yml
+      - content/books/earth-became-a-planet/**
 
 permissions:
   contents: read

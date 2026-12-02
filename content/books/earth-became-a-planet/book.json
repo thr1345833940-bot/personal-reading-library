@@ -14,98 +14,98 @@
   "published": "2026-12-03",
   "sources": [
     {
-      "id": "source-cai-age",
+      "id": "cai-age",
       "title": "The absolute chronology and thermal processing of solids in the solar protoplanetary disk",
       "publisher": "Science",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23118187/",
       "year": 2012
     },
     {
-      "id": "source-hl-tau",
+      "id": "hl-tau",
       "title": "ALMA image of the protoplanetary disc around HL Tauri",
       "publisher": "European Southern Observatory",
       "url": "https://www.eso.org/public/images/eso1436a/",
       "year": 2014
     },
     {
-      "id": "source-allende-image",
+      "id": "allende-image",
       "title": "Allende meteorite, carbonaceous chondrite (14787764392).jpg",
       "publisher": "Wikimedia Commons；原始摄影者 James St. John",
       "url": "https://commons.wikimedia.org/wiki/File:Allende_meteorite,_carbonaceous_chondrite_(14787764392).jpg",
       "year": 2014
     },
     {
-      "id": "source-streaming-instability",
+      "id": "streaming-instability",
       "title": "Rapid planetesimal formation in turbulent circumstellar disks",
       "publisher": "Nature",
       "url": "https://doi.org/10.1038/nature06086",
       "year": 2007
     },
     {
-      "id": "source-building-terrestrial-planets",
+      "id": "building-terrestrial-planets",
       "title": "Building Terrestrial Planets",
       "publisher": "Annual Review of Earth and Planetary Sciences",
       "url": "https://doi.org/10.1146/annurev-earth-042711-105319",
       "year": 2014
     },
     {
-      "id": "source-earth-accretion",
+      "id": "earth-accretion",
       "title": "Accretion of the Earth—Missing Components?",
       "publisher": "Space Science Reviews",
       "url": "https://doi.org/10.1007/s11214-020-00649-y",
       "year": 2020
     },
     {
-      "id": "source-stochastic-accretion",
+      "id": "stochastic-accretion",
       "title": "Stochastic accretion of the Earth",
       "publisher": "Nature Astronomy",
       "url": "https://doi.org/10.1038/s41550-022-01702-2",
       "year": 2022
     },
     {
-      "id": "source-hfw-early",
+      "id": "hfw-early",
       "title": "Rapid accretion and early core formation on asteroids and the terrestrial planets from Hf–W chronometry",
       "publisher": "Nature",
       "url": "https://doi.org/10.1038/nature00982",
       "year": 2002
     },
     {
-      "id": "source-hfw-review",
+      "id": "hfw-review",
       "title": "Hf–W chronology of the accretion and early evolution of asteroids and terrestrial planets",
       "publisher": "Geochimica et Cosmochimica Acta",
       "url": "https://doi.org/10.1016/j.gca.2008.11.047",
       "year": 2009
     },
     {
-      "id": "source-earth-growth-timescale",
+      "id": "earth-growth-timescale",
       "title": "Broad bounds on Earth’s accretion and core formation constrained by geochemical models",
       "publisher": "Nature Geoscience",
       "url": "https://doi.org/10.1038/ngeo872",
       "year": 2010
     },
     {
-      "id": "source-moon-impact",
+      "id": "moon-impact",
       "title": "Origin of the Moon in a giant impact near the end of the Earth's formation",
       "publisher": "Nature",
       "url": "https://doi.org/10.1038/35089010",
       "year": 2001
     },
     {
-      "id": "source-moon-impact-review",
+      "id": "moon-impact-review",
       "title": "Lunar-forming impacts: processes and alternatives",
       "publisher": "Philosophical Transactions of the Royal Society A",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25114302/",
       "year": 2014
     },
     {
-      "id": "source-moon-oxygen",
+      "id": "moon-oxygen",
       "title": "Oxygen isotopic evidence for vigorous mixing during the Moon-forming giant impact",
       "publisher": "Science",
       "url": "https://doi.org/10.1126/science.aad0525",
       "year": 2016
     },
     {
-      "id": "source-lunar-sample",
+      "id": "lunar-sample",
       "title": "Apollo 16 Lunar Samples",
       "publisher": "Lunar and Planetary Institute",
       "url": "https://www.lpi.usra.edu/lunar/missions/apollo/apollo_16/samples/"
@@ -119,20 +119,20 @@
       },
       "description": "从太阳星云中的固体颗粒到地月系统，追踪行星增生、内部金属分异和月球起源模型。",
       "sources": [
-        "source-cai-age",
-        "source-hl-tau",
-        "source-allende-image",
-        "source-streaming-instability",
-        "source-building-terrestrial-planets",
-        "source-earth-accretion",
-        "source-stochastic-accretion",
-        "source-hfw-early",
-        "source-hfw-review",
-        "source-earth-growth-timescale",
-        "source-moon-impact",
-        "source-moon-impact-review",
-        "source-moon-oxygen",
-        "source-lunar-sample"
+        "cai-age",
+        "hl-tau",
+        "allende-image",
+        "streaming-instability",
+        "building-terrestrial-planets",
+        "earth-accretion",
+        "stochastic-accretion",
+        "hfw-early",
+        "hfw-review",
+        "earth-growth-timescale",
+        "moon-impact",
+        "moon-impact-review",
+        "moon-oxygen",
+        "lunar-sample"
       ],
       "figures": [
         {
