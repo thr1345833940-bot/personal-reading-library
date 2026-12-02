@@ -1,0 +1,66 @@
+name: Import Dreyfus archival images (temporary)
+on:
+  push:
+    branches:
+      - staging/dreyfus-affair-republican-left
+    paths:
+      - .github/workflows/import-dreyfus-affair-republican-left.yml
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/dreyfus-affair-republican-left
+      - name: Download and verify archival images
+        run: |
+          set -euo pipefail
+          dest=content/books/dreyfus-affair-republican-left/media
+          mkdir -p "$dest"
+          curl --fail --location --retry 3 --max-time 90 -A 'ShuyuReadingLibrary/1.0 (public domain historical images)' 'https://upload.wikimedia.org/wikipedia/commons/7/7d/Alfred_Dreyfus_%281859-1935%29_-_photo_originale.jpg' -o "$dest/portrait.jpg"
+          curl --fail --location --retry 3 --max-time 90 -A 'ShuyuReadingLibrary/1.0 (public domain historical images)' 'https://upload.wikimedia.org/wikipedia/commons/5/52/Degradation_alfred_dreyfus.jpg' -o "$dest/degradation.jpg"
+          curl --fail --location --retry 3 --max-time 90 -A 'ShuyuReadingLibrary/1.0 (public domain historical images)' 'https://upload.wikimedia.org/wikipedia/commons/4/49/J%E2%80%99accuse.jpg' -o "$dest/jaccuse.jpg"
+          curl --fail --location --retry 3 --max-time 90 -A 'ShuyuReadingLibrary/1.0 (public domain historical images)' 'https://upload.wikimedia.org/wikipedia/commons/2/2c/Alfred_Dreyfus_Rennes_Trial_opening_session_1899-08-07.jpg' -o "$dest/rennes.jpg"
+          python -m pip install Pillow
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import json, re
+          root=Path('content/books/dreyfus-affair-republican-left')
+          book=json.loads((root/'book.json').read_text())
+          chapter=book['chapters'][0]
+          md=(root/'chapters/main/zh.md').read_text()
+          blocks=re.findall(r'^<!-- block: ([a-z0-9-]+) -->$',md,re.M)
+          assert len(blocks)==len(set(blocks))
+          ids={a['id'] for a in book['assets']}
+          assert book['cover'] in ids
+          assert all(f['asset'] in ids and f['block'] in blocks for f in chapter['figures'])
+          tags={t['id'] for t in json.loads(Path('content/tags.json').read_text())}
+          assert set(book['tags'])<=tags
+          assert set(re.findall(r'#source-([a-z0-9-]+)',md))<=set(chapter['sources'])
+          for asset in book['assets']:
+              f=root/asset['file']
+              assert f.stat().st_size>1000
+              with Image.open(f) as im:
+                  assert im.format=='JPEG'
+                  im.verify()
+              with Image.open(f) as im:
+                  im=im.convert('RGB')
+                  im.thumbnail((2200,2200))
+                  im.save(f,quality=91,optimize=True)
+              with Image.open(f) as im:
+                  print(f, im.size, f.stat().st_size)
+                  im.verify()
+          assert len(list((root/'media').glob('*.jpg')))==len(book['assets'])==4
+          PY
+      - name: Commit actual images and remove temporary workflow
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/books/dreyfus-affair-republican-left/media
+          git rm .github/workflows/import-dreyfus-affair-republican-left.yml
+          git commit -m 'Add verified Dreyfus archival images and remove import workflow'
+          git push origin HEAD:refs/heads/staging/dreyfus-affair-republican-left
