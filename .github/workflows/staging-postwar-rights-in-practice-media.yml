@@ -1,0 +1,77 @@
+name: Temporary media import - postwar-rights-in-practice
+on:
+  push:
+    branches:
+      - staging/postwar-rights-in-practice
+    paths:
+      - .github/workflows/staging-postwar-rights-in-practice-media.yml
+permissions:
+  contents: write
+jobs:
+  import-media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    if: github.ref == 'refs/heads/staging/postwar-rights-in-practice'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Install image validator
+        run: python3 -m pip install --quiet pillow
+      - name: Import original historical photos and document scan
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import pathlib, urllib.parse, urllib.request, hashlib, time, io
+          from PIL import Image, ImageOps
+          root = pathlib.Path("content/books/postwar-rights-in-practice/media")
+          root.mkdir(parents=True, exist_ok=True)
+          items = [
+            ("first-congresswomen.webp", "First_Japanese_Congresswomen.jpg", None),
+            ("women-voters-league.webp", "The-League-of-Women-Voters-of-Japan-1.jpg", None),
+            ("women-democracy-club.webp", "Women-of-Japan-Volume-1-4.jpg", None),
+            ("food-mayday-1946.webp", "Mayday_for_food_supplies_in_Japan_01.jpg", None),
+            ("labor-mayday-1946.webp", "17th_Labor_Day_in_Japan.jpg", None),
+            ("toho-dispute-1948.webp", "Toho_Labor_dispute_01.jpg", None),
+            ("girls-school.webp", "Tokyo-Jogakkan-Middle-School-and-High-School-2.jpg", None),
+            ("university-students-1949.webp", "Bankara_students_in_1949.jpg", None),
+            ("land-reform-leaflet-1947.webp", None, "https://www.archives.go.jp/learning/archive_collection_6/collection_6/img/pic_2_2.jpg"),
+          ]
+          for outname, file_title, supplied_url in items:
+            if supplied_url:
+              url = supplied_url
+            else:
+              url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(file_title, safe="")
+            response = None
+            for attempt in range(4):
+              try:
+                req=urllib.request.Request(url,headers={"User-Agent":"Shuyu-Historical-Book-Media/1.0 (GitHub repository personal-reading-library; educational archive import)","Accept":"image/avif,image/webp,image/apng,image/*,*/*;q=0.8"})
+                with urllib.request.urlopen(req,timeout=45) as f:
+                  response=f.read(20000000)
+                break
+              except Exception as ex:
+                print(outname, "attempt",attempt+1,str(ex),flush=True)
+                if attempt==3:
+                  raise
+                time.sleep((attempt+1)*3)
+            with Image.open(io.BytesIO(response)) as im:
+              im.verify()
+            with Image.open(io.BytesIO(response)) as im:
+              im=ImageOps.exif_transpose(im).convert("RGB")
+              im.thumbnail((1800,1800))
+              path=root/outname
+              im.save(path,"WEBP",quality=87,method=6)
+              print(str(path),im.size,path.stat().st_size,hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+              if path.stat().st_size<3000: raise RuntimeError("suspiciously small image: "+str(path))
+          assert len(list(root.glob("*.webp"))) == len(items)
+          PY
+      - name: Commit verified real media and remove temporary importer
+        shell: bash
+        run: |
+          set -euxo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/postwar-rights-in-practice/media/
+          git rm .github/workflows/staging-postwar-rights-in-practice-media.yml
+          git commit -m "Import verified archival media for postwar-rights-in-practice"
+          git push origin HEAD:refs/heads/staging/postwar-rights-in-practice
