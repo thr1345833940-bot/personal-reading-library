@@ -24,7 +24,7 @@ jobs:
           hdr={'User-Agent':'Mozilla/5.0'}
           req=urllib.request.Request(link,headers=hdr)
           page=urllib.request.urlopen(req,timeout=45).read().decode('utf-8','replace')
-          vals=re.findall(r'(?:src|href|content)=["\\']([^"\\']+)["\\']',page)
+          vals=re.findall(r'(?:src|href|content)="([^"]+)"',page)
           candidates=[base+'/media_files/02/image/large/83/90099383/85065.jpg']
           for v in vals:
             if '90099383' in v and ('.jpg' in v or '.jpeg' in v):
@@ -34,7 +34,7 @@ jobs:
           for u in dict.fromkeys(candidates):
             try:
               d=urllib.request.urlopen(urllib.request.Request(u,headers=hdr),timeout=55).read()
-              if len(d)>9000 and d.startswith(b'\\xff\\xd8\\xff'):
+              if len(d)>9000 and d.startswith(bytes.fromhex('ffd8ff')):
                 found=(u,d);break
               print('reject',u,len(d),d[:8])
             except Exception as e: print('failure',u,str(e))
