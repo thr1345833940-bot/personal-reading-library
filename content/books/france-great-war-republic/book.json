@@ -1,0 +1,364 @@
+{
+  "id": "france-great-war-republic",
+  "title": {
+    "zh": "祖国、阶级与牺牲：第一次世界大战怎样改变法国"
+  },
+  "description": {
+    "zh": "从1914年的神圣联合、战时工人与士兵的抗争，到退伍军人、国家赔偿和战间期和平主义，追踪法国共和国与民族共同体的相互改造。"
+  },
+  "tags": [
+    "history",
+    "social-history",
+    "institutions"
+  ],
+  "series": "革命之后的法国：共和国如何成为一种社会秩序",
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "jaures",
+      "title": "Jean Jaurès et la paix (1909–1914)",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/jean-jaures-et-la-paix"
+    },
+    {
+      "id": "new-army",
+      "title": "Jaurès, penseur militaire",
+      "publisher": "法国国防部 · Chemins de mémoire",
+      "url": "https://www.cheminsdememoire.gouv.fr/fr/revue/jaures-penseur-militaire"
+    },
+    {
+      "id": "syndicalists",
+      "title": "The European Syndicalists and War, 1914–1918",
+      "publisher": "Contemporary European History",
+      "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/abs/european-syndicalists-and-war-19141918/7D7C4B95D7D4D8FAF49AB0D2FED464FE",
+      "year": 2001
+    },
+    {
+      "id": "union",
+      "title": "4 août 1914 : la naissance de l'Union sacrée",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/1914-1918/l-exposition-du-centenaire/le-parlement-s-ajourne-1914/4-aout-1914-la-naissance-de-l-union-sacree"
+    },
+    {
+      "id": "parliament",
+      "title": "4 août 1914 — La Chambre des députés et le Sénat confient la conduite de la guerre au Gouvernement",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-chambre-des-deputes-et-le-senat-confient-la-conduite-de-la-guerre-au-gouvernement"
+    },
+    {
+      "id": "parliament-history",
+      "title": "La Chambre des députés pendant la première guerre mondiale",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-chambre-des-deputes-pendant-la-premiere-guerre-mondiale"
+    },
+    {
+      "id": "labour-law",
+      "title": "Rapport n° 107 : dialogue social et continuité du service public",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/13/rapports/r0107.asp",
+      "year": 2007
+    },
+    {
+      "id": "munitionnettes",
+      "title": "Les munitionnettes, ouvrières de la Grande Guerre",
+      "publisher": "法国国防部 · Chemins de mémoire",
+      "url": "https://www.cheminsdememoire.gouv.fr/fr/les-munitionnettes-ouvrieres-de-la-grande-guerre"
+    },
+    {
+      "id": "midinettes-bnf",
+      "title": "Grève des midinettes, meeting des modistes",
+      "publisher": "法国国家图书馆",
+      "url": "https://www.bnf.fr/fr/mediatheque/greve-des-midinettes-meeting-des-modistes"
+    },
+    {
+      "id": "midinettes",
+      "title": "“They are nothing but birdbrains!”: The Midinette on Strike, 1901–1919",
+      "publisher": "Oxford University Press",
+      "url": "https://academic.oup.com/book/32282/chapter-abstract/268494545"
+    },
+    {
+      "id": "industrial-unrest",
+      "title": "Industrial unrest in France 1917–1918, the Loire and the Isère",
+      "publisher": "French History, 35(4)",
+      "url": "https://doi.org/10.1093/fh/crab045",
+      "year": 2021
+    },
+    {
+      "id": "labour",
+      "title": "Pierre Chancerel: Labour (France)",
+      "publisher": "1914–1918-online: International Encyclopedia of the First World War",
+      "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959589/pdf/1914-1918-Online-labour_france-2015-05-19.pdf",
+      "year": 2015
+    },
+    {
+      "id": "smith",
+      "title": "Leonard V. Smith: Between Mutiny and Obedience: The Case of the French Fifth Infantry Division during World War I",
+      "publisher": "Princeton University Press",
+      "url": "https://press.princeton.edu/books/hardcover/9780691631370/between-mutiny-and-obedience"
+    },
+    {
+      "id": "barthas",
+      "title": "Louis Barthas: Eyewitness to the French Army Mutinies, May–June 1917",
+      "publisher": "Yale University Press",
+      "url": "https://yalebooks.yale.edu/2017/05/01/louis-barthas-eyewitness-to-the-french-army-mutinies-may-june-1917/",
+      "year": 2017
+    },
+    {
+      "id": "army-statistics",
+      "title": "Elizabeth Greenhalgh: The French Army and the First World War, Preface",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/french-army-and-the-first-world-war/preface/0846DC6B84410649C091974C87A25D27",
+      "year": 2014
+    },
+    {
+      "id": "pupilles",
+      "title": "Offices en charge des anciens combattants et victimes de guerre : pupilles de la nation (1918–1948)",
+      "publisher": "FranceArchives",
+      "url": "https://francearchives.gouv.fr/fr/findingaid/9591f93d54247a0efd5e5e56ae7d48deade92abb"
+    },
+    {
+      "id": "welfare",
+      "title": "Post-war Welfare Policies",
+      "publisher": "1914–1918-online",
+      "url": "https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-post-war_welfare_policies-2017-03-21-V1.1.pdf",
+      "year": 2017
+    },
+    {
+      "id": "eight-hours",
+      "title": "Rapport d'enquête n° 2436 : réduction progressive du temps de travail",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/14/rap-enq/r2436.asp",
+      "year": 2014
+    },
+    {
+      "id": "prost",
+      "title": "Antoine Prost：Les anciens combattants et la société française (1914–1939)",
+      "publisher": "法国国家科研中心 · 社会史研究中心",
+      "url": "https://histoire-sociale.cnrs.fr/les-anciens-combattants/"
+    },
+    {
+      "id": "veterans-debate",
+      "title": "The French Veterans and the Republic: The Union nationale des combattants and the Union fédérale, 1934–1938",
+      "publisher": "European History Quarterly",
+      "url": "https://journals.sagepub.com/doi/10.1177/0265691411428032",
+      "year": 2012
+    },
+    {
+      "id": "armistice",
+      "title": "Feeling Political on Armistice Day: Institutional Struggles in Interwar France",
+      "publisher": "Palgrave Macmillan",
+      "url": "https://doi.org/10.1007/978-3-030-89858-8_7",
+      "year": 2022
+    },
+    {
+      "id": "ruhr",
+      "title": "Ruhr Occupation",
+      "publisher": "1914–1918-online",
+      "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/958871/pdf/1914-1918-Online-ruhr_occupation-2016-10-14.pdf",
+      "year": 2016
+    },
+    {
+      "id": "interwar",
+      "title": "1918–1945 : De l'entre-deux-guerres à l'effondrement de la IIIe République",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/juniors/histoire/1918-1945-de-l-entre-deux-guerres-a-l-effondrement-de-la-iiie-republique"
+    },
+    {
+      "id": "guesde",
+      "title": "Jules Bazile dit Guesde — Base des députés français",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/3638?legislature=35"
+    },
+    {
+      "id": "becker",
+      "title": "Jean-Jacques Becker: 1914 : comment les Français sont entrés dans la guerre",
+      "publisher": "Presses de Sciences Po",
+      "url": "https://www.pressesdesciencespo.fr/fr/book/?GCOI=27246100514760",
+      "year": 1977
+    },
+    {
+      "id": "carnet-b",
+      "title": "De l’utilisation du carnet B",
+      "publisher": "加来海峡省档案馆",
+      "url": "https://www.archivespasdecalais.fr/Decouvrir/Chroniques-de-la-Grande-Guerre/Histoires-de-la-Grande-Guerre/De-l-utilisation-du-carnet-B"
+    },
+    {
+      "id": "southern-identities",
+      "title": "Au Nom de la Patrie: Southern Identities and Patriotic Mobilisation in First World War France",
+      "publisher": "The English Historical Review",
+      "url": "https://doi.org/10.1093/ehr/cead103",
+      "year": 2023
+    },
+    {
+      "id": "postwar",
+      "title": "Victor Demiaux: Post-war Societies (France)",
+      "publisher": "1914–1918-online",
+      "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/966389/pdf/1914-1918-Online-post-war_societies_france-2015-01-22.pdf",
+      "year": 2015
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "共和国与民族共同体的压力测试"
+      },
+      "description": "1914—1920年代，法国如何在总体战中重新理解国家、阶级、义务与社会权利。",
+      "sources": [
+        "jaures",
+        "new-army",
+        "syndicalists",
+        "union",
+        "parliament",
+        "parliament-history",
+        "labour-law",
+        "munitionnettes",
+        "midinettes-bnf",
+        "midinettes",
+        "industrial-unrest",
+        "labour",
+        "smith",
+        "barthas",
+        "army-statistics",
+        "pupilles",
+        "welfare",
+        "eight-hours",
+        "prost",
+        "veterans-debate",
+        "armistice",
+        "ruhr",
+        "interwar",
+        "guesde",
+        "becker",
+        "carnet-b",
+        "southern-identities",
+        "postwar"
+      ],
+      "figures": [
+        {
+          "block": "opening",
+          "asset": "departure"
+        },
+        {
+          "block": "jaures",
+          "asset": "jaures-rally"
+        },
+        {
+          "block": "mobilization",
+          "asset": "mobilization-order"
+        },
+        {
+          "block": "women",
+          "asset": "women-workers"
+        },
+        {
+          "block": "strikes",
+          "asset": "midinettes"
+        },
+        {
+          "block": "colonial",
+          "asset": "colonial-soldiers"
+        },
+        {
+          "block": "compensation",
+          "asset": "wounded-veteran"
+        },
+        {
+          "block": "memorials",
+          "asset": "memorial"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "departure",
+      "file": "media/departure.webp",
+      "alt": {
+        "zh": "巴黎东站外的动员人群"
+      },
+      "caption": {
+        "zh": "1914年8月3日，动员期间的巴黎东站。新闻照片记录公共场所中的战争动员，但人群表情并不能直接证明全体法国人热衷战争。"
+      },
+      "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mobilisation_08-1914.jpg"
+    },
+    {
+      "id": "jaures-rally",
+      "file": "media/jaures-rally.webp",
+      "alt": {
+        "zh": "饶勒斯在群众集会中演说"
+      },
+      "caption": {
+        "zh": "1913年5月25日，饶勒斯在普雷圣热尔韦参加反对三年兵役法的示威集会。"
+      },
+      "credit": "Maurice-Louis Branger，1913，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Jean_Jaur%C3%A8s_1913.png"
+    },
+    {
+      "id": "mobilization-order",
+      "file": "media/mobilization-order.webp",
+      "alt": {
+        "zh": "巴黎街头张贴的总动员公告"
+      },
+      "caption": {
+        "zh": "1914年8月，巴黎第八区市政机关在皇家街张贴的动员公告。国家动员通过地方行政机构进入日常生活。"
+      },
+      "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Affiche_de_la_mobilisation_1914.jpg"
+    },
+    {
+      "id": "women-workers",
+      "file": "media/women-workers.webp",
+      "alt": {
+        "zh": "法国军需工厂内的女性工人"
+      },
+      "caption": {
+        "zh": "1917年4月《国家地理》刊载的法国军需女工照片。总体战扩大了女性在工业劳动中的可见性，却没有使她们立即取得政治平等。"
+      },
+      "credit": "American Press Association／National Geographic，1917年4月，第326页，美国公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ammunition_Factory_NGM-v31-p326.jpg"
+    },
+    {
+      "id": "midinettes",
+      "file": "media/midinettes.webp",
+      "alt": {
+        "zh": "1917年巴黎服装女工罢工场面"
+      },
+      "caption": {
+        "zh": "1917年5月18日，巴黎服装女工罢工。战时生活成本和劳动条件推动了妇女自主行动。"
+      },
+      "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%2818%29_mai_1917_%28Paris%29%2C_gr%C3%A8ve_des_midinettes_%28couturi%C3%A8res%29_-_btv1b530031175.jpg"
+    },
+    {
+      "id": "colonial-soldiers",
+      "file": "media/colonial-soldiers.webp",
+      "alt": {
+        "zh": "出现在巴黎街头的塞内加尔步兵"
+      },
+      "caption": {
+        "zh": "1916年6月，巴黎林荫大道上的塞内加尔步兵。法国战争动员超出本土公民范围。"
+      },
+      "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:S%C3%A9n%C3%A9galais_sur_les_boulevards_-_btv1b6946549s.jpg"
+    },
+    {
+      "id": "wounded-veteran",
+      "file": "media/wounded-veteran.webp",
+      "alt": {
+        "zh": "香榭丽舍大街上出售纪念标志的伤残军人"
+      },
+      "caption": {
+        "zh": "1919年7月14日胜利庆典期间，一名战争伤残者出售纪念标志。国家荣耀与退伍军人的谋生问题在同一场景中并存。"
+      },
+      "credit": "Maurice Grosclaude／ECPAD，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_mutil%C3%A9_de_guerre_14_juillet_1919.jpg"
+    },
+    {
+      "id": "memorial",
+      "file": "media/memorial.webp",
+      "alt": {
+        "zh": "敦刻尔克阵亡者纪念碑揭幕仪式"
+      },
+      "caption": {
+        "zh": "1923年4月15日，敦刻尔克举行阵亡者纪念碑揭幕仪式。地方纪念将战争损失转化为公共记忆。"
+      },
+      "credit": "Agence Rol／法国国家图书馆，公版 · Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dunkerque%2C_15-4-23%2C_inauguration_du_monument_aux_morts_-_btv1b53103011c.jpg"
+    }
+  ],
+  "cover": "departure"
+}

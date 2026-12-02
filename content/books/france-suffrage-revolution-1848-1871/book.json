@@ -1,0 +1,236 @@
+{
+  "id": "france-suffrage-revolution-1848-1871",
+  "title": {
+    "zh": "普选如何改变革命——从二月革命到巴黎公社（1848—1871）"
+  },
+  "description": {
+    "zh": "从1848年突然扩大的选民社会出发，追踪第二共和国、波拿巴帝国与巴黎公社之间的政治学习、社会组织和合法性冲突，考察法国革命的行动逻辑如何被全国普选重新塑造。"
+  },
+  "series": "革命之后的法国：共和国如何成为一种社会秩序",
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "published": "2026-12-02",
+  "cover": "suffrage-print",
+  "assets": [
+    {
+      "id": "suffrage-print",
+      "file": "media/suffrage-print.jpg",
+      "alt": {
+        "zh": "纪念1848年男性普选的彩色石版画"
+      },
+      "caption": {
+        "zh": "约1850年弗雷德里克·索里厄纪念1848年普选及勒德律-罗兰的作品。它表现的是政治理想，不是投票现场的写实记录。"
+      },
+      "credit": "卡纳瓦莱博物馆；Wikimedia Commons，公版；https://commons.wikimedia.org/wiki/File:Suffrage_universel_1848.jpg"
+    },
+    {
+      "id": "coup-poster",
+      "file": "media/coup-poster.jpg",
+      "alt": {
+        "zh": "1851年12月2日总统告人民书的印刷公告"
+      },
+      "caption": {
+        "zh": "政变当天的告人民书。解散议会与恢复普选同时成为总统直接诉诸人民的政治工具。"
+      },
+      "credit": "路易·拿破仑·波拿巴；卡纳瓦莱博物馆；Wikimedia Commons，公版；https://commons.wikimedia.org/wiki/File:Appel_au_peuple_-_2_December_1851_proclamation.jpg"
+    },
+    {
+      "id": "emperor",
+      "file": "media/emperor.jpg",
+      "alt": {
+        "zh": "身着礼服的拿破仑三世官方肖像"
+      },
+      "caption": {
+        "zh": "温特哈尔特所绘拿破仑三世肖像。帝国以君主礼仪表现自身，同时继续使用男性普选。"
+      },
+      "credit": "弗朗茨·克萨韦尔·温特哈尔特；Wikimedia Commons，公版；https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_Napoleon_III.jpg"
+    },
+    {
+      "id": "commune-election",
+      "file": "media/commune-election.jpg",
+      "alt": {
+        "zh": "1871年巴黎市政厅广场宣布公社选举结果的版画"
+      },
+      "caption": {
+        "zh": "奥古斯特·拉米为《世界画报》1871年4月8日号创作的版画，表现3月28日宣布选举结果的集会。"
+      },
+      "credit": "Auguste Lamy；Le Monde illustré；Wikimedia Commons，公版；https://commons.wikimedia.org/wiki/File:Commune_de_Paris_r%C3%A9sultats_des_%C3%A9lection_28_mars_1871.jpg"
+    },
+    {
+      "id": "commune-proclamation",
+      "file": "media/commune-proclamation.jpg",
+      "alt": {
+        "zh": "巴黎公社1871年3月29日公告"
+      },
+      "caption": {
+        "zh": "公社成立之初发布的政治与社会纲领公告。公告是关于公社自我理解的一手材料，而非其全部实际成果。"
+      },
+      "credit": "巴黎公社；Wikimedia Commons，公版；https://commons.wikimedia.org/wiki/File:Commune_de_Paris_Proclamation_du_29_mars_1871.jpg"
+    },
+    {
+      "id": "rue-de-la-paix",
+      "file": "media/rue-de-la-paix.jpg",
+      "alt": {
+        "zh": "1871年和平街街垒的蛋白相纸照片"
+      },
+      "caption": {
+        "zh": "1871年巴黎公社时期和平街的街垒，卡纳瓦莱博物馆藏 PH58963，归于布鲁诺·布拉克艾名下。"
+      },
+      "credit": "Paris Musées / Musée Carnavalet，CC0 1.0；Wikimedia Commons；https://commons.wikimedia.org/wiki/File:La_Commune_de_Paris_barricade%2C_rue_de_la_Paix%2C_2%C3%A8me_arrondissement%2C_Paris%2C_PH58963.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "suffrage",
+      "title": "1848年普选与第二共和国",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1848-la-deuxieme-republique-met-en-place-le-suffrage-universel-masculin"
+    },
+    {
+      "id": "constitution",
+      "title": "第二共和国宪法与选举",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1848-la-deuxieme-republique-met-en-place-le-suffrage-universel-masculin/la-constitution-de-la-iieme-republique-consacre-le-suffrage-universel-masculin"
+    },
+    {
+      "id": "tocqueville",
+      "title": "托克维尔《回忆录》（1893年版）",
+      "publisher": "Calmann Lévy；Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Souvenirs_(Tocqueville)/Texte_entier"
+    },
+    {
+      "id": "mcphee",
+      "title": "Peter McPhee, The Politics of Rural Life: Political Mobilization in the French Countryside 1846–1852",
+      "publisher": "Oxford University Press",
+      "url": "https://academic.oup.com/book/4024"
+    },
+    {
+      "id": "crook",
+      "title": "Malcolm Crook, How the French Learned to Vote: A History of Electoral Practice in France",
+      "publisher": "Oxford University Press",
+      "url": "https://academic.oup.com/book/39526"
+    },
+    {
+      "id": "coup",
+      "title": "1851年12月2日政变",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-republique/coup-d-etat-de-louis-napoleon-bonaparte"
+    },
+    {
+      "id": "empire",
+      "title": "第二帝国议会制度",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/second-empire"
+    },
+    {
+      "id": "plebiscite",
+      "title": "公民投票与民主的困难起步",
+      "publisher": "Fondation Napoléon",
+      "url": "https://www.napoleon.org/enseignants/documents/les-plebiscites-la-difficile-entree-dans-la-democratie-cours"
+    },
+    {
+      "id": "labor",
+      "title": "从执政府到第二帝国的法国劳动法沿革",
+      "publisher": "Fondation Napoléon",
+      "url": "https://www.napoleon.org/histoire-des-2-empires/chronologies/chronologie-commentee-quelques-elements-sur-le-droit-du-travail-en-france-du-consulat-au-second-empire/"
+    },
+    {
+      "id": "workers",
+      "title": "1852—1864年检察机关报告中的法国工人运动",
+      "publisher": "International Review of Social History",
+      "url": "https://www.cambridge.org/core/journals/international-review-for-social-history/article/abs/le-mouvement-ouvrier-en-france-pendant-les-annees-18521864-dapres-les-rapports-politiques-des-procureurs-generaux-documents-inedits/5053B77813475D067DFE711FA4EC5960"
+    },
+    {
+      "id": "siege",
+      "title": "巴黎围城",
+      "publisher": "巴黎市档案馆",
+      "url": "https://archives.paris.fr/offre-culturelle/expositions-virtuelles/la-guerre-franco-prussienne-de-1870-1871/le-siege-de-paris"
+    },
+    {
+      "id": "commune",
+      "title": "巴黎公社",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-commune-de-paris"
+    },
+    {
+      "id": "communal",
+      "title": "公社革命档案",
+      "publisher": "巴黎市档案馆",
+      "url": "https://archives.paris.fr/offre-pedagogique/ressources-pedagogiques/la-commune-de-paris/la-revolution-communale"
+    },
+    {
+      "id": "paris",
+      "title": "公社150周年：起源",
+      "publisher": "巴黎市政府",
+      "url": "https://www.paris.fr/pages/les-150-ans-de-la-commune-l-origine-1-5-16961"
+    },
+    {
+      "id": "tombs",
+      "title": "Robert Tombs, Paris and the Rural Hordes: an Exploration of Myth and Reality in the French Civil War of 1871",
+      "publisher": "The Historical Journal",
+      "url": "https://www.cambridge.org/core/journals/historical-journal/article/abs/paris-and-the-rural-hordes-an-exploration-of-myth-and-reality-in-the-french-civil-war-of-1871/CFFFC41CC8D39700C9180559694B320E"
+    },
+    {
+      "id": "archives",
+      "title": "巴黎公社档案专题",
+      "publisher": "巴黎市档案馆",
+      "url": "https://archives.paris.fr/offre-pedagogique/ressources-pedagogiques/la-commune-de-paris"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "从街垒到选票，从选票到公社"
+      },
+      "description": "二十三年间，法国革命的主权基础、组织条件与社会边界如何改变。",
+      "sources": [
+        "suffrage",
+        "constitution",
+        "tocqueville",
+        "mcphee",
+        "crook",
+        "coup",
+        "empire",
+        "plebiscite",
+        "labor",
+        "workers",
+        "siege",
+        "commune",
+        "communal",
+        "paris",
+        "tombs",
+        "archives"
+      ],
+      "figures": [
+        {
+          "asset": "suffrage-print",
+          "block": "opening"
+        },
+        {
+          "asset": "coup-poster",
+          "block": "coup"
+        },
+        {
+          "asset": "emperor",
+          "block": "official-candidates"
+        },
+        {
+          "asset": "commune-election",
+          "block": "two-mandates"
+        },
+        {
+          "asset": "commune-proclamation",
+          "block": "governing"
+        },
+        {
+          "asset": "rue-de-la-paix",
+          "block": "defeat"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "id": "france-popular-front-1920-1938",
+  "title": {
+    "zh": "不夺取国家的革命：人民阵线与1936年的法国（1920—1938）"
+  },
+  "description": {
+    "zh": "从图尔分裂、反法西斯联合与1936年选举，到占领工厂、马提尼翁协议、带薪休假及1938年的逆转，追踪法国群众直接行动如何经过谈判、组织和共和国法律改变普通人的生活。"
+  },
+  "series": "革命之后的法国：共和国如何成为一种社会秩序",
+  "tags": [
+    "history",
+    "social-history",
+    "institutions"
+  ],
+  "published": "2026-12-02",
+  "cover": "popular-front-march",
+  "sources": [
+    {
+      "id": "assembly-front",
+      "title": "人民阵线与共和国的社会立法：90周年史料专题",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique",
+      "year": 2026
+    },
+    {
+      "id": "assembly-program",
+      "title": "1935—1936：人民阵线共同纲领与选举胜利",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/adoption-et-publication-du-programme-du-rassemblement-populaire-victoire-du-front-populaire"
+    },
+    {
+      "id": "assembly-alliance",
+      "title": "Vers le Front populaire：走向人民阵线",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/vers-le-front-populaire",
+      "year": 2026
+    },
+    {
+      "id": "cgt-history",
+      "title": "CGT历史大事记",
+      "publisher": "CGT社会史研究所",
+      "url": "https://www.ihs.cgt.fr/les-grandes-dates-de-lhistoire-de-la-cgt/"
+    },
+    {
+      "id": "cgt-congress",
+      "title": "CGT、CGTU与统一CGT的代表大会档案索引",
+      "publisher": "CGT社会史研究所 / 法国国家图书馆",
+      "url": "https://www.ihs.cgt.fr/congres-numerises/"
+    },
+    {
+      "id": "cgt-election",
+      "title": "工会与选举：CGT历史中的几个节点",
+      "publisher": "CGT社会史研究所",
+      "url": "https://www.ihs.cgt.fr/sequences-electorales-et-positionnements-de-la-cgt-quelques-reperes-historiques/",
+      "year": 2024
+    },
+    {
+      "id": "assembly-election",
+      "title": "1936年4月26日及5月3日议会选举",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/les-elections-legislatives-des-26-avril-et-3-mai-1936",
+      "year": 2026
+    },
+    {
+      "id": "assembly-blum",
+      "title": "在罢工浪潮中开幕的议会：布鲁姆政府施政与辩论",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/une-ouverture-de-la-legislature-sur-fond-de-greves",
+      "year": 2026
+    },
+    {
+      "id": "cnrs-strikes",
+      "title": "Quand 1936 inventait la grève générale（Fabien Trécourt；采访法国劳动史研究者）",
+      "publisher": "CNRS Le journal",
+      "url": "https://lejournal.cnrs.fr/articles/quand-1936-inventait-la-greve-generale",
+      "year": 2026
+    },
+    {
+      "id": "aircraft",
+      "title": "The Political Life of the Rank and File: French Aircraft Workers During the Popular Front, 1934–38",
+      "publisher": "International Labor and Working-Class History / Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/international-labor-and-working-class-history/article/abs/political-life-of-the-rank-and-file-french-aircraft-workers-during-the-popular-front-193438/C2ED7F8C4C64AC94E6614C1D6D2C824D"
+    },
+    {
+      "id": "ww2-museum",
+      "title": "1936, a Year for the Worker: Factory Occupations and the Popular Front’s Victory in France",
+      "publisher": "National WWII Museum",
+      "url": "https://www.nationalww2museum.org/war/articles/1936-year-worker-factory-occupations-and-popular-fronts-victory-france",
+      "year": 2023
+    },
+    {
+      "id": "railway",
+      "title": "Extending Democracy: Railway Workers and the Popular Front in France, 1936–1938",
+      "publisher": "European History Quarterly",
+      "url": "https://journals.sagepub.com/doi/10.1177/0265691414532058",
+      "year": 2014
+    },
+    {
+      "id": "matignon",
+      "title": "Les accords de Matignon（1936年6月7日，协议文本节录）",
+      "publisher": "法国国民议会档案",
+      "url": "https://www2.assemblee-nationale.fr/static/evenements/1936/Les_accords_de_Matignon7juin36.pdf",
+      "year": 1936
+    },
+    {
+      "id": "assembly-laws",
+      "title": "人民阵线首批社会法案的议会审议记录",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/des-accords-de-matignon-aux-cinq-premieres-lois-adoptees/les-lois-adoptees",
+      "year": 2026
+    },
+    {
+      "id": "leave",
+      "title": "Les congés payés：带薪休假立法档案",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/des-accords-de-matignon-aux-cinq-premieres-lois-adoptees/les-lois-adoptees/les-conges-payes",
+      "year": 2026
+    },
+    {
+      "id": "hours",
+      "title": "Les quarante heures hebdomadaires：四十小时工作制立法档案",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/des-accords-de-matignon-aux-cinq-premieres-lois-adoptees/les-lois-adoptees/les-quarante-heures-hebdomadaires",
+      "year": 2026
+    },
+    {
+      "id": "collective",
+      "title": "Les conventions collectives：集体合同立法档案",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/des-accords-de-matignon-aux-cinq-premieres-lois-adoptees/les-lois-adoptees/les-conventions-collectives",
+      "year": 2026
+    },
+    {
+      "id": "cnrs-collective",
+      "title": "Front populaire : le temps des conventions collectives",
+      "publisher": "CNRS Le journal",
+      "url": "https://lejournal.cnrs.fr/billets/front-populaire-le-temps-des-conventions-collectives",
+      "year": 2016
+    },
+    {
+      "id": "se-idman",
+      "title": "Michael Seidman, Towards a History of Workers' Resistance to Work: Paris and Barcelona during the French Popular Front and the Spanish Revolution, 1936–38",
+      "publisher": "Journal of Contemporary History",
+      "url": "https://journals.sagepub.com/doi/10.1177/002200948802300203",
+      "year": 1988
+    },
+    {
+      "id": "economic-matignon",
+      "title": "Popular Front Economic Policy and the Matignon Negotiations",
+      "publisher": "The Historical Journal / Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/historical-journal/article/abs/popular-front-economic-policy-and-the-matignon-negotiations/B0F6FAC44C0ACA28F52457BAB5C52A95"
+    },
+    {
+      "id": "economic-research",
+      "title": "Supply-Side Policies in the Depression: Evidence from France",
+      "publisher": "Journal of Money, Credit and Banking",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jmcb.12380",
+      "year": 2017
+    },
+    {
+      "id": "assembly-other",
+      "title": "人民阵线后续立法",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/la-poursuite-de-la-session-et-l-adoption-de-nouveaux-textes",
+      "year": 2026
+    },
+    {
+      "id": "assembly-interwar",
+      "title": "1918—1945：两次世界大战之间与第三共和国的崩溃",
+      "publisher": "法国国民议会",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/juniors/histoire/1918-1945-de-l-entre-deux-guerres-a-l-effondrement-de-la-iiie-republique"
+    },
+    {
+      "id": "assembly-daladier",
+      "title": "1938—1940年7月：从达拉第政府的法令到向贝当授予全权",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/des-decrets-lois-du-gouvernement-daladier-au-vote-par-la-chambre-des-deputes-et-le-senat-des-pleins-pouvoirs-au-marechal-petain"
+    },
+    {
+      "id": "economic-expertise",
+      "title": "The Rise of the Conjuncturists: Building Economic Expertise on the Fall of the Popular Front",
+      "publisher": "Modern Intellectual History",
+      "url": "https://www.cambridge.org/core/journals/modern-intellectual-history/article/rise-of-the-conjuncturists-building-economic-expertise-on-the-fall-of-the-popular-front/628CC71F44445BAD6991D22AD1F7A436"
+    },
+    {
+      "id": "jackson",
+      "title": "Julian Jackson, The Popular Front in France: Defending Democracy, 1934–38（书目及内容简介）",
+      "publisher": "Cambridge University Press",
+      "url": "https://books.google.com/books/about/The_Popular_Front_in_France.html?id=fpn_npuJBxMC",
+      "year": 1990
+    }
+  ],
+  "assets": [
+    {
+      "id": "election-seats",
+      "file": "media/election-seats.png",
+      "alt": {
+        "zh": "1936年法国众议院608席的横向分布图，人民阵线386席，其他222席；人民阵线内部四组席位。"
+      },
+      "caption": {
+        "zh": "1936年众议院选举席位。人民阵线由社会主义者149席、共产党72席、激进党109席、其他左翼56席构成；过半门槛为305席。英文简称仅用于图示。"
+      },
+      "credit": "书屿原创统计图；数据：法国国民议会《1935—1936：人民阵线共同纲领与选举胜利》"
+    },
+    {
+      "id": "matignon-wages",
+      "file": "media/matignon-wages.png",
+      "alt": {
+        "zh": "三条工资条款横条，最低工资端15%，最高工资端7%，每个工作场所工资总额涨幅上限12%。"
+      },
+      "caption": {
+        "zh": "《马提尼翁协议》第四条规定的涨薪尺度与工资总额上限。12%并非个人的第三档增幅，不能与7%和15%混为一谈。"
+      },
+      "credit": "书屿原创统计图；依据法国国民议会存档《马提尼翁协议》原文第四条"
+    },
+    {
+      "id": "working-time",
+      "file": "media/working-time.png",
+      "alt": {
+        "zh": "比较通常的48小时工作周、1936年6月的40小时法以及1938年11月可延长到48小时的规则。"
+      },
+      "caption": {
+        "zh": "法定工时的变化示意：1936年将相关行业通常的48小时工作周降至40小时，1938年法令允许在一定条件下延长至48小时。这是法律安排比较，不是实际平均工时统计。"
+      },
+      "credit": "书屿原创制度比较图；法国国民议会四十小时法与1938年达拉第法令档案"
+    },
+    {
+      "id": "popular-front-march",
+      "file": "media/popular-front-march.jpg",
+      "alt": {
+        "zh": "1936年2月法国人民阵线集会中密集的人群与反法西斯团体旗帜"
+      },
+      "caption": {
+        "zh": "1936年2月，人民阵线集会及游行。人群中可以看到反法西斯律师及战争受害者组织的横幅，显示联合超出单一工厂或政党。"
+      },
+      "credit": "Agence Meurisse，法国国家图书馆 Gallica（btv1b90279286）；Wikimedia Commons，PD France / PD-1996。https://commons.wikimedia.org/wiki/File:Cort%C3%A8ge_et_manifestation_du_Front_populaire_-_btv1b90279286.jpg"
+    },
+    {
+      "id": "july-rally",
+      "file": "media/july-rally.jpg",
+      "alt": {
+        "zh": "1936年7月14日人民阵线庆典的官方看台，政治领袖向群众致意"
+      },
+      "caption": {
+        "zh": "1936年7月14日的人民阵线集会。档案题名记录了布鲁姆、多列士、达拉第等人出席。不同政治传统在法国国庆仪式中共同亮相。"
+      },
+      "credit": "Agence Meurisse，法国国家图书馆 Gallica（btv1b9045892z）；Wikimedia Commons，PD France / PD-1996。https://commons.wikimedia.org/wiki/File:Manifestation_du_Rassemblement_Populaire_au_14_juillet_-_la_tribune_officielle_-_M.M._L%C3%A9on_Blum,_Delbos,_Daladier,_Thorez,_Salengro,_Spinasse,_Violette,_Cot_etc..._-_btv1b9045892z.jpg"
+    },
+    {
+      "id": "paid-leave-law",
+      "file": "media/paid-leave-law.jpg",
+      "alt": {
+        "zh": "1936年6月20日法国带薪休假法律档案首页，记录立法提交及两院审议日期"
+      },
+      "caption": {
+        "zh": "1936年6月20日带薪休假法的档案首页。页面记载众议院6月11日通过、参议院6月17日通过，并于6月26日刊登在官方公报。"
+      },
+      "credit": "法国政府，法国国家档案馆 Archim；Wikimedia Commons 公版（法国及美国）。https://commons.wikimedia.org/wiki/File:Loi_du_20_juin_1936,_p1.jpg"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "divided-left",
+      "title": {
+        "zh": "从战壕归来：分裂的左翼与共和国的危机"
+      },
+      "description": "从1914年的政治休战走向图尔分裂、经济危机与1934年反法西斯联合。",
+      "sources": [
+        "assembly-front",
+        "assembly-alliance",
+        "assembly-program",
+        "cgt-history",
+        "cgt-congress",
+        "jackson",
+        "ww2-museum"
+      ],
+      "figures": [
+        {
+          "block": "alliance-not-conversion",
+          "asset": "popular-front-march"
+        }
+      ]
+    },
+    {
+      "id": "elections-and-workplaces",
+      "title": {
+        "zh": "选票之后，机器停了下来"
+      },
+      "description": "工会合流、选举胜利与五月至六月的罢工如何相互作用；观察工厂生活和行动的社会基础。",
+      "sources": [
+        "cgt-history",
+        "cgt-congress",
+        "cgt-election",
+        "assembly-program",
+        "assembly-election",
+        "assembly-blum",
+        "cnrs-strikes",
+        "aircraft",
+        "ww2-museum",
+        "railway",
+        "se-idman"
+      ],
+      "figures": [
+        {
+          "block": "election-majority",
+          "asset": "election-seats"
+        }
+      ]
+    },
+    {
+      "id": "matignon-and-laws",
+      "title": {
+        "zh": "从停工到法律：马提尼翁之夜与随后的数周"
+      },
+      "description": "协议的具体条款、复工条件与随后三部社会法的不同作用；比较劳动权利如何超出强工会的范围。",
+      "sources": [
+        "assembly-blum",
+        "matignon",
+        "assembly-laws",
+        "assembly-program",
+        "leave",
+        "hours",
+        "collective",
+        "cnrs-collective",
+        "cnrs-strikes",
+        "economic-matignon"
+      ],
+      "figures": [
+        {
+          "block": "wage-compromise",
+          "asset": "matignon-wages"
+        },
+        {
+          "block": "forty-hours",
+          "asset": "working-time"
+        },
+        {
+          "block": "paid-leave",
+          "asset": "paid-leave-law"
+        }
+      ]
+    },
+    {
+      "id": "after-june",
+      "title": {
+        "zh": "胜利之后的政治：谁有权要求工人停下来"
+      },
+      "description": "从多列士的复工号召、工会扩张和工业民主到雇主抵抗；讨论组织自治与代议授权的张力。",
+      "sources": [
+        "assembly-blum",
+        "assembly-program",
+        "cgt-history",
+        "cnrs-strikes",
+        "aircraft",
+        "railway",
+        "ww2-museum",
+        "se-idman",
+        "assembly-other",
+        "economic-matignon"
+      ],
+      "figures": [
+        {
+          "block": "beyond-factories",
+          "asset": "july-rally"
+        }
+      ]
+    },
+    {
+      "id": "reversal-and-legacy",
+      "title": {
+        "zh": "1938年的失败：制度兑现何以能够被逆转"
+      },
+      "description": "经济、财政、战争与联盟分裂如何改变力量对比；以1938年失败检验1936年的制度成果。",
+      "sources": [
+        "assembly-program",
+        "assembly-interwar",
+        "assembly-daladier",
+        "economic-matignon",
+        "economic-research",
+        "economic-expertise",
+        "railway",
+        "se-idman",
+        "collective",
+        "leave",
+        "cnrs-strikes",
+        "jackson"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+name: Validate integrated France publication
+on:
+  push:
+    branches: [publish]
+    paths:
+      - '.github/workflows/validate-france-batch-20261202.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/publish'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - run: pnpm install --frozen-lockfile
+      - name: Check physical media and exact book scope
+        run: |
+          python - <<'PY'
+          import pathlib,json
+          books={"france-suffrage-revolution-1848-1871":6,"france-republic-monarchy":3,"french-revolutionary-syndicalism":4,"france-great-war-republic":8,"france-popular-front-1920-1938":6}
+          total=0
+          for id,count in books.items():
+              root=pathlib.Path('content/books')/id
+              b=json.loads((root/'book.json').read_text())
+              assert b['id']==id
+              assert b['series']=='革命之后的法国：共和国如何成为一种社会秩序'
+              assets=b.get('assets',[])
+              assert len(assets)==count, (id,len(assets),count)
+              for a in assets:
+                  p=root/a['file']
+                  assert a['file'].startswith('media/') and p.is_file()
+                  data=p.read_bytes()
+                  assert len(data)>1000
+                  assert data.startswith(b'\xff\xd8\xff') or data.startswith(b'\x89PNG\r\n\x1a\n') or (data[:4]==b'RIFF' and data[8:12]==b'WEBP'),str(p)
+                  total+=1
+              for c in b['chapters']:
+                  assert (root/'chapters'/c['id']/'zh.md').is_file()
+              print(id,count,'verified files')
+          assert total==27
+          PY
+      - run: pnpm content:check
+      - run: pnpm build
