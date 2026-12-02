@@ -67,19 +67,9 @@ test('书库、分类、收藏与语义搜索落点', async ({ page }) => {
   await expect(page.locator('#time-of-flight').getByRole('heading')).toBeVisible()
 })
 
-test('书籍页下载独立的中日 EPUB', async ({ page }) => {
+test('未发布 EPUB 的书籍页不显示下载入口', async ({ page }) => {
   await page.goto(toc)
-  const section = page.getByRole('navigation', { name: '下载 EPUB' })
-  for (const [label, locale, name] of [['中文 EPUB', 'zh-CN', 'zh'], ['日文 EPUB', 'ja', 'ja']]) {
-    const pending = page.waitForEvent('download')
-    await section.getByRole('link', { name: label, exact: true }).click()
-    const download = await pending
-    expect(download.suggestedFilename()).toBe('subsea-networks-' + name + '.epub')
-    const files = unzipSync(await readFile((await download.path())!))
-    expect(strFromU8(files.mimetype!)).toBe('application/epub+zip')
-    expect(strFromU8(files['EPUB/package.opf']!)).toContain('<dc:language>' + locale + '</dc:language>')
-    expect(strFromU8(files['EPUB/nav.xhtml']!)).toContain('chapters/light-underwater.xhtml')
-  }
+  await expect(page.getByRole('navigation', { name: '下载 EPUB' })).toHaveCount(0)
 })
 
 test('阅读进度、语种位置、Ruby 与双语布局', async ({ page }) => {
