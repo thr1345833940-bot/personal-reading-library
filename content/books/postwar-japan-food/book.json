@@ -1,0 +1,371 @@
+{
+  "id": "postwar-japan-food",
+  "title": {
+    "zh": "从饥饿到饱食：战后日本的粮食与餐桌"
+  },
+  "description": {
+    "zh": "1945年前后的日本为何陷入粮食危机？从米粮配给、黑市与农民征购，到国际进口、学校午餐和日常餐桌的重塑，追踪饥饿怎样退去，又在制度、食物和记忆中留下长期印记。"
+  },
+  "tags": [
+    "history",
+    "japan-history",
+    "social-history",
+    "institutions"
+  ],
+  "series": "战败之后：日本社会重建专题",
+  "published": "2026-12-02",
+  "cover": "ration-queue",
+  "assets": [
+    {
+      "id": "ration-queue",
+      "file": "media/ration-queue-1946.png",
+      "alt": {
+        "zh": "1946年东京银座，居民排队等待领取粮食配给，背后可见服部时计店。"
+      },
+      "caption": {
+        "zh": "1946年东京银座的粮食配给长队。林忠彦摄。这种漫长等待是战后城市家庭日常生活的一部分。"
+      },
+      "credit": "林忠彦，1946年；Wikimedia Commons，PD-Japan-oldphoto；源页 https://commons.wikimedia.org/wiki/File:A_long_line_for_food_distribution_-_Ginza,_Tokyo_1946.png"
+    },
+    {
+      "id": "asakusa-soup",
+      "file": "media/asakusa-soup-1946.jpg",
+      "alt": {
+        "zh": "1946年东京浅草出售杂烩营养汤的街头小摊，摊贩在锅前忙碌。"
+      },
+      "caption": {
+        "zh": "1946年浅草的“营养汁”摊档。据昭和馆原档案说明，原料包括占领军营地流出的剩余食物。不能据此推断全体摊贩均使用同类来源。"
+      },
+      "credit": "师冈宏次摄，1946年；昭和馆藏，Wikimedia Commons PD-Japan-oldphoto；源页 https://commons.wikimedia.org/wiki/File:Asakusa_street_stall_in_1946.jpg"
+    },
+    {
+      "id": "shinbashi-market",
+      "file": "media/shinbashi-market-1946.jpg",
+      "alt": {
+        "zh": "1946年东京新桥附近拥挤的露天黑市，临时摊位聚集在街道。"
+      },
+      "caption": {
+        "zh": "1946年2月13日东京新桥黑市。照片由美军拍摄，反映战后合法供给之外的交易空间。"
+      },
+      "credit": "美国军方，1946年；Wikimedia Commons，PD-US-Military；源页 https://commons.wikimedia.org/wiki/File:Black_market_in_Shinbashi.JPG"
+    },
+    {
+      "id": "food-mayday",
+      "file": "media/food-mayday-1946.jpg",
+      "alt": {
+        "zh": "1946年日本食粮示威现场，人群举着写有粮食诉求的标语。"
+      },
+      "caption": {
+        "zh": "1946年食粮示威，民众以公开集会要求改善供给。照片出自《每日新闻》历史报道。"
+      },
+      "credit": "每日新闻，1946年；Wikimedia Commons，PD-Japan-oldphoto；源页 https://commons.wikimedia.org/wiki/File:Mayday_for_food_supplies_in_Japan_01.jpg"
+    },
+    {
+      "id": "mayday-children",
+      "file": "media/mayday-children-1946.jpg",
+      "alt": {
+        "zh": "1946年食粮示威中参与活动的儿童，照片正面可见儿童身影与时代标语。"
+      },
+      "caption": {
+        "zh": "田村茂摄，1946年参加食粮示威的儿童。粮食短缺不仅是成年人经济议题，也直接影响育儿与家庭生活。"
+      },
+      "credit": "田村茂，1946年；Wikimedia Commons，PD-Japan-oldphoto；源页 https://commons.wikimedia.org/wiki/File:Children_who_were_participating_on_the_Mayday_for_food_supplies_in_Japan.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "food-ration-jacar",
+      "title": "お米を買うのに通帳が必要だったの？：戦時と戦後の食糧統制",
+      "publisher": "亚洲历史资料中心（JACAR）",
+      "url": "https://www.jacar.go.jp/exhibition/glossary/tochikiko-henten/qa/qa13.html"
+    },
+    {
+      "id": "showa-ordinary",
+      "title": "昭和馆：常设展·六楼——战时战后国民生活与粮食困难",
+      "publisher": "昭和馆",
+      "url": "https://www.showakan.go.jp/information/floor/6f/"
+    },
+    {
+      "id": "showa-ration",
+      "title": "戦後復興までの道のり——配給制度と人々の暮らし",
+      "publisher": "昭和馆",
+      "url": "https://www.showakan.go.jp/kikakuten/%E6%88%A6%E5%BE%8C%E5%BE%A9%E8%88%88%E3%81%BE%E3%81%A7%E3%81%AE%E9%81%93%E3%81%AE%E3%82%8A-%E9%85%8D%E7%B5%A6%E5%88%B6%E5%BA%A6%E3%81%A8%E4%BA%BA%E3%80%85%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97/"
+    },
+    {
+      "id": "katsushika-history",
+      "title": "葛饰区史：战后粮食短缺、1946年食粮示威及家庭菜园",
+      "publisher": "东京都葛饰区",
+      "url": "https://www.city.katsushika.lg.jp/history/history/4-1-1-183.html"
+    },
+    {
+      "id": "koriyama-history",
+      "title": "郡山の歴史：战后配给、竹笋生活和买出列车",
+      "publisher": "郡山市地方史数字资料",
+      "url": "https://adeac.jp/koriyama-city/texthtml/d100010/ct00000001/ht001920"
+    },
+    {
+      "id": "kishiwada-history",
+      "title": "大正・昭和时代的岸和田：妇女、粮食配给与战后生活",
+      "publisher": "岸和田市立图书馆",
+      "url": "https://www.city.kishiwada.lg.jp/site/toshokan/hakken-taisyo3.html"
+    },
+    {
+      "id": "nutrition-1947",
+      "title": "国民栄養の現状：昭和22年（1947）",
+      "publisher": "国立健康・营养研究所（原厚生省调查）",
+      "url": "https://www.nibn.go.jp/eiken/chosa/kokumin_eiyou/1947.html",
+      "year": 1947
+    },
+    {
+      "id": "nutrition-1948",
+      "title": "国民栄養の現状：昭和23年（1948）",
+      "publisher": "国立健康・营养研究所",
+      "url": "https://www.nibn.go.jp/eiken/chosa/kokumin_eiyou/1948.html",
+      "year": 1948
+    },
+    {
+      "id": "nutrition-1950",
+      "title": "国民栄養の現状：昭和25年（1950）",
+      "publisher": "国立健康・营养研究所",
+      "url": "https://www.nibn.go.jp/eiken/chosa/kokumin_eiyou/1950.html",
+      "year": 1950
+    },
+    {
+      "id": "nutrition-history",
+      "title": "国民营养调查的调查起源与方法变化",
+      "publisher": "国立健康・营养研究所",
+      "url": "https://www.nibn.go.jp/eiken/chosa/kokumin_eiyou/abou_kokugen.html"
+    },
+    {
+      "id": "health-1956",
+      "title": "昭和31年度厚生白书：战后国民营养变化",
+      "publisher": "日本厚生省",
+      "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/kousei/1956/dl/04.pdf",
+      "year": 1956
+    },
+    {
+      "id": "soil-aldous",
+      "title": "Replenishing the Soil: Food, Fertilizer and Soil Science in Occupied Japan, 1945–52",
+      "publisher": "Christopher Aldous, Environment and History",
+      "url": "https://cris.winchester.ac.uk/ws/portalfiles/portal/3008134/3006976_Aldous_ReplenishingTheSoil_withstatement.pdf"
+    },
+    {
+      "id": "american-frus-1947",
+      "title": "FRUS 1947：美日关于日本粮食供给及进口的外交文件",
+      "publisher": "United States Department of State, Office of the Historian",
+      "url": "https://history.state.gov/historicaldocuments/frus1947v06/d192",
+      "year": 1947
+    },
+    {
+      "id": "shiroishi-judge",
+      "title": "山口良忠：战后拒食黑市米而去世的法官",
+      "publisher": "佐贺县白石町",
+      "url": "https://www.town.shiroishi.lg.jp/jyuumin/manabu/yukari/_1161.html?media=pc"
+    },
+    {
+      "id": "school-lunch-jacar",
+      "title": "学校給食っていつからあるの？",
+      "publisher": "亚洲历史资料中心（JACAR）",
+      "url": "https://www.jacar.go.jp/exhibition/glossary/tochikiko-henten/qa/qa14.html"
+    },
+    {
+      "id": "school-lunch-mext",
+      "title": "学制百年史：体育、学校保健与学校给食",
+      "publisher": "文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318268.htm"
+    },
+    {
+      "id": "school-lunch-maff",
+      "title": "学校給食と米飯給食",
+      "publisher": "农林水产省",
+      "url": "https://www.maff.go.jp/j/syouan/keikaku/soukatu/okome_summary/03/health02.html"
+    },
+    {
+      "id": "school-lunch-history",
+      "title": "学校給食の歴史与1952年典型菜单",
+      "publisher": "日本学校给食会",
+      "url": "https://www.gakkyu.or.jp/info/history/"
+    },
+    {
+      "id": "ramen-maff",
+      "title": "知るほどに好きになる！ラーメン今昔物語",
+      "publisher": "农林水产省",
+      "url": "https://www.maff.go.jp/j/pr/aff/2412/spe1_01.html"
+    },
+    {
+      "id": "econ-1957",
+      "title": "昭和32年度年次经济报告：粮食进口与食生活变化",
+      "publisher": "经济企划厅",
+      "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je57/wp-je57-020502.html",
+      "year": 1957
+    },
+    {
+      "id": "econ-1978",
+      "title": "昭和53年度年次经济报告：米食、面包与消费者需要",
+      "publisher": "经济企划厅",
+      "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je78/wp-je78-s0028.html",
+      "year": 1978
+    },
+    {
+      "id": "whale-lunch",
+      "title": "給食考（前編）：子どもの命をつないだ歴史",
+      "publisher": "nippon.com",
+      "url": "https://www.nippon.com/ja/articles/-/6933"
+    },
+    {
+      "id": "school-food-1954",
+      "title": "1954年《学校給食法》成立背景与制度沿革",
+      "publisher": "文部科学省及JACAR",
+      "url": "https://www.jacar.go.jp/exhibition/glossary/tochikiko-henten/qa/qa14.html"
+    },
+    {
+      "id": "photo-commons-ration",
+      "title": "Commons: A long line for food distribution - Ginza, Tokyo 1946",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_long_line_for_food_distribution_-_Ginza,_Tokyo_1946.png"
+    },
+    {
+      "id": "photo-commons-asakusa",
+      "title": "Commons: Asakusa street stall in 1946",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Asakusa_street_stall_in_1946.jpg"
+    },
+    {
+      "id": "photo-commons-shinbashi",
+      "title": "Commons: Black market in Shinbashi",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Black_market_in_Shinbashi.JPG"
+    },
+    {
+      "id": "photo-commons-mayday",
+      "title": "Commons: Mayday for food supplies in Japan 01",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mayday_for_food_supplies_in_Japan_01.jpg"
+    },
+    {
+      "id": "photo-commons-children",
+      "title": "Commons: Children participating in the Mayday for food supplies",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Children_who_were_participating_on_the_Mayday_for_food_supplies_in_Japan.jpg"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "before-the-shortage",
+      "title": {
+        "zh": "粮食体系先于战败而失灵"
+      },
+      "description": "从战前米粮供应、殖民地与海运、战时配给及1945年的农业危机解释饥饿的前因。",
+      "sources": [
+        "food-ration-jacar",
+        "showa-ration",
+        "showa-ordinary",
+        "nutrition-history",
+        "katsushika-history"
+      ],
+      "figures": [
+        {
+          "block": "scarcity-before-peace",
+          "asset": "ration-queue"
+        }
+      ]
+    },
+    {
+      "id": "ration-and-hunger",
+      "title": {
+        "zh": "排队、迟配和真正的饥饿"
+      },
+      "description": "1945—1947年的城市家庭、配给制度、食粮示威和法官山口良忠的经历。",
+      "sources": [
+        "showa-ration",
+        "nutrition-1947",
+        "katsushika-history",
+        "kishiwada-history",
+        "shiroishi-judge",
+        "health-1956"
+      ],
+      "figures": [
+        {
+          "block": "mayday-politics",
+          "asset": "food-mayday"
+        },
+        {
+          "block": "hungry-children",
+          "asset": "mayday-children"
+        }
+      ]
+    },
+    {
+      "id": "informal-table",
+      "title": {
+        "zh": "黑市、买出列车与家庭的生存技巧"
+      },
+      "description": "购买、交换、家庭菜园和街头摊档如何弥补配给，及其阶层、城乡差异。",
+      "sources": [
+        "showa-ordinary",
+        "koriyama-history",
+        "kishiwada-history",
+        "katsushika-history",
+        "showa-ration"
+      ],
+      "figures": [
+        {
+          "block": "market-economy",
+          "asset": "shinbashi-market"
+        },
+        {
+          "block": "street-stews",
+          "asset": "asakusa-soup"
+        }
+      ]
+    },
+    {
+      "id": "grain-and-state",
+      "title": {
+        "zh": "农田、征购、国际援助与供给制度"
+      },
+      "description": "粮食生产恢复、肥料、征购与价格、国际进口及行政分配的相互制约。",
+      "sources": [
+        "food-ration-jacar",
+        "soil-aldous",
+        "american-frus-1947",
+        "nutrition-history",
+        "nutrition-1947",
+        "nutrition-1948"
+      ]
+    },
+    {
+      "id": "nutrition-and-school",
+      "title": {
+        "zh": "从避免饿死到重新获得营养"
+      },
+      "description": "1947—1952年的营养调查、儿童成长、校餐制度、牛奶与小麦供应。",
+      "sources": [
+        "nutrition-1947",
+        "nutrition-1948",
+        "nutrition-1950",
+        "health-1956",
+        "school-lunch-jacar",
+        "school-lunch-mext",
+        "school-lunch-history",
+        "school-lunch-maff"
+      ]
+    },
+    {
+      "id": "new-food-culture",
+      "title": {
+        "zh": "贫困年代之后的日本餐桌"
+      },
+      "description": "家庭饮食、面粉食、拉面、鲸肉、米饭复兴与战后记忆的形成。",
+      "sources": [
+        "econ-1957",
+        "econ-1978",
+        "school-lunch-maff",
+        "ramen-maff",
+        "whale-lunch",
+        "school-lunch-history",
+        "school-lunch-mext"
+      ]
+    }
+  ]
+}
