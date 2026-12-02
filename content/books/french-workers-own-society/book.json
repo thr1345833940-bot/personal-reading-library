@@ -1,0 +1,181 @@
+{
+  "id": "french-workers-own-society",
+  "title": {
+    "zh": "工人在国家之外建立自己的社会"
+  },
+  "description": {
+    "zh": "从十九世纪法国工人的求职、疾病、消费与教育出发，追踪互助会、消费合作社、劳动交易所和民众大学怎样构成独立的公共生活，以及这些自治组织与共和国之间的真实联系。"
+  },
+  "tags": [
+    "history",
+    "social-history",
+    "institutions"
+  ],
+  "series": "革命与共和国·独立专题",
+  "published": "2026-12-03",
+  "cover": "paris-bourse",
+  "assets": [
+    {
+      "id": "paris-bourse",
+      "file": "media/paris-bourse.jpg",
+      "alt": {
+        "zh": "1913年巴黎劳动交易所的街道与建筑正面"
+      },
+      "caption": {
+        "zh": "1913年，巴黎水塔街的劳动交易所。固定的公共建筑为工会会议、就业服务和组织活动提供场所。"
+      },
+      "credit": "Agence Rol，1913，法国国家图书馆藏，Gallica / Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:Bourse_du_travail_(fa%C3%A7ade_de_l%27%C3%A9tablissement,_rue_du_Ch%C3%A2teau-d%27Eau)_-_btv1b69253193.jpg"
+    },
+    {
+      "id": "pelloutier",
+      "file": "media/pelloutier.jpg",
+      "alt": {
+        "zh": "约1890年的费尔南·佩卢捷肖像"
+      },
+      "caption": {
+        "zh": "费尔南·佩卢捷（1867—1901），劳动交易所联合会秘书。其身后出版的著作保留了当时工人自治机构的详细记录。"
+      },
+      "credit": "作者不详，约1890年，Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:Pelloutier.jpg"
+    },
+    {
+      "id": "independent-bourse",
+      "file": "media/independent-bourse.jpg",
+      "alt": {
+        "zh": "1902年巴黎独立劳动交易所正面，数人站在阳台上"
+      },
+      "caption": {
+        "zh": "1902年3月8日《Le Monde illustré》刊登的巴黎独立劳动交易所。它是另一处独立机构，并非巴黎水塔街的市政劳动交易所；两图有助于辨认当时多样的组织空间。"
+      },
+      "credit": "Bellamy，《Le Monde illustré》，1902年3月8日，巴黎历史图书馆，Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:Bourse_du_travail_ind%C3%A9pendante,_rue_des_Vertus_(Monde_illustr%C3%A9,_1902-03).jpg"
+    },
+    {
+      "id": "bellevilloise",
+      "file": "media/bellevilloise.jpg",
+      "alt": {
+        "zh": "贝尔维尔合作社人民之家扩建建筑入口，标有1877与1927"
+      },
+      "caption": {
+        "zh": "贝尔维尔合作社人民之家1927年扩建部分的入口，摄于2009年。建筑保留合作社创立与扩建年份，不能当作1877年的现场照片。"
+      },
+      "credit": "Siren-Com，2009年4月5日，Wikimedia Commons，CC BY-SA 3.0，原始JPEG未修改。https://commons.wikimedia.org/wiki/File:La_Bellevilloise.jpg ；许可：https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bellevilloise",
+      "title": "Christiane Demeulenaere-Douyère，《Formes et expressions de la solidarité ouvrière : l’exemple de la Bellevilloise, coopérative ouvrière de consommation (1877–1936/1939)》",
+      "url": "https://www.persee.fr/doc/acths_1764-7355_2006_act_127_1_1051",
+      "year": 2006
+    },
+    {
+      "id": "mutual-senate",
+      "title": "法国参议院：关于互助会法律与历史的报告",
+      "url": "https://www.senat.fr/rap/a00-035/a00-035_mono.html",
+      "year": 2000
+    },
+    {
+      "id": "mutual-museum",
+      "title": "法国医疗保险博物馆：Repères chronologiques",
+      "url": "https://www.musee-assurance-maladie.fr/reperes-chronologiques"
+    },
+    {
+      "id": "mutual-paris",
+      "title": "法国社会史研究中心：Les sociétés de secours mutuels parisiennes au tournant du XIXe et du XXe siècle",
+      "url": "https://histoire-sociale.cnrs.fr/les-societes-de-secours-mutuels-parisiennes-au-tournant-du-xixe-et-du-xxe-siecle/"
+    },
+    {
+      "id": "pelloutier",
+      "title": "Fernand Pelloutier，《Histoire des Bourses du travail》",
+      "url": "https://classiques.uqam.ca/classiques/pelloutier_fernand/Histoire_bourses_du_travail/Histoire_bourses_tdm.html",
+      "year": 1902
+    },
+    {
+      "id": "pelloutier-full",
+      "title": "Fernand Pelloutier，《Histoire des Bourses du travail》全文及章程附录",
+      "url": "https://fr.anarchistlibraries.net/library/fernand-pelloutier-histoire-des-bourses-du-travail",
+      "year": 1902
+    },
+    {
+      "id": "lyon",
+      "title": "Les cours professionnels de la Bourse du travail de Lyon (1896–1914)",
+      "url": "https://www.persee.fr/doc/pleon_1241-9257_1997_num_1997_3_1559",
+      "year": 1997
+    },
+    {
+      "id": "up-1900",
+      "title": "《Revue internationale de l’enseignement》：L’université populaire",
+      "url": "https://education.persee.fr/doc/revin_1775-6014_1900_num_40_2_4347",
+      "year": 1900
+    },
+    {
+      "id": "up-1903",
+      "title": "《Revue pédagogique》：Les Universités populaires",
+      "url": "https://education.persee.fr/doc/revpe_2021-4111_1903_num_43_2_5023",
+      "year": 1903
+    },
+    {
+      "id": "up-program",
+      "title": "Georges Deherme 研究网站：民众大学日常活动数据库",
+      "url": "https://georgesdeherme.fr/les-universites-populaires-1899-1939/les-universites-populaires-au-quotidien-base-de-donnees-activites-au-jour-le-jour/page-7"
+    },
+    {
+      "id": "up-history",
+      "title": "Histoire des Universités populaires en France",
+      "url": "https://www.revue-quartmonde.org/11532?lang=fr"
+    },
+    {
+      "id": "lunch",
+      "title": "Law, Labour and Lunch in France at the Turn of the Twentieth Century",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/law-labour-and-lunch-in-france-at-the-turn-of-the-twentieth-century/66A6E36ED192A0DCF43277040F3A7BAA",
+      "year": 2023
+    },
+    {
+      "id": "amiens",
+      "title": "1906年CGT亚眠大会决议（亚眠宪章）",
+      "url": "https://www.marxists.org/history/france/cgt/charter-amiens.htm",
+      "year": 1906
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "法国工人社会的日常制度与自治实验"
+      },
+      "description": "从1877年的贝尔维尔合作社到世纪之交的劳动交易所，观察工人如何在日常生活中积累共同的社会能力。",
+      "sources": [
+        "bellevilloise",
+        "mutual-senate",
+        "mutual-museum",
+        "mutual-paris",
+        "pelloutier",
+        "pelloutier-full",
+        "lyon",
+        "up-1900",
+        "up-1903",
+        "up-program",
+        "up-history",
+        "lunch",
+        "amiens"
+      ],
+      "figures": [
+        {
+          "block": "opening",
+          "asset": "bellevilloise"
+        },
+        {
+          "block": "bourse-origin",
+          "asset": "paris-bourse"
+        },
+        {
+          "block": "pelloutier",
+          "asset": "pelloutier"
+        },
+        {
+          "block": "municipality",
+          "asset": "independent-bourse"
+        }
+      ]
+    }
+  ]
+}
