@@ -65,5 +65,10 @@
     "id": "itinerant-performers",
     "label": "流动艺人",
     "parent": "history"
+  },
+  {
+    "id": "japan-history",
+    "label": "日本史",
+    "parent": "history"
   }
 ]

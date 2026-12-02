@@ -152,7 +152,92 @@
         "bnf-end-era",
         "rudy-bundy",
         "medford-1957"
+      ],
+      "figures": [
+        {
+          "block": "three-thirty",
+          "asset": "barnum-bailey-twelve-tents"
+        },
+        {
+          "block": "animals-and-parade",
+          "asset": "ringling-trains-1907"
+        },
+        {
+          "block": "parade-as-media",
+          "asset": "ringling-parade-1902"
+        },
+        {
+          "block": "parade-as-media",
+          "asset": "ringling-bellingham-1900"
+        },
+        {
+          "block": "social-hierarchy",
+          "asset": "barnum-human-curiosities-1899"
+        }
       ]
+    }
+  ],
+  "cover": "barnum-bailey-twelve-tents",
+  "assets": [
+    {
+      "id": "barnum-bailey-twelve-tents",
+      "file": "barnum-bailey-twelve-tents.jpg",
+      "alt": {
+        "zh": "1899年前后的彩色马戏海报，前景是蒸汽机车和马戏专列，后方铺开十二座巨型白色帐篷。"
+      },
+      "caption": {
+        "zh": "巴纳姆与贝利“地球上最伟大的表演”海报。铁路专列与十二座巨型帆布馆被放在同一画面中，准确表现了铁路马戏把运输系统本身变成奇观的方式。"
+      },
+      "credit": "Strobridge Lithographing Co. / Wikimedia Commons / Library of Congress。公有领域。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Barnum_%26_Bailey_greatest_show_on_Earth,_circus_poster,_1899.jpg"
+    },
+    {
+      "id": "ringling-trains-1907",
+      "file": "ringling-brothers-trains-1907.jpg",
+      "alt": {
+        "zh": "1907年Ringling Bros.马戏专列旁聚集的大象、工作人员和围观人群。"
+      },
+      "caption": {
+        "zh": "1907年，Ringling Bros.的大象、铁路车厢与围观人群。动物运输本身就是一场公开发生的城市事件。"
+      },
+      "credit": "Library of Congress / Wikimedia Commons。PD-US。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ringling_Brothers_trains.jpg"
+    },
+    {
+      "id": "ringling-parade-1902",
+      "file": "ringling-parade-film-1902.jpg",
+      "alt": {
+        "zh": "1902年Ringling Brothers街头游行影片的历史画面，可见巡游队伍与城市街道。"
+      },
+      "caption": {
+        "zh": "1902年Ringling Brothers游行影片截图。正式演出之前，街头游行本身就是覆盖整座城市的广告媒介。"
+      },
+      "credit": "Selig Polyscope Company / Wikimedia Commons。Public Domain Mark 1.0。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ringling_Brothers_Parade_Film_1902_(screencap).jpg"
+    },
+    {
+      "id": "ringling-bellingham-1900",
+      "file": "ringling-parade-bellingham-1900.jpeg",
+      "alt": {
+        "zh": "1900年华盛顿州贝灵厄姆的Ringling Brothers马戏游行，队伍沿街前进，路旁挤满观众。"
+      },
+      "caption": {
+        "zh": "1900年7月30日，Ringling Brothers马戏游行经过华盛顿州贝灵厄姆。马戏在搭帐篷之前，先用整支游行队伍占领城市的注意力。"
+      },
+      "credit": "H. Ambrose Kiehl Photograph Collection / Wikimedia Commons。Public Domain Mark。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ringling_Brothers_Circus_parade_in_Bellingham,_Washington,_July_30,_1900_(KIEHL_225).jpeg"
+    },
+    {
+      "id": "barnum-human-curiosities-1899",
+      "file": "barnum-human-curiosities-1899.jpg",
+      "alt": {
+        "zh": "1899年Barnum & Bailey宣传“living human curiosities”的彩色海报，展示当时sideshow对人体差异的商业化陈列。"
+      },
+      "caption": {
+        "zh": "1899年Barnum & Bailey宣传所谓“living human curiosities”的海报。它记录了大型马戏经济的一部分，也提醒我们这种娱乐体系同时包含今天看来明显具有剥削性的展示制度。"
+      },
+      "credit": "Library of Congress / Wikimedia Commons。Public Domain Mark 1.0。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Barnum_%26_Bailey_greatest_show_on_earth-the_peerless_prodigies_of_physical_phenomena_and_great_presentation_of_marvelous_living_human_curiosities_LCCN95501056.jpg"
     }
   ]
 }

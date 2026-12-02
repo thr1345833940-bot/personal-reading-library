@@ -1,0 +1,247 @@
+{
+  "id": "circus-village-japan",
+  "title": {
+    "zh": "帐篷村：1980年代日本的移动马戏生活"
+  },
+  "description": {
+    "zh": "1983年，久田恵带着四岁儿子进入木更津的キグレサーカス。从厨房、转校与“场越”，到一家人离团后仍留在身体里的移动节奏，追踪一个把工作、家庭和住所绑在一起的共同体。"
+  },
+  "tags": [
+    "history",
+    "social-history",
+    "japan-history",
+    "itinerant-performers"
+  ],
+  "published": "2026-12-02",
+  "cover": "kigure-sendai-2009",
+  "assets": [
+    {
+      "id": "kigure-sendai-2009",
+      "file": "kigure-new-circus-2009.jpg",
+      "alt": {
+        "zh": "2009年仙台公演时，宫城县综合运动公园内的キグレニューサーカス绿色与黄色大帐篷。"
+      },
+      "caption": {
+        "zh": "2009年8月，仙台公演中的キグレニューサーカス大帐篷。距离该团停止经营只剩一年。"
+      },
+      "credit": "neuropower / Wikimedia Commons。作者将作品释入公有领域（PD-self）。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kigure_New_Circus.JPG"
+    },
+    {
+      "id": "kinoshita-masuda-1934",
+      "file": "kinoshita-circus-masuda-1934.jpg",
+      "alt": {
+        "zh": "1934年木下马戏团到岛根县益田町演出时的黑白历史照片，可见帐篷、车辆与聚集的人群。"
+      },
+      "caption": {
+        "zh": "1934年，木下马戏团到访岛根县益田町。移动马戏在战前已经形成临时占用城市空地的完整空间。"
+      },
+      "credit": "小野沢興行 / Wikimedia Commons。日本旧照片著作权期满，公有领域。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kinoshita_Circus_Masuda_1934.jpg"
+    },
+    {
+      "id": "yamane-woman-1940",
+      "file": "yamane-circus-woman-1940.png",
+      "alt": {
+        "zh": "安井仲治1940年拍摄的山根曲马团女艺人黑白肖像。"
+      },
+      "caption": {
+        "zh": "安井仲治《サーカスの女》，山根曲马团，1940年。镜头没有追逐高难度动作，而把艺人放回帐篷与日常空间。"
+      },
+      "credit": "安井仲治 / Wikimedia Commons。PD-Japan-oldphoto / PD-scan。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_woman_of_circus,_from_Yamane_Circus_-_1940_-_Yasui_Nakaji.png"
+    },
+    {
+      "id": "korakuen-audience-1947",
+      "file": "korakuen-circus-audience-1947.png",
+      "alt": {
+        "zh": "林忠彦1947年在后乐园拍摄的马戏观众，许多普通市民和儿童围绕演出现场观看。"
+      },
+      "caption": {
+        "zh": "林忠彦《サーカス見物（後楽園）》，1947年。战争结束仅两年，马戏已经重新成为城市大众娱乐的一部分。"
+      },
+      "credit": "林忠彦 / Wikimedia Commons。PD-Japan-oldphoto / PD-scan。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watching_circus,_K%C5%8Drakuen_-_1947_-_Hayashi_Tadahiko.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "hisada-interview",
+      "title": "「ファンタスティックに生きる」と決めました。1/4",
+      "publisher": "club willbe",
+      "url": "https://www.club-willbe.jp/interview/hisada140919a.html"
+    },
+    {
+      "id": "hisada-book",
+      "title": "サーカス村裏通り",
+      "publisher": "文藝春秋",
+      "url": "https://books.bunshun.jp/ud/book/num/9784167529017",
+      "year": 1991
+    },
+    {
+      "id": "inaizumi-book",
+      "title": "サーカスの子",
+      "publisher": "講談社",
+      "url": "https://www.kodansha.co.jp/book/products/0000374512",
+      "year": 2023
+    },
+    {
+      "id": "bunshun-review",
+      "title": "「ゾウにりんごをあげたり、大天幕の裾を上げて舞台を見たり…」子ども時代の1年間をサーカスで過ごした作家の“原体験”",
+      "publisher": "文春オンライン",
+      "url": "https://bunshun.jp/articles/-/62746",
+      "year": 2023
+    },
+    {
+      "id": "postseven-interview",
+      "title": "サーカスの人々を追うノンフィクション、著者・稲泉連さんインタビュー",
+      "publisher": "NEWSポストセブン",
+      "url": "https://www.news-postseven.com/archives/20230613_1876978.html?DETAIL=&from=imagepage_f-h1",
+      "year": 2023
+    },
+    {
+      "id": "president-miichi",
+      "title": "『サーカスの子』第一章書摘：井上美一と駒一（1–3ページ）",
+      "publisher": "PRESIDENT Online",
+      "url": "https://president.jp/articles/-/67976",
+      "year": 2023
+    },
+    {
+      "id": "president-leaving",
+      "title": "『サーカスの子』第一章書摘：サーカスを離れる家族（4ページ）",
+      "publisher": "PRESIDENT Online",
+      "url": "https://president.jp/articles/-/67976?page=4",
+      "year": 2023
+    },
+    {
+      "id": "president-after",
+      "title": "『サーカスの子』第一章書摘：弘前での生活（5ページ）",
+      "publisher": "PRESIDENT Online",
+      "url": "https://president.jp/articles/-/67976?page=5",
+      "year": 2023
+    },
+    {
+      "id": "president-community",
+      "title": "『サーカスの子』第一章書摘：サーカス共同体を振り返る（6ページ）",
+      "publisher": "PRESIDENT Online",
+      "url": "https://president.jp/articles/-/67976?page=6",
+      "year": 2023
+    },
+    {
+      "id": "enomoto-jps",
+      "title": "榎本敏雄 写真展「CIRCUS」開催のお知らせ",
+      "publisher": "公益社団法人 日本写真家協会",
+      "url": "https://www.jps.gr.jp/kaiin_tell/toshio-enomoto_circus/",
+      "year": 2025
+    },
+    {
+      "id": "circus-encyclopedia",
+      "title": "サーカス",
+      "publisher": "平凡社『世界大百科事典（旧版）』・コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%95%E3%83%BC%E3%81%8B%E3%81%99-3153567"
+    },
+    {
+      "id": "kasetsu-union",
+      "title": "日本仮設興行協同組合",
+      "publisher": "平凡社『世界大百科事典（旧版）』・コトバンク",
+      "url": "https://kotobank.jp/word/%E6%97%A5%E6%9C%AC%E4%BB%AE%E8%A8%AD%E8%88%88%E8%A1%8C%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88-1385869"
+    },
+    {
+      "id": "ozaki-showakan",
+      "title": "日本のサーカス",
+      "publisher": "昭和館デジタルアーカイブ",
+      "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=000057168",
+      "year": 1958
+    },
+    {
+      "id": "tanno-zenfoto",
+      "title": "昭和曲馬団",
+      "publisher": "ZEN FOTO GALLERY",
+      "url": "https://zen-foto.jp/jp/book/circus-of-showa-japan-1956-1957",
+      "year": 2015
+    },
+    {
+      "id": "tdb-kigure",
+      "title": "株式会社キグレサーカス",
+      "publisher": "帝国データバンク",
+      "url": "https://www.tdb.co.jp/report/bankruptcy/flash/3366/",
+      "year": 2010
+    },
+    {
+      "id": "commons-kigure-2009",
+      "title": "Kigure New Circus.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kigure_New_Circus.JPG",
+      "year": 2009
+    },
+    {
+      "id": "commons-kinoshita-1934",
+      "title": "Kinoshita Circus Masuda 1934.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kinoshita_Circus_Masuda_1934.jpg",
+      "year": 1934
+    },
+    {
+      "id": "commons-yasui-1940",
+      "title": "A woman of circus, from Yamane Circus - 1940 - Yasui Nakaji.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_woman_of_circus,_from_Yamane_Circus_-_1940_-_Yasui_Nakaji.png",
+      "year": 1940
+    },
+    {
+      "id": "commons-hayashi-1947",
+      "title": "Watching circus, Kōrakuen - 1947 - Hayashi Tadahiko.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Watching_circus,_K%C5%8Drakuen_-_1947_-_Hayashi_Tadahiko.png",
+      "year": 1947
+    }
+  ],
+  "chapters": [
+    {
+      "id": "moving-village",
+      "title": {
+        "zh": "一座两个月搬一次的村庄"
+      },
+      "description": "从木更津的进入，到转校、场越、离团和停业，观察马戏共同体如何把工作、家庭和迁徙变成同一种生活。",
+      "sources": [
+        "hisada-interview",
+        "hisada-book",
+        "inaizumi-book",
+        "bunshun-review",
+        "postseven-interview",
+        "president-miichi",
+        "president-leaving",
+        "president-after",
+        "president-community",
+        "enomoto-jps",
+        "circus-encyclopedia",
+        "kasetsu-union",
+        "ozaki-showakan",
+        "tanno-zenfoto",
+        "tdb-kigure",
+        "commons-kigure-2009",
+        "commons-kinoshita-1934",
+        "commons-yasui-1940",
+        "commons-hayashi-1947"
+      ],
+      "figures": [
+        {
+          "block": "opening",
+          "asset": "kigure-sendai-2009"
+        },
+        {
+          "block": "postwar-images",
+          "asset": "kinoshita-masuda-1934"
+        },
+        {
+          "block": "postwar-images",
+          "asset": "yamane-woman-1940"
+        },
+        {
+          "block": "postwar-images",
+          "asset": "korakuen-audience-1947"
+        }
+      ]
+    }
+  ]
+}
