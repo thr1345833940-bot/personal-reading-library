@@ -1,4 +1,4 @@
-exit_code=1
+exit_code=0
 
 dependencies:
 + idb 8.0.4
@@ -28,8 +28,6 @@ devDependencies:
 + typescript 7.0.2
 + vite 8.4.0
 
-Done in 2.5s using pnpm v11.25.0
+Done in 3.1s using pnpm v11.25.0
 $ node --import tsx scripts/content.ts check
-{"severity":"error","code":"invalid-image","file":"content/books/european-socialism-without-soviet-union/book.json","block":"luxemburg","field":"assets[0].file","message":"图片 media/luxemburg.jpg 无法解码。请替换有效图片，最大 3600 万像素。Input image exceeds pixel limit"}
-::error file=content/books/european-socialism-without-soviet-union/book.json,title=invalid-image::区块 luxemburg · assets[0].file · 图片 media/luxemburg.jpg 无法解码。请替换有效图片，最大 3600 万像素。Input image exceeds pixel limit
-[ELIFECYCLE] Command failed with exit code 1.
+稿件校验通过。27 个书目，78 章。
