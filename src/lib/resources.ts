@@ -6,7 +6,7 @@ export const catalog: Catalog = catalogData
 export const bookIndex = new Map(catalog.books.map((book) => [book.id, book]))
 
 export function resourceUrl(path: string) {
-  return import.meta.env.BASE_URL + path
+  return /^https:\/\//i.test(path) ? path : import.meta.env.BASE_URL + path
 }
 
 async function loadJson<T>(path: string): Promise<T> {
