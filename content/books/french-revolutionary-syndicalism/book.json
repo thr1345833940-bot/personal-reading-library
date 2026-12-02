@@ -1,0 +1,137 @@
+{
+  "id": "french-revolutionary-syndicalism",
+  "title": {
+    "zh": "共和国中的革命者：法国工人社会与革命工团主义（1880—1914）"
+  },
+  "description": {
+    "zh": "从工人互助会、劳动交易所和地方工会出发，追踪法国总工会与亚眠宪章的形成。一个在共和国中生长、同时追求超越资本主义的群众组织，如何协调日常改善、政治自主与社会革命之间的张力。"
+  },
+  "series": "革命之后的法国：共和国如何成为一种社会秩序",
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "amiens-debate",
+      "title": "CGT · Congrès d'Amiens sur les rapports entre les syndicats et les partis politiques",
+      "url": "https://www.marxists.org/francais/cgt/works/1906/10/cgt_amiens2.htm",
+      "year": 1906
+    },
+    {
+      "id": "amiens-ihs",
+      "title": "A propos de la charte d’Amiens",
+      "url": "https://www.ihs.cgt.fr/a-propos-de-la-charte-damiens/",
+      "year": 2024
+    },
+    {
+      "id": "cgt-history",
+      "title": "Elyane Bressol · Depuis 1895 : la CGT",
+      "url": "https://www.ihs.cgt.fr/depuis-1895-la-cgt/",
+      "year": 2015
+    },
+    {
+      "id": "union-law",
+      "title": "Loi du 21 mars 1884 relative aux syndicats professionnels",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000692165/",
+      "year": 1884
+    },
+    {
+      "id": "pelloutier",
+      "title": "Fernand Pelloutier · Histoire des bourses du travail",
+      "url": "https://fr.wikisource.org/wiki/Livre:Pelloutier_-_Histoire_des_bourses_du_travail,_1902.djvu",
+      "year": 1902
+    },
+    {
+      "id": "anarchy-culture",
+      "title": "Anarchy and Culture: Fernand Pelloutier and the Dilemma of Revolutionary Syndicalism",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/anarchy-and-culture-fernand-pelloutier-and-the-dilemma-of-revolutionary-syndicalism1/91D2E68ECFE54D96359A0DD86D517C96",
+      "year": 1963
+    },
+    {
+      "id": "lyon",
+      "title": "Political Identity and Worker Politics: Silk and Metalworkers in Lyon, France 1900–1914",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/political-identity-and-worker-politics-silk-and-metalworkers-in-lyon-france-19001914/8278110FAAC9CF098D3EA2B78D54602D",
+      "year": 2002
+    },
+    {
+      "id": "direct-action",
+      "title": "Direct Action: The Invention of a Transnational Concept",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/direct-action-the-invention-of-a-transnational-concept/12505D4E6288B6BC01859740280AA6D4",
+      "year": 2023
+    },
+    {
+      "id": "hennebont",
+      "title": "Alphonse Merrheim and the Strike of Hennebont: the Struggle for the Eight-Hour Day in France",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/alphonse-merrheim-and-the-strike-of-hennebont-the-struggle-for-the-eighthour-day-in-france/FFFFB73FCCD46206279E7386B327F32B"
+    },
+    {
+      "id": "dreyfus",
+      "title": "Assemblée nationale · L'affaire Dreyfus (1894–1906)",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/l-affaire-dreyfus"
+    },
+    {
+      "id": "draveil",
+      "title": "Annales · Jacques Julliard, Clemenceau briseur de grèves. L'affaire de Draveil-Villeneuve-Saint-Georges (1908)",
+      "url": "https://www.persee.fr/doc/ahess_0395-2649_1969_num_24_2_422071_t1_0538_0000_2",
+      "year": 1969
+    },
+    {
+      "id": "british-origins",
+      "title": "From Trade Unionism to Syndicalisme Révolutionnaire to Syndicalism: The British Origins of French Syndicalism",
+      "url": "https://openresearch.surrey.ac.uk/esploro/outputs/bookChapter/From-Trade-Unionism-to-Syndicalisme-R%C3%A9volutionnaire/99513879302346",
+      "year": 2010
+    },
+    {
+      "id": "labor-time",
+      "title": "Redefining Workers' Control: Rationalization, Labor Time, and Union Politics in France, 1900–1928",
+      "url": "https://temple.manifoldapp.org/read/2680e3d4-ba8a-4801-9f2e-a8ed6f9f7afa/section/37e7dcf1-f629-4b30-869b-f525b3c7a086"
+    },
+    {
+      "id": "weekly-rest",
+      "title": "Décret du 24 août 1906 : contrôle du repos hebdomadaire",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000479190",
+      "year": 1906
+    },
+    {
+      "id": "chronology",
+      "title": "Chronologie du mouvement ouvrier français, 1851–1939",
+      "url": "https://www.marxists.org/history/france/1851-1939.htm"
+    },
+    {
+      "id": "courrieres-photo",
+      "title": "Catastrophe de Courrières — La grève des mineurs (photographie, mars 1906)",
+      "url": "https://commons.wikimedia.org/wiki/File:Catastrophe_de_Courri%C3%A8res_-_La_gr%C3%A8ve_des_mineurs.jpg",
+      "year": 1906
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "共和国中的革命者"
+      },
+      "description": "工人组织、革命工团主义和亚眠宪章的历史。",
+      "sources": [
+        "amiens-debate",
+        "amiens-ihs",
+        "cgt-history",
+        "union-law",
+        "pelloutier",
+        "anarchy-culture",
+        "lyon",
+        "direct-action",
+        "hennebont",
+        "dreyfus",
+        "draveil",
+        "british-origins",
+        "labor-time",
+        "weekly-rest",
+        "chronology",
+        "courrieres-photo"
+      ]
+    }
+  ]
+}
