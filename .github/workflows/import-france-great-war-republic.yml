@@ -1,0 +1,92 @@
+name: Import France Great War archival images (staging only)
+on:
+  push:
+    branches: ['staging/france-great-war-republic']
+    paths: ['.github/workflows/import-france-great-war-republic.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.ref == 'refs/heads/staging/france-great-war-republic'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: staging/france-great-war-republic
+      - run: python -m pip install Pillow
+      - name: Download and verify public-domain archives
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, hashlib, io, time, urllib.request, urllib.parse
+          from pathlib import Path
+          from PIL import Image, ImageOps
+          root = Path("content/books/france-great-war-republic")
+          items = json.loads("[[\"departure\",\"Mobilisation 08-1914.jpg\",\"opening\",\"巴黎东站外的动员人群\",\"1914年8月3日，动员期间的巴黎东站。新闻照片记录公共场所中的战争动员，但人群表情并不能直接证明全体法国人热衷战争。\",\"Agence Rol／法国国家图书馆，公版\"],[\"jaures-rally\",\"Jean Jaurès 1913.png\",\"jaures\",\"饶勒斯在群众集会中演说\",\"1913年5月25日，饶勒斯在普雷圣热尔韦参加反对三年兵役法的示威集会。\",\"Maurice-Louis Branger，1913，公版\"],[\"mobilization-order\",\"Affiche de la mobilisation 1914.jpg\",\"mobilization\",\"巴黎街头张贴的总动员公告\",\"1914年8月，巴黎第八区市政机关在皇家街张贴的动员公告。国家动员通过地方行政机构进入日常生活。\",\"Agence Rol／法国国家图书馆，公版\"],[\"women-workers\",\"Ammunition Factory NGM-v31-p326.jpg\",\"women\",\"法国军需工厂内的女性工人\",\"1917年4月《国家地理》刊载的法国军需女工照片。总体战扩大了女性在工业劳动中的可见性，却没有使她们立即取得政治平等。\",\"American Press Association／National Geographic，1917年4月，第326页，美国公版\"],[\"midinettes\",\"(18) mai 1917 (Paris), grève des midinettes (couturières) - btv1b530031175.jpg\",\"strikes\",\"1917年巴黎服装女工罢工场面\",\"1917年5月18日，巴黎服装女工罢工。战时生活成本和劳动条件推动了妇女自主行动。\",\"Agence Rol／法国国家图书馆，公版\"],[\"colonial-soldiers\",\"Sénégalais sur les boulevards - btv1b6946549s.jpg\",\"colonial\",\"出现在巴黎街头的塞内加尔步兵\",\"1916年6月，巴黎林荫大道上的塞内加尔步兵。法国战争动员超出本土公民范围。\",\"Agence Rol／法国国家图书馆，公版\"],[\"wounded-veteran\",\"Paris mutilé de guerre 14 juillet 1919.jpg\",\"compensation\",\"香榭丽舍大街上出售纪念标志的伤残军人\",\"1919年7月14日胜利庆典期间，一名战争伤残者出售纪念标志。国家荣耀与退伍军人的谋生问题在同一场景中并存。\",\"Maurice Grosclaude／ECPAD，公版\"],[\"memorial\",\"Dunkerque, 15-4-23, inauguration du monument aux morts - btv1b53103011c.jpg\",\"memorials\",\"敦刻尔克阵亡者纪念碑揭幕仪式\",\"1923年4月15日，敦刻尔克举行阵亡者纪念碑揭幕仪式。地方纪念将战争损失转化为公共记忆。\",\"Agence Rol／法国国家图书馆，公版\"]]")
+          media = root / "media"
+          media.mkdir(exist_ok=True)
+          book = json.loads((root / "book.json").read_text(encoding="utf-8"))
+          registered = []
+          figures = []
+          for aid, title, block, alt, caption, credit in items:
+              name = title.replace(" ", "_")
+              digest = hashlib.md5(name.encode("utf-8")).hexdigest()
+              direct = "https://upload.wikimedia.org/wikipedia/commons/" + digest[0] + "/" + digest[:2] + "/" + urllib.parse.quote(name)
+              alternate = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name)
+              data = None
+              for url in [direct, alternate]:
+                  for attempt in range(3):
+                      try:
+                          req = urllib.request.Request(url, headers={"User-Agent": "ShuyuReadingLibrary/1.0 (https://github.com/thr1345833940-bot/personal-reading-library; archival educational image import)"})
+                          with urllib.request.urlopen(req, timeout=45) as resp:
+                              data = resp.read(25000001)
+                          if not 1000 < len(data) <= 25000000:
+                              raise ValueError("Invalid image length")
+                          im = Image.open(io.BytesIO(data))
+                          im.verify()
+                          break
+                      except Exception as exc:
+                          print(f"{aid} attempt {attempt+1}: {exc}", flush=True)
+                          data = None
+                          time.sleep(5 * (attempt+1))
+                  if data is not None:
+                      break
+              if data is None:
+                  print("Skipped unavailable image:", aid, flush=True)
+                  continue
+              im = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert("RGB")
+              im.thumbnail((1600,1600), Image.Resampling.LANCZOS)
+              path = media / (aid + ".webp")
+              im.save(path, "WEBP", quality=86, method=6)
+              with Image.open(path) as check:
+                  check.verify()
+              print(aid, path.stat().st_size, im.size, flush=True)
+              source = "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(name)
+              registered.append({"id":aid,"file":"media/"+path.name,"alt":{"zh":alt},"caption":{"zh":caption},"credit":credit+" · Wikimedia Commons: "+source})
+              figures.append({"block":block,"asset":aid})
+              time.sleep(2)
+          if not registered:
+              raise RuntimeError("No historical images could be downloaded")
+          book["assets"] = registered
+          book["cover"] = registered[0]["id"]
+          book["chapters"][0]["figures"] = figures
+          (root / "book.json").write_text(json.dumps(book, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+          print("Verified real image files:", len(registered), flush=True)
+          PY
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
+      - name: Commit verified assets and remove this temporary workflow
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/france-great-war-republic
+          git rm .github/workflows/import-france-great-war-republic.yml
+          git diff --cached --stat
+          git commit -m "Import and validate France Great War archival images"
+          git push origin HEAD:refs/heads/staging/france-great-war-republic
