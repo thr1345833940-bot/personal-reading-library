@@ -6,7 +6,7 @@
 2. 将可公开的配图放入本书的 `media/`。在 `assets` 登记路径、替代文本、图注和来源或制作说明。用 `cover` 指定封面资产 ID，用 `chapters[].figures` 将图片绑定到语义区块。纯文字稿可省略 `assets` 和 `cover`，书屿会提供书名封面。
 3. 在 `chapters/<chapter-id>/zh.md` 写中文母版。每个区块以一行 `<!-- block: stable-id -->` 开头。一个区块可以有标题和多个段落。区块应围绕一个相对稳定的意思组织。
 4. 在 `book.json` 的 `sources` 注册资料，再用 `chapters[].sources` 选出该章所用的资料。在正文用 `[资料名称](#source-资料ID)` 链接。可将脚注和引用式链接定义放在文末的 `<!-- references -->` 之后。
-5. 将书稿目录交给发布端，或按用户的上架授权提交到 GitHub。有新增标签时同次提交 `content/tags.json`。CI 校验并生成网页、目录、朗读文本、索引和 EPUB，完成部署后核对线上书目及资源。创作任务交付源文件，浏览器回归由工程改动触发。
+5. 将书稿目录交给发布端，或按用户的上架授权提交到 GitHub。有新增标签时同次提交 `content/tags.json`。待发布稿优先累积到 `publish` 分支；一批内容准备完成后再合并到 `main`，由 CI 一次生成网页、目录、朗读文本和索引并部署。EPUB 不随网页自动生成，按需使用手动 EPUB 工作流出版。创作任务交付源文件，浏览器回归由工程改动触发。
 
 最小的 `content/books/example/book.json` 如下。另建 `chapters/main/zh.md`，首行写 `<!-- block: opening -->`，下方写正文。脚注、图片和双语完整案例见 [固定测试书](../tests/fixtures/content/books/subsea-networks)。
 
@@ -32,7 +32,7 @@
 
 发布端可运行 `pnpm content:check` 验证格式、语义区块、图片、引用及译文版本。它共用正式构建的校验和 Markdown 解析入口。错误以 JSON 行输出，含文件、错误代码、字段及可确定的区块和行号。CI 同时在对应源文件上标注错误。译文过期或未登记时报告待复核的区块，阅读器和 EPUB 保留相应提示。
 
-纯稿路径包括书目 JSON、两种语言 Markdown、译文元数据、配图及标签表。CI 从最近一次成功发布比较变动，正常的纯稿变动执行生产构建、EPUBCheck 和部署后的数据核对。工程改动和无法确认范围的发布使用固定测试书做完整回归。
+纯稿路径包括书目 JSON、两种语言 Markdown、译文元数据、配图及标签表。CI 从最近一次成功发布比较变动，正常的纯稿变动执行生产网页构建和部署后的正文、图片数据核对。工程改动和无法确认范围的发布使用固定测试书做完整回归。EPUBCheck 只在主动触发 EPUB 出版时执行。
 
 ## 修改正文与翻译
 
@@ -57,9 +57,11 @@ pnpm content:translations subsea-networks/light-underwater
 
 ## 导出 EPUB
 
-`pnpm content:build` 同时生成 `.generated/public/library/epub/` 下的中文 EPUB，以及正文齐全的日文 EPUB。译文、脚注、封面图和资料沿用上方格式。更新中文后，未复核的日语区块在 EPUB 中也会保留提示。
+EPUB 与网页发布分离。网页构建不会自动重新打包电子书。需要 EPUB 时运行 `pnpm content:epub -- <book-id>`，或用 `all` 生成全部书目；输出位于 `.generated-epub/public/library/epub/`。译文、脚注、封面图和资料沿用上方格式，正文齐全的日文书目同时生成日文版。
 
-本地可用 `java -jar /path/to/epubcheck.jar --failonwarnings <文件.epub>` 重跑规范检查。主分支发布工作流会校验每个 EPUB，源仓库按 Markdown 与元数据提交。
+正式出版优先在 GitHub Actions 手动运行 `Build EPUB` 工作流，输入书籍 ID 或 `all`。工作流执行 EPUBCheck 5.4.0 后，把文件发布到长期 `epub-latest` Release；第一次成功生成某书时，会在 `book.json` 登记 `epub: true` 并刷新公开书库，使书籍页显示持久下载入口。网页后续更新不会删除这些 Release 资产；重新触发同一本书会覆盖其最新版 EPUB。
+
+本地仍可用 `java -jar /path/to/epubcheck.jar --failonwarnings <文件.epub>` 重跑规范检查。源仓库继续只提交 Markdown、JSON 与媒体源文件，不提交生成的 EPUB 二进制。
 
 ## 分批翻译与回填
 
