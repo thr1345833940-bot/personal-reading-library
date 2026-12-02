@@ -1,0 +1,95 @@
+name: import-circus-children-media
+
+on:
+  push:
+    branches:
+      - staging/circus-children
+    paths:
+      - .github/workflows/import-circus-children-media.yml
+
+permissions:
+  contents: write
+
+jobs:
+  import-circus-children-media:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout staging branch
+        uses: actions/checkout@v4
+        with:
+          ref: staging/circus-children
+          fetch-depth: 0
+
+      - name: Download verified historical images
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p content/books/circus-children/media
+
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from urllib.parse import quote
+          import json
+
+          out = Path("content/books/circus-children/media")
+
+          def get(url):
+              req = Request(url, headers={"User-Agent": "shuyu-circus-children-import/1.0"})
+              with urlopen(req, timeout=60) as r:
+                  return r.read(), r.geturl()
+
+          def save(url, filename):
+              data, final = get(url)
+              if len(data) < 20000:
+                  raise RuntimeError(f"{filename}: suspiciously small download ({len(data)} bytes) from {final}")
+              (out / filename).write_bytes(data)
+              print(filename, len(data), final)
+
+          def humazur(item_id, filename):
+              data, _ = get(f"https://humazur.univ-cotedazur.fr/api/items/{item_id}")
+              item = json.loads(data)
+              media = item.get("o:media") or []
+              if not media:
+                  raise RuntimeError(f"Humazur item {item_id} has no media")
+              media_url = media[0].get("@id")
+              mdata, _ = get(media_url)
+              m = json.loads(mdata)
+              original = m.get("o:original_url")
+              if not original:
+                  raise RuntimeError(f"Humazur media for {item_id} has no original URL")
+              save(original, filename)
+
+          humazur(17881, "farsari-child-acrobats-1889.jpg")
+          humazur(17869, "kusakabe-street-mountebanks-1889.jpg")
+
+          save("https://tile.loc.gov/storage-services/service/pnp/nclc/04600/04677v.jpg",
+               "hine-four-novelty-grahams-1910.jpg")
+          save("https://tile.loc.gov/storage-services/service/pnp/nclc/05200/05267v.jpg",
+               "hine-capps-family-1917.jpg")
+
+          carletti = "Leerling oefent een sprong met behulp van een gordel, samen met meester Carletti, Bestanddeelnr 254-0119.jpg"
+          save("https://commons.wikimedia.org/wiki/Special:Redirect/file/" + quote(carletti),
+               "carletti-young-student-training.jpg")
+
+          krone = "Circus Krone in Amsterdam kinderen kijken bij de dieren, Bestanddeelnr 930-9080.jpg"
+          save("https://commons.wikimedia.org/wiki/Special:Redirect/file/" + quote(krone),
+               "circus-krone-children-animals-1980.jpg")
+          PY
+
+          for f in content/books/circus-children/media/*; do
+            test -s "$f"
+            file "$f"
+            file "$f" | grep -Eq 'JPEG image data|PNG image data|Web/P image'
+          done
+
+      - name: Commit imported media to this staging branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/circus-children/media
+          git diff --cached --quiet && exit 0
+          git commit -m "Import circus children historical media"
+          git push origin HEAD:staging/circus-children
