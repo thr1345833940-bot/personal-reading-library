@@ -5,10 +5,14 @@ import type { Position, Progress } from './personal'
 
 const clamp = (number: number) => Math.min(1, Math.max(0, number))
 
+export function readerHeaderBottom() {
+  return Math.max(0, document.querySelector('.reader-header')?.getBoundingClientRect().bottom ?? 64)
+}
+
 export function jumpToPosition(position: Position) {
   const element = document.getElementById(position.blockId)
   if (!element) return false
-  const header = document.querySelector('.reader-header')?.getBoundingClientRect().bottom ?? 64
+  const header = readerHeaderBottom()
   const box = element.getBoundingClientRect()
   window.scrollBy({ top: box.top + box.height * position.fraction - header - 22, behavior: 'instant' })
   return true
@@ -25,7 +29,7 @@ export function useReaderPosition(chapter: Chapter, target: Position | undefined
   const lastSaved = useRef('')
 
   const sample = useCallback(() => {
-    const header = document.querySelector('.reader-header')?.getBoundingClientRect().bottom ?? 64
+    const header = readerHeaderBottom()
     const cursor = header + 23
     let latest = { blockId: chapter.blocks[0]!.id, fraction: 0 }
     let percent = 0

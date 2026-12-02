@@ -5,8 +5,7 @@
     "zh": "从树荫、屋顶和夜间仍在散热的街道，理解城市如何累积热量，又怎样把凉意送到行人身边。",
     "ja": "並木の木陰や屋根、夜になっても熱を放つ道路から、街の暑さが生まれる仕組みを考える。"
   },
-  "category": "自然科学",
-  "tags": ["城市", "气候", "热岛"],
+  "tags": ["natural-science", "technology", "cities", "climate", "heat-islands", "ecology", "infrastructure"],
   "series": "看不见的基础设施",
   "published": "2026-11-28",
   "cover": "tree-lined-street",

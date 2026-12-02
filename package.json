@@ -20,7 +20,8 @@
     "content:stamp": "tsx scripts/content.ts stamp",
     "test": "node --import tsx --test tests/*.test.ts",
     "build:fixtures": "node --import tsx scripts/content.ts build --fixtures && vite build --mode fixtures",
-    "test:e2e": "playwright test",
+    "test:e2e": "playwright test && pnpm test:layout",
+    "test:layout": "playwright test --config playwright.production.config.ts",
     "content:epub": "node --import tsx scripts/content.ts epub"
   },
   "dependencies": {
