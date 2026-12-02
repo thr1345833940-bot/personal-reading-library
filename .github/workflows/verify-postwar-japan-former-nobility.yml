@@ -1,0 +1,35 @@
+name: Validate staged former-nobility book — one-shot
+
+on:
+  push:
+    branches:
+      - staging/postwar-japan-former-nobility
+
+permissions:
+  contents: write
+
+jobs:
+  check-book-content:
+    if: github.ref == 'refs/heads/staging/postwar-japan-former-nobility'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
+      - name: Install locked dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Run the repository content validator
+        run: pnpm content:check
+      - name: Remove temporary validation workflow
+        run: |
+          set -euo pipefail
+          test "${GITHUB_REF_NAME}" = "staging/postwar-japan-former-nobility"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -- .github/workflows/verify-postwar-japan-former-nobility.yml
+          git commit -m "Remove temporary validation workflow after successful content check"
+          git push origin "HEAD:refs/heads/staging/postwar-japan-former-nobility"
