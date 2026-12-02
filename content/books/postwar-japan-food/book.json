@@ -282,7 +282,8 @@
         "katsushika-history",
         "kishiwada-history",
         "shiroishi-judge",
-        "health-1956"
+        "health-1956",
+        "koriyama-history"
       ],
       "figures": [
         {
@@ -331,7 +332,8 @@
         "american-frus-1947",
         "nutrition-history",
         "nutrition-1947",
-        "nutrition-1948"
+        "nutrition-1948",
+        "showa-ordinary"
       ]
     },
     {
@@ -348,7 +350,9 @@
         "school-lunch-jacar",
         "school-lunch-mext",
         "school-lunch-history",
-        "school-lunch-maff"
+        "school-lunch-maff",
+        "nutrition-history",
+        "school-food-1954"
       ]
     },
     {
@@ -364,7 +368,8 @@
         "ramen-maff",
         "whale-lunch",
         "school-lunch-history",
-        "school-lunch-mext"
+        "school-lunch-mext",
+        "showa-ordinary"
       ]
     }
   ]
