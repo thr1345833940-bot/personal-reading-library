@@ -65,75 +65,88 @@
       "id": "bellevilloise",
       "title": "Christiane Demeulenaere-Douyère，《Formes et expressions de la solidarité ouvrière : l’exemple de la Bellevilloise, coopérative ouvrière de consommation (1877–1936/1939)》",
       "url": "https://www.persee.fr/doc/acths_1764-7355_2006_act_127_1_1051",
-      "year": 2006
+      "year": 2006,
+      "publisher": "CTHS / Persée"
     },
     {
       "id": "mutual-senate",
       "title": "法国参议院：关于互助会法律与历史的报告",
       "url": "https://www.senat.fr/rap/a00-035/a00-035_mono.html",
-      "year": 2000
+      "year": 2000,
+      "publisher": "法国参议院"
     },
     {
       "id": "mutual-museum",
       "title": "法国医疗保险博物馆：Repères chronologiques",
-      "url": "https://www.musee-assurance-maladie.fr/reperes-chronologiques"
+      "url": "https://www.musee-assurance-maladie.fr/reperes-chronologiques",
+      "publisher": "Musée national de l’Assurance maladie"
     },
     {
       "id": "mutual-paris",
       "title": "法国社会史研究中心：Les sociétés de secours mutuels parisiennes au tournant du XIXe et du XXe siècle",
-      "url": "https://histoire-sociale.cnrs.fr/les-societes-de-secours-mutuels-parisiennes-au-tournant-du-xixe-et-du-xxe-siecle/"
+      "url": "https://histoire-sociale.cnrs.fr/les-societes-de-secours-mutuels-parisiennes-au-tournant-du-xixe-et-du-xxe-siecle/",
+      "publisher": "Centre d’histoire sociale des mondes contemporains (CNRS)"
     },
     {
       "id": "pelloutier",
       "title": "Fernand Pelloutier，《Histoire des Bourses du travail》",
       "url": "https://classiques.uqam.ca/classiques/pelloutier_fernand/Histoire_bourses_du_travail/Histoire_bourses_tdm.html",
-      "year": 1902
+      "year": 1902,
+      "publisher": "Les Classiques des sciences sociales, UQAC"
     },
     {
       "id": "pelloutier-full",
       "title": "Fernand Pelloutier，《Histoire des Bourses du travail》全文及章程附录",
       "url": "https://fr.anarchistlibraries.net/library/fernand-pelloutier-histoire-des-bourses-du-travail",
-      "year": 1902
+      "year": 1902,
+      "publisher": "Bibliothèque anarchiste"
     },
     {
       "id": "lyon",
       "title": "Les cours professionnels de la Bourse du travail de Lyon (1896–1914)",
       "url": "https://www.persee.fr/doc/pleon_1241-9257_1997_num_1997_3_1559",
-      "year": 1997
+      "year": 1997,
+      "publisher": "Persée / Plein droit et histoire locale"
     },
     {
       "id": "up-1900",
       "title": "《Revue internationale de l’enseignement》：L’université populaire",
       "url": "https://education.persee.fr/doc/revin_1775-6014_1900_num_40_2_4347",
-      "year": 1900
+      "year": 1900,
+      "publisher": "Revue internationale de l’enseignement / Persée"
     },
     {
       "id": "up-1903",
       "title": "《Revue pédagogique》：Les Universités populaires",
       "url": "https://education.persee.fr/doc/revpe_2021-4111_1903_num_43_2_5023",
-      "year": 1903
+      "year": 1903,
+      "publisher": "Revue pédagogique / Persée"
     },
     {
       "id": "up-program",
       "title": "Georges Deherme 研究网站：民众大学日常活动数据库",
-      "url": "https://georgesdeherme.fr/les-universites-populaires-1899-1939/les-universites-populaires-au-quotidien-base-de-donnees-activites-au-jour-le-jour/page-7"
+      "url": "https://georgesdeherme.fr/les-universites-populaires-1899-1939/les-universites-populaires-au-quotidien-base-de-donnees-activites-au-jour-le-jour/page-7",
+      "publisher": "Georges Deherme 研究网站"
     },
     {
       "id": "up-history",
       "title": "Histoire des Universités populaires en France",
-      "url": "https://www.revue-quartmonde.org/11532?lang=fr"
+      "url": "https://www.revue-quartmonde.org/11532?lang=fr",
+      "publisher": "Revue Quart Monde"
     },
     {
       "id": "lunch",
       "title": "Law, Labour and Lunch in France at the Turn of the Twentieth Century",
       "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/law-labour-and-lunch-in-france-at-the-turn-of-the-twentieth-century/66A6E36ED192A0DCF43277040F3A7BAA",
-      "year": 2023
+      "year": 2023,
+      "publisher": "International Review of Social History / Cambridge University Press"
     },
     {
       "id": "amiens",
       "title": "1906年CGT亚眠大会决议（亚眠宪章）",
       "url": "https://www.marxists.org/history/france/cgt/charter-amiens.htm",
-      "year": 1906
+      "year": 1906,
+      "publisher": "Marxists Internet Archive"
     }
   ],
   "chapters": [
