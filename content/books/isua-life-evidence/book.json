@@ -1,0 +1,140 @@
+{
+  "id": "isua-life-evidence",
+  "title": {
+    "zh": "在一块38亿年前的石头里，怎样证明“这里曾有生命”？"
+  },
+  "description": {
+    "zh": "Isua 的石墨、碳同位素、包裹体和争议中的叠层石，提供了迄今最早生命证据的重要候选。本文按证据链检验沉积背景、同位素分馏、变质封存和非生物替代解释，并纳入2025—2026年研究，说明早期微生物生态可以推到哪里、还不能推到哪里。"
+  },
+  "tags": [
+    "natural-science"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "rosing-1999-isua-carbon",
+      "title": "13C-depleted carbon microparticles in >3700-Ma sea-floor sedimentary rocks from West Greenland",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.283.5402.674",
+      "year": 1999
+    },
+    {
+      "id": "van-zuilen-2002-isua-life",
+      "title": "Reassessing the evidence for the earliest traces of life",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature00934",
+      "year": 2002
+    },
+    {
+      "id": "nutman-2016-isua-stromatolites",
+      "title": "Rapid emergence of life shown by discovery of 3,700-million-year-old microbial structures",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature19355",
+      "year": 2016
+    },
+    {
+      "id": "allwood-2018-isua-stromatolites",
+      "title": "Reassessing evidence of life in 3,700-million-year-old rocks of Greenland",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-018-0610-4",
+      "year": 2018
+    },
+    {
+      "id": "stueeken-2021-isua-review",
+      "title": "Reconstructing Nitrogen Sources to Earth’s Earliest Biosphere at 3.7 Ga",
+      "publisher": "Frontiers in Earth Science",
+      "url": "https://doi.org/10.3389/feart.2021.675726",
+      "year": 2021
+    },
+    {
+      "id": "harding-2025-isua-graphite",
+      "title": "Preserved carbon isotope compositions in 3.7 billion year old detrital organic matter from the Isua Supracrustal Belt",
+      "publisher": "Communications Earth & Environment",
+      "url": "https://doi.org/10.1038/s43247-025-02215-2",
+      "year": 2025
+    },
+    {
+      "id": "boyd-2026-isua-metabolism",
+      "title": "Evidence for diverse anaerobic metabolisms in 3.7-billion-year-old marine detrital sediments",
+      "publisher": "Communications Earth & Environment",
+      "url": "https://doi.org/10.1038/s43247-026-03188-6",
+      "year": 2026
+    },
+    {
+      "id": "bif-photo",
+      "title": "File:Graphitic BIF (meta-BIF) (Eoarchean, 3.8 Ga; Isua Supracrustal Belt, southwestern Greenland) (15056531391).jpg",
+      "publisher": "Wikimedia Commons; photograph by James St. John, Field Museum specimen FMNH Li 9223",
+      "url": "https://commons.wikimedia.org/wiki/File:Graphitic_BIF_(meta-BIF)_(Eoarchean,_3.8_Ga;_Isua_Supracrustal_Belt,_southwestern_Greenland)_(15056531391).jpg"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "在一块38亿年前的石头里，怎样证明“这里曾有生命”？"
+      },
+      "description": "Isua 的石墨、碳同位素、包裹体和争议中的叠层石，提供了迄今最早生命证据的重要候选。本文按证据链检验沉积背景、同位素分馏、变质封存和非生物替代解释，并纳入2025—2026年研究，说明早期微生物生态可以推到哪里、还不能推到哪里。",
+      "sources": [
+        "rosing-1999-isua-carbon",
+        "van-zuilen-2002-isua-life",
+        "nutman-2016-isua-stromatolites",
+        "allwood-2018-isua-stromatolites",
+        "stueeken-2021-isua-review",
+        "harding-2025-isua-graphite",
+        "boyd-2026-isua-metabolism",
+        "bif-photo"
+      ],
+      "figures": [
+        {
+          "block": "trapped-graphite",
+          "asset": "isua-graphite-inclusions"
+        },
+        {
+          "block": "early-claims",
+          "asset": "isua-graphite-veins"
+        },
+        {
+          "block": "metabolism-2026",
+          "asset": "isua-anaerobic-metabolism-model"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "isua-graphite-inclusions",
+      "file": "media/isua-graphite-inclusions-2025.png",
+      "alt": {
+        "zh": "偏光与反射光显微图显示石墨沿层状纹理被包裹在石榴子石、角闪石和斜长石等变质矿物内部，箭头标出石墨。"
+      },
+      "caption": {
+        "zh": "Harding等人2025年论文图2，展示 Isua 变沉积岩中变质矿物内的石墨包裹体。包裹关系帮助区分沉积层相关石墨与后期脉体石墨，但图像本身不能单独证明碳的生物成因。"
+      },
+      "credit": "Harding 等，2025，《Preserved carbon isotope compositions in 3.7 billion year old detrital organic matter from the Isua Supracrustal Belt》，图2；Communications Earth & Environment，CC BY 4.0，原图未修改。来源：https://doi.org/10.1038/s43247-025-02215-2；许可：https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "isua-graphite-veins",
+      "file": "media/isua-graphite-vein-context-2025.png",
+      "alt": {
+        "zh": "Isua 变沉积岩薄片与显微图展示穿过层理的石英—碳酸盐等次生脉体，以及其中的石墨和硫化物。"
+      },
+      "caption": {
+        "zh": "Harding等人2025年论文图3，显示穿切层状变沉积岩的次生脉体及脉体矿物中的石墨。它说明岩石中不同位置的石墨可能具有不同成因；脉体石墨不能与沉积层内的石墨混为一谈。"
+      },
+      "credit": "Harding 等，2025，《Preserved carbon isotope compositions in 3.7 billion year old detrital organic matter from the Isua Supracrustal Belt》，图3；Communications Earth & Environment，CC BY 4.0，原图未修改。来源：https://doi.org/10.1038/s43247-025-02215-2；许可：https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "isua-anaerobic-metabolism-model",
+      "file": "media/isua-anaerobic-metabolism-model-2026.png",
+      "alt": {
+        "zh": "论文示意图描绘早期海底沉积物中有机质、铁矿物、单质硫、硫酸盐与微生物无氧代谢之间可能的反应联系。"
+      },
+      "caption": {
+        "zh": "Boyd等人2026年论文图3的概念模型，将碳、铁和硫同位素数据解释为可能的无氧代谢网络。它是研究者根据样品资料提出的模型图，不是直接观察到的古代微生物活动；图中部分过程仍有不确定性。"
+      },
+      "credit": "Boyd 等，2026，《Evidence for diverse anaerobic metabolisms in 3.7-billion-year-old marine detrital sediments》，图3；Communications Earth & Environment，CC BY 4.0，原图未修改。来源：https://doi.org/10.1038/s43247-026-03188-6；许可：https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "cover": "isua-graphite-inclusions"
+}
