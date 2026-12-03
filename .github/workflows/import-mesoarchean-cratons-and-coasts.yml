@@ -1,0 +1,76 @@
+name: Import and validate mesoarchean-cratons-and-coasts
+on:
+  push:
+    branches: ['staging/mesoarchean-cratons-and-coasts']
+    paths: ['.github/workflows/import-mesoarchean-cratons-and-coasts.yml']
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out exact staging commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+      - name: Download and inspect image files
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p 'content/books/mesoarchean-cratons-and-coasts/media'
+          fetch_image() {
+            local dest="$1" format="$2" url
+            shift 2
+            for url in "$@"; do
+              if curl --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time 50 --retry 2 -fsSL "$url" -o "$dest" &&
+                test -s "$dest" && test "$(file --brief --mime-type "$dest")" = "image/$format"; then
+                printf '%s %s bytes\n' "$dest" "$(stat -c%s "$dest")"
+                return 0
+              fi
+              rm -f -- "$dest"
+            done
+            printf 'Could not retrieve a valid %s file for %s\n' "$format" "$dest" >&2
+            return 1
+          }
+          fetch_image 'content/books/mesoarchean-cratons-and-coasts/media/moodies-base-core.jpg' 'jpeg' 'https://sd.copernicus.org/articles/33/129/2024/sd-33-129-2024-f21-web.jpg'
+          fetch_image 'content/books/mesoarchean-cratons-and-coasts/media/moodies-stromatolitic-mounds.jpg' 'jpeg' 'https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3092/12047067/0d91033e641e/GBI-23-e70020-g003.jpg'
+          fetch_image 'content/books/mesoarchean-cratons-and-coasts/media/east-pilbara-dome-and-keel-map.png' 'png' 'https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-71442-8/MediaObjects/41467_2026_71442_Fig1_HTML.png' 'https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-026-71442-8/MediaObjects/41467_2026_71442_Fig1_HTML.png'
+          fetch_image 'content/books/mesoarchean-cratons-and-coasts/media/konnarock-dropstone-comparison.jpg' 'jpeg' 'https://upload.wikimedia.org/wikipedia/commons/f/f8/Proglacial_lacustrine_argillite_with_dropstone_%28Konnarock_Formation%2C_Neoproterozoic%2C_~750_Ma%3B_roadcut_at_Rt._58-Rt._755_intersection%2C_west_of_Konnarock%2C_Virginia%2C_USA%29_3_%2830934170782%29.jpg'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+        with:
+          run_install: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24.22.3'
+          cache: pnpm
+      - name: Decode images and validate the final book
+        shell: bash
+        run: |
+          set -euo pipefail
+          pnpm install --frozen-lockfile
+          node --input-type=module <<'JS'
+          import sharp from "sharp";
+          const images = [{"path":"content/books/mesoarchean-cratons-and-coasts/media/moodies-base-core.jpg","format":"jpeg"},{"path":"content/books/mesoarchean-cratons-and-coasts/media/moodies-stromatolitic-mounds.jpg","format":"jpeg"},{"path":"content/books/mesoarchean-cratons-and-coasts/media/east-pilbara-dome-and-keel-map.png","format":"png"},{"path":"content/books/mesoarchean-cratons-and-coasts/media/konnarock-dropstone-comparison.jpg","format":"jpeg"}];
+          for (const {path, format} of images) {
+            const decoder = sharp(path, {failOn: "error"});
+            const dimensions = await decoder.metadata();
+            if (dimensions.format !== format || !dimensions.width || !dimensions.height) {
+              throw new Error("Invalid image: " + path);
+            }
+            await decoder.stats();
+            console.log(path + " " + dimensions.width + "x" + dimensions.height);
+          }
+          JS
+          rm -- '.github/workflows/import-mesoarchean-cratons-and-coasts.yml'
+          pnpm content:check
+      - name: Commit media and remove the temporary importer
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- 'content/books/mesoarchean-cratons-and-coasts/media' '.github/workflows/import-mesoarchean-cratons-and-coasts.yml'
+          git diff --cached --check
+          git commit -m 'Import and verify media for mesoarchean-cratons-and-coasts'
+          git push origin 'HEAD:refs/heads/staging/mesoarchean-cratons-and-coasts'

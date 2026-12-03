@@ -1,0 +1,244 @@
+{
+  "id": "mesoarchean-cratons-and-coasts",
+  "title": {
+    "zh": "中太古代——大陆终于开始“承载世界”"
+  },
+  "description": {
+    "zh": "从约32.2亿年前的穆迪斯群砂岩进入中太古代，沿着潮汐韵律、微生物席、克拉通稳定化和卡普瓦尔浅海的化学记录，追问大陆怎样持续改变海岸、岩石循环与早期气候。"
+  },
+  "tags": [
+    "natural-science"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "ics-chart",
+      "title": "International Chronostratigraphic Chart",
+      "publisher": "International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/chart/",
+      "year": 2026
+    },
+    {
+      "id": "base-drilling",
+      "title": "BASE (Barberton Archean Surface Environments) – drilling Paleoarchean coastal strata of the Barberton Greenstone Belt",
+      "publisher": "Scientific Drilling",
+      "url": "https://doi.org/10.5194/sd-33-129-2024",
+      "year": 2024
+    },
+    {
+      "id": "eriksson-simpson-tides",
+      "title": "Quantifying the oldest tidal record: The 3.2 Ga Moodies Group, Barberton Greenstone Belt, South Africa",
+      "publisher": "Geology",
+      "url": "https://doi.org/10.1130/0091-7613(2000)28%3C831:QTOTRT%3E2.0.CO;2",
+      "year": 2000
+    },
+    {
+      "id": "heubeck-tides",
+      "title": "Reassessing evidence of Moon–Earth dynamics from tidal bundles at 3.2 Ga (Moodies Group, Barberton Greenstone Belt, South Africa)",
+      "publisher": "Sedimentology",
+      "url": "https://doi.org/10.1111/sed.12988",
+      "year": 2022
+    },
+    {
+      "id": "eulenfeld-moon",
+      "title": "Constraints on Moon's Orbit 3.2 Billion Years Ago From Tidal Bundle Data",
+      "publisher": "Journal of Geophysical Research: Planets",
+      "url": "https://doi.org/10.1029/2022JE007466",
+      "year": 2023
+    },
+    {
+      "id": "homann-mats",
+      "title": "Morphological adaptations of 3.22 Ga-old tufted microbial mats to Archean coastal habitats (Moodies Group, Barberton Greenstone Belt, South Africa)",
+      "publisher": "Precambrian Research",
+      "url": "https://doi.org/10.1016/j.precamres.2015.04.018",
+      "year": 2015
+    },
+    {
+      "id": "saitoh-overprinting",
+      "title": "Metamorphic origin of anastomosing and wavy laminas overprinting putative microbial deposits from the 3.22 Ga Moodies Group (Barberton Greenstone Belt)",
+      "publisher": "Precambrian Research",
+      "url": "https://doi.org/10.1016/j.precamres.2021.106306",
+      "year": 2021
+    },
+    {
+      "id": "reimann-mounds",
+      "title": "Stromatolitic Mounds in Tidal-Facies Sandstones of the Paleoarchean Moodies Group (Barberton Greenstone Belt, Eswatini)",
+      "publisher": "Geobiology",
+      "url": "https://doi.org/10.1111/gbi.70020",
+      "year": 2025
+    },
+    {
+      "id": "hastie-pilbara",
+      "title": "Early Archaean subduction and intracrustal processes: experimental evidence from the East Pilbara Terrane, Australia",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-71442-8",
+      "year": 2026
+    },
+    {
+      "id": "mt-edgar-shear",
+      "title": "Greenstone-Up Shear Sense at the Margin of the Mt Edgar Dome, East Pilbara Terrane: Implications for Dome and Keel Formation in the Early Earth",
+      "publisher": "Tectonics",
+      "url": "https://doi.org/10.1029/2021TC007042",
+      "year": 2022
+    },
+    {
+      "id": "kaapvaal-root",
+      "title": "The role of C-O-H-F-Cl fluids in the making of Earth’s continental roots",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-025-62888-3",
+      "year": 2025
+    },
+    {
+      "id": "reimink-weathering",
+      "title": "Subaerial weathering drove stabilization of continents",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-024-07307-1",
+      "year": 2024
+    },
+    {
+      "id": "siahi-pongola",
+      "title": "Pongola Supergroup dolostones from the Buffalo River inlier, South Africa: facies, composition and implications for Mesoarchaean carbonate deposition",
+      "publisher": "Precambrian Research",
+      "url": "https://doi.org/10.1016/j.precamres.2024.107493",
+      "year": 2024
+    },
+    {
+      "id": "eickmann-oxygen",
+      "title": "Isotopic evidence for oxygenated Mesoarchaean shallow oceans",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-017-0036-x",
+      "year": 2018
+    },
+    {
+      "id": "ossa-oxygen",
+      "title": "Limited oxygen production in the Mesoarchean ocean",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.1818762116",
+      "year": 2019
+    },
+    {
+      "id": "wu-oxidative-weathering",
+      "title": "Geodynamic oxidation of Archean terrestrial surfaces",
+      "publisher": "Communications Earth & Environment",
+      "url": "https://doi.org/10.1038/s43247-023-00789-3",
+      "year": 2023
+    },
+    {
+      "id": "young-mozaan",
+      "title": "Earth's Oldest Reported Glaciation: Physical and Chemical Evidence From the Archean Mozaan Group (∼2.9 Ga) of South Africa",
+      "publisher": "The Journal of Geology",
+      "url": "https://doi.org/10.1086/516039",
+      "year": 1998
+    },
+    {
+      "id": "hofmann-bindeman-glaciation",
+      "title": "Earth’s first glaciation at 2.9 Ga revealed by triple oxygen isotopes",
+      "publisher": "Geochemical Perspectives Letters",
+      "url": "https://doi.org/10.7185/geochemlet.2319",
+      "year": 2023
+    },
+    {
+      "id": "konnarock-photo",
+      "title": "Proglacial lacustrine argillite with dropstone, Konnarock Formation",
+      "publisher": "James St. John / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Proglacial_lacustrine_argillite_with_dropstone_(Konnarock_Formation,_Neoproterozoic,_~750_Ma;_roadcut_at_Rt._58-Rt._755_intersection,_west_of_Konnarock,_Virginia,_USA)_3_(30934170782).jpg",
+      "year": 2016
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "从穆迪斯潮坪到蓬戈拉冰川"
+      },
+      "description": "从约32.2亿年前的穆迪斯群砂岩进入中太古代，沿着潮汐韵律、微生物席、克拉通稳定化和卡普瓦尔浅海的化学记录，追问大陆怎样持续改变海岸、岩石循环与早期气候。",
+      "sources": [
+        "ics-chart",
+        "base-drilling",
+        "eriksson-simpson-tides",
+        "heubeck-tides",
+        "eulenfeld-moon",
+        "homann-mats",
+        "saitoh-overprinting",
+        "reimann-mounds",
+        "hastie-pilbara",
+        "mt-edgar-shear",
+        "kaapvaal-root",
+        "reimink-weathering",
+        "siahi-pongola",
+        "eickmann-oxygen",
+        "ossa-oxygen",
+        "wu-oxidative-weathering",
+        "young-mozaan",
+        "hofmann-bindeman-glaciation",
+        "konnarock-photo"
+      ],
+      "figures": [
+        {
+          "block": "moodies-coast",
+          "asset": "moodies-core"
+        },
+        {
+          "block": "microbial-mats",
+          "asset": "moodies-mounds"
+        },
+        {
+          "block": "basins-and-continents",
+          "asset": "pilbara-geology"
+        },
+        {
+          "block": "pongola-glaciation",
+          "asset": "konnarock-dropstone"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "moodies-core",
+      "file": "media/moodies-base-core.jpg",
+      "alt": {
+        "zh": "穆迪斯群钻孔 BASE 2A 的岩芯照片和两幅放大图，展示砾岩颗粒和取样标尺。"
+      },
+      "caption": {
+        "zh": "科考计划 BASE 从巴伯顿穆迪斯群取出的岩芯。图上半部分为2A孔第57箱，局部照片可辨认硅质岩和斑状火山岩砾石。这箱砾岩用于展示钻探记录，潮汐层束的计数来自另一处砂岩露头。"
+      },
+      "credit": "Christoph Heubeck 等，Scientific Drilling 33, 129–172（2024），图21。CC BY 4.0，图片未改绘。来源 https://doi.org/10.5194/sd-33-129-2024 ，许可 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "moodies-mounds",
+      "file": "media/moodies-stromatolitic-mounds.jpg",
+      "alt": {
+        "zh": "斯威士兰穆迪斯群小丘样品的抛光面、薄片显微照片和元素图，显示碳酸盐小丘中的波状层纹。"
+      },
+      "caption": {
+        "zh": "赖曼等人分析的穆迪斯群小丘样品19–117。图中抛光面保留了彼此相连的碳酸盐小丘，薄片和元素图进一步分辨出砂粒、碳酸盐与硅质纹层的关系。"
+      },
+      "credit": "Sebastian Reimann 等，Geobiology 23, e70020（2025），图4。CC BY 4.0，图片未改绘。来源 https://doi.org/10.1111/gbi.70020 ，许可 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "pilbara-geology",
+      "file": "media/east-pilbara-dome-and-keel-map.png",
+      "alt": {
+        "zh": "皮尔巴拉东北部地质图，地图上的粉色花岗质穹隆由灰蓝色绿岩和其他地层环绕。"
+      },
+      "caption": {
+        "zh": "皮尔巴拉东北部简图。粉色为东皮尔巴拉的花岗质穹隆，大片浅蓝色区以火山岩为主。变形后露到地表的几何关系可以观察，古太古代地壳的运动方向要另外分析。"
+      },
+      "credit": "Alan R. Hastie、Sally Law、Lindsay A. Young、Anthony I. S. Kemp，Nature Communications 17, 4875（2026），图1。CC BY 4.0，图片未改绘。来源 https://doi.org/10.1038/s41467-026-71442-8 ，许可 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "konnarock-dropstone",
+      "file": "media/konnarock-dropstone-comparison.jpg",
+      "alt": {
+        "zh": "灰色细纹层泥质岩里嵌着一块比周围颗粒大得多的花岗质坠石。"
+      },
+      "caption": {
+        "zh": "用来对照坠石构造的实物照片，来自美国弗吉尼亚州约7.5亿年前的康纳罗克组冰前湖沉积。它与本篇讨论的南非蓬戈拉地层相隔约21.5亿年。"
+      },
+      "credit": "James St. John，CC BY 2.0，图片未改绘。来源 https://commons.wikimedia.org/wiki/File:Proglacial_lacustrine_argillite_with_dropstone_(Konnarock_Formation,_Neoproterozoic,_~750_Ma;_roadcut_at_Rt._58-Rt._755_intersection,_west_of_Konnarock,_Virginia,_USA)_3_(30934170782).jpg ，许可 https://creativecommons.org/licenses/by/2.0/"
+    }
+  ],
+  "cover": "moodies-mounds"
+}
