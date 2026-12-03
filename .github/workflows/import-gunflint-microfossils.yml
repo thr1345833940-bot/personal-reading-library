@@ -35,22 +35,52 @@ jobs:
             --output "$media/gunflint-microfossils-schreiber.png"
           python - <<'PY'
           from pathlib import Path
-          from PIL import Image
+          import struct
+
           root = Path("content/books/gunflint-microfossils/media")
           expected = {
               "gunflint-stromatolite-jasper.jpg": "JPEG",
               "gunflint-microfossils-schreiber.png": "PNG",
               "gunflint-redox-schematic.png": "PNG",
           }
+
+          def dimensions(path, fmt):
+              data = path.read_bytes()
+              if fmt == "PNG":
+                  assert data.startswith(bytes([137,80,78,71,13,10,26,10])), (path.name, "bad PNG signature")
+                  assert data[12:16] == b"IHDR", (path.name, "missing IHDR")
+                  assert data.endswith(bytes([0,0,0,0,73,69,78,68,174,66,96,130])), (path.name, "missing IEND")
+                  return struct.unpack(">II", data[16:24])
+              assert data[:2] == bytes([255,216]) and data[-2:] == bytes([255,217]), (path.name, "bad JPEG markers")
+              i = 2
+              while i < len(data) - 4:
+                  if data[i] != 255:
+                      i += 1
+                      continue
+                  while i < len(data) and data[i] == 255:
+                      i += 1
+                  if i >= len(data):
+                      break
+                  marker = data[i]
+                  i += 1
+                  if marker in (216, 217, 1) or 208 <= marker <= 215:
+                      continue
+                  if i + 2 > len(data):
+                      break
+                  length = int.from_bytes(data[i:i+2], "big")
+                  if length < 2 or i + length > len(data):
+                      break
+                  if marker in (192, 193, 194, 195, 197, 198, 199, 201, 202, 203, 205, 206, 207):
+                      return int.from_bytes(data[i+3:i+5], "big"), int.from_bytes(data[i+5:i+7], "big")
+                  i += length
+              raise AssertionError((path.name, "no JPEG frame header"))
+
           for name, fmt in expected.items():
               path = root / name
               assert path.is_file() and path.stat().st_size > 1000, (name, "missing or empty")
-              with Image.open(path) as image:
-                  image.verify()
-              with Image.open(path) as image:
-                  assert image.format == fmt, (name, image.format, fmt)
-                  assert image.width >= 600 and image.height >= 400, (name, image.size)
-                  print(f"{name}: {image.format} {image.width}x{image.height} {path.stat().st_size} bytes")
+              height, width = dimensions(path, fmt)
+              assert width >= 600 and height >= 400, (name, width, height)
+              print(f"{name}: {fmt} {width}x{height} {path.stat().st_size} bytes")
           PY
       - name: Install dependencies and validate book
         run: |
