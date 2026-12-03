@@ -23,14 +23,14 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "content/books/geologic-time-readable/media"
-          curl --fail --location --retry 3 --retry-all-errors --max-time 90 'https://upload.wikimedia.org/wikipedia/commons/3/30/Siccar_Point.jpg' --output 'content/books/geologic-time-readable/media/media/siccar-point-unconformity.jpg'
-          curl --fail --location --retry 3 --retry-all-errors --max-time 90 'https://upload.wikimedia.org/wikipedia/commons/9/98/Geological_map_Britain_William_Smith_1815.jpg' --output 'content/books/geologic-time-readable/media/media/william-smith-geological-map-1815.jpg'
-          mime="$(file --brief --mime-type 'content/books/geologic-time-readable/media/media/siccar-point-unconformity.jpg')"
-          size="$(stat -c '%s' 'content/books/geologic-time-readable/media/media/siccar-point-unconformity.jpg')"
+          curl --fail --location --retry 3 --retry-all-errors --max-time 90 'https://upload.wikimedia.org/wikipedia/commons/3/30/Siccar_Point.jpg' --output 'content/books/geologic-time-readable/media/siccar-point-unconformity.jpg'
+          curl --fail --location --retry 3 --retry-all-errors --max-time 90 'https://upload.wikimedia.org/wikipedia/commons/9/98/Geological_map_Britain_William_Smith_1815.jpg' --output 'content/books/geologic-time-readable/media/william-smith-geological-map-1815.jpg'
+          mime="$(file --brief --mime-type 'content/books/geologic-time-readable/media/siccar-point-unconformity.jpg')"
+          size="$(stat -c '%s' 'content/books/geologic-time-readable/media/siccar-point-unconformity.jpg')"
           test "$mime" = "image/jpeg"
           test "$size" -gt 10000
-          mime="$(file --brief --mime-type 'content/books/geologic-time-readable/media/media/william-smith-geological-map-1815.jpg')"
-          size="$(stat -c '%s' 'content/books/geologic-time-readable/media/media/william-smith-geological-map-1815.jpg')"
+          mime="$(file --brief --mime-type 'content/books/geologic-time-readable/media/william-smith-geological-map-1815.jpg')"
+          size="$(stat -c '%s' 'content/books/geologic-time-readable/media/william-smith-geological-map-1815.jpg')"
           test "$mime" = "image/jpeg"
           test "$size" -gt 10000
       - run: pnpm install --frozen-lockfile
