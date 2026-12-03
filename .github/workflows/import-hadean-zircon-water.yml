@@ -23,14 +23,14 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "content/books/hadean-zircon-water/media"
-          curl --fail --location --retry 3 --retry-all-errors --max-time 90 'https://upload.wikimedia.org/wikipedia/commons/a/a8/JackHills_Location.jpg' --output 'content/books/hadean-zircon-water/media/media/jack-hills-location.jpg'
-          curl --fail --location --retry 3 --retry-all-errors --max-time 90 'https://upload.wikimedia.org/wikipedia/commons/0/0a/Jack_Hills_detrital_zircons_BSE_micrographs.jpg' --output 'content/books/hadean-zircon-water/media/media/jack-hills-detrital-zircons-bse.jpg'
-          mime="$(file --brief --mime-type 'content/books/hadean-zircon-water/media/media/jack-hills-location.jpg')"
-          size="$(stat -c '%s' 'content/books/hadean-zircon-water/media/media/jack-hills-location.jpg')"
+          curl --fail --location --retry 3 --retry-all-errors --max-time 90 'https://upload.wikimedia.org/wikipedia/commons/a/a8/JackHills_Location.jpg' --output 'content/books/hadean-zircon-water/media/jack-hills-location.jpg'
+          curl --fail --location --retry 3 --retry-all-errors --max-time 90 'https://upload.wikimedia.org/wikipedia/commons/0/0a/Jack_Hills_detrital_zircons_BSE_micrographs.jpg' --output 'content/books/hadean-zircon-water/media/jack-hills-detrital-zircons-bse.jpg'
+          mime="$(file --brief --mime-type 'content/books/hadean-zircon-water/media/jack-hills-location.jpg')"
+          size="$(stat -c '%s' 'content/books/hadean-zircon-water/media/jack-hills-location.jpg')"
           test "$mime" = "image/jpeg"
           test "$size" -gt 10000
-          mime="$(file --brief --mime-type 'content/books/hadean-zircon-water/media/media/jack-hills-detrital-zircons-bse.jpg')"
-          size="$(stat -c '%s' 'content/books/hadean-zircon-water/media/media/jack-hills-detrital-zircons-bse.jpg')"
+          mime="$(file --brief --mime-type 'content/books/hadean-zircon-water/media/jack-hills-detrital-zircons-bse.jpg')"
+          size="$(stat -c '%s' 'content/books/hadean-zircon-water/media/jack-hills-detrital-zircons-bse.jpg')"
           test "$mime" = "image/jpeg"
           test "$size" -gt 10000
       - run: pnpm install --frozen-lockfile
