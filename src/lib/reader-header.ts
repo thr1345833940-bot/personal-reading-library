@@ -10,6 +10,7 @@ export function useReaderHeader(pinned: boolean) {
     let distance = 0
     let frame = 0
     let keyboardFocus = false
+    let scrollingUntil = 0
     if (pinned) setHidden(false)
 
     const measure = () => {
@@ -22,6 +23,13 @@ export function useReaderHeader(pinned: boolean) {
         direction = 0
         distance = 0
         setHidden(false)
+        return
+      }
+      // Language changes, restored positions and speech following also scroll.
+      // They must not dismiss the controls the reader is currently using.
+      if (performance.now() > scrollingUntil) {
+        direction = 0
+        distance = 0
         return
       }
       if (Math.abs(delta) < 0.5) return
@@ -41,8 +49,13 @@ export function useReaderHeader(pinned: boolean) {
     const onKey = (event: KeyboardEvent) => {
       keyboardFocus = true
       if (event.key === 'Tab') setHidden(false)
+      if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' '].includes(event.key)
+        && !(event.target instanceof Element && event.target.closest('.reader-header, input, textarea, select, dialog'))) {
+        scrollingUntil = performance.now() + 1200
+      }
     }
-    const onPointer = () => { keyboardFocus = false }
+    const onPointer = () => { keyboardFocus = false; scrollingUntil = 0 }
+    const onGesture = () => { keyboardFocus = false; scrollingUntil = performance.now() + 1200 }
     const onFocus = (event: FocusEvent) => {
       if (event.target instanceof Element && event.target.closest('.reader-header')) setHidden(false)
     }
@@ -51,6 +64,8 @@ export function useReaderHeader(pinned: boolean) {
     window.addEventListener('resize', onResize)
     document.addEventListener('keydown', onKey)
     document.addEventListener('pointerdown', onPointer, { passive: true })
+    window.addEventListener('wheel', onGesture, { passive: true })
+    window.addEventListener('touchmove', onGesture, { passive: true })
     document.addEventListener('focusin', onFocus)
     return () => {
       cancelAnimationFrame(frame)
@@ -58,6 +73,8 @@ export function useReaderHeader(pinned: boolean) {
       window.removeEventListener('resize', onResize)
       document.removeEventListener('keydown', onKey)
       document.removeEventListener('pointerdown', onPointer)
+      window.removeEventListener('wheel', onGesture)
+      window.removeEventListener('touchmove', onGesture)
       document.removeEventListener('focusin', onFocus)
     }
   }, [pinned])

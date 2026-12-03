@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { expect, test } from '@playwright/test'
 import type { Page } from '@playwright/test'
 import type { Book } from '../../src/lib/content-types'
+import { scrollReader } from '../reader-scroll'
 
 const { books } = JSON.parse(readFileSync('dist/library/catalog.json', 'utf8')) as { books: Book[] }
 
@@ -26,7 +27,7 @@ test('真实书库的主题标签和筛选控件不产生横向溢出', async ({
 
 for (const book of books) {
   for (const chapter of book.chapters) {
-    test(`${book.id}/${chapter.id} 的全部阅读模式、页眉与宽度`, async ({ page }) => {
+    test(`${book.id}/${chapter.id} 的全部阅读模式、页眉与宽度`, async ({ page, browserName, isMobile }) => {
       if (chapter.id === book.chapters[0]!.id) {
         await page.goto(`./#/book/${book.id}`)
         await expect(page.getByRole('heading', { level: 1 })).toHaveText(book.title.zh)
@@ -44,9 +45,9 @@ for (const book of books) {
       const header = page.locator('.reader-header')
       // Leave the select before scrolling, just as a reader returns to the text.
       await page.locator('.chapter-heading h1').click()
-      await page.evaluate(() => window.scrollTo(0, 900))
+      await scrollReader(page, 900, browserName === 'webkit' && isMobile)
       await expect(header).toHaveAttribute('data-hidden', 'true')
-      await page.evaluate(() => window.scrollBy(0, -120))
+      await scrollReader(page, -120, browserName === 'webkit' && isMobile)
       await expect(header).toHaveAttribute('data-hidden', 'false')
     })
   }
