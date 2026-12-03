@@ -1,0 +1,189 @@
+{
+  "id": "earth-became-a-planet",
+  "title": {
+    "zh": "地球如何成为一颗行星：从太阳星云到月球形成"
+  },
+  "description": {
+    "zh": "从最古老的陨石固体、原行星盘中的尘埃聚集、地球增生与核心形成，到月球起源的巨撞模型，重建地球从星云物质变成行星的过程，并说明哪些结论可靠、哪些仍取决于模型。"
+  },
+  "tags": [
+    "natural-science",
+    "geology"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "cai-age",
+      "title": "The absolute chronology and thermal processing of solids in the solar protoplanetary disk",
+      "publisher": "Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23118187/",
+      "year": 2012
+    },
+    {
+      "id": "hl-tau",
+      "title": "ALMA image of the protoplanetary disc around HL Tauri",
+      "publisher": "European Southern Observatory",
+      "url": "https://www.eso.org/public/images/eso1436a/",
+      "year": 2014
+    },
+    {
+      "id": "allende-image",
+      "title": "Allende meteorite, carbonaceous chondrite (14787764392).jpg",
+      "publisher": "Wikimedia Commons；原始摄影者 James St. John",
+      "url": "https://commons.wikimedia.org/wiki/File:Allende_meteorite,_carbonaceous_chondrite_(14787764392).jpg",
+      "year": 2014
+    },
+    {
+      "id": "streaming-instability",
+      "title": "Rapid planetesimal formation in turbulent circumstellar disks",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature06086",
+      "year": 2007
+    },
+    {
+      "id": "building-terrestrial-planets",
+      "title": "Building Terrestrial Planets",
+      "publisher": "Annual Review of Earth and Planetary Sciences",
+      "url": "https://doi.org/10.1146/annurev-earth-042711-105319",
+      "year": 2014
+    },
+    {
+      "id": "earth-accretion",
+      "title": "Accretion of the Earth—Missing Components?",
+      "publisher": "Space Science Reviews",
+      "url": "https://doi.org/10.1007/s11214-020-00649-y",
+      "year": 2020
+    },
+    {
+      "id": "stochastic-accretion",
+      "title": "Stochastic accretion of the Earth",
+      "publisher": "Nature Astronomy",
+      "url": "https://doi.org/10.1038/s41550-022-01702-2",
+      "year": 2022
+    },
+    {
+      "id": "hfw-early",
+      "title": "Rapid accretion and early core formation on asteroids and the terrestrial planets from Hf–W chronometry",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature00982",
+      "year": 2002
+    },
+    {
+      "id": "hfw-review",
+      "title": "Hf–W chronology of the accretion and early evolution of asteroids and terrestrial planets",
+      "publisher": "Geochimica et Cosmochimica Acta",
+      "url": "https://doi.org/10.1016/j.gca.2008.11.047",
+      "year": 2009
+    },
+    {
+      "id": "earth-growth-timescale",
+      "title": "Broad bounds on Earth’s accretion and core formation constrained by geochemical models",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/ngeo872",
+      "year": 2010
+    },
+    {
+      "id": "moon-impact",
+      "title": "Origin of the Moon in a giant impact near the end of the Earth's formation",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/35089010",
+      "year": 2001
+    },
+    {
+      "id": "moon-impact-review",
+      "title": "Lunar-forming impacts: processes and alternatives",
+      "publisher": "Philosophical Transactions of the Royal Society A",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25114302/",
+      "year": 2014
+    },
+    {
+      "id": "moon-oxygen",
+      "title": "Oxygen isotopic evidence for vigorous mixing during the Moon-forming giant impact",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.aad0525",
+      "year": 2016
+    },
+    {
+      "id": "lunar-sample",
+      "title": "Apollo 16 Lunar Samples",
+      "publisher": "Lunar and Planetary Institute",
+      "url": "https://www.lpi.usra.edu/lunar/missions/apollo/apollo_16/samples/"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "地球如何成为一颗行星"
+      },
+      "description": "从太阳星云中的固体颗粒到地月系统，追踪行星增生、内部金属分异和月球起源模型。",
+      "sources": [
+        "cai-age",
+        "hl-tau",
+        "allende-image",
+        "streaming-instability",
+        "building-terrestrial-planets",
+        "earth-accretion",
+        "stochastic-accretion",
+        "hfw-early",
+        "hfw-review",
+        "earth-growth-timescale",
+        "moon-impact",
+        "moon-impact-review",
+        "moon-oxygen",
+        "lunar-sample"
+      ],
+      "figures": [
+        {
+          "block": "solar-nebula",
+          "asset": "hl-tau-disk"
+        },
+        {
+          "block": "first-solids",
+          "asset": "allende-meteorite"
+        },
+        {
+          "block": "lunar-record",
+          "asset": "lunar-anorthosite"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "hl-tau-disk",
+      "file": "media/hl-tau-protoplanetary-disk.jpg",
+      "alt": {
+        "zh": "阿塔卡马大型毫米／亚毫米阵列观测到年轻恒星 HL Tauri 周围的原行星盘，盘面呈现同心亮环和暗带。"
+      },
+      "caption": {
+        "zh": "ALMA 于 2014 年以 1.28 毫米波段观测到距地球约 450 光年的 HL Tauri 原行星盘。它是另一个恒星系统的观测实例，不是太阳系诞生时的影像；盘内暗带也不能单独证明其中已有行星。"
+      },
+      "credit": "ALMA (ESO/NAOJ/NRAO)，ESO CC BY 4.0。来源：https://www.eso.org/public/images/eso1436a/；许可：https://www.eso.org/public/copyright/"
+    },
+    {
+      "id": "allende-meteorite",
+      "file": "media/allende-meteorite-ca-is.jpg",
+      "alt": {
+        "zh": "阿连德碳质球粒陨石切片中可见圆形球粒和一块不规则的浅色钙铝质包体。"
+      },
+      "caption": {
+        "zh": "阿连德陨石切片。圆形颗粒是球粒，左侧偏中的浅色不规则区域是钙铝质包体（CAI）；陨石保存了太阳系早期固体的矿物与结构。"
+      },
+      "credit": "James St. John（Shiny Things），CC BY 2.0。图像缩小为 1400 像素宽，未裁剪或调色。来源：https://commons.wikimedia.org/wiki/File:Allende_meteorite,_carbonaceous_chondrite_(14787764392).jpg；许可：https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "lunar-anorthosite",
+      "file": "media/apollo-16-sample-60025.jpg",
+      "alt": {
+        "zh": "阿波罗十六号采集的月球斜长岩样品 60025 在实验室中的近照。"
+      },
+      "caption": {
+        "zh": "月球样品 60025 是一块富含斜长石的斜长岩，结晶年龄约为 43.6 亿年。其矿物组成与月球岩浆海冷却时斜长石浮升形成早期高地地壳的解释相符；样品年龄不是月球形成的直接日期。"
+      },
+      "credit": "NASA/JSC，Lunar and Planetary Institute Apollo 16 Lunar Samples，CC BY 4.0。来源：https://www.lpi.usra.edu/lunar/missions/apollo/apollo_16/samples/；许可：https://www.lpi.usra.edu/lunar/missions/apollo/apollo_16/samples/"
+    }
+  ],
+  "cover": "hl-tau-disk"
+}

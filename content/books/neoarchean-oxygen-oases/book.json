@@ -1,0 +1,323 @@
+{
+  "id": "neoarchean-oxygen-oases",
+  "title": {
+    "zh": "新太古代——氧气已经出现，但世界仍然拒绝被氧化"
+  },
+  "description": {
+    "zh": "威特沃特斯兰德河砂、皮尔巴拉叠层石和海底的铊、氮及硫同位素，分别记录了不同空间尺度的氧。本文比较麦克雷山页岩的争论与其他海盆的独立线索，追踪大氧化事件前氧气的去向。"
+  },
+  "tags": [
+    "natural-science"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "ics-chart",
+      "title": "International Chronostratigraphic Chart",
+      "publisher": "International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/chart/",
+      "year": 2026
+    },
+    {
+      "id": "frimmel-witwatersrand",
+      "title": "Archaean atmospheric evolution: evidence from the Witwatersrand gold fields, South Africa",
+      "publisher": "Earth-Science Reviews",
+      "url": "https://doi.org/10.1016/j.earscirev.2004.10.003",
+      "year": 2005
+    },
+    {
+      "id": "rasmussen-buick-detrital",
+      "title": "Redox state of the Archean atmosphere: Evidence from detrital heavy minerals in ca. 3250–2750 Ma sandstones from the Pilbara Craton, Australia",
+      "publisher": "Geology",
+      "url": "https://research-repository.uwa.edu.au/en/publications/redox-state-of-the-archean-atmosphere-evidence-from-detrital-heav-2/",
+      "year": 1999
+    },
+    {
+      "id": "farquhar-sulfur",
+      "title": "Atmospheric influence of Earth's earliest sulfur cycle",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.289.5480.756",
+      "year": 2000
+    },
+    {
+      "id": "pavlov-kasting",
+      "title": "Mass-independent fractionation of sulfur isotopes in Archean sediments: strong evidence for an anoxic Archean atmosphere",
+      "publisher": "Astrobiology",
+      "url": "https://doi.org/10.1089/153110702753621321",
+      "year": 2002
+    },
+    {
+      "id": "catling-zahnle",
+      "title": "The Archean atmosphere",
+      "publisher": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.aax1420",
+      "year": 2020
+    },
+    {
+      "id": "eickmann-pongola",
+      "title": "Isotopic evidence for oxygenated Mesoarchaean shallow oceans",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-017-0036-x",
+      "year": 2018
+    },
+    {
+      "id": "lepot-tumbiana",
+      "title": "Microbially influenced formation of 2,724-million-year-old stromatolites",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/ngeo107",
+      "year": 2008
+    },
+    {
+      "id": "tumbiana-microfossils",
+      "title": "Organic-walled microfossils from the ca. 2.7 Ga Tumbiana Formation of Western Australia",
+      "publisher": "Geology",
+      "url": "https://doi.org/10.1130/G54787.1",
+      "year": 2026
+    },
+    {
+      "id": "song-ferruginous",
+      "title": "The onset of widespread marine red beds and the evolution of ferruginous oceans",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-017-00502-x",
+      "year": 2017
+    },
+    {
+      "id": "kappler-photoferrotrophy",
+      "title": "Deposition of banded iron formations by anoxygenic phototrophic Fe(II)-oxidizing bacteria",
+      "publisher": "Geology",
+      "url": "https://doi.org/10.1130/G21658.1",
+      "year": 2005
+    },
+    {
+      "id": "braterman-uv",
+      "title": "Extensive deposition of banded iron formations was possible without photosynthesis",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/320352a0",
+      "year": 1986
+    },
+    {
+      "id": "posth-banding",
+      "title": "Alternating Si and Fe deposition caused by temperature fluctuations in Precambrian oceans",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/ngeo306",
+      "year": 2008
+    },
+    {
+      "id": "chen-thallium",
+      "title": "Transient marine bottom water oxygenation on continental shelves by 2.65 billion years ago",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-025-01681-9",
+      "year": 2025
+    },
+    {
+      "id": "liang-nitrogen",
+      "title": "A seawater oxygen oscillation recorded by iron formations prior to the Great Oxidation Event",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-025-01683-7",
+      "year": 2025
+    },
+    {
+      "id": "ostrander-mats",
+      "title": "The rise of free oxygen may have initiated on marine mud",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-025-01867-1",
+      "year": 2025
+    },
+    {
+      "id": "anbar-whiff",
+      "title": "A whiff of oxygen before the great oxidation event?",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.1140325",
+      "year": 2007
+    },
+    {
+      "id": "ostrander-shelf",
+      "title": "Fully oxygenated water columns over continental shelves before the Great Oxidation Event",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-019-0309-7",
+      "year": 2019
+    },
+    {
+      "id": "slotznick-whiff",
+      "title": "Reexamination of 2.5-Ga ‘whiff’ of oxygen interval points to anoxic ocean before GOE",
+      "publisher": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.abj7190",
+      "year": 2022
+    },
+    {
+      "id": "anbar-comment",
+      "title": "Technical comment on ‘Reexamination of 2.5-Ga “whiff” of oxygen interval points to anoxic ocean before GOE’",
+      "publisher": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.abq3736",
+      "year": 2023
+    },
+    {
+      "id": "slotznick-response",
+      "title": "Response to comment on ‘Reexamination of 2.5-Ga “whiff” of oxygen interval points to anoxic ocean before GOE’",
+      "publisher": "Science Advances",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10081838/",
+      "year": 2023
+    },
+    {
+      "id": "meixnerova-mercury",
+      "title": "Mercury abundance and isotopic composition indicate subaerial volcanism prior to the end-Archean ‘whiff’ of oxygen",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2107511118",
+      "year": 2021
+    },
+    {
+      "id": "ozaki-model",
+      "title": "Mechanistic links between intense volcanism and the transient oxygenation of the Archean atmosphere",
+      "publisher": "Communications Earth & Environment",
+      "url": "https://doi.org/10.1038/s43247-025-02090-x",
+      "year": 2025
+    },
+    {
+      "id": "brocks-biomarkers",
+      "title": "Archean molecular fossils and the early rise of eukaryotes",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.285.5430.1033",
+      "year": 1999
+    },
+    {
+      "id": "rasmussen-biomarkers",
+      "title": "Reassessing the first appearance of eukaryotes and cyanobacteria",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature07381",
+      "year": 2008
+    },
+    {
+      "id": "french-clean-cores",
+      "title": "Reappraisal of hydrocarbon biomarkers in Archean rocks",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.1419563112",
+      "year": 2015
+    },
+    {
+      "id": "vaal-reef-photo",
+      "title": "Auriferous, pyritic, quartz-pebble conglomerate (gold ore), Vaal Reef",
+      "publisher": "James St. John / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Auriferous,_pyritic,_quartz-pebble_conglomerate_(gold_ore)_(Vaal_Reef,_Witwatersrand_Supergroup,_Neoarchean,_2.76-2.89_Ga;_Stilfontein_Mine,_North_West_Province,_South_Africa)_3.jpg"
+    },
+    {
+      "id": "dales-formation-photo",
+      "title": "Pilbara dales gorge formation.jpg",
+      "publisher": "Geomartin / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pilbara_dales_gorge_formation.jpg",
+      "year": 2011
+    },
+    {
+      "id": "tumbiana-nasa-image",
+      "title": "Tumbiana Stromatolite, PIA24240",
+      "publisher": "NASA/JPL-Caltech Photojournal",
+      "url": "https://science.nasa.gov/photojournal/tumbiana-stromatolite/",
+      "year": 2021
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "河砂、铁建造与氧绿洲"
+      },
+      "description": "威特沃特斯兰德河砂、皮尔巴拉叠层石和海底的铊、氮及硫同位素，分别记录了不同空间尺度的氧。本文比较麦克雷山页岩的争论与其他海盆的独立线索，追踪大氧化事件前氧气的去向。",
+      "sources": [
+        "ics-chart",
+        "frimmel-witwatersrand",
+        "rasmussen-buick-detrital",
+        "farquhar-sulfur",
+        "pavlov-kasting",
+        "catling-zahnle",
+        "eickmann-pongola",
+        "lepot-tumbiana",
+        "tumbiana-microfossils",
+        "song-ferruginous",
+        "kappler-photoferrotrophy",
+        "braterman-uv",
+        "posth-banding",
+        "chen-thallium",
+        "liang-nitrogen",
+        "ostrander-mats",
+        "anbar-whiff",
+        "ostrander-shelf",
+        "slotznick-whiff",
+        "anbar-comment",
+        "slotznick-response",
+        "meixnerova-mercury",
+        "ozaki-model",
+        "brocks-biomarkers",
+        "rasmussen-biomarkers",
+        "french-clean-cores",
+        "vaal-reef-photo",
+        "dales-formation-photo",
+        "tumbiana-nasa-image"
+      ],
+      "figures": [
+        {
+          "block": "opening",
+          "asset": "evidence-timeline"
+        },
+        {
+          "block": "witwatersrand-rivers",
+          "asset": "vaal-reef"
+        },
+        {
+          "block": "tumbiana-lake",
+          "asset": "tumbiana-stromatolite"
+        },
+        {
+          "block": "banded-iron",
+          "asset": "dales-gorge-bif"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "evidence-timeline",
+      "file": "media/neoarchean-evidence-timeline.png",
+      "alt": {
+        "zh": "约30亿至24.3亿年前的时间图，标出蓬戈拉、图姆比亚纳、杰里纳、克莱因瑙特、麦克雷山和戴尔斯峡谷段的代表性记录。"
+      },
+      "caption": {
+        "zh": "新太古代及前后几个地层的约略年代。图中圆点对应各研究所测的岩层，点旁简述不同指标的含义，包括有争议的麦克雷山钼、铼富集。"
+      },
+      "credit": "书屿据艾克曼等（2018）、勒波等（2008）、陈等（2025）、安巴尔等（2007）、梁等（2025）及国际地层年代表绘制。相关论文已在书目来源中登记。"
+    },
+    {
+      "id": "vaal-reef",
+      "file": "media/witwatersrand-vaal-reef-conglomerate.jpg",
+      "alt": {
+        "zh": "南非瓦尔矿层的石英砾岩样品，灰色浑圆石英砾之间夹有细小的黄铁矿矿粒。"
+      },
+      "caption": {
+        "zh": "南非斯蒂尔方丹矿的瓦尔矿层砾岩，出自威特沃特斯兰德超群。半圆的灰色矿物是石英砾石，细小的黄铜色点状颗粒为黄铁矿。照片上的金颗粒细小到无法用肉眼辨认。"
+      },
+      "credit": "James St. John，CC BY 2.0，图片未改绘。来源 https://commons.wikimedia.org/wiki/File:Auriferous,_pyritic,_quartz-pebble_conglomerate_(gold_ore)_(Vaal_Reef,_Witwatersrand_Supergroup,_Neoarchean,_2.76-2.89_Ga;_Stilfontein_Mine,_North_West_Province,_South_Africa)_3.jpg ，许可 https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "tumbiana-stromatolite",
+      "file": "media/tumbiana-stromatolite-pia24240.jpg",
+      "alt": {
+        "zh": "从上方俯拍的图姆比亚纳叠层石，露出的剖面上有细密同心纹层，一枚一美分硬币作为比例尺。"
+      },
+      "caption": {
+        "zh": "皮尔巴拉图姆比亚纳组约27亿年前的古湖泊叠层石。岩石穹顶被削平后，内部的薄层显露出来。美国一美分硬币用于显示标本尺度。"
+      },
+      "credit": "Courtesy NASA/JPL-Caltech，PIA24240，按 JPL 图像使用条款转载，图片未改绘。来源 https://science.nasa.gov/photojournal/tumbiana-stromatolite/ ，使用条款 https://www.jpl.nasa.gov/jpl-image-use-policy/"
+    },
+    {
+      "id": "dales-gorge-bif",
+      "file": "media/dales-gorge-banded-iron-formation.jpg",
+      "alt": {
+        "zh": "西澳大利亚皮尔巴拉的条带状铁建造露头，富铁层和浅色硅质层沿岩壁延伸。"
+      },
+      "caption": {
+        "zh": "西澳皮尔巴拉潘纳沃尼卡东南方的戴尔斯峡谷段条带状铁建造，约24.8亿年前形成。露头中长距离延续的条带可用于追踪层序，颜色还受到矿物重结晶和地表风化的影响。"
+      },
+      "credit": "Geomartin，CC BY-SA 3.0，图片未改绘。来源 https://commons.wikimedia.org/wiki/File:Pilbara_dales_gorge_formation.jpg ，许可 https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  ],
+  "cover": "tumbiana-stromatolite"
+}

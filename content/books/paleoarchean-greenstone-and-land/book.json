@@ -1,0 +1,235 @@
+{
+  "id": "paleoarchean-greenstone-and-land",
+  "title": {
+    "zh": "古太古代的“完整世界”——35亿到32亿年前"
+  },
+  "description": {
+    "zh": "从巴伯顿的科马提岩和皮尔巴拉的侵蚀面出发，重建古太古代地表。高镁熔岩、热泉与礁体、撞击球粒和古地磁各自保存了一段历史，使研究者能够分别追问地幔的热、陆地的出露和地壳的移动。"
+  },
+  "tags": [
+    "natural-science"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "ics-chart",
+      "title": "International Chronostratigraphic Chart",
+      "publisher": "International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/chart/",
+      "year": 2026
+    },
+    {
+      "id": "barberton-unesco",
+      "title": "Barberton Makhonjwa Mountains",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1575"
+    },
+    {
+      "id": "viljoen-discovery",
+      "title": "Discovery and significance of komatiite: 50th Anniversary",
+      "publisher": "South African Journal of Science",
+      "url": "https://www.scielo.org.za/scielo.php?pid=S0038-23532019000600007&script=sci_arttext",
+      "year": 2019
+    },
+    {
+      "id": "grosch-wilson-komatiites",
+      "title": "The discovery and petrogenetic significance of komatiites",
+      "publisher": "Journal of African Earth Sciences",
+      "url": "https://doi.org/10.1016/j.jafrearsci.2023.105002",
+      "year": 2023
+    },
+    {
+      "id": "mantle-plumes",
+      "title": "Deep mantle origin of large igneous provinces and komatiites",
+      "publisher": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.abo1036",
+      "year": 2022
+    },
+    {
+      "id": "mantle-residues",
+      "title": "Depth-dependent peridotite-melt interaction and the origin of variable silica in the cratonic mantle",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-021-21343-9",
+      "year": 2021
+    },
+    {
+      "id": "weltevreden-oxygen",
+      "title": "Light oxygen isotopic composition in deep mantle reveals oceanic crust subduction before 3.3 billion years ago",
+      "publisher": "Communications Earth & Environment",
+      "url": "https://doi.org/10.1038/s43247-023-01197-3",
+      "year": 2024
+    },
+    {
+      "id": "buick-emergence",
+      "title": "Record of emergent continental crust ∼3.5 billion years ago in the Pilbara craton of Australia",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/375574a0",
+      "year": 1995
+    },
+    {
+      "id": "djokic-dresser",
+      "title": "Earliest signs of life on land preserved in ca. 3.5 Ga hot spring deposits",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/ncomms15263",
+      "year": 2017
+    },
+    {
+      "id": "allwood-strelley",
+      "title": "Stromatolite reef from the Early Archaean era of Australia",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature04764",
+      "year": 2006
+    },
+    {
+      "id": "herwartz-greenhouse",
+      "title": "A CO₂ greenhouse efficiently warmed the early Earth and decreased seawater 18O/16O before the onset of plate tectonics",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2023617118",
+      "year": 2021
+    },
+    {
+      "id": "drabon-s2",
+      "title": "Effect of a giant meteorite impact on Paleoarchean surface environments and life",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2408721121",
+      "year": 2024
+    },
+    {
+      "id": "north-pole-2025",
+      "title": "A Paleoarchaean impact crater in the Pilbara Craton, Western Australia",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-025-57558-3",
+      "year": 2025
+    },
+    {
+      "id": "brenner-miralga",
+      "title": "Geology and Mars analog potential of the <2.7-billion-year-old Miralga impact structure, North Pole Dome, Pilbara Craton, Australia",
+      "publisher": "Science Advances",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12239947/",
+      "year": 2025
+    },
+    {
+      "id": "kirkland-age",
+      "title": "How old is the North Pole Dome impact, Western Australia?",
+      "publisher": "Geology",
+      "url": "https://doi.org/10.1130/G54866.1",
+      "year": 2026
+    },
+    {
+      "id": "deep-ttg",
+      "title": "Deep formation of Earth’s earliest continental crust consistent with subduction",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-023-01249-5",
+      "year": 2023
+    },
+    {
+      "id": "east-pilbara-experiments",
+      "title": "Early Archaean subduction and intracrustal processes: experimental evidence from the East Pilbara Terrane, Australia",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-71442-8",
+      "year": 2026
+    },
+    {
+      "id": "brenner-motion",
+      "title": "Plate motion and a dipolar geomagnetic field at 3.25 Ga",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2210258119",
+      "year": 2022
+    },
+    {
+      "id": "nasa-barberton",
+      "title": "The Ancient Barberton Makhonjwa Mountains",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-ancient-barberton-makhonjwa-mountains-148488/",
+      "year": 2021
+    },
+    {
+      "id": "csiro-spinifex",
+      "title": "Komatiite Lava in South Africa, ScienceImage 11033",
+      "publisher": "CSIRO ScienceImage / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Komatiite_Lava_in_South_Africa_-_CSIRO_ScienceImage_11033.jpg"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "科马提岩、陆地与海洋"
+      },
+      "description": "从巴伯顿的科马提岩和皮尔巴拉的侵蚀面出发，重建古太古代地表。高镁熔岩、热泉与礁体、撞击球粒和古地磁各自保存了一段历史，使研究者能够分别追问地幔的热、陆地的出露和地壳的移动。",
+      "sources": [
+        "ics-chart",
+        "barberton-unesco",
+        "viljoen-discovery",
+        "grosch-wilson-komatiites",
+        "mantle-plumes",
+        "mantle-residues",
+        "weltevreden-oxygen",
+        "buick-emergence",
+        "djokic-dresser",
+        "allwood-strelley",
+        "herwartz-greenhouse",
+        "drabon-s2",
+        "north-pole-2025",
+        "brenner-miralga",
+        "kirkland-age",
+        "deep-ttg",
+        "east-pilbara-experiments",
+        "brenner-motion",
+        "nasa-barberton",
+        "csiro-spinifex"
+      ],
+      "figures": [
+        {
+          "block": "barberton-belt",
+          "asset": "barberton-landsat"
+        },
+        {
+          "block": "komatiite-discovery",
+          "asset": "komatiite-spinifex"
+        },
+        {
+          "block": "pilbara-land",
+          "asset": "dresser-outcrop"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "barberton-landsat",
+      "file": "media/barberton-komati-valley-landsat.jpg",
+      "alt": {
+        "zh": "巴伯顿马孔瓦山脉与科马提河谷的自然色卫星图，显示山脊和谷地的地表分布。"
+      },
+      "caption": {
+        "zh": "2021年3月10日，陆地卫星8号拍摄的南非马孔瓦山脉和部分科马提河谷。发育在古老岩体上的现代山地和植被，可用来定位科马提岩的模式产地。"
+      },
+      "credit": "NASA Earth Observatory，Lauren Dauphin 制图，使用美国地质调查局 Landsat 数据。公版。来源 https://science.nasa.gov/earth/earth-observatory/the-ancient-barberton-makhonjwa-mountains-148488/"
+    },
+    {
+      "id": "komatiite-spinifex",
+      "file": "media/komatiite-spinifex-komati-valley.jpg",
+      "alt": {
+        "zh": "科马提河谷原产地的科马提岩，岩面上浅深相间的细长片状晶体轮廓纵横交错。"
+      },
+      "caption": {
+        "zh": "澳大利亚联邦科学与工业研究组织发布的科马提河谷图像。富镁熔岩冷却产生片状、骨架状橄榄石，后来部分矿物被置换，晶体的板片轮廓仍然可辨。"
+      },
+      "credit": "CSIRO ScienceImage 11033，CC BY 3.0，图片未改绘。来源 https://commons.wikimedia.org/wiki/File:Komatiite_Lava_in_South_Africa_-_CSIRO_ScienceImage_11033.jpg ，许可 https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "dresser-outcrop",
+      "file": "media/dresser-hot-spring-barite.jpg",
+      "alt": {
+        "zh": "四联照片比较德雷瑟组的重晶石脉、硅质岩露头和新西兰现代地热池边缘。"
+      },
+      "caption": {
+        "zh": "德雷瑟组研究论文图3。前三幅照片记录同一处古老露头中重晶石脉和上覆硅质沉积物的关系，最后一幅是新西兰现代热泉池缘，用于比较矿物沉淀环境。"
+      },
+      "credit": "Tara Djokic 等，Nature Communications 8, 15263（2017），图3。CC BY 4.0，图片未改绘。来源 https://doi.org/10.1038/ncomms15263 ，许可 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "cover": "komatiite-spinifex"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "acasta-early-crust",
+  "title": {
+    "zh": "终于抓到“整块现场”：40亿年前的地壳"
+  },
+  "description": {
+    "zh": "从加拿大西北部阿卡斯塔片麻岩复合体出发，辨认40.3亿年前的锆石年龄、岩石原岩与多期改造记录，理解地球为何终于留下了一段可直接研究的早期地壳，也厘清4.2 Ga继承锆石不能被误说成整块岩石年龄。"
+  },
+  "tags": [
+    "natural-science"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "stern-bleeker-1998",
+      "title": "Age of the World's Oldest Rocks Refined Using Canada's SHRIMP: The Acasta Gneiss Complex, Northwest Territories, Canada",
+      "publisher": "Geoscience Canada",
+      "url": "https://journals.lib.unb.ca/index.php/GC/article/view/3966",
+      "year": 1998
+    },
+    {
+      "id": "gsc-acasta",
+      "title": "Acasta Gneiss Complex",
+      "publisher": "Geological Survey of Canada, Weblex",
+      "url": "https://weblex.canada.ca/html/017000/GSCC00053017221.html"
+    },
+    {
+      "id": "iizuka-2006-xenocryst",
+      "title": "4.2 Ga zircon xenocryst in an Acasta gneiss from northwestern Canada: Evidence for early continental crust",
+      "publisher": "Geology",
+      "url": "https://doi.org/10.1130/G22124.1",
+      "year": 2006
+    },
+    {
+      "id": "iizuka-2007-complex",
+      "title": "Geology and zircon geochronology of the Acasta Gneiss Complex, northwestern Canada: New constraints on its tectonothermal history",
+      "publisher": "Precambrian Research",
+      "url": "https://doi.org/10.1016/j.precamres.2006.11.017",
+      "year": 2007
+    },
+    {
+      "id": "reimink-2016-cratonic-nucleus",
+      "title": "The birth of a cratonic nucleus: Lithogeochemical evolution of the 4.02–2.94 Ga Acasta Gneiss Complex",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0301926816301929",
+      "year": 2016
+    },
+    {
+      "id": "acasta-image-source",
+      "title": "File:4,030,000,000 Years Acasta Gneiss.jpg",
+      "publisher": "Wikimedia Commons; photograph by Mike Beauregard",
+      "url": "https://commons.wikimedia.org/wiki/File:4,030,000,000_Years_Acasta_Gneiss.jpg"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "终于抓到“整块现场”：40亿年前的地壳"
+      },
+      "description": "从加拿大西北部阿卡斯塔片麻岩复合体出发，辨认40.3亿年前的锆石年龄、岩石原岩与多期改造记录，理解地球为何终于留下了一段可直接研究的早期地壳，也厘清4.2 Ga继承锆石不能被误说成整块岩石年龄。",
+      "sources": [
+        "stern-bleeker-1998",
+        "gsc-acasta",
+        "iizuka-2006-xenocryst",
+        "iizuka-2007-complex",
+        "reimink-2016-cratonic-nucleus",
+        "acasta-image-source"
+      ],
+      "figures": [
+        {
+          "block": "what-counts-as-oldest",
+          "asset": "acasta-specimen"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "acasta-specimen",
+      "file": "media/acasta-gneiss-specimen.jpg",
+      "alt": {
+        "zh": "一块手掌大小的阿卡斯塔片麻岩样品，浅深相间的矿物条带显示其经历过变形与变质。"
+      },
+      "caption": {
+        "zh": "阿卡斯塔河附近采集的一块片麻岩样品。照片与地点说明用于展示阿卡斯塔岩石的外观；它不是4.03 Ga测年论文中用于同位素分析的那一件样品，也不单独证明整块样品的精确年龄。"
+      },
+      "credit": "Mike Beauregard，CC BY 2.0。原始图片：https://commons.wikimedia.org/wiki/File:4,030,000,000_Years_Acasta_Gneiss.jpg；许可：https://creativecommons.org/licenses/by/2.0/；未修改。"
+    }
+  ],
+  "cover": "acasta-specimen"
+}

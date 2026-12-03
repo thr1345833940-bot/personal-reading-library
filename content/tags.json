@@ -234,5 +234,10 @@
     "id": "animal-culture",
     "label": "动物文化",
     "parent": "natural-science"
+  },
+  {
+    "id": "geology",
+    "label": "地质",
+    "parent": "natural-science"
   }
 ]
