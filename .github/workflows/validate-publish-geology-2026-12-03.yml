@@ -1,0 +1,42 @@
+name: Validate publish geology batch
+on:
+  push:
+    branches:
+      - publish
+    paths:
+      - .github/workflows/validate-publish-geology-2026-12-03.yml
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 24
+          cache: pnpm
+      - name: Install locked dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Validate complete publish batch
+        run: |
+          pnpm content:check
+          python3 - <<'PY'
+          from pathlib import Path
+          books = ["siderian-great-oxidation","rhyacian-lomagundi-oxygen-overshoot","franceville-macroscopic-life","oklo-natural-reactor","gunflint-microfossils","statherian-nuna-assembly","calymmian-stratified-oceans"]
+          total = 0
+          for book in books:
+              media = Path("content/books") / book / "media"
+              files = sorted(p for p in media.iterdir() if p.is_file())
+              assert files, f"missing media: {book}"
+              for path in files:
+                  data = path.read_bytes()
+                  assert len(data) > 1000, f"empty or short image: {path}"
+                  if path.suffix.lower() == ".png":
+                      assert data[:8] == b"\\x89PNG\\r\\n\\x1a\\n", f"invalid PNG: {path}"
+                  elif path.suffix.lower() in {".jpg", ".jpeg"}:
+                      assert data[:3] == b"\\xff\\xd8\\xff", f"invalid JPEG: {path}"
+                  else:
+                      raise AssertionError(f"unexpected image type: {path}")
+                  total += 1
+          print(f"Verified {len(books)} books and {total} image files.")
+          PY

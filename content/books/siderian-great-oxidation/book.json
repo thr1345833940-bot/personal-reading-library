@@ -1,0 +1,150 @@
+{
+  "id": "siderian-great-oxidation",
+  "title": {
+    "zh": "成铁纪：地球第一次真正跨过氧化门槛"
+  },
+  "description": {
+    "zh": "从黄铁矿、晶质铀矿与硫同位素，到休伦超群红层、条带状铁建造和古冰川，沿着独立岩石证据重建大氧化事件，并解释为何它是一段长期、不同步且可能反复波动的行星转折。"
+  },
+  "tags": [
+    "natural-science",
+    "geology"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "goe-review-2026",
+      "title": "Revisiting the greatness of Earth’s great oxidation",
+      "publisher": "Communications Earth & Environment",
+      "year": 2026,
+      "url": "https://doi.org/10.1038/s43247-026-03518-8"
+    },
+    {
+      "id": "early-atmosphere-2026",
+      "title": "Formation and redox evolution of Earth’s early atmosphere and hydrosphere",
+      "publisher": "Nature Reviews Earth & Environment",
+      "year": 2026,
+      "url": "https://doi.org/10.1038/s43017-026-00803-0"
+    },
+    {
+      "id": "farquhar-2000",
+      "title": "Atmospheric influence of Earth’s earliest sulfur cycle",
+      "publisher": "Science",
+      "year": 2000,
+      "url": "https://doi.org/10.1126/science.288.5466.658"
+    },
+    {
+      "id": "gumsley-2018",
+      "title": "Globally asynchronous sulphur isotope signals require re-definition of the Great Oxidation Event",
+      "publisher": "Nature Communications",
+      "year": 2018,
+      "url": "https://doi.org/10.1038/s41467-018-04621-x"
+    },
+    {
+      "id": "shawwa-2024",
+      "title": "Earth’s oldest terrestrial red beds as direct evidence for the Great Oxidation Event ca. 2.3 Ga",
+      "publisher": "Precambrian Research",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.precamres.2024.107423"
+    },
+    {
+      "id": "huronian-2025",
+      "title": "Incomplete oxidative sulfide weathering and low atmospheric oxygen levels during the Great Oxidation Event",
+      "publisher": "Communications Earth & Environment",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s43247-025-02841-w"
+    },
+    {
+      "id": "snowball-2020",
+      "title": "The Great Oxidation Event preceded a Paleoproterozoic “snowball Earth”",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "year": 2020,
+      "url": "https://doi.org/10.1073/pnas.2003090117"
+    },
+    {
+      "id": "poulton-2021",
+      "title": "A 200-million-year delay in permanent atmospheric oxygenation",
+      "publisher": "Nature",
+      "year": 2021,
+      "url": "https://doi.org/10.1038/s41586-021-03393-7"
+    },
+    {
+      "id": "lomagundi-2019",
+      "title": "A productivity collapse to end Earth’s Great Oxidation",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "year": 2019,
+      "url": "https://doi.org/10.1073/pnas.1900325116"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "成铁纪与大氧化事件"
+      },
+      "description": "地表的氧化能力如何跨过太古宙低氧门槛，以及大气、海洋、陆地与气候如何不同步地响应。",
+      "sources": [
+        "goe-review-2026",
+        "early-atmosphere-2026",
+        "farquhar-2000",
+        "gumsley-2018",
+        "shawwa-2024",
+        "huronian-2025",
+        "snowball-2020",
+        "poulton-2021",
+        "lomagundi-2019"
+      ],
+      "figures": [
+        {
+          "block": "iron-formations",
+          "asset": "dales-gorge-bif"
+        },
+        {
+          "block": "glaciations",
+          "asset": "gowganda-tillite"
+        },
+        {
+          "block": "new-earth-system",
+          "asset": "oxygen-evidence-pathways"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "dales-gorge-bif",
+      "file": "media/dales-gorge-banded-iron-formation.jpg",
+      "alt": {
+        "zh": "西澳大利亚皮尔巴拉戴尔斯峡谷段条带状铁建造露头，富铁层和浅色硅质层沿岩壁延伸。"
+      },
+      "caption": {
+        "zh": "戴尔斯峡谷段条带状铁建造。层状铁矿是海洋铁循环和沉积环境变化的记录，不能单独作为大气氧浓度的刻度。"
+      },
+      "credit": "Geomartin，CC BY-SA 3.0，图片未改绘。来源：https://commons.wikimedia.org/wiki/File:Pilbara_dales_gorge_formation.jpg；许可：https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "gowganda-tillite",
+      "file": "media/gowganda-tillite.jpg",
+      "alt": {
+        "zh": "加拿大安大略省戈旺达组杂砾岩露头，浅色碎屑嵌在细粒基质中，岩面有较年轻冰川留下的擦痕。"
+      },
+      "caption": {
+        "zh": "休伦超群戈旺达组杂砾岩露头。岩石记录古元古代冰川搬运和沉积；可见擦痕则由远晚于它的更新世冰川刻出。照片展示冰成沉积与后期改造共存。"
+      },
+      "credit": "James St. John，CC BY 2.0。缩小至1600像素宽，未裁切。来源：https://commons.wikimedia.org/wiki/File:Glacially-smoothed_%26_striated_tillite_outcrop_(Coleman_Member,_Gowganda_Formation,_Paleoproterozoic,_~2.3_Ga;_Straight_Lake_West_roadcut,_north_of_Temagami,_Ontario,_Canada)_9_(47035680044).jpg；许可：https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "oxygen-evidence-pathways",
+      "file": "media/oxygen-evidence-pathways.png",
+      "alt": {
+        "zh": "大氧化时期的多种地质线索与所约束过程示意图，分为硫同位素大气光化学、陆地红层和碎屑矿物、海洋铁建造、古冰川气候反馈四组。"
+      },
+      "caption": {
+        "zh": "书屿绘制的证据关系示意图。不同代理指标记录的空间位置与过程不同，彼此并不意味着同步变化；图中没有绘制大气氧浓度曲线。"
+      },
+      "credit": "书屿据Farquhar等（2000）、Gumsley等（2018）、Shawwa等（2024）、Poulton等（2021）及Crockford等（2026）所列来源绘制。概念示意，不按比例。"
+    }
+  ],
+  "cover": "dales-gorge-bif"
+}

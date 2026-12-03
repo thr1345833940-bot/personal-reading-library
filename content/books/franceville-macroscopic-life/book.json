@@ -1,0 +1,189 @@
+{
+  "id": "franceville-macroscopic-life",
+  "title": {
+    "zh": "弗朗斯维尔大型结构争议：化石还是成岩产物？"
+  },
+  "description": {
+    "zh": "加蓬弗朗斯维尔群约二十一亿年前的瓣状、圆盘状和细长结构，曾被解释为大型群体生物乃至可移动的复杂生命。本篇从沉积地层、样品形态、黄铁矿与硫同位素、成岩结核反例及近年的年代和环境研究出发，逐层区分生物成因、个体组织、多细胞性、真核身份与运动痕迹各自需要的证据。"
+  },
+  "tags": [
+    "natural-science",
+    "geology"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "elalbani-2010",
+      "title": "Large colonial organisms with coordinated growth in oxygenated environments 2.1 Gyr ago",
+      "publisher": "Nature",
+      "year": 2010,
+      "url": "https://doi.org/10.1038/nature09166"
+    },
+    {
+      "id": "elalbani-2014",
+      "title": "The 2.1 Ga Old Francevillian Biota: Biogenicity, Taphonomy and Biodiversity",
+      "publisher": "PLOS ONE",
+      "year": 2014,
+      "url": "https://doi.org/10.1371/journal.pone.0099438"
+    },
+    {
+      "id": "anderson-2016",
+      "title": "Macroscopic structures in the 1.1 Ga continental Copper Harbor Formation: Concretions or fossils?",
+      "publisher": "PALAIOS",
+      "year": 2016,
+      "url": "https://doi.org/10.2110/palo.2016.013"
+    },
+    {
+      "id": "aubineau-2018",
+      "title": "Unusual microbial mat-related structural diversity 2.1 billion years ago and implications for the Francevillian biota",
+      "publisher": "Geobiology",
+      "year": 2018,
+      "url": "https://doi.org/10.1111/gbi.12296"
+    },
+    {
+      "id": "elalbani-2019",
+      "title": "Organism motility in an oxygenated shallow-marine environment 2.1 billion years ago",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "year": 2019,
+      "url": "https://doi.org/10.1073/pnas.1815721116"
+    },
+    {
+      "id": "fakhraee-2023",
+      "title": "Earth’s surface oxygenation and the rise of eukaryotic life: Relationships to the Lomagundi positive carbon isotope excursion revisited",
+      "publisher": "Earth-Science Reviews",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.earscirev.2023.104398"
+    },
+    {
+      "id": "chi-fru-2024",
+      "title": "Hydrothermal seawater eutrophication triggered local macrobiological experimentation in the 2100 Ma Paleoproterozoic Francevillian sub-basin",
+      "publisher": "Precambrian Research",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.precamres.2024.107453"
+    },
+    {
+      "id": "ossa-2025",
+      "title": "Time constraints for the Lomagundi excursion and the earliest known Paleoproterozoic macroscopic organisms from the Francevillian Group, Gabon",
+      "publisher": "Chemical Geology",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.chemgeo.2025.122749"
+    },
+    {
+      "id": "elkhoury-2025-sulfur",
+      "title": "Pyrite morphology and sulfur isotopes refine taphonomic models for the 2.1 Ga Francevillian biota, Gabon",
+      "publisher": "Scientific Reports",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s41598-025-04512-4"
+    },
+    {
+      "id": "elkhoury-2025-arsenic",
+      "title": "A battle against arsenic toxicity by Earth’s earliest complex life forms",
+      "publisher": "Nature Communications",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s41467-025-59760-9"
+    },
+    {
+      "id": "paleosalinity-2025",
+      "title": "Paleosalinity reconstruction of the Francevillian Basin (2.1 Ga): geochemical insights into the depositional environment of early macroscopic life",
+      "publisher": "Comptes Rendus Géoscience",
+      "year": 2025,
+      "url": "https://doi.org/10.5802/crgeos.319"
+    },
+    {
+      "id": "elkhoury-2026",
+      "title": "Reevaluating the nutrient timeline: Francevillian basin geochemistry reveals early permissive conditions for eukaryotic life",
+      "publisher": "Precambrian Research",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.precamres.2026.108064"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "弗朗斯维尔大型结构：证据与争议"
+      },
+      "description": "从黑色页岩中的实物结构出发，辨析年代、矿化、成岩替代解释与生物复杂性主张。",
+      "sources": [
+        "elalbani-2010",
+        "elalbani-2014",
+        "anderson-2016",
+        "aubineau-2018",
+        "elalbani-2019",
+        "fakhraee-2023",
+        "chi-fru-2024",
+        "ossa-2025",
+        "elkhoury-2025-sulfur",
+        "elkhoury-2025-arsenic",
+        "paleosalinity-2025",
+        "elkhoury-2026"
+      ],
+      "figures": [
+        {
+          "block": "black-shale-puzzle",
+          "asset": "francevillian-forms-2014"
+        },
+        {
+          "block": "the-fossil-bearing-interval",
+          "asset": "francevillian-discs-2014"
+        },
+        {
+          "block": "age-bracket",
+          "asset": "francevillian-stratigraphy"
+        },
+        {
+          "block": "evidence-and-interpretation",
+          "asset": "francevillian-claims-map"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "francevillian-forms-2014",
+      "file": "media/francevillian-forms-2014.jpg",
+      "alt": {
+        "zh": "黑色页岩中保存的瓣状和细长结构的多幅实物照片，部分结构边缘呈波状，内部可见放射状纹理，图中标尺为一厘米。"
+      },
+      "caption": {
+        "zh": "弗朗斯维尔群FB2黑色页岩中的黄铁矿化结构。原论文图版显示瓣状与细长样品的外形，标尺为一厘米；形态本身不能单独判定生物成因。"
+      },
+      "credit": "改编自El Albani等，2014，PLOS ONE，图5；原文依据Creative Commons Attribution开放许可。图像缩小至1600像素宽，未裁切。来源：https://doi.org/10.1371/journal.pone.0099438；许可：https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "francevillian-discs-2014",
+      "file": "media/francevillian-discs-2014.jpg",
+      "alt": {
+        "zh": "弗朗斯维尔群黑色页岩中圆盘状结构的实物照片与微型断层扫描图，圆盘中心有放射状纹理，外缘形成较薄的环状边部。"
+      },
+      "caption": {
+        "zh": "弗朗斯维尔FB2层位的非黄铁矿化或弱黄铁矿化圆盘状结构。原论文图版将实物照片、不同投影的三维重建和内部层理关系并列，显示该生物群的形态并非只有一种。"
+      },
+      "credit": "改编自El Albani等，2014，PLOS ONE，图7；原文依据Creative Commons Attribution开放许可。图像缩小至1600像素宽，未裁切。来源：https://doi.org/10.1371/journal.pone.0099438；许可：https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "francevillian-stratigraphy",
+      "file": "media/francevillian-stratigraphy.png",
+      "alt": {
+        "zh": "弗朗斯维尔群的简化地层剖面图，显示含奥克洛天然核反应堆的FA组在下方，FB组在其上，含争议性大型结构的FB2b黑色页岩位于FB组内，FC组覆盖其上；旁侧标出沉积年龄约束。"
+      },
+      "caption": {
+        "zh": "书屿据地层与年代学研究绘制的弗朗斯维尔群位置示意。FA至FC只表示相对地层关系，不按厚度或年代比例绘制；锆石年龄给出最大沉积年龄，早期成岩黄铁矿年龄给出最小沉积年龄。"
+      },
+      "credit": "书屿据El Albani等（2014）、Ossa Ossa等（2025）及法国维利安群地层资料绘制。原创概念图，地层厚度与横向年龄不按比例。"
+    },
+    {
+      "id": "francevillian-claims-map",
+      "file": "media/francevillian-claims-map.png",
+      "alt": {
+        "zh": "由岩石观察通向生物学解释的证据层级示意：可见结构、判定生物成因、判断个体或群体组织、进一步检验多细胞性、真核身份和主动运动。"
+      },
+      "caption": {
+        "zh": "书屿绘制的判断路径示意。形态观察、样品是否为生物、是否保存独立个体，以及多细胞、真核和运动等主张需要不同证据；层级之间不是自动成立的推导。"
+      },
+      "credit": "书屿依据El Albani等（2010、2014、2019）、Anderson等（2016）、Fakhraee等（2023）及El Khoury等（2025）所列研究绘制。原创概念图，不代表化石数量或概率。"
+    }
+  ],
+  "cover": "francevillian-forms-2014"
+}
