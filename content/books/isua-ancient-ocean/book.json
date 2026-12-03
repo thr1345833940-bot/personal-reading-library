@@ -1,0 +1,132 @@
+{
+  "id": "isua-ancient-ocean",
+  "title": {
+    "zh": "第一次真正走进远古海洋：约38亿年前的 Isua"
+  },
+  "description": {
+    "zh": "西格陵兰 Isua 超壳带保存着约38亿至37亿年前的火山岩、铁建造、硅质岩和沉积岩。本文沿着地层、野外构造与变质改造，重建早期海底可能的沉积环境，并区分直接观察与对古海洋、氧化还原状态和早期板块构造的推断。"
+  },
+  "tags": [
+    "natural-science"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "geus-greenland",
+      "title": "The land below and around the ice",
+      "publisher": "Geological Survey of Denmark and Greenland (GEUS)",
+      "url": "https://eng.geus.dk/explore-geology/learning-about-geology/explore-ilulissat-icefjord/the-land-below-and-around-the-ice"
+    },
+    {
+      "id": "komiya-1999-isua-tectonics",
+      "title": "Plate Tectonics at 3.8–3.7 Ga: Field Evidence from the Isua Accretionary Complex, Southern West Greenland",
+      "publisher": "The Journal of Geology",
+      "url": "https://doi.org/10.1086/314371",
+      "year": 1999
+    },
+    {
+      "id": "myers-2001-isua-protoliths",
+      "title": "Protoliths of the 3.8–3.7 Ga Isua greenstone belt, west Greenland",
+      "publisher": "Precambrian Research",
+      "url": "https://doi.org/10.1016/S0301-9268(00)00108-X",
+      "year": 2001
+    },
+    {
+      "id": "nutman-2016-isua-sedimentary-systems",
+      "title": "The Isua Supracrustal Belt of the North Atlantic Craton (Greenland): Spotlight on Sedimentary Systems With the Oldest Preserved Sedimentary Structures",
+      "publisher": "Earth's Oldest Rocks, Elsevier",
+      "url": "https://doi.org/10.1016/B978-0-12-803386-9.00020-4",
+      "year": 2016
+    },
+    {
+      "id": "webb-2020-isua-structure",
+      "title": "Tectonics of the Isua Supracrustal Belt 2: Microstructures Reveal Distributed Strain in the Absence of Major Fault Structures",
+      "publisher": "Tectonics",
+      "url": "https://doi.org/10.1029/2020TC006514",
+      "year": 2020
+    },
+    {
+      "id": "stueken-2021-isua-nitrogen",
+      "title": "Reconstructing Nitrogen Sources to Earth’s Earliest Biosphere at 3.7 Ga",
+      "publisher": "Frontiers in Earth Science",
+      "url": "https://doi.org/10.3389/feart.2021.675726",
+      "year": 2021
+    },
+    {
+      "id": "lu-2024-isua-tectonics",
+      "title": "3.7 billion year old detrital sediments in Greenland are consistent with active plate tectonics in the Eoarchean",
+      "publisher": "Communications Earth & Environment",
+      "url": "https://doi.org/10.1038/s43247-024-01376-w",
+      "year": 2024
+    },
+    {
+      "id": "isua-bif-image-source",
+      "title": "File:Graphitic BIF (meta-BIF) (Eoarchean, 3.8 Ga; Isua Supracrustal Belt, southwestern Greenland) (15056531391).jpg",
+      "publisher": "Wikimedia Commons; photograph by James St. John, Field Museum specimen FMNH Li 9223",
+      "url": "https://commons.wikimedia.org/wiki/File:Graphitic_BIF_(meta-BIF)_(Eoarchean,_3.8_Ga;_Isua_Supracrustal_Belt,_southwestern_Greenland)_(15056531391).jpg"
+    },
+    {
+      "id": "isua-map-source",
+      "title": "Reconstructing Nitrogen Sources to Earth’s Earliest Biosphere at 3.7 Ga, Figure 1: Geological map of the Isua Supracrustal Belt",
+      "publisher": "Frontiers in Earth Science; Stüeken et al.",
+      "url": "https://doi.org/10.3389/feart.2021.675726",
+      "year": 2021
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "第一次真正走进远古海洋：约38亿年前的 Isua"
+      },
+      "description": "西格陵兰 Isua 超壳带保存着约38亿至37亿年前的火山岩、铁建造、硅质岩和沉积岩。本文沿着地层、野外构造与变质改造，重建早期海底可能的沉积环境，并区分直接观察与对古海洋、氧化还原状态和早期板块构造的推断。",
+      "sources": [
+        "geus-greenland",
+        "komiya-1999-isua-tectonics",
+        "myers-2001-isua-protoliths",
+        "nutman-2016-isua-sedimentary-systems",
+        "webb-2020-isua-structure",
+        "stueken-2021-isua-nitrogen",
+        "lu-2024-isua-tectonics",
+        "isua-bif-image-source",
+        "isua-map-source"
+      ],
+      "figures": [
+        {
+          "block": "locating-isua",
+          "asset": "isua-map"
+        },
+        {
+          "block": "sediments-and-currents",
+          "asset": "isua-bif"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "isua-map",
+      "file": "media/isua-belt-map.jpg",
+      "alt": {
+        "zh": "Isua 超壳带的地质位置图，展示格陵兰区域位置、超壳带两组主要岩层和研究样点。"
+      },
+      "caption": {
+        "zh": "图中标出 Isua 超壳带在北大西洋克拉通中的位置，以及 Stüeken 等人 2021 年研究的样区。地图基于既有地质图改绘，展示的是现代地质单元与采样位置，不是38亿年前海岸线或海盆的复原图。"
+      },
+      "credit": "Stüeken 等，2021，《Reconstructing Nitrogen Sources to Earth’s Earliest Biosphere at 3.7 Ga》，图1；Frontiers in Earth Science，CC BY 4.0，未修改。来源：https://doi.org/10.3389/feart.2021.675726；许可：https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "isua-bif",
+      "file": "media/isua-graphitic-bif-sample.jpg",
+      "alt": {
+        "zh": "Field Museum 收藏的一块 Isua 弱变质条带状铁建造标本，浅色石英层与深色富铁氧化物层交替。"
+      },
+      "caption": {
+        "zh": "来自 Isua 超壳带的弱变质条带状铁建造标本 FMNH Li 9223。明暗层展示硅质与富铁层的外观；标本内的石墨及其成因不能由肉眼照片判定，这张照片也不是所有 Isua 沉积岩的代表。"
+      },
+      "credit": "James St. John，Field Museum specimen FMNH Li 9223，CC BY 2.0。原始图片：https://commons.wikimedia.org/wiki/File:Graphitic_BIF_(meta-BIF)_(Eoarchean,_3.8_Ga;_Isua_Supracrustal_Belt,_southwestern_Greenland)_(15056531391).jpg；许可：https://creativecommons.org/licenses/by/2.0/；未修改。"
+    }
+  ],
+  "cover": "isua-map"
+}
