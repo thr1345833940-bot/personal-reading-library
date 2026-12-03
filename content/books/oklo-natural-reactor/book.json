@@ -1,0 +1,238 @@
+{
+  "id": "oklo-natural-reactor",
+  "title": {
+    "zh": "奥克洛：地球如何自行造出天然核反应堆"
+  },
+  "description": {
+    "zh": "从1972年铀同位素异常开始，沿着加蓬弗朗斯维尔盆地的砂岩铀矿、地下水慢化、反应区的周期性运行与裂变产物迁移，重建奥克洛天然核反应堆的形成过程，并说明天然类比对核废料研究的价值和边界。"
+  },
+  "tags": [
+    "natural-science",
+    "geology"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "ics-chart",
+      "title": "International Chronostratigraphic Chart",
+      "publisher": "International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/chart/",
+      "year": 2026
+    },
+    {
+      "id": "iaea-history",
+      "title": "Meet Oklo, the Earth’s two-billion-year-old only known natural nuclear reactor",
+      "publisher": "IAEA Bulletin",
+      "url": "https://www.iaea.org/sites/default/files/publications/magazines/bulletin/bull59-2/5922627.pdf",
+      "year": 2018
+    },
+    {
+      "id": "usgs-uranium",
+      "title": "Gamma-ray spectrometer measurement of 238U/235U in uranium ore from a natural reactor at Oklo, Gabon",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/publications/gamma-ray-spectrometer-measurement-238u235u-uranium-ore-a-natural-reactor-oklo-gabon",
+      "year": 1976
+    },
+    {
+      "id": "hidaka-2012",
+      "title": "Background and Recent Advance for Isotopic Studies on the Oklo Natural Fission Reactors",
+      "publisher": "Radioisotopes",
+      "url": "https://doi.org/10.3769/radioisotopes.61.331",
+      "year": 2012
+    },
+    {
+      "id": "hidaka-2026",
+      "title": "New insights into the Oklo natural fission reactors elucidated from isotopic studies using state-of-the-art analytical techniques",
+      "publisher": "Radiation Protection Dosimetry",
+      "url": "https://doi.org/10.1093/rpd/ncaf119",
+      "year": 2026
+    },
+    {
+      "id": "mass-plate",
+      "title": "Plaque spectro de masse OKLO 311",
+      "publisher": "Wikimedia Commons；作者 JFZ0413",
+      "url": "https://commons.wikimedia.org/wiki/File:Plaque_spectro_de_masse_OKLO_311.jpg",
+      "year": 2024
+    },
+    {
+      "id": "inception",
+      "title": "Inception and evolution of Oklo natural nuclear reactors",
+      "publisher": "Comptes Rendus Geoscience",
+      "url": "https://doi.org/10.1016/j.crte.2011.09.008",
+      "year": 2011
+    },
+    {
+      "id": "gancarz-age",
+      "title": "2.05 × 10^9 age of the Oklo uranium deposit",
+      "publisher": "Los Alamos Scientific Laboratory；UNT Digital Library",
+      "url": "https://digital.library.unt.edu/ark:/67531/metadc1057414/",
+      "year": 1977
+    },
+    {
+      "id": "ossa-2021",
+      "title": "Limited expression of the Paleoproterozoic Oklo natural nuclear reactor phenomenon in the aftermath of a widespread deoxygenation event ~2.11–2.06 billion years ago",
+      "publisher": "Chemical Geology",
+      "url": "https://doi.org/10.1016/j.chemgeo.2021.120315",
+      "year": 2021
+    },
+    {
+      "id": "iaea-livechart",
+      "title": "LiveChart of Nuclides",
+      "publisher": "International Atomic Energy Agency Nuclear Data Services",
+      "url": "https://nucleus.iaea.org/Pages/livechart-of-nuclides-av.aspx",
+      "year": 2026
+    },
+    {
+      "id": "kuroda",
+      "title": "On the Nuclear Physical Stability of the Uranium Minerals",
+      "publisher": "The Journal of Chemical Physics",
+      "url": "https://doi.org/10.1063/1.1743058",
+      "year": 1956
+    },
+    {
+      "id": "meshik-cycling",
+      "title": "Record of cycling operation of the natural nuclear reactor in the Oklo/Okelobondo area in Gabon",
+      "publisher": "Physical Review Letters",
+      "url": "https://doi.org/10.1103/PhysRevLett.93.182302",
+      "year": 2004
+    },
+    {
+      "id": "groopman",
+      "title": "Discovery of fissionogenic Cs and Ba capture five years after Oklo reactor shutdown",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.1807267115",
+      "year": 2018
+    },
+    {
+      "id": "damour-dyson",
+      "title": "The Oklo bound on the time variation of the fine-structure constant revisited",
+      "publisher": "Nuclear Physics B",
+      "url": "https://doi.org/10.1016/S0550-3213(96)00467-1",
+      "year": 1996
+    },
+    {
+      "id": "petrov",
+      "title": "Natural nuclear reactor at Oklo and variation of fundamental constants: Computation of neutronics of a fresh core",
+      "publisher": "Physical Review C",
+      "url": "https://doi.org/10.1103/PhysRevC.74.064610",
+      "year": 2006
+    },
+    {
+      "id": "chadwick",
+      "title": "Time variability of α from realistic models of Oklo reactors",
+      "publisher": "Physical Review C",
+      "url": "https://doi.org/10.1103/PhysRevC.74.024607",
+      "year": 2006
+    },
+    {
+      "id": "brookins-retention",
+      "title": "Fission product retention in the Oklo natural fission reactors",
+      "publisher": "Applied Geochemistry",
+      "url": "https://doi.org/10.1016/0883-2927(89)90058-9",
+      "year": 1989
+    },
+    {
+      "id": "brookins-mobility",
+      "title": "Radionuclide behavior at the Oklo nuclear reactor, Gabon",
+      "publisher": "Waste Management",
+      "url": "https://doi.org/10.1016/0956-053X(90)90102-Q",
+      "year": 1990
+    },
+    {
+      "id": "oklo-geology-image",
+      "title": "Gabon Geology Oklo.svg",
+      "publisher": "Wikimedia Commons；作者 MesserWoland",
+      "url": "https://commons.wikimedia.org/wiki/File:Gabon_Geology_Oklo.svg",
+      "year": 2007
+    },
+    {
+      "id": "image-cycle-sources",
+      "title": "Oklo reactor cycle conceptual diagram: based on published geological and isotopic studies",
+      "publisher": "Original diagram by this project; based on Meshik et al. 2004 and Gauthier-Lafaye et al. 2011",
+      "url": "https://doi.org/10.1103/PhysRevLett.93.182302",
+      "year": 2026
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "奥克洛天然核反应堆"
+      },
+      "description": "以同位素异常为线索，重建奥克洛天然反应区的地质背景、核物理条件、运行机制及裂变产物的长期迁移。",
+      "sources": [
+        "ics-chart",
+        "iaea-history",
+        "usgs-uranium",
+        "hidaka-2012",
+        "hidaka-2026",
+        "mass-plate",
+        "inception",
+        "gancarz-age",
+        "ossa-2021",
+        "iaea-livechart",
+        "kuroda",
+        "meshik-cycling",
+        "groopman",
+        "damour-dyson",
+        "petrov",
+        "chadwick",
+        "brookins-retention",
+        "brookins-mobility",
+        "oklo-geology-image",
+        "image-cycle-sources"
+      ],
+      "figures": [
+        {
+          "block": "mass-spectrum",
+          "asset": "oklo-mass-spectrum"
+        },
+        {
+          "block": "oklo-geology",
+          "asset": "oklo-geology-cross-section"
+        },
+        {
+          "block": "reactor-cycle",
+          "asset": "oklo-water-cycle"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "oklo-mass-spectrum",
+      "file": "media/oklo-311-mass-spectrum.jpg",
+      "alt": {
+        "zh": "奥克洛矿石样品 OKLO 311 的火花质谱照相板，横向排列的暗线记录了不同同位素的谱线。"
+      },
+      "caption": {
+        "zh": "奥克洛样品 OKLO 311 的火花质谱照相板。它展示了如何从矿石样品分辨同位素信号；天然反应堆的判断来自这些测量与裂变产物、矿物背景及其他样品证据的综合，而不是由单张谱板独立得出。JFZ0413 摄，CC BY-SA 4.0。"
+      },
+      "credit": "JFZ0413 / Wikimedia Commons，CC BY-SA 4.0。来源：https://commons.wikimedia.org/wiki/File:Plaque_spectro_de_masse_OKLO_311.jpg；许可：https://creativecommons.org/licenses/by-sa/4.0/。文件按原始尺寸保存，未裁剪或调色。"
+    },
+    {
+      "id": "oklo-geology-cross-section",
+      "file": "media/oklo-geology-cross-section.svg",
+      "alt": {
+        "zh": "奥克洛天然反应堆的地质概念剖面，显示砂岩、富铀矿层、天然反应区和下伏花岗质基底的位置关系。"
+      },
+      "caption": {
+        "zh": "加蓬奥克洛矿床的概念化地质剖面，标出砂岩、铀矿层、反应区和基底。各反应区的形态与矿层几何并不完全相同，图示不按比例。MesserWoland 绘制，CC BY-SA 3.0；沿用原图，未修改。"
+      },
+      "credit": "MesserWoland / Wikimedia Commons，CC BY-SA 3.0。来源：https://commons.wikimedia.org/wiki/File:Gabon_Geology_Oklo.svg；许可：https://creativecommons.org/licenses/by-sa/3.0/。原始 SVG，未修改。"
+    },
+    {
+      "id": "oklo-water-cycle",
+      "file": "media/oklo-water-cycle.svg",
+      "alt": {
+        "zh": "奥克洛天然反应堆运行机制示意：地下水慢化中子并促成裂变升温，水沸腾逸出后反应减弱，矿体冷却后地下水重新进入。"
+      },
+      "caption": {
+        "zh": "天然反应区的水文—热反馈概念图。地下水慢化中子、加热后汽化和冷却后回流构成一种研究者提出的自调节模型；各反应区条件不一，循环细节并非直接观测。原创示意图，根据 Meshik 等（2004）及 Gauthier-Lafaye 等（2011）绘制。"
+      },
+      "credit": "本项目原创示意图，依据 Meshik et al. 2004（https://doi.org/10.1103/PhysRevLett.93.182302）及 Gauthier-Lafaye et al. 2011（https://doi.org/10.1016/j.crte.2011.09.008）；非真实照片，不按比例。"
+    }
+  ],
+  "cover": "oklo-geology-cross-section"
+}

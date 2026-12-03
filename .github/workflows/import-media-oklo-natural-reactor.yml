@@ -1,0 +1,68 @@
+name: Import media - oklo-natural-reactor
+on:
+  push:
+    branches:
+      - staging/oklo-natural-reactor
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - name: Download licensed source files
+        shell: bash
+        run: |
+          set -euo pipefail
+          media="content/books/oklo-natural-reactor/media"
+          mkdir -p "$media"
+          curl --fail --location --retry 3 --retry-all-errors \
+            "https://upload.wikimedia.org/wikipedia/commons/f/f1/Plaque_spectro_de_masse_OKLO_311.jpg" \
+            --output "$media/oklo-311-mass-spectrum.jpg"
+          curl --fail --location --retry 3 --retry-all-errors \
+            "https://upload.wikimedia.org/wikipedia/commons/9/9f/Gabon_Geology_Oklo.svg" \
+            --output "$media/oklo-geology-cross-section.svg"
+          test -s "$media/oklo-311-mass-spectrum.jpg"
+          test -s "$media/oklo-geology-cross-section.svg"
+          file "$media/oklo-311-mass-spectrum.jpg" "$media/oklo-geology-cross-section.svg"
+      - name: Check media and content
+        shell: bash
+        run: |
+          set -euo pipefail
+          pnpm install --frozen-lockfile
+          node --input-type=module - <<'NODE'
+          import sharp from 'sharp';
+          for (const f of [
+            'content/books/oklo-natural-reactor/media/oklo-311-mass-spectrum.jpg',
+            'content/books/oklo-natural-reactor/media/oklo-geology-cross-section.svg',
+            'content/books/oklo-natural-reactor/media/oklo-water-cycle.svg'
+          ]) {
+            const m = await sharp(f, { failOn: 'error' }).metadata();
+            if (!m.width || !m.height || !m.format) throw new Error('Invalid image: ' + f);
+            console.log(f + ': ' + m.format + ' ' + m.width + 'x' + m.height);
+          }
+          NODE
+          pnpm content:check
+      - name: Remove temporary importer
+        run: rm .github/workflows/import-media-oklo-natural-reactor.yml
+      - name: Commit media and remove temporary workflow
+        shell: bash
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/books/oklo-natural-reactor/media/oklo-311-mass-spectrum.jpg
+          git add content/books/oklo-natural-reactor/media/oklo-geology-cross-section.svg
+          git rm .github/workflows/import-media-oklo-natural-reactor.yml
+          git commit -m "Add Oklo natural reactor article media"
+          git push origin "HEAD:refs/heads/$BRANCH"
