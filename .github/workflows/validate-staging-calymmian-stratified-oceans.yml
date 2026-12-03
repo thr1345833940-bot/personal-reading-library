@@ -5,6 +5,7 @@ on:
       - staging/calymmian-stratified-oceans
     paths:
       - .github/workflows/validate-staging-calymmian-stratified-oceans.yml
+      - content/books/calymmian-stratified-oceans/chapters/main/zh.md
 permissions:
   contents: write
 jobs:
