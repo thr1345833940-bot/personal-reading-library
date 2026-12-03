@@ -1,0 +1,173 @@
+{
+  "id": "rhyacian-lomagundi-oxygen-overshoot",
+  "title": {
+    "zh": "层侵纪：碳循环与氧气过冲"
+  },
+  "description": {
+    "zh": "从 Lomagundi–Jatuli 正碳同位素事件追踪碳、氧、硫和磷循环的联动，比较有机碳埋藏、浅海甲烷逸散与火山—海水缓冲等机制，并说明氧气过冲、局部沉积信号和全球年代框架之间仍有哪些争论。"
+  },
+  "tags": [
+    "natural-science",
+    "geology"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "lje-review",
+      "title": "Deconstructing the Lomagundi-Jatuli Carbon Isotope Excursion",
+      "publisher": "Annual Review of Earth and Planetary Sciences",
+      "year": 2023,
+      "url": "https://doi.org/10.1146/annurev-earth-031621-071250"
+    },
+    {
+      "id": "grandest",
+      "title": "The grandest of them all: the Lomagundi-Jatuli Event and Earth’s oxygenation",
+      "publisher": "Journal of the Geological Society",
+      "year": 2022,
+      "url": "https://doi.org/10.1144/jgs2021-036"
+    },
+    {
+      "id": "timing-review",
+      "title": "A review of temporal constraints for the Palaeoproterozoic large, positive carbonate carbon isotope excursion (the Lomagundi–Jatuli Event)",
+      "publisher": "Earth-Science Reviews",
+      "year": 2013,
+      "url": "https://doi.org/10.1016/j.earscirev.2013.10.006"
+    },
+    {
+      "id": "timing-2026",
+      "title": "Timing and magnitude of the Lomagundi–Jatuli carbon isotope excursion",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "year": 2026,
+      "url": "https://doi.org/10.1073/pnas.2512767123"
+    },
+    {
+      "id": "volcanic-2025",
+      "title": "Volcanic forcing of the Lomagundi–Jatuli carbon isotope excursion",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "year": 2025,
+      "url": "https://doi.org/10.1073/pnas.2519431122"
+    },
+    {
+      "id": "sumner-2024",
+      "title": "Oxygenation of Earth’s atmosphere induced metabolic and ecologic transformations recorded in the Lomagundi-Jatuli carbon isotopic excursion",
+      "publisher": "Applied and Environmental Microbiology",
+      "year": 2024,
+      "url": "https://doi.org/10.1128/aem.00093-24"
+    },
+    {
+      "id": "oxygen-overshoot",
+      "title": "Oxygen overshoot and recovery during the early Paleoproterozoic",
+      "publisher": "Earth and Planetary Science Letters",
+      "year": 2012,
+      "url": "https://doi.org/10.1016/j.epsl.2011.12.012"
+    },
+    {
+      "id": "oxygenated-oceans",
+      "title": "Palaeoproterozoic oxygenated oceans following the Lomagundi–Jatuli Event",
+      "publisher": "Nature Geoscience",
+      "year": 2020,
+      "url": "https://doi.org/10.1038/s41561-020-0558-5"
+    },
+    {
+      "id": "iron-2025",
+      "title": "Expansion of the aerobic iron biogeochemical cycle during the Paleoproterozoic Lomagundi event",
+      "publisher": "Communications Earth & Environment",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s43247-025-02106-6"
+    },
+    {
+      "id": "paleoclimate",
+      "title": "The Great Oxidation Event preceded a Paleoproterozoic “snowball Earth”",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "year": 2020,
+      "url": "https://doi.org/10.1073/pnas.2003090117"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "层侵纪的碳循环与氧气过冲"
+      },
+      "description": "围绕 Lomagundi–Jatuli 正碳同位素事件，重建碳循环与大气、海洋氧化之间的联系，并辨析全球信号、局部机制与年代模型。",
+      "sources": [
+        "lje-review",
+        "grandest",
+        "timing-review",
+        "timing-2026",
+        "volcanic-2025",
+        "sumner-2024",
+        "oxygen-overshoot",
+        "oxygenated-oceans",
+        "iron-2025",
+        "paleoclimate"
+      ],
+      "figures": [
+        {
+          "block": "ages-and-global-record",
+          "asset": "lomagundi-timeline"
+        },
+        {
+          "block": "stromatolite-evidence",
+          "asset": "pethei-proterozoic-stromatolite"
+        },
+        {
+          "block": "stromatolite-evidence",
+          "asset": "shark-bay-living-stromatolites"
+        },
+        {
+          "block": "model-comparison",
+          "asset": "carbon-oxygen-models"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "pethei-proterozoic-stromatolite",
+      "file": "media/pethei-proterozoic-stromatolite.jpg",
+      "alt": {
+        "zh": "加拿大西北地区佩泰组的叠层石手掌大小样品，深浅相间的微生物席层理从中央向外呈波状展开。"
+      },
+      "caption": {
+        "zh": "佩泰组约十八亿年前的叠层石样品。它晚于典型 Lomagundi–Jatuli 高碳同位素记录，作为古元古代微生物席形成层状碳酸盐的实物例子，不是 LJE 地层样品。"
+      },
+      "credit": "Mike Beauregard，CC BY 2.0；缩小至1200像素高以内，未裁切。来源：https://commons.wikimedia.org/wiki/File:1,800,000,000_Years_Old_Stromatolite_(3109141131).jpg；许可：https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "shark-bay-living-stromatolites",
+      "file": "media/shark-bay-living-stromatolites.png",
+      "alt": {
+        "zh": "澳大利亚鲨鱼湾浅海中的现代活叠层石群，水面下分布着圆顶状、层状微生物丘体。"
+      },
+      "caption": {
+        "zh": "澳大利亚鲨鱼湾哈梅林池的现代活叠层石，展示今天微生物席与沉积环境的关系；现代样本不能直接代表古元古代的海水条件或微生物组成。"
+      },
+      "credit": "Ed Landing与Markes E. Johnson，CC BY 4.0。图片缩小至1600像素宽以内，未裁切。来源：https://commons.wikimedia.org/wiki/File:Living_stromatolites,_Shark_Bay,_Western_Australia.png；原研究：https://doi.org/10.3390/jmse12122127；许可：https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "lomagundi-timeline",
+      "file": "media/lomagundi-timeline.png",
+      "alt": {
+        "zh": "时间轴比较 LJE 约二十二点二亿至二十点六亿年前的传统时间窗，与 2026 年概率重建约二十四点四五亿年开始、二十一点三亿年达峰、二十点一八亿年回归背景的中位年龄。"
+      },
+      "caption": {
+        "zh": "LJE 时间框架比较。传统窗口来自既有地层年代约束；2026 年时间轴显示贝叶斯重建的中位年龄。后者是基于不完整地层资料的统计模型，并非每个时间点都有直接定年的岩层覆盖。"
+      },
+      "credit": "书屿据Martin等（2013）和Edmonsond与Dyer（2026）所列年代估计绘制。横轴按百万年前线性绘制；示意比较，不代表置信区间或连续采样。"
+    },
+    {
+      "id": "carbon-oxygen-models",
+      "file": "media/carbon-oxygen-models.png",
+      "alt": {
+        "zh": "三栏示意对照有机碳埋藏、浅海甲烷逸散、火山二氧化碳与海水碱度三种 LJE 成因模型，以及它们对碳酸盐碳同位素和氧气收支的不同含义。"
+      },
+      "caption": {
+        "zh": "LJE 的三类代表性解释路径。图示仅概括假说逻辑：有机碳埋藏可增加地表净氧化能力；浅水甲烷逸散可造成局部碳十三富集；火山—碱度模型强调碳源、海水化学和风化营养盐。各机制可能部分并存，图中不表示已确定的相对贡献。"
+      },
+      "credit": "书屿据Hodgskiss等（2023）、Sumner（2024）及Blichert-Toft等（2025）所列研究绘制，概念示意，不按比例。"
+    }
+  ],
+  "cover": "pethei-proterozoic-stromatolite"
+}
