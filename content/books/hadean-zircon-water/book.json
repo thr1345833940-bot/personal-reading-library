@@ -1,0 +1,130 @@
+{
+  "id": "hadean-zircon-water",
+  "title": {
+    "zh": "一粒沙里的冥古宙：44亿年前的地球已经有海了吗？"
+  },
+  "description": {
+    "zh": "从西澳大利亚杰克山的碎屑锆石出发，追踪U-Pb年龄、氧同位素与矿物内部结构，评估冥古宙早期地壳和液态水证据能够支持什么，又不能说明什么。"
+  },
+  "tags": [
+    "natural-science"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "ics-hadean",
+      "title": "International Chronostratigraphic Chart",
+      "publisher": "International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/chart/",
+      "year": 2026
+    },
+    {
+      "id": "wilde-2001",
+      "title": "Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/35051550",
+      "year": 2001
+    },
+    {
+      "id": "valley-2001",
+      "title": "Oxygen-isotope evidence from ancient zircons for liquid water at the Earth's surface 4,300 Myr ago",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/35051557",
+      "year": 2001
+    },
+    {
+      "id": "peck-2001",
+      "title": "Oxygen isotope ratios and rare earth elements in 3.3 to 4.4 Ga zircons: Ion microprobe evidence for high δ18O continental crust and oceans in the Early Archean",
+      "publisher": "Geochimica et Cosmochimica Acta",
+      "url": "https://doi.org/10.1016/S0016-7037(01)00711-6",
+      "year": 2001
+    },
+    {
+      "id": "cameron-2024",
+      "title": "Evidence for oceans pre-4300 Ma confirmed by preserved igneous compositions in Hadean zircon",
+      "publisher": "American Mineralogist",
+      "url": "https://doi.org/10.2138/am-2023-9180",
+      "year": 2024
+    },
+    {
+      "id": "hydrological-cycle-2024",
+      "title": "Onset of the Earth's hydrological cycle four billion years ago or earlier",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-024-01450-0",
+      "year": 2024
+    },
+    {
+      "id": "nist-u-pb",
+      "title": "How Do You Know the Age of Fossils and Other Old Things?",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-know-age-fossils-and-other-old-things",
+      "year": 2025
+    },
+    {
+      "id": "jack-hills-location-source",
+      "title": "File:JackHills Location.jpg",
+      "publisher": "Wikimedia Commons; NASA Earth Observatory",
+      "url": "https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg"
+    },
+    {
+      "id": "jack-hills-zircon-image-source",
+      "title": "File:Jack Hills detrital zircons BSE micrographs.jpg",
+      "publisher": "Wikimedia Commons; NASA/NAI; original micrographs by Aaron Cavosie and John Valley",
+      "url": "https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "一粒沙里的冥古宙"
+      },
+      "description": "杰克山锆石怎样把地球最初五亿年的部分记录保存下来。",
+      "sources": [
+        "ics-hadean",
+        "wilde-2001",
+        "valley-2001",
+        "peck-2001",
+        "cameron-2024",
+        "hydrological-cycle-2024",
+        "nist-u-pb"
+      ],
+      "figures": [
+        {
+          "block": "jack-hills-location",
+          "asset": "jack-hills-location"
+        },
+        {
+          "block": "zircon-micrographs",
+          "asset": "jack-hills-zircons"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "jack-hills-location",
+      "file": "media/jack-hills-location.jpg",
+      "alt": {
+        "zh": "NASA卫星影像显示西澳大利亚的杰克山地区，位置以标记指出。"
+      },
+      "caption": {
+        "zh": "杰克山位于西澳大利亚的纳里尔地体，古老碎屑锆石在当地变质砾岩中被发现。卫星影像只说明采样地区的位置，不是冥古宙地貌的复原图。"
+      },
+      "credit": "NASA Earth Observatory，公版。来源：https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg"
+    },
+    {
+      "id": "jack-hills-zircons",
+      "file": "media/jack-hills-detrital-zircons-bse.jpg",
+      "alt": {
+        "zh": "两颗杰克山碎屑锆石的背散射电子显微图；上方颗粒磨圆明显，下方颗粒仍保留较多晶面。"
+      },
+      "caption": {
+        "zh": "杰克山变质沉积岩中两颗碎屑锆石的背散射电子图像。上方颗粒因搬运磨蚀而变圆，下方颗粒保留更多晶面；图中晶粒用于展示锆石的形貌和搬运痕迹，不是论文测得4.404 Ga年龄的那一颗特定晶粒。"
+      },
+      "credit": "NASA/NAI Annual Science Report；原始显微图像 Aaron Cavosie、John Valley，公开领域。来源：https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg"
+    }
+  ],
+  "cover": "jack-hills-zircons"
+}

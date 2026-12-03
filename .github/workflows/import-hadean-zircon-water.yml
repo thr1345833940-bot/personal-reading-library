@@ -1,0 +1,47 @@
+name: Import licensed media for hadean-zircon-water
+on:
+  push:
+    branches: ["staging/hadean-zircon-water"]
+    paths:
+      - ".github/workflows/import-hadean-zircon-water.yml"
+permissions:
+  contents: write
+jobs:
+  import-media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d645879d4cd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "24.22.3"
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: "11.25.0"
+      - name: Download and verify the listed JPEG files
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "content/books/hadean-zircon-water/media"
+          curl --fail --location --retry 3 --retry-all-errors --max-time 90 'https://upload.wikimedia.org/wikipedia/commons/a/a8/JackHills_Location.jpg' --output 'content/books/hadean-zircon-water/media/media/jack-hills-location.jpg'
+          curl --fail --location --retry 3 --retry-all-errors --max-time 90 'https://upload.wikimedia.org/wikipedia/commons/0/0a/Jack_Hills_detrital_zircons_BSE_micrographs.jpg' --output 'content/books/hadean-zircon-water/media/media/jack-hills-detrital-zircons-bse.jpg'
+          mime="$(file --brief --mime-type 'content/books/hadean-zircon-water/media/media/jack-hills-location.jpg')"
+          size="$(stat -c '%s' 'content/books/hadean-zircon-water/media/media/jack-hills-location.jpg')"
+          test "$mime" = "image/jpeg"
+          test "$size" -gt 10000
+          mime="$(file --brief --mime-type 'content/books/hadean-zircon-water/media/media/jack-hills-detrital-zircons-bse.jpg')"
+          size="$(stat -c '%s' 'content/books/hadean-zircon-water/media/media/jack-hills-detrital-zircons-bse.jpg')"
+          test "$mime" = "image/jpeg"
+          test "$size" -gt 10000
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content:check
+      - name: Commit media and remove this one-time workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm ".github/workflows/import-hadean-zircon-water.yml"
+          git add "content/books/hadean-zircon-water/media" ".github/workflows/import-hadean-zircon-water.yml"
+          git commit -m "Add licensed media for hadean-zircon-water"
+          git push origin "HEAD:staging/hadean-zircon-water"
