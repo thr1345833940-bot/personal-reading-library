@@ -1,0 +1,62 @@
+name: Import images for isua-ancient-ocean
+on:
+  push:
+    branches:
+      - 'staging/isua-ancient-ocean'
+    paths:
+      - '.github/workflows/import-isua-ancient-ocean.yml'
+permissions:
+  contents: write
+jobs:
+  import-images:
+    runs-on: ubuntu-latest
+    env:
+      IMG_1_URL: 'https://www.frontiersin.org/files/Articles/675726/feart-09-675726-HTML/image_m/feart-09-675726-g001.jpg'
+      IMG_2_URL: 'https://upload.wikimedia.org/wikipedia/commons/e/e8/Graphitic_BIF_%28meta-BIF%29_%28Eoarchean%2C_3.8_Ga%3B_Isua_Supracrustal_Belt%2C_southwestern_Greenland%29_%2815056531391%29.jpg'
+      MEDIA_DIR: 'content/books/isua-ancient-ocean/media'
+      BRANCH_NAME: 'staging/isua-ancient-ocean'
+      WORKFLOW_PATH: '.github/workflows/import-isua-ancient-ocean.yml'
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: staging/isua-ancient-ocean
+      - name: Set up pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+        with:
+          version: 11.25.0
+          run_install: false
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 24
+          cache: pnpm
+      - name: Download and inspect real images
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$MEDIA_DIR"
+                    curl -fLsS --retry 3 --retry-delay 2 "$IMG_1_URL" -o "$MEDIA_DIR/isua-belt-map.jpg"
+                    test -s "$MEDIA_DIR/isua-belt-map.jpg"
+                    actual_type="$(file --brief --mime-type "$MEDIA_DIR/isua-belt-map.jpg")"
+                    test "$actual_type" = "image/jpeg"
+                    test "$(stat -c%s "$MEDIA_DIR/isua-belt-map.jpg")" -gt 10000
+                    curl -fLsS --retry 3 --retry-delay 2 "$IMG_2_URL" -o "$MEDIA_DIR/isua-graphitic-bif-sample.jpg"
+                    test -s "$MEDIA_DIR/isua-graphitic-bif-sample.jpg"
+                    actual_type="$(file --brief --mime-type "$MEDIA_DIR/isua-graphitic-bif-sample.jpg")"
+                    test "$actual_type" = "image/jpeg"
+                    test "$(stat -c%s "$MEDIA_DIR/isua-graphitic-bif-sample.jpg")" -gt 10000
+      - name: Install locked dependencies and validate book
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm content:check
+      - name: Commit images and remove temporary workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm "$WORKFLOW_PATH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$MEDIA_DIR" "$WORKFLOW_PATH"
+          git commit -m "Import licensed images for isua-ancient-ocean"
+          git push origin "HEAD:$BRANCH_NAME"
