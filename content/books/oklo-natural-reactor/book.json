@@ -213,25 +213,25 @@
     },
     {
       "id": "oklo-geology-cross-section",
-      "file": "media/oklo-geology-cross-section.svg",
+      "file": "media/oklo-geology-cross-section.png",
       "alt": {
         "zh": "奥克洛天然反应堆的地质概念剖面，显示砂岩、富铀矿层、天然反应区和下伏花岗质基底的位置关系。"
       },
       "caption": {
-        "zh": "加蓬奥克洛矿床的概念化地质剖面，标出砂岩、铀矿层、反应区和基底。各反应区的形态与矿层几何并不完全相同，图示不按比例。MesserWoland 绘制，CC BY-SA 3.0；沿用原图，未修改。"
+        "zh": "加蓬奥克洛矿床的概念化地质剖面，标出砂岩、铀矿层、反应区和基底。各反应区的形态与矿层几何并不完全相同，图示不按比例。MesserWoland 绘制，CC BY-SA 3.0；原始 SVG 转为 PNG，图示内容未改。"
       },
-      "credit": "MesserWoland / Wikimedia Commons，CC BY-SA 3.0。来源：https://commons.wikimedia.org/wiki/File:Gabon_Geology_Oklo.svg；许可：https://creativecommons.org/licenses/by-sa/3.0/。原始 SVG，未修改。"
+      "credit": "MesserWoland / Wikimedia Commons，CC BY-SA 3.0。来源：https://commons.wikimedia.org/wiki/File:Gabon_Geology_Oklo.svg；许可：https://creativecommons.org/licenses/by-sa/3.0/。原始 SVG 转为 2120×1448 PNG，未裁剪或改动图示内容。"
     },
     {
       "id": "oklo-water-cycle",
-      "file": "media/oklo-water-cycle.svg",
+      "file": "media/oklo-water-cycle.png",
       "alt": {
         "zh": "奥克洛天然反应堆运行机制示意：地下水慢化中子并促成裂变升温，水沸腾逸出后反应减弱，矿体冷却后地下水重新进入。"
       },
       "caption": {
         "zh": "天然反应区的水文—热反馈概念图。地下水慢化中子、加热后汽化和冷却后回流构成一种研究者提出的自调节模型；各反应区条件不一，循环细节并非直接观测。原创示意图，根据 Meshik 等（2004）及 Gauthier-Lafaye 等（2011）绘制。"
       },
-      "credit": "本项目原创示意图，依据 Meshik et al. 2004（https://doi.org/10.1103/PhysRevLett.93.182302）及 Gauthier-Lafaye et al. 2011（https://doi.org/10.1016/j.crte.2011.09.008）；非真实照片，不按比例。"
+      "credit": "本项目原创示意图，依据 Meshik et al. 2004（https://doi.org/10.1103/PhysRevLett.93.182302）及 Gauthier-Lafaye et al. 2011（https://doi.org/10.1016/j.crte.2011.09.008）；原始 SVG 转为 2400×1520 PNG；非真实照片，不按比例。"
     }
   ],
   "cover": "oklo-geology-cross-section"
