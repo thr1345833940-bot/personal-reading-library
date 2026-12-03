@@ -1,0 +1,126 @@
+{
+  "id": "statherian-nuna-assembly",
+  "title": {
+    "zh": "斯塔瑟纪与努纳超大陆：大陆拼合的证据与争议"
+  },
+  "description": {
+    "zh": "从斯塔瑟纪的时间尺度、造山带与克拉通拼合，到北澳和华北的古地磁研究，说明努纳／哥伦比亚超大陆如何被重建、组装年代为何存在争议，以及现有证据能确定到什么程度。"
+  },
+  "tags": [
+    "natural-science",
+    "geology"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "ics-chart-2026",
+      "title": "International Chronostratigraphic Chart",
+      "publisher": "International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/chart/",
+      "year": 2026
+    },
+    {
+      "id": "shields-2022",
+      "title": "A template for an improved rock-based subdivision of the pre-Cryogenian timescale",
+      "publisher": "Journal of the Geological Society",
+      "url": "https://doi.org/10.1144/jgs2020-222",
+      "year": 2022
+    },
+    {
+      "id": "megacontinents-2021",
+      "title": "The role of megacontinents in the supercontinent cycle",
+      "publisher": "Geology",
+      "url": "https://doi.org/10.1130/G47988.1",
+      "year": 2021
+    },
+    {
+      "id": "pisarevsky-2014",
+      "title": "Mesoproterozoic paleogeography: Supercontinent and beyond",
+      "publisher": "Precambrian Research",
+      "url": "https://doi.org/10.1016/j.precamres.2013.05.014",
+      "year": 2014
+    },
+    {
+      "id": "evans-mitchell-2011",
+      "title": "Assembly and breakup of the core of Paleoproterozoic–Mesoproterozoic supercontinent Nuna",
+      "publisher": "Geology",
+      "url": "https://doi.org/10.1130/G31654.1",
+      "year": 2011
+    },
+    {
+      "id": "kirscher-2022",
+      "title": "Paleomagnetic Evidence for a Paleoproterozoic Rotational Assembly of the North Australian Craton in the Leadup to Supercontinent Formation",
+      "publisher": "Geophysical Research Letters",
+      "url": "https://doi.org/10.1029/2022GL099842",
+      "year": 2022
+    },
+    {
+      "id": "supercontinent-cycle",
+      "title": "The supercontinent cycle",
+      "publisher": "Nature Reviews Earth & Environment",
+      "url": "https://doi.org/10.1038/s43017-021-00160-0",
+      "year": 2021
+    },
+    {
+      "id": "wang-2025",
+      "title": "Toward a More Stable Supercontinent Columbia in the Statherian",
+      "publisher": "Geophysical Research Letters",
+      "url": "https://doi.org/10.1029/2025GL116097",
+      "year": 2025
+    }
+  ],
+  "assets": [
+    {
+      "id": "assembly-timeline",
+      "file": "media/nuna-assembly-timeline.png",
+      "alt": {
+        "zh": "努纳／哥伦比亚超大陆组装阶段时间线示意，标出约20亿至16亿年前多地造山、北澳内部拼合、部分地块接近及配置趋稳等不同证据阶段，并对照较早组装与分阶段模型。"
+      },
+      "caption": {
+        "zh": "努纳／哥伦比亚组装的时间线示意。各时段概括造山带、区域克拉通拼合和古地磁研究分别提供的约束；图中两个组装模型代表研究中存在的不同解释，不能视作已证实的唯一拼合顺序。"
+      },
+      "credit": "本项目原创示意图。根据 ICS 2026/06 年代地层表、Kirscher et al. (2022)、Wang et al. (2021, 2025) 及相关综述整理；时间范围为概括性标示，不按比例绘制古大陆位置。"
+    },
+    {
+      "id": "paleomagnetism-evidence",
+      "file": "media/nuna-paleomagnetism-evidence.png",
+      "alt": {
+        "zh": "古地磁推断流程图：从岩石定年与原生磁信号检验，得到古磁极并比较不同大陆；说明古地磁可约束古纬度和相对旋转，但不能单独确定古经度、完整古地图或唯一模型。"
+      },
+      "caption": {
+        "zh": "古地磁证据链及其推断边界。定年、原生信号检验、构造校正和跨克拉通比较共同构成重建依据；古地磁能够约束相对纬度与旋转，但通常不能单独确定古经度。"
+      },
+      "credit": "本项目原创概念图，根据 Kirscher et al. (2022) 与 Wang et al. (2025) 研究的方法和结论整理；用于解释一般推断流程，不是特定样品或真实古地理地图。"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "斯塔瑟纪与努纳超大陆：大陆拼合的证据与争议"
+      },
+      "description": "通过造山带、古地磁与克拉通案例，解释努纳／哥伦比亚超大陆的分阶段组装假说、核心参与者和仍未解决的古地理问题。",
+      "sources": [
+        "ics-chart-2026",
+        "shields-2022",
+        "megacontinents-2021",
+        "pisarevsky-2014",
+        "evans-mitchell-2011",
+        "kirscher-2022",
+        "wang-2025",
+        "supercontinent-cycle"
+      ],
+      "figures": [
+        {
+          "block": "paleomagnetism",
+          "asset": "paleomagnetism-evidence"
+        },
+        {
+          "block": "cratons-and-reconstruction",
+          "asset": "assembly-timeline"
+        }
+      ]
+    }
+  ]
+}
