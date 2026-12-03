@@ -4,6 +4,7 @@ on:
     branches: ["staging/hadean-zircon-water"]
     paths:
       - ".github/workflows/import-hadean-zircon-water.yml"
+      - "content/books/hadean-zircon-water/book.json"
 permissions:
   contents: write
 jobs:
