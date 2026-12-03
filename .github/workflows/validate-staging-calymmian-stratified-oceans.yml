@@ -1,0 +1,51 @@
+name: Validate staging calymmian-stratified-oceans
+on:
+  push:
+    branches:
+      - staging/calymmian-stratified-oceans
+    paths:
+      - .github/workflows/validate-staging-calymmian-stratified-oceans.yml
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 24
+          cache: pnpm
+      - name: Install locked dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Import open-license field photograph
+        run: |
+          mkdir -p content/books/calymmian-stratified-oceans/media
+          curl --fail --location --retry 3 --user-agent "Shuyu-content-import/1.0" "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs42501-019-0036-4/MediaObjects/42501_2019_36_Fig3_HTML.png" -o content/books/calymmian-stratified-oceans/media/xiamaling-carbonate-concretions-figure3.png
+      - name: Validate content and image bytes
+        run: |
+          pnpm content:check
+          python3 - <<'PY'
+          import struct
+          from pathlib import Path
+          for path in sorted(Path("content/books/calymmian-stratified-oceans/media").glob("*.png")):
+              data = path.read_bytes()
+              assert len(data) > 1000, f"empty or suspiciously small PNG: {path}"
+              assert data[:8] == b"\x89PNG\r\n\x1a\n", f"invalid PNG signature: {path}"
+              width, height = struct.unpack(">II", data[16:24])
+              assert width >= 400 and height >= 300, f"unexpected dimensions: {path} {width}x{height}"
+              assert b"IEND" in data[-16:], f"truncated PNG: {path}"
+              print(f"{path}: {width}x{height}, {len(data)} bytes")
+          PY
+      - name: Commit imported image
+        run: |
+          git config user.name "thr1345833940-bot"
+          git config user.email "thr1345833940@gmail.com"
+          git add content/books/calymmian-stratified-oceans/media/xiamaling-carbonate-concretions-figure3.png
+          if git diff --cached --quiet; then
+            echo "No imported image changes"
+          else
+            git commit -m "Add licensed Xiamaling field photograph"
+            git push origin HEAD:staging/calymmian-stratified-oceans
+          fi

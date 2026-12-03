@@ -1,0 +1,173 @@
+{
+  "id": "calymmian-stratified-oceans",
+  "title": {
+    "zh": "卡利姆纪与分层海洋：中元古代的氧化脉冲与“无聊十亿年”之争"
+  },
+  "description": {
+    "zh": "从卡利姆纪的时间尺度、海洋氧化还原分层和下马岭组地层，追踪约十四亿年前的海洋氧化争论。结合气候、磷循环、铁建造、钼同位素及最新研究，辨析局地缺氧与全球氧化如何并存，以及代理指标能够支持到什么程度。"
+  },
+  "tags": [
+    "natural-science",
+    "geology"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "ics-chart-2026",
+      "title": "International Chronostratigraphic Chart",
+      "publisher": "International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/chart/",
+      "year": 2026
+    },
+    {
+      "id": "ics-gssp-list",
+      "title": "Global Boundary Stratotype Section and Points: Chronometric definition of Proterozoic boundaries",
+      "publisher": "International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/gssps/",
+      "year": 2026
+    },
+    {
+      "id": "calymmian-lexicon",
+      "title": "Calymmian: Lithostratigraphic Lexicon of Switzerland",
+      "publisher": "Swiss Geological Survey",
+      "url": "https://www.strati.ch/en/stratigraphic/mesoproterozoic/calymmian",
+      "year": 2026
+    },
+    {
+      "id": "diamond-2018",
+      "title": "What the ~1.4 Ga Xiamaling Formation can and cannot tell us about the mid-Proterozoic ocean",
+      "publisher": "Geobiology",
+      "url": "https://doi.org/10.1111/gbi.12282",
+      "year": 2018
+    },
+    {
+      "id": "canfield-2019",
+      "title": "Paleoenvironmental proxies and what the Xiamaling Formation tells us about the mid-Proterozoic ocean",
+      "publisher": "Geobiology",
+      "url": "https://doi.org/10.1111/gbi.12337",
+      "year": 2019
+    },
+    {
+      "id": "xiamaling-concretions-2019",
+      "title": "Growth mechanisms and environmental implications of carbonate concretions from the ~1.4 Ga Xiamaling Formation, North China",
+      "publisher": "Journal of Palaeogeography",
+      "url": "https://doi.org/10.1186/s42501-019-0036-4",
+      "year": 2019
+    },
+    {
+      "id": "xiamaling-climate-2023",
+      "title": "Dynamic redox and nutrient cycling response to climate forcing in the Mesoproterozoic ocean",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-023-41901-7",
+      "year": 2023
+    },
+    {
+      "id": "mesoproterozoic-iron-formation",
+      "title": "A Mesoproterozoic iron formation",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.1720529115",
+      "year": 2018
+    },
+    {
+      "id": "zhang-oxygen-2016",
+      "title": "Sufficient oxygen for animal respiration 1,400 million years ago",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.1523449113",
+      "year": 2016
+    },
+    {
+      "id": "planavsky-2016",
+      "title": "No evidence for high atmospheric oxygen levels 1,400 million years ago",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.1601925113",
+      "year": 2016
+    },
+    {
+      "id": "yan-global-oxygenation-2025",
+      "title": "An expansive global oxygenation of Earth’s surface environments 1.4 billion years ago",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-025-65551-z",
+      "year": 2025
+    },
+    {
+      "id": "jia-protracted-oxygenation-2026",
+      "title": "Protracted ocean oxygenation in the early Mesoproterozoic",
+      "publisher": "Communications Earth & Environment",
+      "url": "https://doi.org/10.1038/s43247-026-03607-8",
+      "year": 2026
+    }
+  ],
+  "assets": [
+    {
+      "id": "stratified-ocean-model",
+      "file": "media/mesoproterozoic-ocean-stratification.png",
+      "alt": {
+        "zh": "一个海洋剖面的概念示意图：表层光合作用区向下沉降有机质，水柱中分别示意低氧带、铁化缺氧区或硫化缺氧区；底部沉积物以色带概括孔隙水反应层，并标出水体混合和磷循环反馈。"
+      },
+      "caption": {
+        "zh": "中元古代分层海洋的概念剖面。表层供氧、下沉有机质、氧最小带及铁化或硫化缺氧水体可以在不同海域以不同方式组合；沉积物孔隙水另有毫米至厘米尺度的反应层。此图说明可能机制，不代表全球统一结构。"
+      },
+      "credit": "本项目原创概念图。依据下马岭组沉积环境与现代海洋氧化还原分层机制整理；不对应某一实际古海洋剖面。"
+    },
+    {
+      "id": "oxygen-evidence-timeline",
+      "file": "media/oxygen-evidence-timeline.png",
+      "alt": {
+        "zh": "约十六亿至十三亿年前的研究时间轴：标出卡利姆纪约十六亿至十四亿年前、约十四点五亿年前铁岭组、约十四亿至十三点五亿年前下马岭组和约十三点三亿年前白舒沟组，并区分岩层观测与全球模型解释。"
+      },
+      "caption": {
+        "zh": "卡利姆纪末及其后的关键海洋氧化还原记录。铁岭组研究将钼同位素输入质量平衡模型，下马岭组显示层段和局地环境差异，白舒沟组研究提出增氧可能延续至约十三点三亿年前。横向位置按年龄概略排列；各项结论来自不同地点、不同方法，不能当作一条无争议的连续全球曲线。"
+      },
+      "credit": "本项目原创时间轴，根据 ICS 2026 年代地层表、Liu et al. (2019)、Yan et al. (2025) 与 Jia et al. (2026) 整理；时间范围为概括性标示，非按比例绘制。"
+    },
+    {
+      "id": "xiamaling-concretions",
+      "file": "media/xiamaling-carbonate-concretions-figure3.png",
+      "alt": {
+        "zh": "下马岭组绿黄色粉砂质页岩中的碳酸盐结核野外照片。多幅露头图显示结核稀疏或密集分布，周围页岩层理沿结核弯曲、包裹，局部结核内层理厚度明显增大。"
+      },
+      "caption": {
+        "zh": "下马岭组碳酸盐结核及其围岩层理。研究者据层理被结核推挤和弯曲等结构，判断结核在沉积物明显压实前形成。原论文图3；照片为实际露头与样品，不是古海洋复原图。"
+      },
+      "credit": "转载自 Liu et al. (2019), Figure 3, Journal of Palaeogeography 8, article 20, https://doi.org/10.1186/s42501-019-0036-4。原文采用 Creative Commons Attribution 4.0 International (CC BY 4.0) 许可。未修改。"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "卡利姆纪与分层海洋：中元古代的氧化脉冲与“无聊十亿年”之争"
+      },
+      "description": "从海洋分层与代理指标入手，以华北下马岭组、铁岭组和白舒沟组为例，讨论约十四亿年前氧化增强的证据、争议及其推断边界。",
+      "sources": [
+        "ics-chart-2026",
+        "ics-gssp-list",
+        "calymmian-lexicon",
+        "diamond-2018",
+        "canfield-2019",
+        "xiamaling-concretions-2019",
+        "xiamaling-climate-2023",
+        "mesoproterozoic-iron-formation",
+        "zhang-oxygen-2016",
+        "planavsky-2016",
+        "yan-global-oxygenation-2025",
+        "jia-protracted-oxygenation-2026"
+      ],
+      "figures": [
+        {
+          "block": "oxygen-terms",
+          "asset": "stratified-ocean-model"
+        },
+        {
+          "block": "xiamaling-field-photo",
+          "asset": "xiamaling-concretions"
+        },
+        {
+          "block": "new-global-evidence",
+          "asset": "oxygen-evidence-timeline"
+        }
+      ]
+    }
+  ]
+}
