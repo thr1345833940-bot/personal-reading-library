@@ -1,0 +1,71 @@
+name: Import and validate gunflint-microfossils media
+on:
+  push:
+    branches:
+      - staging/gunflint-microfossils
+    paths:
+      - .github/workflows/import-gunflint-microfossils.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 24
+      - name: Set up pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+        with:
+          version: 11
+      - name: Download open-license photographs
+        run: |
+          set -euo pipefail
+          media=content/books/gunflint-microfossils/media
+          mkdir -p "$media"
+          curl --fail --location --retry 3 --user-agent "ShuyuOpenImageImporter/1.0" \
+            "https://commons.wikimedia.org/wiki/Special:Redirect/file/Fiery_orange_Mary_Ellen_%28stromatolite%29_jasper_%28cropped%29.jpg" \
+            --output "$media/gunflint-stromatolite-jasper.jpg"
+          curl --fail --location --retry 3 --user-agent "ShuyuOpenImageImporter/1.0" \
+            "https://commons.wikimedia.org/wiki/Special:Redirect/file/Microfossils_Gunflint_Chert_1.88_Ga.png" \
+            --output "$media/gunflint-microfossils-schreiber.png"
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          root = Path("content/books/gunflint-microfossils/media")
+          expected = {
+              "gunflint-stromatolite-jasper.jpg": "JPEG",
+              "gunflint-microfossils-schreiber.png": "PNG",
+              "gunflint-redox-schematic.png": "PNG",
+          }
+          for name, fmt in expected.items():
+              path = root / name
+              assert path.is_file() and path.stat().st_size > 1000, (name, "missing or empty")
+              with Image.open(path) as image:
+                  image.verify()
+              with Image.open(path) as image:
+                  assert image.format == fmt, (name, image.format, fmt)
+                  assert image.width >= 600 and image.height >= 400, (name, image.size)
+                  print(f"{name}: {image.format} {image.width}x{image.height} {path.stat().st_size} bytes")
+          PY
+      - name: Install dependencies and validate book
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm content:check
+      - name: Remove one-off importer and commit media
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/import-gunflint-microfossils.yml
+          git add content/books/gunflint-microfossils/media
+          git commit -m "Add verified media for gunflint microfossils"
+          git push origin HEAD:staging/gunflint-microfossils

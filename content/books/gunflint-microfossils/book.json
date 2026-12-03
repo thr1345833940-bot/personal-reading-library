@@ -1,0 +1,197 @@
+{
+  "id": "gunflint-microfossils",
+  "title": {
+    "zh": "冈弗林：铁海中的微生物，以及真核生命证据的边界"
+  },
+  "description": {
+    "zh": "以约18.8亿年前的冈弗林铁建造为中心，追踪微化石的发现、叠层石与海洋铁循环，辨析铁氧化的多种可能路径，并说明为何这些化石不能直接证明真核生物已经出现。"
+  },
+  "tags": [
+    "geology",
+    "ecology"
+  ],
+  "series": "地球深时：从碎片证据到行星史",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "gunflint-original",
+      "title": "Microorganisms from the Gunflint Chert",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.147.3658.563",
+      "year": 1965
+    },
+    {
+      "id": "cloud-1965",
+      "title": "Significance of the Gunflint (Precambrian) Microflora",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.148.3666.27",
+      "year": 1965
+    },
+    {
+      "id": "paleobiology-review",
+      "title": "Precambrian Paleobiology: Precedents, Progress, and Prospects",
+      "publisher": "Frontiers in Ecology and Evolution",
+      "url": "https://doi.org/10.3389/fevo.2021.707072",
+      "year": 2021
+    },
+    {
+      "id": "gunflint-age",
+      "title": "The age of the Gunflint Formation, Ontario, Canada: single zircon U–Pb age determinations from reworked volcanic ash",
+      "publisher": "Canadian Journal of Earth Sciences",
+      "url": "https://pubs.geoscienceworld.org/cjes/article-abstract/39/7/1085/53446/The-age-of-the-Gunflint-Formation-Ontario-Canada",
+      "year": 2002
+    },
+    {
+      "id": "iron-formation-context",
+      "title": "Deposition of 1.88-billion-year-old iron formations as a consequence of rapid crustal growth",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature11021",
+      "year": 2012
+    },
+    {
+      "id": "planavsky-2009",
+      "title": "Iron-oxidizing microbial ecosystems thrived in late Paleoproterozoic redox-stratified oceans",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://doi.org/10.1016/j.epsl.2009.06.033",
+      "year": 2009
+    },
+    {
+      "id": "lepot-2017",
+      "title": "Iron minerals within specific microfossil morphospecies of the 1.88 Ga Gunflint Formation",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/ncomms14890",
+      "year": 2017
+    },
+    {
+      "id": "maldanis-2020",
+      "title": "Nanoscale 3D quantitative imaging of 1.88 Ga Gunflint microfossils reveals novel insights into taphonomic and biogenic characters",
+      "publisher": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-020-65176-w",
+      "year": 2020
+    },
+    {
+      "id": "kovalick-2024",
+      "title": "Living in Their Heyday: Iron-Oxidizing Bacteria Bloomed in Shallow-Marine, Subtidal Environments at ca. 1.88 Ga",
+      "publisher": "Geobiology",
+      "url": "https://doi.org/10.1111/gbi.70003",
+      "year": 2024
+    },
+    {
+      "id": "eukaryote-age",
+      "title": "On the Age of Eukaryotes: Evaluating Evidence from Fossils and Molecular Clocks",
+      "publisher": "Cold Spring Harbor Perspectives in Biology",
+      "url": "https://doi.org/10.1101/cshperspect.a016139",
+      "year": 2014
+    },
+    {
+      "id": "rasmussen-2008",
+      "title": "Reassessing the first appearance of eukaryotes and cyanobacteria",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature07381",
+      "year": 2008
+    },
+    {
+      "id": "french-2015",
+      "title": "Reappraisal of hydrocarbon biomarkers in Archean rocks",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.1419563112",
+      "year": 2015
+    },
+    {
+      "id": "miao-2024",
+      "title": "1.63-billion-year-old multicellular eukaryotes from the Chuanlinggou Formation in North China",
+      "publisher": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.adk3208",
+      "year": 2024
+    },
+    {
+      "id": "image-stromatolite",
+      "title": "Fiery orange Mary Ellen (stromatolite) jasper (cropped)",
+      "publisher": "Wikimedia Commons; photograph by Mike Beauregard",
+      "url": "https://commons.wikimedia.org/wiki/File:Fiery_orange_Mary_Ellen_(stromatolite)_jasper_(cropped).jpg",
+      "year": 2017
+    },
+    {
+      "id": "image-microfossils",
+      "title": "Microfossils Gunflint Chert 1.88 Ga",
+      "publisher": "Wikimedia Commons; image from Maldanis et al. 2020",
+      "url": "https://commons.wikimedia.org/wiki/File:Microfossils_Gunflint_Chert_1.88_Ga.png",
+      "year": 2020
+    }
+  ],
+  "assets": [
+    {
+      "id": "stromatolite-sample",
+      "file": "media/gunflint-stromatolite-jasper.jpg",
+      "alt": {
+        "zh": "一块抛光的橙红色冈弗林叠层石燧石标本，内部有连续的指状、柱状纹理。"
+      },
+      "caption": {
+        "zh": "冈弗林地区的玛丽·艾伦叠层石燧石抛光标本。指状纹理展示了厘米尺度的层状结构；这是手标本照片，不是露头或显微照片。"
+      },
+      "credit": "Mike Beauregard，CC BY 2.0；原图未裁切或调色。来源：https://commons.wikimedia.org/wiki/File:Fiery_orange_Mary_Ellen_(stromatolite)_jasper_(cropped).jpg；许可：https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "microfossil-schreiber",
+      "file": "media/gunflint-microfossils-schreiber.png",
+      "alt": {
+        "zh": "冈弗林燧石的透射光显微图像，显示多个有机质微化石；圆圈标出后续三维成像选取的细丝区域，比例尺为5微米。"
+      },
+      "caption": {
+        "zh": "施赖伯海滩冈弗林燧石中的有机质微化石。圆圈标示同步辐射叠层相干 X 射线计算断层成像选取的区域；比例尺为 5 微米。"
+      },
+      "credit": "图像由 Maldanis 等人发表于 Scientific Reports (2020)，经 Wikimedia Commons 发布，CC BY 4.0；未修改。来源：https://commons.wikimedia.org/wiki/File:Microfossils_Gunflint_Chert_1.88_Ga.png；许可：https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "redox-schematic",
+      "file": "media/gunflint-redox-schematic.png",
+      "alt": {
+        "zh": "冈弗林时代浅海的氧化还原分层概念图：浅层局部有氧，过渡带中二价铁被氧化，较深水体保留溶解铁；右侧列出三种候选铁氧化路径。"
+      },
+      "caption": {
+        "zh": "冈弗林时代浅海氧化还原分层的概念示意图。图中将微氧铁氧化、不产氧光合铁氧化和含氧光合作用列作不同候选机制，不表示它们在同一地点同时发生，也不是冈弗林组的精确剖面。"
+      },
+      "credit": "本项目原创概念图，根据 Planavsky et al. (2009) 与 Kovalick et al. (2024) 的研究整理；结构不按比例，候选路径明确为解释模型而非直接观测。"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "冈弗林：铁海中的微生物，以及真核生命证据的边界"
+      },
+      "description": "从地层年代与微化石保存出发，分析古海洋铁循环和微生物代谢的多种解释，再检验冈弗林化石与真核生命起源之间的证据距离。",
+      "sources": [
+        "gunflint-original",
+        "cloud-1965",
+        "paleobiology-review",
+        "gunflint-age",
+        "iron-formation-context",
+        "planavsky-2009",
+        "lepot-2017",
+        "maldanis-2020",
+        "kovalick-2024",
+        "eukaryote-age",
+        "rasmussen-2008",
+        "french-2015",
+        "miao-2024",
+        "image-stromatolite",
+        "image-microfossils"
+      ],
+      "figures": [
+        {
+          "block": "stromatolites",
+          "asset": "stromatolite-sample"
+        },
+        {
+          "block": "preservation",
+          "asset": "microfossil-schreiber"
+        },
+        {
+          "block": "metabolic-pathways",
+          "asset": "redox-schematic"
+        }
+      ]
+    }
+  ]
+}
