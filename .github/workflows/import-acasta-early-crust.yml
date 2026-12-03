@@ -54,3 +54,5 @@ jobs:
           git add -- "$MEDIA_DIR" "$WORKFLOW_PATH"
           git commit -m "Import licensed images for acasta-early-crust"
           git push origin "HEAD:$BRANCH_NAME"
+
+# rerun after figure-block registration fix
