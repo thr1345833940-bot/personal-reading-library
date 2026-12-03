@@ -5,8 +5,7 @@
     "zh": "从一条跨洋消息出发，追踪光纤如何穿越深海，又是什么让相隔万里的网络始终相连。",
     "ja": "海を越える一通のメッセージを手がかりに、光ファイバーが大洋を横断する仕組みと、それを支える仕事をたどる。"
   },
-  "category": "技术",
-  "tags": ["海底光缆", "通信", "基础设施"],
+  "tags": ["technology", "subsea-cables", "communications", "infrastructure", "network-engineering", "engineering-reliability"],
   "series": "看不见的基础设施",
   "published": "2026-11-29",
   "cover": "cable-ship",

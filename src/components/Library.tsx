@@ -87,6 +87,8 @@ export function BookCard({ book }: { book: Book }) {
       <h3><a href={bookLink(book.id)}>{book.title.zh}</a></h3>
       {book.title.ja && <p className="jp-title" lang="ja">{book.title.ja}</p>}
       <p className="book-description">{book.description.zh}</p>
+      <ul className="tag-list card-tags" aria-label="书籍标签">{book.tags.filter((tag) => tag.parent).map((tag) =>
+        <li key={tag.id}>{tag.label}</li>)}</ul>
       {progress.latest && <div className="card-progress">
         <ProgressBar percent={progress.percent} />
         <a href={readerLink(book.id, progress.latest.chapterId)}>继续阅读 {Math.round(progress.percent * 100)}%</a>
@@ -125,12 +127,12 @@ function Featured({ book }: { book: Book }) {
 export function Library({ route }: { route: LibraryRoute }) {
   const personal = usePersonal()
   const [rootTag, setRootTag] = useState('')
-  const [childTag, setChildTag] = useState('')
+  const [selectedTags, setSelectedTags] = useState<string[]>([])
   const [selectedSeries, setSeries] = useState('')
   const [sort, setSort] = useState(route.view === 'recent' ? 'recent' : 'published')
   const [status, setStatus] = useState('')
   const [more, setMore] = useState(false)
-  const childTags = rootTag ? tags.filter((tag) => tag.parent === rootTag) : []
+  const childTags = tags.filter((tag) => tag.parent && (!rootTag || tag.parent === rootTag))
   const terms = useMemo(() => normalizeSearch(route.query).split(' ').filter(Boolean), [route.query])
   const [matches, setMatches] = useState<LibrarySearchResult & { query: string; error?: string }>({ query: '', results: [] })
   useEffect(() => {
@@ -160,7 +162,7 @@ export function Library({ route }: { route: LibraryRoute }) {
     return (!offlineBooks || offlineBooks.has(book.id))
       && (route.view !== 'saved' || info.favorite) && (route.view !== 'recent' || info.latest)
       && (!rootTag || book.tags.some((tag) => tag.id === rootTag))
-      && (!childTag || book.tags.some((tag) => tag.id === childTag))
+      && (!selectedTags.length || book.tags.some((tag) => selectedTags.includes(tag.id)))
       && (!selectedSeries || book.series === selectedSeries) && (!status || info.status === status)
   }
   const filtered = ordered.filter((book) => inView(book) && (!terms.length || bookMatches(book, terms)))
@@ -197,13 +199,20 @@ export function Library({ route }: { route: LibraryRoute }) {
       </div>
       <div className="category-tabs" role="group" aria-label="一级标签">
         {[{ id: '', label: '全部' }, ...rootTags].map(({ id, label }) => <button type="button" key={id}
-          onClick={() => { setRootTag(id); setChildTag('') }} aria-pressed={rootTag === id}>{label}</button>)}
+          onClick={() => { if (id !== rootTag) { setRootTag(id); setSelectedTags([]) } }} aria-pressed={rootTag === id}>{label}</button>)}
       </div>
-      {childTags.length > 0 && <div className="filter-panel">
-        <label>二级标签 <select value={childTag} onChange={(event) => setChildTag(event.target.value)}>
-          <option value="">全部二级标签</option>
-          {childTags.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
-        </select></label>
+      {childTags.length > 0 && <div className="tag-filters">
+        <div className="tag-filter-heading"><span id="secondary-tag-label">二级标签</span>
+          <span id="secondary-tag-hint">可多选 · 匹配任一标签</span>
+        </div>
+        <div className="tag-chips" role="group" aria-labelledby="secondary-tag-label" aria-describedby="secondary-tag-hint">
+          <button type="button" onClick={() => setSelectedTags([])} aria-pressed={!selectedTags.length}>全部主题</button>
+          {childTags.map(({ id, label }) => <button type="button" key={id} aria-pressed={selectedTags.includes(id)}
+            onClick={() => setSelectedTags((previous) => previous.includes(id) ? previous.filter((tag) => tag !== id) : [...previous, id])}>
+            {selectedTags.includes(id) && <span aria-hidden="true">✓</span>}{label}
+          </button>)}
+        </div>
+        <p className="tag-filter-result" role="status">{selectedTags.length > 0 && <>已选 {selectedTags.length} 个标签 · </>}{filtered.length} 本书</p>
       </div>}
       {more && <div className="filter-panel">
         <label>系列 <select value={selectedSeries} onChange={(event) => setSeries(event.target.value)}>

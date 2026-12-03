@@ -75,5 +75,164 @@
     "id": "china-history",
     "label": "中国史",
     "parent": "history"
+  },
+  {
+    "id": "society-culture",
+    "label": "社会文化"
+  },
+  {
+    "id": "france-history",
+    "label": "法国史",
+    "parent": "history"
+  },
+  {
+    "id": "us-history",
+    "label": "美国史",
+    "parent": "history"
+  },
+  {
+    "id": "political-history",
+    "label": "政治史",
+    "parent": "history"
+  },
+  {
+    "id": "economic-history",
+    "label": "经济史",
+    "parent": "history"
+  },
+  {
+    "id": "democracy-elections",
+    "label": "民主与选举",
+    "parent": "history"
+  },
+  {
+    "id": "war-society",
+    "label": "战争与社会",
+    "parent": "history"
+  },
+  {
+    "id": "postwar-reconstruction",
+    "label": "战后重建",
+    "parent": "history"
+  },
+  {
+    "id": "occupation-reform",
+    "label": "占领与改革",
+    "parent": "history"
+  },
+  {
+    "id": "labor-movements",
+    "label": "劳动运动",
+    "parent": "history"
+  },
+  {
+    "id": "land-reform",
+    "label": "土地改革",
+    "parent": "history"
+  },
+  {
+    "id": "performing-arts",
+    "label": "表演艺术",
+    "parent": "society-culture"
+  },
+  {
+    "id": "circus",
+    "label": "马戏",
+    "parent": "society-culture"
+  },
+  {
+    "id": "mobile-life",
+    "label": "流动生活",
+    "parent": "society-culture"
+  },
+  {
+    "id": "family-kinship",
+    "label": "家庭与亲属",
+    "parent": "society-culture"
+  },
+  {
+    "id": "education",
+    "label": "教育",
+    "parent": "society-culture"
+  },
+  {
+    "id": "children-youth",
+    "label": "儿童与青年",
+    "parent": "society-culture"
+  },
+  {
+    "id": "gender-rights",
+    "label": "性别与权利",
+    "parent": "society-culture"
+  },
+  {
+    "id": "rural-society",
+    "label": "乡村社会",
+    "parent": "society-culture"
+  },
+  {
+    "id": "cultural-transmission",
+    "label": "文化传承",
+    "parent": "society-culture"
+  },
+  {
+    "id": "anthropology",
+    "label": "人类学",
+    "parent": "society-culture"
+  },
+  {
+    "id": "food-livelihood",
+    "label": "饮食与生计",
+    "parent": "society-culture"
+  },
+  {
+    "id": "social-welfare",
+    "label": "社会保障",
+    "parent": "society-culture"
+  },
+  {
+    "id": "social-mobility",
+    "label": "阶层与流动",
+    "parent": "society-culture"
+  },
+  {
+    "id": "transport-logistics",
+    "label": "交通与物流",
+    "parent": "technology"
+  },
+  {
+    "id": "network-engineering",
+    "label": "网络工程",
+    "parent": "technology"
+  },
+  {
+    "id": "engineering-reliability",
+    "label": "可靠性工程",
+    "parent": "technology"
+  },
+  {
+    "id": "animal-behavior",
+    "label": "动物行为",
+    "parent": "natural-science"
+  },
+  {
+    "id": "migration",
+    "label": "迁徙",
+    "parent": "natural-science"
+  },
+  {
+    "id": "ecology",
+    "label": "生态",
+    "parent": "natural-science"
+  },
+  {
+    "id": "biodiversity",
+    "label": "生物保护",
+    "parent": "natural-science"
+  },
+  {
+    "id": "animal-culture",
+    "label": "动物文化",
+    "parent": "natural-science"
   }
 ]

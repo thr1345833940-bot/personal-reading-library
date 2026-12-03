@@ -15,7 +15,8 @@ import type { Route } from '../lib/routes'
 import { chapterKey, defaults, editorialTypes, getPersonal, savePersonal, updatePreferences } from '../lib/personal'
 import type { Anchor, Position, Preferences } from '../lib/personal'
 import { makeAnchor, rangeForOffsets, resolveAnchor, selectionOffsets } from '../lib/anchors'
-import { useReaderPosition } from '../lib/reader-position'
+import { readerHeaderBottom, useReaderPosition } from '../lib/reader-position'
+import { useReaderHeader } from '../lib/reader-header'
 import { usePersonal } from '../lib/use-personal'
 import { useSpeech } from '../lib/use-speech'
 import type { SpeechLoop } from '../lib/speech'
@@ -261,6 +262,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const [editorialAnchor, setEditorialAnchor] = useState<Anchor>()
   const [status, setStatus] = useState('')
   const [override, setOverride] = useState<ReadingMode>()
+  const headerHidden = useReaderHeader(Boolean(menu || listenOpen || figure || glossary || selected || crossBlock || editor || editorialAnchor))
   const toast = useRef<number | undefined>(undefined)
   const pending = useRef<Position | undefined>(undefined)
   const speech = useSpeech(chapter, engine)
@@ -333,7 +335,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
     const range = root && rangeForOffsets(root, focusTarget.start, focusTarget.end)
     const rectangle = range?.getBoundingClientRect()
     if (rectangle?.height) {
-      const header = document.querySelector('.reader-header')?.getBoundingClientRect().bottom ?? 64
+      const header = readerHeaderBottom()
       window.scrollBy({ top: rectangle.top - header - 70, behavior: 'instant' })
       reading.sample()
       reading.persist()
@@ -346,7 +348,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
     const root = segment && element?.querySelector<HTMLElement>(`[data-passage][data-lang="${segment.language}"]`)
     const sentence = root && segment && rangeForOffsets(root, segment.start, segment.end)?.getBoundingClientRect()
     const rect = sentence?.height ? sentence : element?.getBoundingClientRect()
-    const header = document.querySelector('.reader-header')?.getBoundingClientRect().bottom ?? 64
+    const header = readerHeaderBottom()
     if (rect && (rect.top > window.innerHeight * 0.62 || rect.bottom < header + 24)) {
       if (sentence?.height) window.scrollBy({ top: rect.top - header - 60, behavior: 'instant' })
       else reading.move({ blockId: playingBlock, fraction: 0 })
@@ -484,7 +486,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
 
   const contentsProps = { book, chapter, mode, activeBlock: reading.view.blockId, onJump: jump, onNavigate: () => setMenu(undefined) }
   return <div className={'reader-page' + (playerOpen ? ' player-open' : '')}>
-    <header className="reader-header">
+    <header className="reader-header" data-hidden={headerHidden} aria-hidden={headerHidden} inert={headerHidden}>
       <div className="reader-header-content">
         <div className="reader-breadcrumb">
           <a className="icon-button" href={bookLink(book.id)} aria-label="返回书籍"><ChevronLeft size={22} /></a>
@@ -530,6 +532,8 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
             </nav>}
             <h1 lang={language}>{title}</h1>
             {language === 'zh' && <p>{chapter.description}</p>}
+            <ul className="tag-list reader-tags" aria-label="本文标签">{book.tags.filter((tag) => tag.parent).map((tag) =>
+              <li key={tag.id}>{tag.label}</li>)}</ul>
           </header>
           {openedFeedback && <p className="notice"><a href={editorialLink(book.id)}>给 AI 的批注</a> · {editorialTypes[openedFeedback.category]}</p>}
           {focused && !focusTarget && <p className="notice">该标注仍然保留，原文位置待确认。</p>}
