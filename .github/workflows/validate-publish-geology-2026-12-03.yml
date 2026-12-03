@@ -22,7 +22,7 @@ jobs:
           pnpm content:check
           python3 - <<'PY'
           from pathlib import Path
-          books = ["siderian-great-oxidation","rhyacian-lomagundi-oxygen-overshoot","franceville-macroscopic-life","oklo-natural-reactor","gunflint-microfossils","statherian-nuna-assembly","calymmian-stratified-oceans"]
+          books = ["siderian-great-oxidation", "rhyacian-lomagundi-oxygen-overshoot", "franceville-macroscopic-life", "oklo-natural-reactor", "gunflint-microfossils", "statherian-nuna-assembly", "calymmian-stratified-oceans"]
           total = 0
           for book in books:
               media = Path("content/books") / book / "media"
@@ -32,9 +32,9 @@ jobs:
                   data = path.read_bytes()
                   assert len(data) > 1000, f"empty or short image: {path}"
                   if path.suffix.lower() == ".png":
-                      assert data[:8] == b"\\x89PNG\\r\\n\\x1a\\n", f"invalid PNG: {path}"
+                      assert data[:8] == bytes([137, 80, 78, 71, 13, 10, 26, 10]), f"invalid PNG: {path}"
                   elif path.suffix.lower() in {".jpg", ".jpeg"}:
-                      assert data[:3] == b"\\xff\\xd8\\xff", f"invalid JPEG: {path}"
+                      assert data[:3] == bytes([255, 216, 255]), f"invalid JPEG: {path}"
                   else:
                       raise AssertionError(f"unexpected image type: {path}")
                   total += 1
