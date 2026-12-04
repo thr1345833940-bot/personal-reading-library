@@ -1,6 +1,6 @@
 # 下一项任务
 
-V3.0 六阶段任务以 [ROADMAP](ROADMAP.md) 为唯一权威，实际完成和检查证据见 [PROGRESS](PROGRESS.md)。本次范围是第二阶段的系列文章管理。
+V3.0 六阶段任务以 [ROADMAP](ROADMAP.md) 为唯一权威，实际完成和检查证据见 [PROGRESS](PROGRESS.md)。第二阶段的系列文章管理已发布并通过验收。
 
 ## 下次明确下令可执行
 
