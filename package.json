@@ -22,7 +22,8 @@
     "build:fixtures": "node --import tsx scripts/content.ts build --fixtures && vite build --mode fixtures",
     "test:e2e": "playwright test && pnpm test:layout",
     "test:layout": "playwright test --config playwright.production.config.ts",
-    "content:epub": "node --import tsx scripts/content.ts epub"
+    "content:epub": "node --import tsx scripts/content.ts epub",
+    "content:compile": "node --import tsx scripts/compile-authoring.ts"
   },
   "dependencies": {
     "idb": "^8.0.4",
@@ -50,6 +51,7 @@
     "sharp": "^0.35.5",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.4.0"
+    "vite": "^8.4.0",
+    "yaml": "2.8.2"
   }
 }

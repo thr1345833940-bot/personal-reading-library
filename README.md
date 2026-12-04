@@ -20,7 +20,7 @@ EPUB 按需独立生成并发布到持久 Release；某书成功出版后，书�
 
 ## 内容生产与开发
 
-创作者从 [内容入口](content/README.md) 开始。当前由转换端把极简 Markdown 适配到规范化书稿，自动编译器的开发任务见 [V3.0 路线图](ROADMAP.md)。系列接入方式见 [系列规范](content/SERIES.md)。
+创作者从 [内容入口](content/README.md) 开始。使用 [作者稿编译器](content/AUTHORING.md#编辑端命令) 从极简 Markdown 生成可检查的候选书稿。系列接入方式见 [系列规范](content/SERIES.md)。
 
 环境、运行、构建、检查、staging/publish/main 归集及上线验收统一见 [出版与验证规范](content/PUBLISHING.md)。读者研究任务及 AI 批注交接见 [编辑规范](content/EDITORIAL.md)。
 

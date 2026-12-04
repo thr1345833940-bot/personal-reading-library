@@ -467,8 +467,11 @@ const [command, chapter, ...blocks] = process.argv.slice(2)
 try {
   if (command === 'build' || command === 'check') {
     const fixtures = chapter === '--fixtures'
-    if ((chapter && !fixtures) || blocks.length) throw new Error('Usage: content.ts build|check [--fixtures]')
-    const content = join(root, fixtures ? 'tests/fixtures/content' : 'content')
+    const customContent = command === 'check' && chapter === '--content' && blocks.length === 1 ? blocks[0] : undefined
+    if (!customContent && ((chapter && !fixtures) || blocks.length)) {
+      throw new Error('Usage: content.ts build [--fixtures] | check [--fixtures | --content <dir>]')
+    }
+    const content = customContent ? resolve(customContent) : join(root, fixtures ? 'tests/fixtures/content' : 'content')
     if (command === 'build') await build(content, join(root, fixtures ? '.generated-fixtures' : '.generated'))
     else await check(content)
   } else if (command === 'epub') {
