@@ -5,8 +5,9 @@ import { Notes } from './components/Notes'
 import { Editorial } from './components/Editorial'
 import { Study } from './components/Study'
 import { Reader } from './components/Reader'
+import { SeriesOverview } from './components/Series'
 import { Empty } from './components/common'
-import { bookIndex } from './lib/resources'
+import { bookIndex, seriesIndex } from './lib/resources'
 import { readRoute } from './lib/routes'
 import { usePersonal } from './lib/use-personal'
 import { registerOffline, supportsOffline } from './lib/offline'
@@ -27,6 +28,7 @@ function App() {
   const personal = usePersonal()
   const theme = personal.preferences[0]?.theme ?? 'light'
   const book = 'book' in route && route.book ? bookIndex.get(route.book) : undefined
+  const series = route.name === 'series' ? seriesIndex.byId.get(route.series) : undefined
 
   useEffect(() => {
     const onRoute = () => setHash(location.hash)
@@ -49,6 +51,7 @@ function App() {
       <MainHeader route={route} />
       {route.name === 'library' ? <Library key={route.view + (route.query ? '-search' : '')} route={route} />
         : route.name === 'book' && book ? <BookOverview book={book} />
+        : route.name === 'series' && series ? <SeriesOverview series={series} language={route.language} />
         : route.name === 'study' ? <Study />
         : route.name === 'notes' ? <Notes key={route.book ?? 'all'} initialBook={route.book} />
         : route.name === 'editorial' ? <Editorial key={route.book ?? 'all'} initialBook={route.book} />

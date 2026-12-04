@@ -2,9 +2,11 @@ import catalogData from '@shuyu/catalog'
 import type { Book, Catalog, Chapter, GlossaryEntry, SearchPassage } from './content-types'
 import { matchPassages } from './search'
 import { normalizeSearch } from './text'
+import { createSeriesIndex } from './series'
 
 export const catalog: Catalog = catalogData
 export const bookIndex = new Map(catalog.books.map((book) => [book.id, book]))
+export const seriesIndex = createSeriesIndex(catalog.series, bookIndex)
 
 export function resourceUrl(path: string) {
   return /^https:\/\//i.test(path) ? path : import.meta.env.BASE_URL + path
@@ -40,8 +42,10 @@ export function loadGlossary() {
 }
 
 export function bookMatches(book: Book, terms: string[]) {
+  const series = book.series ? seriesIndex.byId.get(book.series) : undefined
   const content = normalizeSearch([
     book.title.zh, book.title.ja, book.description.zh, book.description.ja, book.series,
+    series?.title.zh, series?.title.ja, ...(series?.aliases ?? []),
     ...book.tags.flatMap((tag) => [tag.label, ...(tag.aliases ?? [])]),
     ...book.chapters.flatMap((chapter) => [chapter.title.zh, chapter.title.ja]),
   ].filter(Boolean).join(' '))

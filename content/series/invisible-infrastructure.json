@@ -1,0 +1,24 @@
+{
+  "id": "invisible-infrastructure",
+  "title": {
+    "zh": "看不见的基础设施",
+    "ja": "見えないインフラ"
+  },
+  "description": {
+    "zh": "从深海通信到街区温度，追踪日常生活背后的基础设施如何运作。",
+    "ja": "深海の通信から街の気温まで、日常生活を支えるインフラの仕組みをたどる。"
+  },
+  "aliases": [
+    "看不见的基础设施"
+  ],
+  "entries": [
+    {
+      "id": "subsea-networks",
+      "book": "subsea-networks"
+    },
+    {
+      "id": "urban-heat",
+      "book": "urban-heat"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ structure: article
 summary: 从杰克山的碎屑锆石理解古老矿物记录与宿主岩石年龄的区别。
 series:
   title: 地球深时：从碎片证据到行星史
-  order: 2
+  order: 3
 ---
 
 # 一粒沙里的冥古宙：44亿年前的地球已经有海了吗？

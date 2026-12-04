@@ -8,8 +8,9 @@ import 'katex/dist/katex.min.css'
 import { Figure, GlossaryDefinition, IconButton, Modal, ProgressBar } from './common'
 import { NoteEditor } from './Notes'
 import { EditorialEditor } from './Editorial'
+import { SeriesContext, SeriesNeighbours } from './Series'
 import type { Block, Book, Chapter, GlossaryEntry, Language, Media, Passage, ReadingMode } from '../lib/content-types'
-import { bookIndex, loadChapter, loadGlossary, resourceUrl } from '../lib/resources'
+import { bookIndex, loadChapter, loadGlossary, resourceUrl, seriesIndex } from '../lib/resources'
 import { bookLink, editorialLink, notesLink, readerLink, readRoute } from '../lib/routes'
 import type { Route } from '../lib/routes'
 import { chapterKey, defaults, editorialTypes, getPersonal, savePersonal, updatePreferences } from '../lib/personal'
@@ -24,6 +25,7 @@ import { useReaderMediaSession } from '../lib/use-media-session'
 import { createAudioSpeech } from '../lib/audio'
 import { useCapabilities } from '../lib/site'
 import { cleanText } from '../lib/text'
+import { localizedSeriesText, numberedTitle } from '../lib/series'
 
 type ReaderRoute = Extract<Route, { name: 'reader' }>
 const modes: { id: ReadingMode; label: string }[] = [
@@ -286,7 +288,10 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
 
   const mode = override ?? focused?.anchor.language ?? route.language ?? prefs.mode
   const language = mode === 'ja' || mode === 'with-zh' ? 'ja' : 'zh'
-  const title = chapter.title[language] ?? chapter.title.zh
+  const seriesPosition = seriesIndex.byBook.get(book.id)
+  const heading = localizedSeriesText(seriesPosition ? book.title : chapter.title, language)
+  const chapterTitle = localizedSeriesText(chapter.title, language)
+  const title = seriesPosition ? numberedTitle(seriesPosition.current.number, heading.text) : heading.text
   const reading = useReaderPosition(chapter, positionTarget, personal.progress.find((entry) => entry.id === chapterKey(book.id, chapter.id)))
   const chapterIndex = book.chapters.findIndex((entry) => entry.id === chapter.id)
   const chapterSummary = book.chapters[chapterIndex]!
@@ -521,8 +526,10 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
       } as CSSProperties}>
         <article className="chapter-article" onClick={bodyClick} onKeyDown={bodyKey}>
           <header className="chapter-heading">
-            <div>{trail.length ? <a href={trailLink(trail.length - 1).href}>返回原阅读位置</a> : <a href={bookLink(book.id)}>{book.title[language] ?? book.title.zh}</a>}
-              <span>第 {chapterIndex + 1} 章 · {chapterSummary.minutes} 分钟</span>
+            {seriesPosition && <SeriesContext position={seriesPosition} language={language} />}
+            <div>{trail.length ? <a href={trailLink(trail.length - 1).href}>返回原阅读位置</a>
+              : <a href={bookLink(book.id)}>{seriesPosition ? '章节目录' : (book.title[language] ?? book.title.zh)}</a>}
+              <span>{(!seriesPosition || book.chapters.length > 1) && <>第 {chapterIndex + 1} 章 · </>}{chapterSummary.minutes} 分钟</span>
             </div>
             {trail.length > 1 && <nav className="reading-trail" aria-label="阅读路径">
               {trail.map((step, index) => {
@@ -530,7 +537,9 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
                 return <a href={target.href} key={step + index}>{target.label}</a>
               })}
             </nav>}
-            <h1 lang={language}>{title}</h1>
+            <h1 lang={heading.lang}>{title}</h1>
+            {seriesPosition && book.chapters.length > 1 && chapterTitle.text !== heading.text &&
+              <h2 className="series-chapter-title" lang={chapterTitle.lang}>{chapterTitle.text}</h2>}
             {language === 'zh' && <p>{chapter.description}</p>}
             <ul className="tag-list reader-tags" aria-label="本文标签">{book.tags.filter((tag) => tag.parent).map((tag) =>
               <li key={tag.id}>{tag.label}</li>)}</ul>
@@ -574,11 +583,13 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
               <span>{source.publisher}{source.year ? ' · ' + source.year : ''}</span>
             </li>)}</ol>
           </details>}
-          <nav aria-label="相邻章节" className="adjacent-chapters">
+          {(!seriesPosition || previous || next) && <nav aria-label="相邻章节" className="adjacent-chapters">
             {previous ? <a href={readerLink(book.id, previous.id)}><span>上一章</span><strong>{previous.title.zh}</strong></a>
               : <a href={bookLink(book.id)}><span>返回</span><strong>章节目录</strong></a>}
             {next && <a href={readerLink(book.id, next.id)}><span>下一章</span><strong>{next.title.zh}</strong></a>}
-          </nav>
+          </nav>}
+          {seriesPosition && <SeriesNeighbours position={seriesPosition} language={language}
+            readingLanguage={override === undefined ? route.language : undefined} />}
           <button type="button" className="button subtle top-button" onClick={() => window.scrollTo({ top: 0, behavior: 'instant' })}><ArrowUp size={16} />回到章首</button>
         </article>
       </main>

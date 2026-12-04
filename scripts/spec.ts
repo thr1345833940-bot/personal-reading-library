@@ -47,6 +47,17 @@ export const bookSpec = z.strictObject({
   })).min(1),
 })
 
+export const seriesSpec = z.strictObject({
+  id,
+  title: localized,
+  description: localized,
+  aliases: z.array(text).optional(),
+  entries: z.array(z.union([
+    z.strictObject({ id, book: id }),
+    z.strictObject({ id, planned: z.strictObject({ title: localized, description: localized.optional() }) }),
+  ])),
+})
+
 export const translationSpec = z.strictObject({
   source: z.record(id, z.string().regex(/^[a-f0-9]{64}$/)).default({}),
   context: z.record(id, z.record(text, text)).default({}),
@@ -65,3 +76,4 @@ export const japaneseSpec = z.strictObject({
 })
 
 export type BookSpec = z.infer<typeof bookSpec>
+export type SeriesSpec = z.infer<typeof seriesSpec>

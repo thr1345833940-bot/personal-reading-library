@@ -9,7 +9,7 @@ const toc = './#/book/subsea-networks'
 
 async function read(page: Page) {
   await page.goto(chapter)
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('海面之下，一束光')
+  await expect(page.getByRole('heading', { name: '海面之下，一束光', exact: true })).toBeVisible()
   await expect(page.locator('#message [data-passage] p').first()).toBeVisible()
 }
 
@@ -91,7 +91,7 @@ test('阅读进度、语种位置、Ruby 与双语布局', async ({ page }) => {
   await page.reload()
   await expect.poll(() => page.locator('#glass').evaluate((element) => element.getBoundingClientRect().top)).toBeLessThan(120)
   await page.getByLabel('显示语言').selectOption('ja')
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('海面の下を走る光')
+  await expect(page.getByRole('heading', { name: '海面の下を走る光', exact: true })).toBeVisible()
   await expect(page.locator('#glass ruby rt').first()).toBeVisible()
   await expect.poll(() => page.locator('#glass').evaluate((element) => Math.abs(element.getBoundingClientRect().top - 85))).toBeLessThan(65)
   await page.getByRole('button', { name: '阅读设置' }).click()
@@ -164,7 +164,7 @@ test('图片、公式、脚注与目录跳转', async ({ page }) => {
   await expect(page).toHaveURL(/\/route$/)
   await page.getByRole('button', { name: '章节目录' }).click()
   await page.getByRole('dialog').getByRole('link', { name: '断线之后，网络如何绕路' }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('断线之后，网络如何绕路')
+  await expect(page.getByRole('heading', { name: '断线之后，网络如何绕路', exact: true })).toBeVisible()
   const layout = page.locator('#layout-examples')
   await expect(layout.getByRole('table')).toBeVisible()
   await expect(layout.locator('pre code')).toContainText('status = online')
@@ -173,7 +173,7 @@ test('图片、公式、脚注与目录跳转', async ({ page }) => {
   await page.getByRole('link', { name: /延伸阅读/ }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('为什么火车站的钟要一致')
   await page.getByRole('link', { name: '通勤时段与街道热暴露' }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('一条街上的两种夏天')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('第 3 篇：城市为何变热')
   await expect(page.getByRole('navigation', { name: '阅读路径' }).getByRole('link')).toHaveCount(2)
   await page.getByText('引用本章的章节', { exact: true }).click()
   await expect(page.getByRole('link', { name: /为什么火车站的钟要一致/ }).filter({ visible: true })).toHaveCount(2)

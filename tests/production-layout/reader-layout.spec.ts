@@ -10,7 +10,7 @@ async function checkWidth(page: Page, label: string) {
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
     page: document.documentElement.scrollWidth,
-    oversized: [...document.querySelectorAll('.chapter-article, .language-section, .figure figcaption')]
+    oversized: [...document.querySelectorAll('.chapter-article, .language-section, .figure figcaption, .series-entry, .series-context')]
       .filter((element) => element.getBoundingClientRect().width > document.documentElement.clientWidth)
       .map((element) => element.className || element.tagName),
   }))
@@ -23,6 +23,27 @@ test('真实书库的主题标签和筛选控件不产生横向溢出', async ({
   await expect(page.getByRole('group', { name: '二级标签' })).toBeVisible()
   await expect(page.getByRole('combobox', { name: '二级标签' })).toHaveCount(0)
   await checkWidth(page, '书库')
+  await page.getByRole('button', { name: '筛选' }).click()
+  await page.getByLabel('系列', { exact: true }).selectOption('在路上的人')
+  await expect(page.locator('.book-card')).toHaveCount(2)
+  await expect(page.getByRole('link', { name: '查看系列目录' })).toHaveCount(0)
+  await checkWidth(page, '旧系列筛选')
+})
+
+test('地球深时的长系列目录可跳到真实首篇和末篇', async ({ page }) => {
+  await page.goto('./#/series/earth-deep-time')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('地球深时：从碎片证据到行星史')
+  await expect(page.getByText('已上架 16 / 16 篇')).toBeVisible()
+  const entries = page.getByRole('list', { name: '系列篇目' }).getByRole('link')
+  await expect(entries).toHaveCount(16)
+  await expect(entries.first()).toHaveAttribute('href', '#/read/geologic-time-readable/main')
+  await expect(entries.last()).toHaveAttribute('href', '#/read/calymmian-stratified-oceans/main')
+  await checkWidth(page, '地球深时系列目录')
+  await entries.last().click()
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('第 16 篇：卡利姆纪')
+  const neighbours = page.getByRole('navigation', { name: '系列篇目导航' })
+  await expect(neighbours.getByRole('link', { name: /上一篇.*第 15 篇/ })).toHaveAttribute('href', '#/read/statherian-nuna-assembly/main')
+  await expect(neighbours.getByRole('link', { name: /下一篇/ })).toHaveCount(0)
 })
 
 for (const book of books) {
@@ -30,7 +51,7 @@ for (const book of books) {
     test(`${book.id}/${chapter.id} 的全部阅读模式、页眉与宽度`, async ({ page, browserName, isMobile }) => {
       if (chapter.id === book.chapters[0]!.id) {
         await page.goto(`./#/book/${book.id}`)
-        await expect(page.getByRole('heading', { level: 1 })).toHaveText(book.title.zh)
+        await expect(page.getByRole('heading', { level: 1 })).toContainText(book.title.zh)
         await expect(page.getByRole('list', { name: '书籍标签' })).toBeVisible()
         await checkWidth(page, book.id + ' 目录')
       }

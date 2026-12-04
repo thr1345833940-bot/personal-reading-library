@@ -11,8 +11,9 @@ import type { ContentLocation } from './content-issue'
 import { applyTranslationChapter, sourceVersion, translationBatch, translationQueue, translationStatus } from './translation'
 import { createCompiler } from './markdown'
 import { epubLanguages, writeEpubs } from './epub'
-import { bookSpec, japaneseSpec, tagSpec, translationSpec } from './spec'
+import { bookSpec, japaneseSpec, seriesSpec, tagSpec, translationSpec } from './spec'
 import type { BookSpec } from './spec'
+import { validateSeries } from './series'
 import { createTagIndex } from './tags'
 import type { Block, Book, Catalog, Chapter, Media, SearchPassage } from '../src/lib/content-types'
 import { cleanText } from '../src/lib/text'
@@ -205,12 +206,30 @@ async function loadInputs(content = join(root, 'content')) {
   })))
 }
 
+async function seriesInputs(content: string) {
+  const dir = join(content, 'series')
+  const files = await readdir(dir, { withFileTypes: true }).catch((error: NodeJS.ErrnoException) => {
+    if (error.code === 'ENOENT') return []
+    throw error
+  })
+  return Promise.all(files.filter((file) => file.isFile() && file.name.endsWith('.json'))
+    .map((file) => file.name).sort().map(async (name) => {
+      const file = join(dir, name)
+      const input = await readJson(file, seriesSpec)
+      if (name !== input.id + '.json') {
+        throw new ContentError('series-file-mismatch', { file, field: 'id' }, '文件名应为 ' + input.id + '.json。')
+      }
+      return { file, input }
+    }))
+}
+
 async function prepareLibrary(content: string) {
   const tagFile = join(content, 'tags.json')
   const glossaryFile = join(content, 'japanese/glossary.json')
-  const [books, japanese, definitions] = await Promise.all([
-    loadInputs(content), readJson(glossaryFile, japaneseSpec), readJson(tagFile, tagSpec),
+  const [books, japanese, definitions, series] = await Promise.all([
+    loadInputs(content), readJson(glossaryFile, japaneseSpec), readJson(tagFile, tagSpec), seriesInputs(content),
   ])
+  const registeredSeries = validateSeries(series, books)
   unique(japanese.glossary, (entry) => entry.term, { file: glossaryFile, field: 'glossary' })
   const tagIndex = createTagIndex(definitions, tagFile)
   const legacyTags = new Map(books.filter(({ input }) => input.category !== undefined)
@@ -262,11 +281,11 @@ async function prepareLibrary(content: string) {
     }))
     return { file, input, assets, tags, chapters: preparedChapters }
   }))
-  return { books: prepared, japanese, tags: [...tagIndex.tags.values()] }
+  return { books: prepared, japanese, tags: [...tagIndex.tags.values()], registeredSeries }
 }
 
 async function check(content: string) {
-  const { books } = await prepareLibrary(content)
+  const { books, registeredSeries } = await prepareLibrary(content)
   const { validate } = await createCompiler({}, false)
   for (const { assets, chapters } of books) {
     for (const image of assets) {
@@ -281,20 +300,26 @@ async function check(content: string) {
     }
   }
   console.log('稿件校验通过。' + books.length + ' 个书目，' + books.reduce((count, book) => count + book.chapters.length, 0) + ' 章。')
+  if (registeredSeries.legacy.size) {
+    console.log('待整理的旧系列：' + [...registeredSeries.legacy].map(([name, count]) => name + '（' + count + ' 本）').join('、'))
+  }
 }
 
 async function build(content: string, output: string, epubBook?: string) {
-  const { books, japanese, tags } = await prepareLibrary(content)
+  const { books, japanese, tags, registeredSeries } = await prepareLibrary(content)
   const { compile } = await createCompiler(japanese.readings, books.some((book) => book.chapters.some((chapter) => chapter.ja)))
   const stage = await mkdtemp(join(root, '.generated-'))
   const search: SearchPassage[] = []
   const chaptersMap = new Map<string, Chapter>()
   try {
-    const catalog: Catalog = { books: [], tags, revision: process.env.GITHUB_SHA }
+    const catalog: Catalog = { books: [], tags, series: registeredSeries.definitions, revision: process.env.GITHUB_SHA }
     for (const { input, assets: sourceAssets, tags: bookTags, chapters } of books) {
       const assets = await optimizeAssets(stage, input.id, sourceAssets)
       const { assets: _assets, sources: _sources, chapters: _chapters, category: _category, epub: _epub, ...publicBook } = input
-      const book: Book = { ...publicBook, tags: bookTags, cover: input.cover ? assets.get(input.cover) : undefined, chapters: [] }
+      const book: Book = {
+        ...publicBook, series: registeredSeries.boundBooks.get(input.id) ?? input.series,
+        tags: bookTags, cover: input.cover ? assets.get(input.cover) : undefined, chapters: [],
+      }
       for (const record of chapters) {
         const { entry: chapter, chapterKey, sourceIds, meta } = record
         const renderKey = chapterKey.replace('/', '-')
