@@ -27,7 +27,7 @@ content/japanese/glossary.json
 | `id`、`title`、`description` | 稳定书籍 ID、双语标题及简介 |
 | `tags` | 至少一个标签值；新内容选标签表 ID |
 | `category` | 可选的旧分类兼容字段，新稿不依赖它 |
-| `series` | 可选自由字符串，当前用于筛选；扩展方案归 SERIES |
+| `series` | 可选系列 ID 或旧名称，清单、别名和导航见 [SERIES](SERIES.md) |
 | `published` | `YYYY-MM-DD`，书目日期，不证明已上线 |
 | `epub` | 默认 false，已发布下载入口标志，不是生成开关或新鲜度证明 |
 | `cover`、`featured` | 可选资产 ID；全库至多一本 `featured: true` |

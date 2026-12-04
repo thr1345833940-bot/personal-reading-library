@@ -62,9 +62,22 @@ export interface Book {
   epubs?: EpubPaths
 }
 
+export type SeriesEntry =
+  | { id: string; book: string }
+  | { id: string; planned: { title: LocalizedText; description?: LocalizedText } }
+
+export interface Series {
+  id: string
+  title: LocalizedText
+  description: LocalizedText
+  aliases?: string[]
+  entries: SeriesEntry[]
+}
+
 export interface Catalog {
   books: Book[]
   tags: Tag[]
+  series: Series[]
   revision?: string
 }
 

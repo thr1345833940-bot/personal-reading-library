@@ -17,7 +17,9 @@ V3.0 是内容生产体系的设计版本，不是 `package.json` 的应用版�
 
 当前规范化内容见 [FORMAT](content/FORMAT.md)。`book.json` 与章节 Markdown 经校验生成临时输出，成功后替换 `.generated/`。Zod 校验结构；Markdown-it 解析正文，KaTeX 处理公式，Sharp 生成 WebP 图像，Kuromoji/IPADIC 在构建期提供日语读音。Vite 把网页写入 `dist/`。普通网页构建不生成 EPUB。
 
-`library/catalog.json` 公开书目、构建提交和资源清单；章节 JSON 按需加载。全文索引和词库在使用时加载，媒体跨语种共用。URL 片段路由适用于 GitHub Pages 子路径。标签在构建时补齐父级、兼容旧分类，具体规则归 FORMAT。
+`library/catalog.json` 公开书目、系列清单、构建提交和资源清单。章节 JSON 按需加载，全文索引和词库在使用时加载，媒体跨语种共用。URL 片段路由适用于 GitHub Pages 子路径。标签在构建时补齐父级并兼容旧分类，具体规则归 FORMAT。
+
+构建器校验系列清单与书目双向关联，将已登记的旧名称映射为系列 ID。前端从同一目录解析各篇的位置和可读邻项，为书库、系列目录及阅读器提供统一查询。[系列规范](content/SERIES.md)
 
 网页与 EPUB 共用经校验的正文、图注、来源和翻译状态，各自维护输出样式；不通过网页 HTML 反向提取电子书。现有 EPUB 生成器和手动发布工作流的操作及实际限制见 [PUBLISHING](content/PUBLISHING.md)。
 
@@ -36,7 +38,6 @@ IndexedDB `shuyu-personal-library` 保存阅读位置、书籍状态、标注、
 | 接口 | 输入 → 输出 | 负责的约束 | 权威设计 |
 | --- | --- | --- | --- |
 | 作者稿转换 | Markdown、既有作品身份、前版对应表 → 内部书稿、差异及待判断项 | 修订保留身份；失败不覆盖旧版；不直接发布 | [AUTHORING](content/AUTHORING.md) |
-| 系列解析 | 现有系列字段、系列清单、实际目录 → 统一系列模型与导航 | 顺序唯一来源；计划篇无无效链接 | [SERIES](content/SERIES.md) |
 | 媒体处理 | 来源页/附件、用途、图注、必要性 → 本地资产、来源证据及审查状态 | 文件真实可用；自动元数据不等于权利批准 | [MEDIA](content/MEDIA.md) |
 | 出版计划与执行 | 独立稿件、基线与授权范围 → 批次差异、提交、运行及资源验收 | 并发保护、可重试、不能吞掉冲突 | [PUBLISHING](content/PUBLISHING.md) |
 
@@ -46,4 +47,4 @@ IndexedDB `shuyu-personal-library` 保存阅读位置、书籍状态、标注、
 
 旧规范化书稿保持可读可改。第三阶段采用作者稿作为母版时，必须明确逐书切换，避免作者稿和内部 Markdown 同时作为独立可编辑母版。第二阶段扩展现有 `series`，不另建平行分类。图片自动化保留现有每书媒体输入。分发自动化沿用现行分支流程。
 
-开发依赖和各阶段验收集中在 [ROADMAP](ROADMAP.md)。本阶段不迁移馆藏、不更换个人数据结构、不实现上述目标工具。
+开发依赖和各阶段验收集中在 [ROADMAP](ROADMAP.md)。

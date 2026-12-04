@@ -2,22 +2,24 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { BookOpen, Bookmark, ChevronDown, Clock3, Download, Search, SlidersHorizontal, X } from 'lucide-react'
 import { Brand, Cover, Empty, IconButton, ProgressBar } from './common'
 import { OfflineBook } from './OfflineBook'
+import { SeriesContext } from './Series'
 import type { Book } from '../lib/content-types'
 import { searchLibrary } from '../lib/offline'
 import type { LibrarySearchResult } from '../lib/offline'
-import { bookIndex, bookMatches, catalog, resourceUrl, searchExcerpt } from '../lib/resources'
+import { bookIndex, bookMatches, catalog, resourceUrl, searchExcerpt, seriesIndex } from '../lib/resources'
 import { bookProgress, updateBookState } from '../lib/personal'
-import { bookLink, libraryLink, notesLink, readerLink } from '../lib/routes'
+import { bookLink, libraryLink, notesLink, readerLink, seriesLink } from '../lib/routes'
 import type { Route } from '../lib/routes'
 import { normalizeSearch } from '../lib/text'
 import { usePersonal } from '../lib/use-personal'
+import { numberedTitle } from '../lib/series'
 
 export type LibraryRoute = Extract<Route, { name: 'library' }>
 
 const usedTags = new Set(catalog.books.flatMap((book) => book.tags.map((tag) => tag.id)))
 const tags = catalog.tags.filter((tag) => usedTags.has(tag.id)).sort((a, b) => a.label.localeCompare(b.label, 'zh-CN'))
 const rootTags = tags.filter((tag) => !tag.parent)
-const series = [...new Set(catalog.books.flatMap((book) => book.series ? [book.series] : []))]
+const series = [...new Set([...seriesIndex.byId.keys(), ...catalog.books.flatMap((book) => book.series ?? [])])]
 const ordered = [...catalog.books].sort((a, b) => b.published.localeCompare(a.published))
 const featured = ordered.find((book) => book.featured) ?? ordered[0]
 const totalChapters = catalog.books.reduce((sum, book) => sum + book.chapters.length, 0)
@@ -46,7 +48,7 @@ export function MainHeader({ route }: { route: Route }) {
     <div className="header-content">
       <Brand />
       <nav aria-label="书库导航" className="main-nav">
-        <a href={libraryLink()} aria-current={active === 'all' || active === 'book' ? 'page' : undefined}>书库</a>
+        <a href={libraryLink()} aria-current={active === 'all' || active === 'book' || active === 'series' ? 'page' : undefined}>书库</a>
         <a href={libraryLink('recent')} aria-current={active === 'recent' ? 'page' : undefined}>最近阅读</a>
         <a href={libraryLink('saved')} aria-current={active === 'saved' ? 'page' : undefined}>收藏</a>
         <a href={notesLink()} aria-current={active === 'notes' ? 'page' : undefined}>我的标注</a>
@@ -73,6 +75,7 @@ export function MainHeader({ route }: { route: Route }) {
 export function BookCard({ book }: { book: Book }) {
   const data = usePersonal()
   const progress = bookProgress(data, book)
+  const collection = seriesIndex.byBook.get(book.id)?.series
   return <article className="book-card">
     <div className="book-card-cover">
       <a href={bookLink(book.id)} aria-label={`查看《${book.title.zh}》目录`}><Cover media={book.cover} title={book.title.zh} /></a>
@@ -86,6 +89,7 @@ export function BookCard({ book }: { book: Book }) {
       <div className="card-meta"><RootTagLabels book={book} /><span>{book.chapters.length} 篇</span></div>
       <h3><a href={bookLink(book.id)}>{book.title.zh}</a></h3>
       {book.title.ja && <p className="jp-title" lang="ja">{book.title.ja}</p>}
+      {collection && <a className="card-series-link" href={seriesLink(collection.id)}>{collection.title.zh}</a>}
       <p className="book-description">{book.description.zh}</p>
       <ul className="tag-list card-tags" aria-label="书籍标签">{book.tags.filter((tag) => tag.parent).map((tag) =>
         <li key={tag.id}>{tag.label}</li>)}</ul>
@@ -129,6 +133,7 @@ export function Library({ route }: { route: LibraryRoute }) {
   const [rootTag, setRootTag] = useState('')
   const [selectedTags, setSelectedTags] = useState<string[]>([])
   const [selectedSeries, setSeries] = useState('')
+  const selectedDirectory = seriesIndex.byId.get(selectedSeries)
   const [sort, setSort] = useState(route.view === 'recent' ? 'recent' : 'published')
   const [status, setStatus] = useState('')
   const [more, setMore] = useState(false)
@@ -215,9 +220,14 @@ export function Library({ route }: { route: LibraryRoute }) {
         <p className="tag-filter-result" role="status">{selectedTags.length > 0 && <>已选 {selectedTags.length} 个标签 · </>}{filtered.length} 本书</p>
       </div>}
       {more && <div className="filter-panel">
-        <label>系列 <select value={selectedSeries} onChange={(event) => setSeries(event.target.value)}>
-          <option value="">全部系列与独立专题</option>{series.map((value) => <option key={value}>{value}</option>)}
-        </select></label>
+        <label><span id="library-series-label">系列</span>
+          <select aria-labelledby="library-series-label" value={selectedSeries} onChange={(event) => setSeries(event.target.value)}>
+            <option value="">全部系列与独立专题</option>{series.map((value) => <option key={value} value={value}>
+              {seriesIndex.byId.get(value)?.title.zh ?? value}
+            </option>)}
+          </select>
+        </label>
+        {selectedDirectory && <a href={seriesLink(selectedDirectory.id)}>查看系列目录</a>}
         <label>状态 <select value={status} onChange={(event) => setStatus(event.target.value)}>
           <option value="">全部状态</option>{(['unread', 'later', 'reading', 'finished'] as const).map((value) =>
             <option key={value} value={value}>{statusText[value]}</option>)}
@@ -245,6 +255,8 @@ export function Library({ route }: { route: LibraryRoute }) {
 export function BookOverview({ book }: { book: Book }) {
   const personal = usePersonal()
   const progress = bookProgress(personal, book)
+  const position = seriesIndex.byBook.get(book.id)
+  const topics = book.tags.filter((tag) => tag.parent)
   const start = progress.latest && book.chapters.some((chapter) => chapter.id === progress.latest?.chapterId)
     ? progress.latest.chapterId : book.chapters[0]!.id
   return <main id="main" className="book-page container">
@@ -252,11 +264,12 @@ export function BookOverview({ book }: { book: Book }) {
     <section className="book-intro">
       <div className="book-intro-image"><Cover media={book.cover} title={book.title.zh} large eager /></div>
       <div className="book-intro-text">
-        <div className="card-meta"><RootTagLabels book={book} />{book.series && <span>{book.series}</span>}</div>
-        <h1>{book.title.zh}</h1>
+        <div className="card-meta"><RootTagLabels book={book} />{!position && book.series && <span>{book.series}</span>}</div>
+        {position && <SeriesContext position={position} />}
+        <h1>{position ? numberedTitle(position.current.number, book.title.zh) : book.title.zh}</h1>
         {book.title.ja && <p className="featured-ja" lang="ja">{book.title.ja}</p>}
         <p>{book.description.zh}</p>
-        <ul className="tag-list" aria-label="书籍标签">{book.tags.filter((tag) => tag.parent).map((tag) => <li key={tag.id}>{tag.label}</li>)}</ul>
+        {topics.length > 0 && <ul className="tag-list" role="list" aria-label="书籍标签">{topics.map((tag) => <li key={tag.id}>{tag.label}</li>)}</ul>}
         <div className="featured-actions">
           <a className="button primary" href={readerLink(book.id, start)}><BookOpen size={18} />{progress.latest ? '继续阅读' : '开始阅读'}</a>
           <button type="button" className="button outline" aria-pressed={progress.favorite}

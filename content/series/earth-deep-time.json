@@ -1,0 +1,78 @@
+{
+  "id": "earth-deep-time",
+  "title": {
+    "zh": "地球深时：从碎片证据到行星史"
+  },
+  "description": {
+    "zh": "从岩层、矿物、同位素和化石中读出地球的早期历史，沿时间追踪行星形成、地壳与海洋、早期生命以及地表氧化的证据。"
+  },
+  "aliases": [
+    "地球深时：从碎片证据到行星史"
+  ],
+  "entries": [
+    {
+      "id": "geologic-time-readable",
+      "book": "geologic-time-readable"
+    },
+    {
+      "id": "earth-became-a-planet",
+      "book": "earth-became-a-planet"
+    },
+    {
+      "id": "hadean-zircon-water",
+      "book": "hadean-zircon-water"
+    },
+    {
+      "id": "acasta-early-crust",
+      "book": "acasta-early-crust"
+    },
+    {
+      "id": "isua-ancient-ocean",
+      "book": "isua-ancient-ocean"
+    },
+    {
+      "id": "isua-life-evidence",
+      "book": "isua-life-evidence"
+    },
+    {
+      "id": "paleoarchean-greenstone-and-land",
+      "book": "paleoarchean-greenstone-and-land"
+    },
+    {
+      "id": "mesoarchean-cratons-and-coasts",
+      "book": "mesoarchean-cratons-and-coasts"
+    },
+    {
+      "id": "neoarchean-oxygen-oases",
+      "book": "neoarchean-oxygen-oases"
+    },
+    {
+      "id": "siderian-great-oxidation",
+      "book": "siderian-great-oxidation"
+    },
+    {
+      "id": "rhyacian-lomagundi-oxygen-overshoot",
+      "book": "rhyacian-lomagundi-oxygen-overshoot"
+    },
+    {
+      "id": "franceville-macroscopic-life",
+      "book": "franceville-macroscopic-life"
+    },
+    {
+      "id": "oklo-natural-reactor",
+      "book": "oklo-natural-reactor"
+    },
+    {
+      "id": "gunflint-microfossils",
+      "book": "gunflint-microfossils"
+    },
+    {
+      "id": "statherian-nuna-assembly",
+      "book": "statherian-nuna-assembly"
+    },
+    {
+      "id": "calymmian-stratified-oceans",
+      "book": "calymmian-stratified-oceans"
+    }
+  ]
+}
