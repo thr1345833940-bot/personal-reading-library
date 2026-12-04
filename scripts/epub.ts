@@ -255,7 +255,7 @@ ${mediaManifest}
 ${spine}
 </spine>
 </package>`)
-  return zipSync(files, { level: 6 })
+  return zipSync(files, { level: 6, mtime: new Date(modified) })
 }
 
 export async function writeEpubs(publicDir: string, book: Book, chapters: Chapter[], modified: string): Promise<EpubPaths> {

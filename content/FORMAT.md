@@ -29,7 +29,7 @@ content/japanese/glossary.json
 | `category` | 可选的旧分类兼容字段，新稿不依赖它 |
 | `series` | 可选系列 ID 或旧名称，清单、别名和导航见 [SERIES](SERIES.md) |
 | `published` | `YYYY-MM-DD`，书目日期，不证明已上线 |
-| `epub` | 默认 false，已发布下载入口标志，不是生成开关或新鲜度证明 |
+| `epub` | 兼容旧书目的布尔字段。正式下载使用已验证的 EPUB 版本登记，见出版规范 |
 | `cover`、`featured` | 可选资产 ID；全库至多一本 `featured: true` |
 | `assets` | 可选资产数组，字段及图片约束归 MEDIA |
 | `sources` | 必需数组；每项 `id/title/publisher/url`，可选整数 `year`，URL 必须 HTTPS |

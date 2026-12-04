@@ -6,9 +6,9 @@
 
 网页与 EPUB 独立出版；网页上架不表示已生成 EPUB，电子书失败也不能谎称整体出版成功。使用现有连接和账号权限，缺权限尽早提出，不能把凭据写入任何公开内容。
 
-## 当前有效：staging → publish → main
+## 分阶段发布
 
-这是一套当前可人工执行的流程，不是已存在的自动发布工具。
+逐篇审查使用 `staging/<book-id>`，已批准批次依次进入 `publish` 和 `main`。以下约定适用于人工或批量发布。
 
 1. 恢复最新 Git 状态和远端，核对同书是否已有稿件及未合并修订。为已授权保存到公开仓库的独立作品使用 `staging/<book-id>` 隔离分支，或恢复同一分支；未获准公开的草稿留在非公开工作区。
 2. 每篇保存本书规范化源文件、实际媒体及必要的标签和系列清单变更，提交明确的作品版本。系列关联按 [SERIES](SERIES.md) 校验，临时下载、研究任务和生成产物另行保存。
@@ -19,7 +19,7 @@
 
 分支名是保存和归集位置，状态以实际内容、版本、Git 差异和检查结果为准。源文件的 `published` 日期也不表示已上线。
 
-共享标签只可自动合并确定无歧义的增补：同 ID、名称、父级一致时去重；别名合并须满足现有唯一性。相同 ID 含义变化、同名不同父级、系列范围分歧或同一段不同改稿需语义处理，不能为消除冲突而覆盖一方。目标自动化必须沿用这些边界。
+共享标签只可自动合并确定无歧义的增补：同 ID、名称、父级一致时去重；别名合并须满足现有唯一性。相同 ID 含义变化、同名不同父级、系列范围分歧或同一段不同改稿需语义处理，不能为消除冲突而覆盖一方。批量工具对无歧义的新增标签与别名执行合并，涉及同书文件、系列次序或标签语义的冲突时停在计划阶段。
 
 ## 检查等级与实际命令
 
@@ -51,7 +51,7 @@ pnpm test:layout
 
 Linux 缺系统依赖时安装命令使用 `--with-deps`。`test:e2e` 已含 `test:layout`，通过后无新变化不必再单独重复执行；这里列出后一入口供专项复验。交互测试用固定测试书，版式测试扫描 `dist/` 真实馆藏。
 
-[pages.yml](../.github/workflows/pages.yml) 在 main push、PR 和手动运行时执行。当前 [scope 程序](../scripts/publication-scope.mjs) 仅把书目、章节 zh/ja/meta、媒体和标签识别为纯稿；工程或不明范围执行完整检查，所有正式运行均构建网页。它还没有文档专用分流。
+[pages.yml](../.github/workflows/pages.yml) 在 main push、PR 和手动运行时执行。当前 [scope 程序](../scripts/publication-scope.mjs) 把书目、章节 zh/ja/meta、媒体、标签、系列及 EPUB 登记识别为内容变更；工程或不明范围执行完整检查，所有正式运行均构建网页。它还没有文档专用分流。
 
 确认为纯规范文档且已完成相应本地检查时，可按 [GitHub 的提交消息跳过机制](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/skip-workflow-runs) 避免无关网页回归；不得用它掩盖失败检查、绕过分支保护或跳过实际应用/内容出版验证。若采用此方式，明确记录“源仓库已更新，未产生新网页部署”，线上构建 SHA 与文档提交 SHA 不必相同。当前 scope 从上次成功网页发布比较，跳过的文档变化可能让下一次正常出版选择完整检查，这是现有保守行为。需要检查的 PR 若因跳过而保持 Pending，应恢复相应检查，不能谎报通过。
 
@@ -63,36 +63,50 @@ Linux 缺系统依赖时安装命令使用 `--with-deps`。`test:e2e` 已含 `te
 node scripts/verify-publication.mjs https://thr1345833940-bot.github.io/personal-reading-library/ <实际提交SHA> <书籍ID>
 ```
 
-占位参数需要替换，最后参数可省略，此时核对目录及第一本样例，并非扫描全库；多本书可逐项传参或作为一个空格分隔参数传入。工程发布另抽查受影响的真实页面深链接。不能仅凭首页 HTTP 200 宣告新书正文及图片已上线。当前脚本检查目录 revision、章节身份及区块数量，并对媒体/已有 EPUB 地址发 HEAD 请求；它不逐字比对正文、不验证图像内容或 EPUB 新鲜度，不能替代相应内容复核与产物验收。
+占位参数需要替换，最后参数可省略，此时核对目录及第一本样例，并非扫描全库；多本书可逐项传参或作为一个空格分隔参数传入。工程发布另抽查受影响的真实页面深链接。不能仅凭首页 HTTP 200 宣告新书正文及图片已上线。当前无构建清单的独立检查核对目录 revision、章节身份及区块数量，并检查资源是否可访问。正式工作流从构建产物生成验证清单，逐个下载本批线上正文、图像及已登记 EPUB，核对字节大小和 SHA-256。实际书稿内容与图片权利仍需出版审查。
 
 网络、构建、推送或部署失败时保留已经定稿的正文、译文和媒体。先比较远端与本地是否已成功写入，再重试失败的步骤或失败 job，避免重复提交/重复归集。并发前移时重新比较并合并，禁止用旧完整树覆盖新的 main。中断记录保存已完成版本、失败原因及下一步，不要求重新创作。
 
-## EPUB 独立出版
+## 批量稿件命令
 
-以下为现有生成入口，不带额外的 `--` 分隔参数：
+在已配置 Git 远端和提交身份的工作区执行。生成的稿件包、计划以及批准摘要放在私有目录。在公开 `staging` 保存需按上方授权范围办理。
+
+```sh
+pnpm content:publish list
+pnpm content:publish export first-book --base <第一篇改稿基线> --source staging/first-book --out ../editorial/first.json
+pnpm content:publish export second-book --base <第二篇改稿基线> --source staging/second-book --out ../editorial/second.json
+pnpm content:publish plan ../editorial/first.json ../editorial/second.json --out ../editorial/batch.json
+pnpm content:publish apply ../editorial/batch.json --approve <已复核的批准摘要>
+pnpm content:publish status ../editorial/batch.json
+```
+
+命令中的书籍 ID 和占位值按实际稿件替换。先抓取相关 staging 引用再导出。导出检验基线与源提交之间只有本书资料及相关标签、系列改动。收到稿件包后，可以先对单包生成计划，再用 `import <计划> --approve <摘要>` 导入本地 staging。原远端分支及本地已有独立修订仍可继续审查。
+
+计划列出每份稿件摘要、声明的源 SHA 及是否能在当前 Git 中核证、预计的 main/publish 和文件前后摘要。工具在隔离工作树验证全部候选馆藏。重编译产物、私有笔记和其他书目的差异不属于一个书稿包。确认最终范围后，`apply` 先更新 publish，再对同一候选提交执行一次带预期 SHA 的 main 快进。重复执行识别已经记录的提交。
+
+`status --git-only` 在没有 GitHub CLI 登录时核对是否已推送。已登录时，`status` 还关联合适的构建、部署和线上验收任务。故障处理如下：
+
+| 状态 | 恢复 |
+| --- | --- |
+| 只更新了 publish，main 未变 | 在同一计划上执行 `retry <计划> --approve <摘要>`，继续原批次。 |
+| main 前移，原批次仍在 publish | 用原稿件包重新 `plan ... --resume <原计划> --out <新计划>`。复核新差异和批准摘要，再应用新计划。 |
+| 尚未出现 Actions 运行 | 确认目标 SHA 与 main 一致，用 `retry` 触发该版本的 Pages。 |
+| 构建、部署或线上验收失败 | `retry` 重试同一运行的失败任务。源稿与已推送的提交保留。main 前移后复核更新的版本和任务。 |
+| 待发分支含其他批次 | 恢复那个批次的计划，或人工整理现有待发内容。 |
+
+流程在收到明确发布授权后才能实际推送。只有计划文件时，还可以核对本地候选树。另一个会话从同一工作区恢复时使用原计划，若本地候选提交从未推送且不可取得，则用原稿件包重新规划。
+
+## EPUB 独立出版
 
 ```sh
 pnpm content:epub subsea-networks
-pnpm content:epub all
+gh workflow run epub.yml --ref main -f book=subsea-networks
 ```
 
-输出在 `.generated-epub/public/library/epub/`；当前为单语 EPUB，只有日文区块齐全的作品才生成日文版，过时状态保留提示。正式出版在 [Build EPUB](../.github/workflows/epub.yml) 手动输入书籍 ID 或 `all`，工作流生成、使用 EPUBCheck 5.4.0 校验、上传到持久 `epub-latest` Release，然后登记 `epub: true` 并在需要时刷新网页目录。工作流存在不等于已经有对应 Release 或下载文件。
+本地输出位于 `.generated-epub/public/library/epub/`，版本与字节摘要在旁边的 `editions.json`。可用固定版本的 EPUBCheck 运行 `java -jar /path/to/epubcheck.jar --failonwarnings /path/to/book.epub`。
 
-本地可运行 `java -jar /path/to/epubcheck.jar --failonwarnings /path/to/book.epub`。不提交生成 EPUB 到源码。稳定下载路径为 Release 资产，不属于每次网页 `dist/`；普通网页构建既不重打包 EPUB，也不自动保证其与最新正文一致。
+正式发布可用 [Build EPUB](../.github/workflows/epub.yml) 手动选择书籍 ID 或 `all`。也可在 GitHub 创建指向已确认 main 提交的请求分支 `epub-request/<book-id>/<main 前 12 位 SHA>`。请求分支只承载这次发布授权及版本，输入 `all` 仅可通过手动工作流。中文始终生成，日文须有完整正文。
 
-当前仅有可用标志，没有完整源版本/产物版本新鲜度登记。发布后必须核对实际中日资产、大小、可下载性与请求版本；微信读书导入、Ruby/MathML 和真机朗读的验收不能用格式校验代替。滚动 Release 更新与 main 并发推进的版本/重试保护仍需第五阶段完善。
+工作流逐册通过 EPUBCheck 5.4.0 后上传带版本名的资源到 [EPUB Release](https://github.com/thr1345833940-bot/personal-reading-library/releases/tag/epub-latest)。再次下载确认断点续跑、已存在和新上传的产物的字节一致后，登记到 `content/epub-releases.json`。登记包含书稿与渲染版本摘要、源提交、各语言资源名、大小与 SHA-256。之后由 Pages 构建目录入口。相同版本保留原有已验证下载，主线前移且版本尚未登记时重新从最新 main 发布。部分上传的资源会在重试被核验再复用。
 
-## 第五阶段目标接口
-
-以下是本地工具契约，不是本阶段可执行命令，不建设管理后台或新增长期服务。
-
-| 操作 | 输入 → 输出与约束 |
-| --- | --- |
-| 稿件包导入/导出 | 独立作品源文件、媒体、来源、版本、身份与系列关联 → 可校验包；不含个人数据和凭据，限制路径越界 |
-| 识别与计划 | 实际分支/文件、源版本和授权范围 → 待发差异、缺项、冲突及预期 main 基线 |
-| 批量归集 | 独立已就绪稿件 + 最新 publish/main → 去重并保留来源的候选批次，确定性标签冲突可合并 |
-| 发布 | 已复核计划 + 预期 main SHA → 一次受并发保护的更新、运行链接及验收结果；基线变动则重算 |
-| 直接重试 | 稿件版本、已有提交、失败阶段 → 复用成果，只补失败环节，已成功步骤不重复产生副作用 |
-| 状态查询 | Git、文件、翻译哈希、媒体及 CI/Release → 可解释的当前状态，不让 AI 手填同一事实的第二份台账 |
-
-批次计划应记录所选作品与源版本摘要，不把正文哈希当永久身份。工具不得用默认账号超出授权发布；可审查的差异、失败恢复和真实结果是验收重点。长期系列生产计划、研究索引、缺译/过时译文、EPUB 新鲜度及媒体待处理在第六阶段整合，见 [ROADMAP](../ROADMAP.md)。
+书目只列出与当前正文和媒体版本匹配的电子书。正文或排版版本前移时，旧版本仍可在 Release 查找。网页构建不生成 EPUB。目标阅读器的实机导入和朗读需单独验证。

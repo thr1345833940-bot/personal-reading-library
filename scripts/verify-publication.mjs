@@ -1,6 +1,10 @@
+import { createHash } from 'node:crypto'
+import { readFile } from 'node:fs/promises'
 import { setTimeout as delay } from 'node:timers/promises'
 
-const [site, revision, ...submittedBooks] = process.argv.slice(2)
+const [site, revision, ...args] = process.argv.slice(2)
+const manifest = args[0] === '--manifest' ? JSON.parse(await readFile(args[1], 'utf8')) : undefined
+const submittedBooks = manifest ? manifest.books : args
 if (!site || !/^[a-f0-9]{40}$/.test(revision ?? '')) {
   throw new Error('Usage: node scripts/verify-publication.mjs https://site/ commit-sha [book IDs]')
 }
@@ -33,6 +37,21 @@ async function publishedCatalog() {
 }
 
 const catalog = await publishedCatalog()
+if (manifest) {
+  if (manifest.revision !== revision || !manifest.files.length) throw new Error('部署验证清单的 SHA 或文件范围不符。')
+  const items = [...manifest.files, ...(manifest.epub ?? [])]
+  // Keep independent downloads bounded to avoid overloading the host.
+  for (let i = 0; i < items.length; i += 6) {
+    await Promise.all(items.slice(i, i + 6).map(async ({ path, bytes, sha256 }) => {
+      const actual = Buffer.from(await (await read(path)).arrayBuffer())
+      if (actual.length !== bytes || createHash('sha256').update(actual).digest('hex') !== sha256) {
+        throw new Error('线上文件和该 SHA 构建产物不一致：' + path)
+      }
+    }))
+  }
+  console.log('已核对 ' + manifest.books.length + ' 本书的目录、正文和实际资源字节。')
+  process.exit(0)
+}
 const ids = submittedBooks.flatMap((list) => list.split(/\s+/)).filter(Boolean)
 const books = ids.length ? ids.map((id) => {
   const book = catalog.books.find((entry) => entry.id === id)
@@ -56,5 +75,5 @@ for (const book of books) {
     }
   }
   for (const file of [...images, ...Object.values(book.epubs ?? {})]) await read(file, 'HEAD')
-  console.log('已核对 ' + book.title.zh + ' 的章节、图片和 EPUB。')
+  console.log('已核对 ' + book.title.zh + ' 的章节和图片' + (book.epubs ? '，并确认 EPUB 资源可访问。' : '。'))
 }

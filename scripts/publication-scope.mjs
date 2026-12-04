@@ -15,7 +15,7 @@ function changesSince(baseline) {
 }
 
 const paths = changesSince(process.argv[2])
-const contentOnly = paths.length > 0 && paths.every((path) => path === 'content/tags.json' || bookSource.test(path))
+const contentOnly = paths.length > 0 && paths.every((path) => path === 'content/tags.json' || path === 'content/epub-releases.json' || /^content\/series\/[a-z0-9-]+\.json$/.test(path) || bookSource.test(path))
 const changedBooks = [...new Set(paths.flatMap((path) => bookSource.exec(path)?.[1] ?? []))]
   .filter((id) => existsSync('content/books/' + id + '/book.json'))
 

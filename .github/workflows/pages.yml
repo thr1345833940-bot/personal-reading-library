@@ -6,6 +6,13 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Expected main commit for recovery or EPUB registration
+        type: string
+      books:
+        description: Space-separated book IDs to verify
+        type: string
 
 permissions:
   contents: read
@@ -36,15 +43,24 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          REQUESTED_BOOKS: ${{ inputs.books }}
         run: |
-          baseline=""
-          if [[ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]]; then
-            baseline="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow pages.yml --branch main \
-              --event push --status success --limit 1 --json headSha --jq '.[0].headSha // ""')" || baseline=""
+          if [[ -n "$EXPECTED_SHA" && "$EXPECTED_SHA" != "$GITHUB_SHA" ]]; then
+            echo "::error::main has changed. Recheck the publication before retrying."
+            exit 1
           fi
+          if [[ -n "$REQUESTED_BOOKS" && ! "$REQUESTED_BOOKS" =~ ^[a-z0-9\ -]+$ ]]; then
+            echo "::error::Invalid book IDs."
+            exit 1
+          fi
+          baseline=""
+          baseline="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow pages.yml --branch main \
+            --status success --limit 1 --json headSha --jq '.[0].headSha // ""')" || baseline=""
           scope="$(node scripts/publication-scope.mjs "$baseline")"
-          printf '%s\n' "$scope" >> "$GITHUB_OUTPUT"
-          printf '%s\n' "$scope"
+          printf '%s\n' "$scope" | sed '/^books=/d' >> "$GITHUB_OUTPUT"
+          detected="$(printf '%s\n' "$scope" | sed -n 's/^books=//p')"
+          printf 'books=%s %s\n' "$detected" "$REQUESTED_BOOKS" >> "$GITHUB_OUTPUT"
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
@@ -54,6 +70,17 @@ jobs:
         if: steps.scope.outputs.full_checks != 'false'
       - run: pnpm test:e2e
         if: steps.scope.outputs.full_checks != 'false'
+      - name: Record expected public file hashes
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          CHANGED_BOOKS: ${{ steps.scope.outputs.books }}
+        run: node scripts/publication-manifest.mjs dist publication-manifest.json "$CHANGED_BOOKS"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          name: publication-manifest
+          path: publication-manifest.json
+          overwrite: true
       - name: Upload web files
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
@@ -68,12 +95,17 @@ jobs:
     outputs:
       page_url: ${{ steps.deploy.outputs.page_url }}
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      - name: Check main before deploying
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')" = "$GITHUB_SHA"
       - name: Deploy to GitHub Pages
         id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
@@ -90,8 +122,10 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: '24.22.3'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: publication-manifest
       - name: Verify published content
         env:
           PAGE_URL: ${{ needs.deploy.outputs.page_url }}
-          CHANGED_BOOKS: ${{ needs.build.outputs.books }}
-        run: node scripts/verify-publication.mjs "$PAGE_URL" "$GITHUB_SHA" "$CHANGED_BOOKS"
+        run: node scripts/verify-publication.mjs "$PAGE_URL" "$GITHUB_SHA" --manifest publication-manifest.json

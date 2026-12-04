@@ -6,30 +6,53 @@ on:
       book:
         description: Book ID to publish, or all
         required: true
-        default: all
         type: string
+  create:
 
 permissions:
   contents: write
   actions: write
 
 concurrency:
-  group: shuyu-epub-${{ inputs.book }}
+  group: shuyu-epub-publication
   cancel-in-progress: false
 
 jobs:
   epub:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'create' && github.event.ref_type == 'branch' && startsWith(github.event.ref, 'epub-request/'))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      BOOK: ${{ inputs.book }}
+      REQUESTED_BOOK: ${{ inputs.book }}
+      REQUEST_REF: ${{ github.event.ref }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: main
+          ref: ${{ github.sha }}
           fetch-depth: 0
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - name: Select authorized work
+        shell: bash
+        run: |
+          book="$REQUESTED_BOOK"
+          if [[ "$GITHUB_EVENT_NAME" == "create" ]]; then
+            if [[ ! "$REQUEST_REF" =~ ^epub-request/([a-z0-9]+(-[a-z0-9]+)*)/([a-f0-9]{12})$ ]]; then
+              echo "::error::Expected epub-request/<book>/<12-digit main SHA>."
+              exit 1
+            fi
+            book="${BASH_REMATCH[1]}"
+            if [[ "${BASH_REMATCH[3]}" != "${GITHUB_SHA:0:12}" || "$book" == "all" ]]; then exit 1; fi
+          fi
+          if [[ ! "$book" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]]; then exit 1; fi
+          git fetch --no-tags origin refs/heads/main
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" FETCH_HEAD; then
+            echo "::error::Selected EPUB request does not identify a main commit."
+            exit 1
+          fi
+          printf 'BOOK=%s\n' "$book" >> "$GITHUB_ENV"
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.0.1
         with:
           node-version: '24.22.3'
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
@@ -53,38 +76,5 @@ jobs:
           for file in "${files[@]}"; do
             java -jar "$RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar" --failonwarnings "$file"
           done
-      - name: Publish persistent EPUB release assets
-        shell: bash
-        run: |
-          if ! gh release view epub-latest --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release create epub-latest --repo "$GITHUB_REPOSITORY" \
-              --target "$GITHUB_SHA" --title "书屿 EPUB" \
-              --notes "手动生成并通过 EPUBCheck 的滚动 EPUB 发布资产。"
-          fi
-          shopt -s nullglob
-          files=(.generated-epub/public/library/epub/*.epub)
-          gh release upload epub-latest "${files[@]}" --repo "$GITHUB_REPOSITORY" --clobber
-      - name: Record EPUB availability
-        id: state
-        shell: bash
-        run: |
-          node scripts/epub-state.mjs "$BOOK"
-          if git diff --quiet -- content/books; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/books/*/book.json
-          git commit -m "Record published EPUB availability"
-          git push origin HEAD:main
-          echo "changed=true" >> "$GITHUB_OUTPUT"
-      - name: Refresh the public catalog
-        if: steps.state.outputs.changed == 'true'
-        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
-      - name: Summary
-        shell: bash
-        run: |
-          printf '%s\n' '### EPUB published' "- Selection: $BOOK" \
-            "- Release: https://github.com/$GITHUB_REPOSITORY/releases/tag/epub-latest" \
-            >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish, download and register immutable EPUB editions
+        run: node --import tsx scripts/epub-publication.ts .generated-epub "$GITHUB_REPOSITORY"

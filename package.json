@@ -24,7 +24,8 @@
     "test:layout": "playwright test --config playwright.production.config.ts",
     "content:epub": "node --import tsx scripts/content.ts epub",
     "content:compile": "node --import tsx scripts/compile-authoring.ts",
-    "content:media": "node --use-env-proxy --import tsx scripts/media.ts"
+    "content:media": "node --use-env-proxy --import tsx scripts/media.ts",
+    "content:publish": "node --import tsx scripts/publish.ts"
   },
   "dependencies": {
     "idb": "^8.0.4",
