@@ -10,11 +10,11 @@
 
 **核心图片必须实际入库并通过引用与解码检查，才能确认完整交稿。** 作者稿中被采用的图片默认作为需要交付的图片；补充图片可在交接中单独列为后续追加，不用空文件或失效链接占位宣告完成。写完正文但缺核心图片时可保存稿件，交付状态仍有缺项。
 
-## 当前机器格式与能力
+## 馆藏格式
 
 资产在本书 `media/` 下，真实路径不能逃出该目录；支持 JPEG/JPG、PNG、WebP、AVIF。当前 Sharp 输入像素上限为 3600 万，不假定支持 TIFF、超大天文原片或仅更改扩展名的文件。
 
-`book.json.assets[]` 当前字段如下，严格 Schema 不接受目标设计中的额外字段：
+`book.json.assets[]` 字段由现有 Schema 校验：
 
 | 字段 | 当前要求 |
 | --- | --- |
@@ -26,24 +26,72 @@
 
 封面用 `cover` 引用资产，章节 `figures` 把资产绑定现有中文区块。正文禁止内部 Markdown 图片，避免图片重复展示。资料类型暂写在图注/署名中，当前没有机器 `kind` 字段。
 
-构建器已校验真实文件和路径、解码并生成适配网页的 WebP 及缩略图；最大展示尺寸为 1600×1800 内缩放，缩略图为 540×700 内缩放。当前没有 Commons 等资源 API、批量自动下载、来源自动补全、全库资产注册或全库去重工具。[IMAGE_CREDITS](IMAGE_CREDITS.md) 仅记录早期三本样书的生成图出处，不是全库规则。
+构建器生成 1600×1800 以内的网页 WebP 和 540×700 以内的缩略图，EPUB 使用现有的图像封装。[IMAGE_CREDITS](IMAGE_CREDITS.md) 记录早期三本样书的生成图来源。
 
-当前跨文章复用可在明确权限和相同来源说明下复制已有合规媒体到新书，保留出处；Git 对相同字节自然复用对象。不要用跨书越界路径或符号链接绕过安全校验，也不要声称已有全局资产引用。
+## 编辑端图片处理
 
-## 第四阶段目标接口
+`pnpm content:media` 接收编译器的 `report.json` 或独立请求文件。Commons 文件页会自动提取下载地址和来源资料。其他来源先取得符合使用权限的本地附件。保持作者稿的 Markdown 图片链接原样，交接工具通过同一个链接找到图片位。
 
-以下为概念契约，无对应新命令：
+```sh
+pnpm content:media prepare ../candidate/report.json --out ../draft/media-report.json --cache ../media-cache
+pnpm content:media register ../draft/media-report.json ../draft/approvals.json --review ../draft/review.json --out ../draft/review-with-media.json --cache ../media-cache
+pnpm content:compile ../draft/zh.md --review ../draft/review-with-media.json --out ../candidate-with-media
+```
 
-- `MediaRequest`：来源页 URL 或本地附件、预期用途/对象、替代文本、图注、资料类型、核心/补充属性；已有来源和许可证据可附上。
-- 处理：识别 Commons 等来源 → 获取原始元数据与下载候选 → 校验文件及预算 → 核查可复用资产 → 转换/缓存 → 生成资产登记及正文关联建议。
-- `MediaResult`：`ready`、`pending` 或 `rejected`，含实际本地文件、内容字节摘要、原始来源/版本、作者/许可证据、处理记录、引用关联及待人工判断项。只有文件、关联及必要审查都完成才为 ready。
+上例的候选、复核文件、批准和缓存置于私有工作目录，输出文件名应为新文件。修订已接收的馆藏时，重编仍使用同一原书与身份快照，完整步骤见[编辑端命令](AUTHORING.md#编辑端命令)。编译通过后按[出版规范](PUBLISHING.md)保存授权公开的书稿和媒体。
 
-第四阶段可从 [作者稿编译报告](AUTHORING.md#编辑端命令) 读取 `images` 请求，处理后按链接写入编辑复核文件，重编生成现有 `assets/figures`。图片字节摘要可用于重复检测和版本检查，不能拿来充当正文永久区块 ID。
+### 请求清单
 
-可复现的下载缓存与来源索引先放构建工具可访问的位置，保留现有每书输入兼容；全局资源目录/索引的确切 Schema 与搬迁在第四阶段决定，不在本阶段大规模迁移。
+直接使用编译报告时，所有已用图片均为核心图，相同链接的中日稿引用合为一项。需要引用本地附件、显式指定 Commons 来源或规划补充图时，使用以下独立格式：
 
-## 自动化的边界与验收方向
+```json
+{
+  "format": "shuyu-media-requests-v1",
+  "images": [
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg",
+      "kind": "documentary"
+    },
+    {
+      "href": "map-draft.png",
+      "attachment": "attachments/map.png",
+      "kind": "scientific",
+      "required": false
+    }
+  ]
+}
+```
 
-优先批量下载、作者与许可元数据提取、命名、格式检查、登记、关联、去重、跨文章复用和高清处理。来源下载需限制 HTTPS、重定向目标、私网地址、文件大小、内容类型与像素预算；不能仅信扩展名。超过上限的原图先在受控缓存处理，进入当前构建的文件仍需满足限制并保留原图出处。
+`href` 对应 Markdown 图片链接，也可先标识稍后追加的补充图。`attachment` 相对于请求文件目录，附件须在该目录内。本地附件可提供 `sourceUrl` 来源页。`commons` 可填写 Commons 文件页或 `File:文件名`，覆盖该项的下载来源而保留正文链接。支持 Commons `/wiki/File:`、`/wiki/Special:FilePath/` 和 `/w/index.php?title=` 文件页。固定历史版本用已经取得的实际附件和版本页。
 
-自动化只提议来源与许可结论，保留审查者决定和证据；不自动把检索到的任意图认定为可用。失败重试只做缺失下载/转换，不重复生成正文。详细阶段依赖与测试见 [ROADMAP](../ROADMAP.md)。
+`kind` 可在请求中预填，批准时填写最终类型。支持 `documentary` 纪实资料、`scientific` 科学示意、`reconstruction` 历史复原、`generated` AI 生成图。补充图延后时先留在请求清单里，批准入库后再加入正文。
+
+### 核对并登记
+
+`prepare` 的 `review` 状态表示可在缓存解码的图片已就绪。报告中的 Commons 证据包括来源页、页面修订号、上传时间、文件散列、上传者、作者、署名与许可线索。保留网页证据和当前下载副本的两个字节摘要。缩略图下载前后核对文件版本，下载原件则验证提供方 SHA-1。
+
+编辑对照文件版本、用途、原出处与许可后，将报告对应条目的 `href` 和 `approval` 原样带入批准文件。下面的占位值须替换为实际的摘要。
+
+```json
+{
+  "format": "shuyu-media-approvals-v1",
+  "images": [
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg",
+      "approval": "<报告中的摘要>",
+      "kind": "documentary",
+      "credit": "NASA Earth Observatory · 公版，来源及许可见 Commons 文件页。"
+    }
+  ]
+}
+```
+
+`credit` 写入已核对的署名、许可、来源及必须披露的处理说明。`register` 会验证批准绑定的图片、来源版本和稿件引用，再生成可交给编译器使用的复核文件。它保留现有书目复核字段，对已批准的同链接更新图片元数据。编译器将实际 WebP 写入本书 `media/`，生成 `assets/figures` 和引用。缓存与授权复核文件继续随私有稿包保留。单独将候选书稿复制到隔离馆藏运行 `pnpm content:check --content <馆藏目录>`。
+
+### 缓存、重试与高清
+
+- 默认请求 2400 像素，`--width` 支持 1600 至 4800。优先用尺寸适合的原图，过大的原图尝试 Commons 服务端栅格副本。用 Sharp 核实内容和解码格式，按长边缩放，加工为单帧 WebP。带透明通道或来自 PNG 的转换使用无损 WebP。
+- 单图读取上限 24 MiB，解码上限 3600 万像素，单批最多 32 个请求及 256 MiB 下载数据。下载只访问 Wikimedia 的 HTTPS API 与图片域名，每次跳转重新检查目标。超额或不支持的源材可先在受控图像工具中处理，按实际来源作为本地附件重新交接。
+- 转换缓存按原字节摘要和尺寸查找，图片以加工后字节摘要命名。不同稿件可用同一缓存，各自保留已批准的署名和来源。启用 `--refresh` 核对 Commons 最新版本。版本变化时记录上一快照，同字节可复用，新的证据与图像采用各自对应的批准。默认使用已核对字节的缓存快照。正式使用前按需要刷新来源。
+- 部分失败时，`prepare` 记录逐图状态并保存已成功项。用同一缓存和新的报告文件重试。必需图片缺失、未核对或批准过期时，登记仍待处理。可选图片可继续追加。编译器仍检查正文实际引用的每张图片。
+- 成功生成相应阶段产物退出为 0。核心图片仍有缺项退出为 2，用法或非法输入退出为 1；逐图详情在媒体报告中。媒体登记的 `ready` 表示复核文件已写出，完整交稿还需通过作者稿编译和馆藏检查。

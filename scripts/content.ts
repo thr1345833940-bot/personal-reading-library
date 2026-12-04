@@ -3,7 +3,7 @@ import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createRequire } from 'node:module'
 import { randomUUID } from 'node:crypto'
-import sharp from 'sharp'
+import { imageInput } from './image-input'
 import type { ZodType } from 'zod'
 import { contentHash, splitBlocks } from './blocks'
 import { ContentError, reportContentIssue } from './content-issue'
@@ -152,7 +152,6 @@ async function safeAsset(dir: string, file: string, location: ContentLocation) {
 }
 
 type SourceImage = BookSpec['assets'][number] & { path: string; location: ContentLocation }
-const imageInput = (file: string) => sharp(file, { limitInputPixels: 36_000_000 }).autoOrient()
 
 function invalidImage(image: SourceImage, error: unknown) {
   return new ContentError('invalid-image', image.location,

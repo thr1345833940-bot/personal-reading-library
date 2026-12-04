@@ -1,10 +1,10 @@
 # 下一项任务
 
-V3.0 六阶段任务以 [ROADMAP](ROADMAP.md) 为唯一权威，实际完成和检查证据见 [PROGRESS](PROGRESS.md)。第二阶段的系列文章管理已发布。第三阶段的 Markdown 编译器及修订身份维护已通过检查。
+V3.0 六阶段任务以 [ROADMAP](ROADMAP.md) 为唯一权威，实际完成和检查证据见 [PROGRESS](PROGRESS.md)。第二阶段的系列文章管理已发布。第三阶段的 Markdown 编译器及第四阶段的图片处理工具均已通过检查。
 
 ## 下次明确下令可执行
 
-“执行第四阶段”时，按路线图和[媒体规范](content/MEDIA.md)实现图片处理。复用[作者稿编译器](content/AUTHORING.md#编辑端命令)报告的图片请求及现有图片文件校验、资产和正文关联。
+“执行第五阶段”时，按路线图和[出版规范](content/PUBLISHING.md)开发稿件归集、批量发布、版本追踪及失败恢复。使用既有规范化书稿和分支流程，可接收[作者稿编译器](content/AUTHORING.md#编辑端命令)与[媒体处理](content/MEDIA.md#编辑端图片处理)产物。
 
 ## 与路线图并行保留的未验收项
 

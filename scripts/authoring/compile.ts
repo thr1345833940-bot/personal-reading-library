@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto'
 import { lstat, mkdir, mkdtemp, readFile, readdir, realpath, rename, rm, writeFile } from 'node:fs/promises'
 import { basename, dirname, extname, isAbsolute, join, relative, resolve, sep } from 'node:path'
-import sharp from 'sharp'
+import { imageInput } from '../image-input'
 import { z } from 'zod'
 import { splitBlocks } from '../blocks'
 import { ContentError } from '../content-issue'
@@ -272,7 +272,7 @@ export async function compileAuthoring(options: CompileOptions) {
       }
       const bytes = await readFile(local)
       try {
-        const data = sharp(bytes, { limitInputPixels: 36_000_000 })
+        const data = imageInput(bytes)
         await data.stats()
         const format = (await data.metadata()).format
         const expected = /^\.jpe?g$/.test(extension) ? 'jpeg' : extension === '.avif' ? 'heif' : extension.slice(1)
