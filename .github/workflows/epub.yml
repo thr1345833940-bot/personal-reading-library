@@ -35,7 +35,7 @@ jobs:
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       - run: pnpm install --frozen-lockfile
       - name: Build selected EPUB editions
-        run: pnpm content:epub -- "$BOOK"
+        run: pnpm content:epub "$BOOK"
       - name: Validate EPUB packages
         shell: bash
         run: |
@@ -85,6 +85,6 @@ jobs:
       - name: Summary
         shell: bash
         run: |
-          echo "### EPUB published" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Selection: `$BOOK`" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Release: https://github.com/$GITHUB_REPOSITORY/releases/tag/epub-latest" >> "$GITHUB_STEP_SUMMARY"
+          printf '%s\n' '### EPUB published' "- Selection: $BOOK" \
+            "- Release: https://github.com/$GITHUB_REPOSITORY/releases/tag/epub-latest" \
+            >> "$GITHUB_STEP_SUMMARY"
