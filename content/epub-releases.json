@@ -1,0 +1,18 @@
+{
+  "subsea-networks": {
+    "source": "eb6aa12c4bc75ae1a683a54f40ef6e20bb953d471ddcd8f2782b008dfd58cbf7",
+    "sourceCommit": "588ad6759f45998e75ad447dc86e2453ae18933c",
+    "editions": {
+      "zh": {
+        "name": "subsea-networks-zh-eb6aa12c4bc75ae1-19352509f398e9a7.epub",
+        "bytes": 189729,
+        "sha256": "19352509f398e9a75eff6e930f2175b7d8d37df58ef405aa61077adc0217f4b7"
+      },
+      "ja": {
+        "name": "subsea-networks-ja-eb6aa12c4bc75ae1-6adaece3a5c4a224.epub",
+        "bytes": 195692,
+        "sha256": "6adaece3a5c4a22472da3746421601a0387c24c8b4c7da404c639508fdc94e18"
+      }
+    }
+  }
+}
