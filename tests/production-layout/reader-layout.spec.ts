@@ -28,6 +28,9 @@ test('真实书库的主题标签和筛选控件不产生横向溢出', async ({
   await expect(page.locator('.book-card')).toHaveCount(2)
   await expect(page.getByRole('link', { name: '查看系列目录' })).toHaveCount(0)
   await checkWidth(page, '旧系列筛选')
+  await page.getByRole('combobox', { name: '系列', exact: true }).selectOption('战败之后：日本社会的瓦解、重建与稳定·专题')
+  await expect(page.locator('.book-card')).toHaveCount(1)
+  await checkWidth(page, '长系列名筛选')
 })
 
 test('地球深时的长系列目录可跳到真实首篇和末篇', async ({ page }) => {
@@ -52,7 +55,11 @@ for (const book of books) {
       if (chapter.id === book.chapters[0]!.id) {
         await page.goto(`./#/book/${book.id}`)
         await expect(page.getByRole('heading', { level: 1 })).toContainText(book.title.zh)
-        await expect(page.getByRole('list', { name: '书籍标签' })).toBeVisible()
+        await expect(page.locator('.book-intro .category')).toHaveText(book.tags.filter((tag) => !tag.parent).map((tag) => tag.label))
+        const tags = page.getByRole('list', { name: '书籍标签' })
+        const topics = book.tags.filter((tag) => tag.parent).map((tag) => tag.label)
+        if (topics.length) await expect(tags.getByRole('listitem')).toHaveText(topics)
+        else await expect(tags).toHaveCount(0)
         await checkWidth(page, book.id + ' 目录')
       }
       await page.goto(`./#/read/${book.id}/${chapter.id}`)

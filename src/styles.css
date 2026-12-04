@@ -192,6 +192,8 @@ select { cursor: pointer; }
 .filter-panel { display: flex; gap: 15px; flex-wrap: wrap; margin: 0 0 18px; padding: 12px 15px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
 .filter-panel label, .book-state label { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 0.875rem; }
 .filter-panel select, .book-state select { font-size: 0.9rem; max-width: 100%; }
+.filter-panel label { display: grid; grid-template-columns: auto minmax(0, 1fr); min-width: 0; max-width: 100%; }
+.filter-panel select { min-width: 0; width: 100%; }
 .book-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px; align-items: start; }
 .book-card { min-width: 0; overflow: hidden; border-radius: 11px; border: 1px solid var(--line); background: var(--surface); }
 .book-card-cover { position: relative; aspect-ratio: 1.95; overflow: hidden; background: var(--soft); }

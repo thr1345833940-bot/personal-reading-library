@@ -256,6 +256,7 @@ export function BookOverview({ book }: { book: Book }) {
   const personal = usePersonal()
   const progress = bookProgress(personal, book)
   const position = seriesIndex.byBook.get(book.id)
+  const topics = book.tags.filter((tag) => tag.parent)
   const start = progress.latest && book.chapters.some((chapter) => chapter.id === progress.latest?.chapterId)
     ? progress.latest.chapterId : book.chapters[0]!.id
   return <main id="main" className="book-page container">
@@ -268,7 +269,7 @@ export function BookOverview({ book }: { book: Book }) {
         <h1>{position ? numberedTitle(position.current.number, book.title.zh) : book.title.zh}</h1>
         {book.title.ja && <p className="featured-ja" lang="ja">{book.title.ja}</p>}
         <p>{book.description.zh}</p>
-        <ul className="tag-list" aria-label="书籍标签">{book.tags.filter((tag) => tag.parent).map((tag) => <li key={tag.id}>{tag.label}</li>)}</ul>
+        {topics.length > 0 && <ul className="tag-list" role="list" aria-label="书籍标签">{topics.map((tag) => <li key={tag.id}>{tag.label}</li>)}</ul>}
         <div className="featured-actions">
           <a className="button primary" href={readerLink(book.id, start)}><BookOpen size={18} />{progress.latest ? '继续阅读' : '开始阅读'}</a>
           <button type="button" className="button outline" aria-pressed={progress.favorite}
