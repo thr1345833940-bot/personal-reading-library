@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test'
 test('series filter opens the directory and neighbours skip a planned episode', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('button', { name: '筛选' }).click()
-  await page.getByLabel('系列', { exact: true }).selectOption('invisible-infrastructure')
+  await page.getByRole('combobox', { name: '系列', exact: true }).selectOption('invisible-infrastructure')
   await expect(page.locator('.book-card')).toHaveCount(2)
   await page.getByRole('link', { name: '查看系列目录' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('看不见的基础设施')

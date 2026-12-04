@@ -220,11 +220,13 @@ export function Library({ route }: { route: LibraryRoute }) {
         <p className="tag-filter-result" role="status">{selectedTags.length > 0 && <>已选 {selectedTags.length} 个标签 · </>}{filtered.length} 本书</p>
       </div>}
       {more && <div className="filter-panel">
-        <label>系列 <select value={selectedSeries} onChange={(event) => setSeries(event.target.value)}>
-          <option value="">全部系列与独立专题</option>{series.map((value) => <option key={value} value={value}>
-            {seriesIndex.byId.get(value)?.title.zh ?? value}
-          </option>)}
-        </select></label>
+        <label><span id="library-series-label">系列</span>
+          <select aria-labelledby="library-series-label" value={selectedSeries} onChange={(event) => setSeries(event.target.value)}>
+            <option value="">全部系列与独立专题</option>{series.map((value) => <option key={value} value={value}>
+              {seriesIndex.byId.get(value)?.title.zh ?? value}
+            </option>)}
+          </select>
+        </label>
         {selectedDirectory && <a href={seriesLink(selectedDirectory.id)}>查看系列目录</a>}
         <label>状态 <select value={status} onChange={(event) => setStatus(event.target.value)}>
           <option value="">全部状态</option>{(['unread', 'later', 'reading', 'finished'] as const).map((value) =>

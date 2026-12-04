@@ -24,7 +24,7 @@ test('真实书库的主题标签和筛选控件不产生横向溢出', async ({
   await expect(page.getByRole('combobox', { name: '二级标签' })).toHaveCount(0)
   await checkWidth(page, '书库')
   await page.getByRole('button', { name: '筛选' }).click()
-  await page.getByLabel('系列', { exact: true }).selectOption('在路上的人')
+  await page.getByRole('combobox', { name: '系列', exact: true }).selectOption('在路上的人')
   await expect(page.locator('.book-card')).toHaveCount(2)
   await expect(page.getByRole('link', { name: '查看系列目录' })).toHaveCount(0)
   await checkWidth(page, '旧系列筛选')
