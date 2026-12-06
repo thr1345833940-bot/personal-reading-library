@@ -1,13 +1,14 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { seriesSpec } from '../scripts/spec'
+import type { SeriesSpec } from '../scripts/spec'
 import { validateSeries } from '../scripts/series'
-import type { Book, SeriesEntry } from '../src/lib/content-types'
+import type { Book } from '../src/lib/content-types'
 import { createSeriesIndex } from '../src/lib/series'
 import { readRoute, seriesLink } from '../src/lib/routes'
 
 const titles = { zh: '系列' }
-const definition = (id: string, entries: SeriesEntry[], aliases?: string[]) => ({
+const definition = (id: string, entries: SeriesSpec['entries'], aliases?: string[]) => ({
   file: 'content/series/' + id + '.json', input: { id, title: titles, description: titles, entries, aliases },
 })
 const sourceBook = (id: string, series?: string) => ({
@@ -53,7 +54,7 @@ test('series validation reports the location of duplicate IDs, aliases, bindings
 
 test('series navigation skips planned entries and recalculates numbering on insert, promotion and reorder', () => {
   const books = new Map(['first', 'second', 'third'].map((id) => [id, publishedBook(id)]))
-  const index = (entries: SeriesEntry[]) => createSeriesIndex([definition('example', entries).input], books)
+  const index = (entries: SeriesSpec['entries']) => createSeriesIndex([definition('example', entries).input], books)
   const initial = index([bound('first'), planned, bound('third')])
   const first = initial.byBook.get('first')!
   const third = initial.byBook.get('third')!
