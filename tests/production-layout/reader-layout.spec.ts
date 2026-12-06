@@ -33,7 +33,7 @@ test('真实书库的主题标签和筛选控件不产生横向溢出', async ({
   await checkWidth(page, '长系列名筛选')
 })
 
-test('地球深时的长系列目录可跳到真实首篇和末篇', async ({ page }) => {
+test('地球深时的长系列目录可跳到第零篇、第一篇和末篇', async ({ page }) => {
   await page.goto('./#/series/earth-deep-time')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('地球深时：从碎片证据到行星史')
   await expect(page.getByText('已上架 16 / 16 篇')).toBeVisible()
@@ -41,11 +41,20 @@ test('地球深时的长系列目录可跳到真实首篇和末篇', async ({ pa
   await expect(entries).toHaveCount(16)
   await expect(entries.first()).toHaveAttribute('href', '#/read/geologic-time-readable/main')
   await expect(entries.last()).toHaveAttribute('href', '#/read/calymmian-stratified-oceans/main')
+  await expect(entries.first()).toContainText('第 0 篇')
+  await expect(entries.nth(1)).toHaveAttribute('href', '#/read/earth-became-a-planet/main')
+  await expect(entries.nth(1)).toContainText('第 1 篇')
   await checkWidth(page, '地球深时系列目录')
+  await entries.first().click()
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('第 0 篇：')
+  await page.getByRole('navigation', { name: '系列篇目导航' }).getByRole('link', { name: /下一篇.*第 1 篇/ }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('第 1 篇：地球如何成为一颗行星')
+  await expect(page.getByRole('navigation', { name: '系列篇目导航' }).getByRole('link', { name: /上一篇.*第 0 篇/ })).toHaveAttribute('href', '#/read/geologic-time-readable/main')
+  await page.goto('./#/series/earth-deep-time')
   await entries.last().click()
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('第 16 篇：卡利姆纪')
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('第 15 篇：卡利姆纪')
   const neighbours = page.getByRole('navigation', { name: '系列篇目导航' })
-  await expect(neighbours.getByRole('link', { name: /上一篇.*第 15 篇/ })).toHaveAttribute('href', '#/read/statherian-nuna-assembly/main')
+  await expect(neighbours.getByRole('link', { name: /上一篇.*第 14 篇/ })).toHaveAttribute('href', '#/read/statherian-nuna-assembly/main')
   await expect(neighbours.getByRole('link', { name: /下一篇/ })).toHaveCount(0)
 })
 
