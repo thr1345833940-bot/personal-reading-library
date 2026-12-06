@@ -1,16 +1,16 @@
 {
   "id": "earth-became-a-planet",
   "title": {
-    "zh": "地球如何成为一颗行星：从太阳星云到月球形成"
+    "zh": "地球如何成为一颗行星：从陨石、地核到月球的诞生"
   },
   "description": {
-    "zh": "从最古老的陨石固体、原行星盘中的尘埃聚集、地球增生与核心形成，到月球起源的巨撞模型，重建地球从星云物质变成行星的过程，并说明哪些结论可靠、哪些仍取决于模型。"
+    "zh": "从阿连德陨石中的太阳系最早固体、帕特森的地球年龄测定，到地核分异、铪—钨钟、阿波罗月岩与月球巨撞模型，沿着实物和研究史重建地球的行星形成过程。"
   },
   "tags": [
     "natural-science",
     "geology"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -109,6 +109,177 @@
       "title": "Apollo 16 Lunar Samples",
       "publisher": "Lunar and Planetary Institute",
       "url": "https://www.lpi.usra.edu/lunar/missions/apollo/apollo_16/samples/"
+    },
+    {
+      "id": "rewrite-perry",
+      "title": "John Perry's neglected critique of Kelvin's age for the Earth: A missed opportunity in geodynamics",
+      "publisher": "GSA Today",
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A7854d3c6-676f-445a-918d-0a28ecb9b6a0",
+      "year": 2007
+    },
+    {
+      "id": "rewrite-patterson",
+      "title": "Age of meteorites and the Earth",
+      "publisher": "Geochimica et Cosmochimica Acta",
+      "url": "https://doi.org/10.1016/0016-7037(56",
+      "year": 1956
+    },
+    {
+      "id": "rewrite-pattersonbio",
+      "title": "Clair C. Patterson",
+      "publisher": "California Institute of Technology",
+      "url": "https://www.gps.caltech.edu/people/clair-c-patterson"
+    },
+    {
+      "id": "rewrite-accretion",
+      "title": "The accretion of planet Earth",
+      "publisher": "Nature Reviews Earth & Environment",
+      "url": "https://doi.org/10.1038/s43017-022-00370-0",
+      "year": 2023
+    },
+    {
+      "id": "rewrite-dichotomy",
+      "title": "The non-carbonaceous–carbonaceous meteorite dichotomy",
+      "publisher": "Space Science Reviews",
+      "url": "https://link.springer.com/article/10.1007/s11214-020-00675-w",
+      "year": 2020
+    },
+    {
+      "id": "dichotomy-kruijer",
+      "title": "The great isotopic dichotomy of the early Solar System",
+      "publisher": "Nature Astronomy",
+      "url": "https://www.nature.com/articles/s41550-019-0959-9",
+      "year": 2020
+    },
+    {
+      "id": "rewrite-seismic",
+      "title": "History of the detection of the core",
+      "publisher": "NASA Goddard Space Flight Center",
+      "url": "https://core2.gsfc.nasa.gov/MIRROR_www_astro_oma_be/history.html"
+    },
+    {
+      "id": "seismic-lehmann",
+      "title": "September 1936: Seismologist Inge Lehmann Concludes That Earth Has an Inner Core",
+      "publisher": "American Physical Society",
+      "url": "https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core",
+      "year": 2023
+    },
+    {
+      "id": "rewrite-late",
+      "title": "The shaping of terrestrial planets by late accretions",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-025-08970-8",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-yin",
+      "title": "A short timescale for terrestrial planet formation from Hf–W chronometry of meteorites",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/nature00995",
+      "year": 2002
+    },
+    {
+      "id": "rewrite-multistage",
+      "title": "Tungsten isotope evolution during Earth's formation and new constraints on the viability of accretion simulations",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012821X24005715",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-wood",
+      "title": "Apollo",
+      "publisher": "John A. Wood",
+      "url": "https://www.johnwoodscience.com/apollo"
+    },
+    {
+      "id": "rewrite-woodreview",
+      "title": "50 years on: legacies of the Apollo programme",
+      "publisher": "Astronomy & Geophysics",
+      "url": "https://academic.oup.com/astrogeo/article/60/4/4.22/5535505",
+      "year": 2019
+    },
+    {
+      "id": "wood-1970",
+      "title": "Petrology of the lunar soil and geophysical implications",
+      "publisher": "Journal of Geophysical Research",
+      "url": "https://doi.org/10.1029/JB075i032p06497",
+      "year": 1970
+    },
+    {
+      "id": "rewrite-oxygen",
+      "title": "Oxygen isotope identity of the Earth and Moon with implications for the formation of the Moon and source of volatiles",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/PNAS.2321070121",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-moonreview",
+      "title": "The evolving chronology of Moon formation",
+      "publisher": "Annual Review of Earth and Planetary Sciences",
+      "url": "https://doi.org/10.1146/annurev-earth-031621-060538",
+      "year": 2023
+    },
+    {
+      "id": "rewrite-zircon",
+      "title": "4.46 Ga zircons anchor chronology of lunar magma ocean",
+      "publisher": "Geochemical Perspectives Letters",
+      "url": "https://doi.org/10.7185/geochemlet.2334",
+      "year": 2023
+    },
+    {
+      "id": "zircon-nsf",
+      "title": "美国国家科学基金会的研究介绍",
+      "publisher": "U.S. National Science Foundation",
+      "url": "https://www.nsf.gov/news/moon-40m-years-older-previously-thought",
+      "year": 2023
+    },
+    {
+      "id": "rewrite-remelt",
+      "title": "Tidally driven remelting around 4.35 billion years ago indicates the Moon is old",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/s41586-024-08231-0",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-laser",
+      "title": "Secular acceleration of the Moon",
+      "publisher": "NASA Goddard Space Flight Center",
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/secular.html"
+    },
+    {
+      "id": "rewrite-water",
+      "title": "Earth's water may have been inherited from material similar to enstatite chondrite meteorites",
+      "publisher": "Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32855337/",
+      "year": 2020
+    },
+    {
+      "id": "rewrite-hartmann",
+      "title": "Satellite-sized planetesimals and lunar origin",
+      "publisher": "Icarus",
+      "url": "https://ntrs.nasa.gov/citations/19750049744",
+      "year": 1975
+    },
+    {
+      "id": "rewrite-greenwood",
+      "title": "Oxygen isotopic evidence for accretion of Earth’s water before a high-energy Moon-forming giant impact",
+      "publisher": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.aao5928",
+      "year": 2018
+    },
+    {
+      "id": "rewrite-synestia",
+      "title": "The origin of the Moon within a terrestrial synestia",
+      "publisher": "Journal of Geophysical Research: Planets",
+      "url": "https://doi.org/10.1002/2017JE005333",
+      "year": 2018
+    },
+    {
+      "id": "rewrite-kreep",
+      "title": "Completion of lunar magma ocean solidification at 4.43 Ga",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2413802121",
+      "year": 2025
     }
   ],
   "chapters": [
@@ -117,7 +288,7 @@
       "title": {
         "zh": "地球如何成为一颗行星"
       },
-      "description": "从太阳星云中的固体颗粒到地月系统，追踪行星增生、内部金属分异和月球起源模型。",
+      "description": "从阿连德陨石中的太阳系最早固体、帕特森的地球年龄测定，到地核分异、铪—钨钟、阿波罗月岩与月球巨撞模型，沿着实物和研究史重建地球的行星形成过程。",
       "sources": [
         "cai-age",
         "hl-tau",
@@ -132,7 +303,32 @@
         "moon-impact",
         "moon-impact-review",
         "moon-oxygen",
-        "lunar-sample"
+        "lunar-sample",
+        "rewrite-perry",
+        "rewrite-patterson",
+        "rewrite-pattersonbio",
+        "rewrite-accretion",
+        "rewrite-dichotomy",
+        "dichotomy-kruijer",
+        "rewrite-seismic",
+        "seismic-lehmann",
+        "rewrite-late",
+        "rewrite-yin",
+        "rewrite-multistage",
+        "rewrite-wood",
+        "rewrite-woodreview",
+        "wood-1970",
+        "rewrite-oxygen",
+        "rewrite-moonreview",
+        "rewrite-zircon",
+        "zircon-nsf",
+        "rewrite-remelt",
+        "rewrite-laser",
+        "rewrite-water",
+        "rewrite-hartmann",
+        "rewrite-greenwood",
+        "rewrite-synestia",
+        "rewrite-kreep"
       ],
       "figures": [
         {
@@ -180,7 +376,7 @@
         "zh": "阿波罗十六号采集的月球斜长岩样品 60025 在实验室中的近照。"
       },
       "caption": {
-        "zh": "月球样品 60025 是一块富含斜长石的斜长岩，结晶年龄约为 43.6 亿年。其矿物组成与月球岩浆海冷却时斜长石浮升形成早期高地地壳的解释相符；样品年龄不是月球形成的直接日期。"
+        "zh": "阿波罗16号带回的月球样品60025，属于富斜长石的铁质斜长岩。这是后来采自月球高地的样品，并非伍德研究的阿波罗11号碎屑本身。"
       },
       "credit": "NASA/JSC，Lunar and Planetary Institute Apollo 16 Lunar Samples，CC BY 4.0。来源：https://www.lpi.usra.edu/lunar/missions/apollo/apollo_16/samples/；许可：https://www.lpi.usra.edu/lunar/missions/apollo/apollo_16/samples/"
     }

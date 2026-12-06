@@ -11,12 +11,12 @@
   ],
   "entries": [
     {
-      "id": "geologic-time-readable",
-      "book": "geologic-time-readable"
-    },
-    {
       "id": "earth-became-a-planet",
       "book": "earth-became-a-planet"
+    },
+    {
+      "id": "geologic-time-readable",
+      "book": "geologic-time-readable"
     },
     {
       "id": "hadean-zircon-water",
