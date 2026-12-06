@@ -53,8 +53,8 @@ export const seriesSpec = z.strictObject({
   description: localized,
   aliases: z.array(text).optional(),
   entries: z.array(z.union([
-    z.strictObject({ id, book: id }),
-    z.strictObject({ id, planned: z.strictObject({ title: localized, description: localized.optional() }) }),
+    z.strictObject({ id, book: id, intro: z.literal(true).optional() }),
+    z.strictObject({ id, intro: z.literal(true).optional(), planned: z.strictObject({ title: localized, description: localized.optional() }) }),
   ])),
 })
 

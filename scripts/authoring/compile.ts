@@ -565,16 +565,24 @@ async function planSeries(
     issue('series-reassignment', '变更所属系列涉及两份清单，请先人工整理。')
     return {}
   }
-  const index = requested.order - 1
-  const current = series.entries.findIndex((entry) => 'book' in entry && entry.book === book)
   const entries = [...series.entries]
-  if (current === index) return { bookSeries: previous?.series ?? series.id }
+  const hasIntro = entries[0]?.intro === true
+  const wantsIntro = requested.order === 0
+  const index = wantsIntro ? 0 : requested.order - (hasIntro ? 0 : 1)
+  const current = entries.findIndex((entry) => 'book' in entry && entry.book === book)
+  if (hasIntro && ((current === 0 && !wantsIntro) ||
+    (wantsIntro && current !== 0 && !(current === -1 && placement === 'bind' && 'planned' in entries[0]!)))) {
+    issue('series-intro-review', '系列已有第 0 篇导读；替换或取消导读需先人工整理清单。')
+    return {}
+  }
+  if (current === index && (!wantsIntro || hasIntro)) return { bookSeries: previous?.series ?? series.id }
   if (current !== -1 && placement === 'move' && index < entries.length) {
-    entries.splice(index, 0, entries.splice(current, 1)[0]!)
-  } else if (current === -1 && placement === 'bind' && entries[index] && 'planned' in entries[index]!) {
-    entries[index] = { id: entries[index]!.id, book }
+    const selected = entries.splice(current, 1)[0]!
+    entries.splice(index, 0, wantsIntro ? { ...selected, intro: true } : selected)
+  } else if (current === -1 && placement === 'bind' && entries[index] && 'planned' in entries[index]! && (hasIntro || !wantsIntro)) {
+    entries[index] = { id: entries[index]!.id, book, ...(wantsIntro ? { intro: true as const } : {}) }
   } else if (current === -1 && placement === 'insert' && index <= entries.length) {
-    entries.splice(index, 0, { id: allocateId('p'), book })
+    entries.splice(index, 0, { id: allocateId('p'), book, ...(wantsIntro ? { intro: true as const } : {}) })
   } else {
     issue('series-placement-review', '请确认该篇是插入、绑定计划位或移动原条目（seriesPlacement）。')
     return {}

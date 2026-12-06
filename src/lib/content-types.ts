@@ -63,8 +63,8 @@ export interface Book {
 }
 
 export type SeriesEntry =
-  | { id: string; book: string }
-  | { id: string; planned: { title: LocalizedText; description?: LocalizedText } }
+  | { id: string; book: string; intro?: true }
+  | { id: string; intro?: true; planned: { title: LocalizedText; description?: LocalizedText } }
 
 export interface Series {
   id: string

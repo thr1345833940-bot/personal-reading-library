@@ -11,7 +11,7 @@ const frontMatter = z.strictObject({
   language: z.enum(['zh', 'ja']).default('zh'),
   structure: z.enum(['article', 'chapters']).default('article'),
   summary: nonempty.optional(),
-  series: z.strictObject({ title: nonempty, order: z.number().int().positive() }).optional(),
+  series: z.strictObject({ title: nonempty, order: z.number().int().nonnegative() }).optional(),
   translation_of: nonempty.optional(),
 })
 

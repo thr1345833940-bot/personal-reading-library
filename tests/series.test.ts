@@ -89,3 +89,20 @@ test('series route round trips without changing reader chapter and block links',
   assert.equal(old.name, 'reader')
   if (old.name === 'reader') assert.equal(old.block, 'opening')
 })
+
+test('explicit introduction is episode zero and preserves numbered body and navigation', () => {
+  const books = new Map(['intro', 'first', 'third'].map((id) => [id, publishedBook(id)]))
+  const guide = { ...bound('intro'), intro: true as const }
+  const series = definition('example', [guide, bound('first'), planned, bound('third')])
+  assert.equal(seriesSpec.safeParse(series.input).success, true)
+  validateSeries([series], ['intro', 'first', 'third'].map((id) => sourceBook(id, 'example')))
+  const index = createSeriesIndex([series.input], books)
+  assert.deepEqual(index.byId.get('example')?.entries.map(({ number }) => number), [0, 1, 2, 3])
+  assert.equal(index.byBook.get('first')?.previous?.number, 0)
+  assert.equal(index.byBook.get('intro')?.next?.number, 1)
+  assert.equal(index.byBook.get('first')?.next?.number, 3)
+  const plannedIntro = { ...planned, intro: true as const }
+  assert.equal(createSeriesIndex([definition('example', [plannedIntro, bound('first')]).input], books).byBook.get('first')?.current.number, 1)
+  assert.throws(() => validateSeries([definition('example', [bound('first'), guide])], ['intro', 'first'].map((id) => sourceBook(id, 'example'))), { code: 'series-intro-position' })
+  assert.throws(() => validateSeries([definition('example', [guide, { ...bound('first'), intro: true }])], ['intro', 'first'].map((id) => sourceBook(id, 'example'))), { code: 'series-intro-position' })
+})

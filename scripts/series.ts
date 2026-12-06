@@ -39,6 +39,10 @@ export function validateSeries(series: SeriesInput[], books: BookInput[]) {
           '篇目 ID ' + entry.id + ' 在同一系列中重复。')
       }
       entryIds.add(entry.id)
+      if (entry.intro && index !== 0) {
+        throw new ContentError('series-intro-position', { file, field: field + '.intro' },
+          '系列只能有一个导读，必须位于清单首项（第 0 篇）。')
+      }
       if (!('book' in entry)) continue
       if (!booksById.has(entry.book)) {
         throw new ContentError('unknown-series-book', { file, field: field + '.book' },

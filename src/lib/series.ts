@@ -32,7 +32,7 @@ export function createSeriesIndex(definitions: Series[], books: ReadonlyMap<stri
     const entries: SeriesDirectory['entries'] = []
     const readable: ReadableEntry[] = []
     for (const [index, entry] of definition.entries.entries()) {
-      const number = index + 1
+      const number = index + (definition.entries[0]?.intro ? 0 : 1)
       if ('planned' in entry) {
         entries.push({ ...entry, number })
         continue

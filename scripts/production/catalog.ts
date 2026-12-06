@@ -24,7 +24,7 @@ export function selectSeries(items: SeriesSpec[], name: string) {
 }
 
 export const slotsFor = (series: SeriesSpec): Slot[] => series.entries.map((item, index) =>
-  ({ series: series.id, entry: item.id, order: index + 1, item }))
+  ({ series: series.id, entry: item.id, order: index + (series.entries[0]?.intro ? 0 : 1), item }))
 
 export function targetsFor(book?: BookInput, slot?: Slot): Target[] {
   const targets: Target[] = []
