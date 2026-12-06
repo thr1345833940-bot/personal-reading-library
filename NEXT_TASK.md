@@ -4,7 +4,7 @@ V3.0 六阶段任务以 [ROADMAP](ROADMAP.md) 为唯一权威，实际完成和�
 
 ## 下次明确下令可执行
 
-“执行第六阶段”时，按路线图开发长期生产管理。复用[出版状态](content/PUBLISHING.md#批量稿件命令)、[图片报告](content/MEDIA.md#编辑端图片处理)与[编辑交接](content/EDITORIAL.md)，从实际文件、Git 及产物提取系列计划、研究资料和续作状态。
+“执行第六阶段”时，按路线图开发长期生产管理。复用[出版状态](content/PUBLISHING.md#批量稿件命令)、[图片报告](content/MEDIA.md#编辑端图片处理)与[编辑交接](content/EDITORIAL.md)，从实际文件、Git 及产物提取系列计划、研究资料和续作状态。按[整篇重写的跨会话接续](content/EDITORIAL.md#整篇重写的跨会话接续)验收来源恢复、独立起稿和后续身份核对。
 
 ## 与路线图并行保留的未验收项
 
