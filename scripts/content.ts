@@ -1,3 +1,4 @@
+import { tmpdir } from 'node:os'
 import { mkdir, mkdtemp, readFile, readdir, realpath, rename, rm, stat, writeFile } from 'node:fs/promises'
 import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -19,7 +20,7 @@ import { bookSpec, japaneseSpec, seriesSpec, tagSpec, translationSpec } from './
 import type { BookSpec } from './spec'
 import { validateSeries } from './series'
 import { createTagIndex } from './tags'
-import type { Block, Book, Catalog, Chapter, Media, SearchPassage } from '../src/lib/content-types'
+import type { Block, Book, Catalog, Chapter, Media, SearchPassage, Tag } from '../src/lib/content-types'
 import { cleanText } from '../src/lib/text'
 import { chapterSearchPassages } from '../src/lib/search'
 
@@ -38,7 +39,7 @@ async function readSource(file: string, allowMissing = false) {
   }
 }
 
-async function readJson<T>(file: string, schema: ZodType<T>, fallback?: unknown): Promise<T> {
+export async function readJson<T>(file: string, schema: ZodType<T>, fallback?: unknown): Promise<T> {
   const source = fallback === undefined ? await readSource(file) : await readSource(file, true)
   let input: unknown = fallback
   if (source !== undefined) {
@@ -76,7 +77,7 @@ function lookup<K, T>(map: Map<K, T>, key: K, location: ContentLocation): T {
   return result
 }
 
-async function bookInputs(booksDir: string) {
+export async function bookInputs(booksDir: string) {
   const entries = (await readdir(booksDir, { withFileTypes: true }))
     .filter((entry) => entry.isDirectory() && !entry.name.startsWith('.'))
     .sort((a, b) => a.name.localeCompare(b.name))
@@ -98,7 +99,8 @@ async function bookInputs(booksDir: string) {
   return books
 }
 
-async function readChapter(dir: string, file: string, entry: BookSpec['chapters'][number]) {
+export async function readChapter(dir: string, file: string, entry: BookSpec['chapters'][number],
+  recordIssue: (error: ContentError) => void = (error) => { throw error }) {
   const files = join(dir, 'chapters', entry.id)
   const zhFile = join(files, 'zh.md')
   const jaFile = join(files, 'ja.md')
@@ -111,20 +113,20 @@ async function readChapter(dir: string, file: string, entry: BookSpec['chapters'
   const jaIds = new Set(ja?.blocks.map((block) => block.id))
   for (const block of ja?.blocks ?? []) {
     if (!zhIds.has(block.id)) {
-      throw new ContentError('unmatched-translation-block', { file: jaFile, block: block.id, line: block.line },
-        '请使用对应中文区块的 ID，或先补齐该区块的中文母版。')
+      recordIssue(new ContentError('unmatched-translation-block', { file: jaFile, block: block.id, line: block.line },
+        '请使用对应中文区块的 ID，或先补齐该区块的中文母版。'))
     }
   }
   for (const id of new Set([...Object.keys(meta.source), ...Object.keys(meta.context)])) {
     if (!jaIds.has(id)) {
-      throw new ContentError('orphan-translation-metadata', { file: metaFile, block: id },
-        '请补齐该日文区块，或移除它的旧译文元数据。')
+      recordIssue(new ContentError('orphan-translation-metadata', { file: metaFile, block: id },
+        '请补齐该日文区块，或移除它的旧译文元数据。'))
     }
   }
   for (const id of [...entry.figures.map((figure) => figure.block), ...entry.links.map((link) => link.from)]) {
     if (!zhIds.has(id)) {
-      throw new ContentError('unknown-chapter-block', { file, block: id, field: 'chapters.' + entry.id },
-        '请将图片或延伸链接绑定到本章存在的中文区块。')
+      recordIssue(new ContentError('unknown-chapter-block', { file, block: id, field: 'chapters.' + entry.id },
+        '请将图片或延伸链接绑定到本章存在的中文区块。'))
     }
   }
   return { zh, ja, meta, metaFile, zhFile, jaFile, zhIds, jaIds }
@@ -203,7 +205,7 @@ async function loadInputs(content = join(root, 'content')) {
   })))
 }
 
-async function seriesInputs(content: string) {
+export async function seriesInputs(content: string) {
   const dir = join(content, 'series')
   const files = await readdir(dir, { withFileTypes: true }).catch((error: NodeJS.ErrnoException) => {
     if (error.code === 'ENOENT') return []
@@ -218,6 +220,28 @@ async function seriesInputs(content: string) {
       }
       return { file, input }
     }))
+}
+
+export function chapterPassages(record: Awaited<ReturnType<typeof readChapter>>) {
+  const translations = new Map(record.ja?.blocks.map((block) => [block.id, block]))
+  return record.zh.blocks.map((zh) => {
+    const ja = translations.get(zh.id)
+    const version = sourceVersion(zh.markdown, record.zh.references)
+    const status = translationStatus(Boolean(ja), record.meta.source[zh.id], version)
+    return { zh, ja, status }
+  })
+}
+
+function prepareChapter(book: string, entry: BookSpec['chapters'][number], record: Awaited<ReturnType<typeof readChapter>>,
+  chapterSources: BookSpec['sources']) {
+  return { ...record, entry, chapterKey: book + '/' + entry.id, chapterSources,
+    sourceIds: new Set(entry.sources), passages: chapterPassages(record) }
+}
+
+export async function readBookAsset(dir: string, file: string, asset: BookSpec['assets'][number], index: number,
+  block?: string): Promise<SourceImage> {
+  const location = { file, block, field: 'assets[' + index + '].file' }
+  return { ...asset, location, path: await safeAsset(dir, asset.file, location) }
 }
 
 async function prepareLibrary(content: string) {
@@ -241,11 +265,9 @@ async function prepareLibrary(content: string) {
     const imageBlocks = new Map<string, string>()
     const preparedChapters = input.chapters.map((entry, index) => {
       const record = chapters[index]!
-      const chapterKey = input.id + '/' + entry.id
       const field = 'chapters[' + index + ']'
       unique(entry.sources, (id) => id, { file, field: field + '.sources' })
       const chapterSources = entry.sources.map((id) => lookup(sources, id, { file, field: field + '.sources' }))
-      const sourceIds = new Set(entry.sources)
       for (const figure of entry.figures) {
         lookup(media, figure.asset, { file, block: figure.block, field: field + '.figures' })
         if (!imageBlocks.has(figure.asset)) imageBlocks.set(figure.asset, figure.block)
@@ -259,23 +281,16 @@ async function prepareLibrary(content: string) {
             '请将链接指向 ' + destination + ' 中存在的区块。找不到 ' + link.block + '。')
         }
       }
-      const translations = new Map(record.ja?.blocks.map((block) => [block.id, block]))
-      const passages = record.zh.blocks.map((zh) => {
-        const ja = translations.get(zh.id)
-        const version = sourceVersion(zh.markdown, record.zh.references)
-        const status = translationStatus(Boolean(ja), record.meta.source[zh.id], version)
+      const prepared = prepareChapter(input.id, entry, record, chapterSources)
+      for (const { zh, ja, status } of prepared.passages) {
         if (status === 'stale' || status === 'untracked') {
           reportContentIssue(new ContentError('translation-' + status, { file: record.jaFile, block: zh.id, line: ja?.line },
             '请核对译文和当前中文母版，再由发布端登记本区块版本。'), 'warning')
         }
-        return { zh, ja, status }
-      })
-      return { ...record, entry, chapterKey, chapterSources, sourceIds, passages }
+      }
+      return prepared
     })
-    const assets = await Promise.all(input.assets.map(async (asset, index): Promise<SourceImage> => {
-      const location = { file, block: imageBlocks.get(asset.id), field: 'assets[' + index + '].file' }
-      return { ...asset, location, path: await safeAsset(dir, asset.file, location) }
-    }))
+    const assets = await Promise.all(input.assets.map((asset, index) => readBookAsset(dir, file, asset, index, imageBlocks.get(asset.id))))
     return { file, input, assets, tags, chapters: preparedChapters }
   }))
   return { books: prepared, japanese, tags: [...tagIndex.tags.values()], registeredSeries }
@@ -302,6 +317,62 @@ async function check(content: string) {
   }
 }
 
+async function renderBook(stage: string, input: BookSpec, sourceAssets: SourceImage[],
+  chapters: ReturnType<typeof prepareChapter>[], compile: Awaited<ReturnType<typeof createCompiler>>['compile'],
+  bookTags: Tag[], series?: string) {
+  const assets = await optimizeAssets(stage, input.id, sourceAssets)
+  const { assets: _assets, sources: _sources, chapters: _chapters, category: _category, epub: _epub, ...publicBook } = input
+  const book: Book = {
+    ...publicBook, series,
+    tags: bookTags, cover: input.cover ? assets.get(input.cover) : undefined, chapters: [],
+  }
+  const rendered: Chapter[] = []
+  for (const record of chapters) {
+    const { entry: chapter, chapterKey, sourceIds, meta } = record
+    const renderKey = chapterKey.replace('/', '-')
+    const blocks = record.passages.map(({ zh, ja, status }): Block => {
+      const zhPassage = compile(zh, record.zh.references, 'zh', renderKey, { file: record.zhFile, sources: sourceIds })
+      const jaPassage = ja && compile(ja, record.ja?.references ?? '', 'ja', renderKey, { file: record.jaFile, sources: sourceIds })
+      return {
+        id: zh.id, zh: zhPassage, ja: jaPassage, translation: status,
+        figures: chapter.figures.filter((figure) => figure.block === zh.id)
+          .map((figure) => assets.get(figure.asset)!),
+        links: chapter.links.filter((link) => link.from === zh.id).map(({ from: _from, ...link }) => link),
+        glossaryContext: meta.context[zh.id] ?? {},
+      }
+    })
+    const data: Chapter = {
+      bookId: input.id, id: chapter.id, title: chapter.title, description: chapter.description,
+      sources: record.chapterSources, blocks,
+    }
+    rendered.push(data)
+    book.chapters.push({
+      id: chapter.id, title: chapter.title, description: chapter.description,
+      minutes: Math.max(1, Math.ceil(blocks.reduce((sum, block) => sum + cleanText(block.zh.text).length, 0) / 360)),
+      count: blocks.length, hasJapanese: blocks.some((block) => block.ja),
+    })
+  }
+  return { book, chapters: rendered }
+}
+
+export function epubSourceReader(content: string) {
+  let compiler: ReturnType<typeof createCompiler> | undefined
+  return async (input: BookSpec, assets: SourceImage[], records: Awaited<ReturnType<typeof readChapter>>[]) => {
+    const { compile } = await (compiler ??= readJson(join(content, 'japanese/glossary.json'), japaneseSpec)
+      .then((japanese) => createCompiler(japanese.readings, true)))
+    const stage = await mkdtemp(join(tmpdir(), 'shuyu-production-epub-'))
+    try {
+      const file = join(content, 'books', input.id, 'book.json')
+      const sources = unique(input.sources, (source) => source.id, { file, field: 'sources' })
+      const chapters = input.chapters.map((entry, index) =>
+        prepareChapter(input.id, entry, records[index]!, entry.sources.map((id) =>
+          lookup(sources, id, { file, field: 'chapters.' + entry.id + '.sources' }))))
+      const { book, chapters: rendered } = await renderBook(stage, input, assets, chapters, compile, [])
+      return await bookVersion(join(stage, 'public'), book, rendered)
+    } finally { await rm(stage, { recursive: true, force: true }) }
+  }
+}
+
 async function build(content: string, output: string, epubBook?: string) {
   const { books, japanese, tags, registeredSeries } = await prepareLibrary(content)
   const { compile } = await createCompiler(japanese.readings, books.some((book) => book.chapters.some((chapter) => chapter.ja)))
@@ -313,42 +384,15 @@ async function build(content: string, output: string, epubBook?: string) {
   try {
     const catalog: Catalog = { books: [], tags, series: registeredSeries.definitions, revision: process.env.GITHUB_SHA }
     for (const { input, assets: sourceAssets, tags: bookTags, chapters } of books) {
-      const assets = await optimizeAssets(stage, input.id, sourceAssets)
-      const { assets: _assets, sources: _sources, chapters: _chapters, category: _category, epub: _epub, ...publicBook } = input
-      const book: Book = {
-        ...publicBook, series: registeredSeries.boundBooks.get(input.id) ?? input.series,
-        tags: bookTags, cover: input.cover ? assets.get(input.cover) : undefined, chapters: [],
-      }
-      for (const record of chapters) {
-        const { entry: chapter, chapterKey, sourceIds, meta } = record
-        const renderKey = chapterKey.replace('/', '-')
-        const blocks = record.passages.map(({ zh, ja, status }): Block => {
-          const zhPassage = compile(zh, record.zh.references, 'zh', renderKey, { file: record.zhFile, sources: sourceIds })
-          const jaPassage = ja && compile(ja, record.ja?.references ?? '', 'ja', renderKey, { file: record.jaFile, sources: sourceIds })
-          return {
-            id: zh.id, zh: zhPassage, ja: jaPassage, translation: status,
-            figures: chapter.figures.filter((figure) => figure.block === zh.id)
-              .map((figure) => assets.get(figure.asset)!),
-            links: chapter.links.filter((link) => link.from === zh.id).map(({ from: _from, ...link }) => link),
-            glossaryContext: meta.context[zh.id] ?? {},
-          }
-        })
-        const data: Chapter = {
-          bookId: input.id, id: chapter.id, title: chapter.title, description: chapter.description,
-          sources: record.chapterSources, blocks,
-        }
-        for (const passage of chapterSearchPassages(data)) search.push(passage)
-        chaptersMap.set(chapterKey, data)
-        book.chapters.push({
-          id: chapter.id, title: chapter.title, description: chapter.description,
-          minutes: Math.max(1, Math.ceil(blocks.reduce((sum, block) => sum + cleanText(block.zh.text).length, 0) / 360)),
-          count: blocks.length, hasJapanese: blocks.some((block) => block.ja),
-        })
+      const { book, chapters: rendered } = await renderBook(stage, input, sourceAssets, chapters, compile, bookTags,
+        registeredSeries.boundBooks.get(input.id) ?? input.series)
+      for (const chapter of rendered) {
+        for (const passage of chapterSearchPassages(chapter)) search.push(passage)
+        chaptersMap.set(input.id + '/' + chapter.id, chapter)
       }
       const release = released[input.id]
       if (release || epubBook === 'all' || epubBook === input.id) {
-        const publishedChapters = input.chapters.map((chapter) => chaptersMap.get(input.id + '/' + chapter.id)!)
-        const version = await bookVersion(join(stage, 'public'), book, publishedChapters)
+        const version = await bookVersion(join(stage, 'public'), book, rendered)
         versions.set(input.id, version)
         const available = matchedEdition(input.id, version, release)
         if (available) book.epubs = { zh: epubReleaseBase + available.editions.zh.name,
@@ -484,25 +528,27 @@ async function applyTranslations(file: string | undefined) {
   console.log(`已写入并登记 ${updates.length} 章译文。`)
 }
 
-const [command, chapter, ...blocks] = process.argv.slice(2)
-try {
-  if (command === 'build' || command === 'check') {
-    const fixtures = chapter === '--fixtures'
-    const customContent = command === 'check' && chapter === '--content' && blocks.length === 1 ? blocks[0] : undefined
-    if (!customContent && ((chapter && !fixtures) || blocks.length)) {
-      throw new Error('Usage: content.ts build [--fixtures] | check [--fixtures | --content <dir>]')
-    }
-    const content = customContent ? resolve(customContent) : join(root, fixtures ? 'tests/fixtures/content' : 'content')
-    if (command === 'build') await build(content, join(root, fixtures ? '.generated-fixtures' : '.generated'))
-    else await check(content)
-  } else if (command === 'epub') {
-    if (blocks.length) throw new Error('Usage: content.ts epub [book-id|all]')
-    await build(join(root, 'content'), join(root, '.generated-epub'), chapter ?? 'all')
-  } else if (command === 'apply') await applyTranslations(chapter)
-  else if (command === 'status' || command === 'stamp' || command === 'queue') await translations(command, chapter, blocks)
-  else throw new Error('Use build, check, epub, status, stamp, queue or apply')
-} catch (error) {
-  if (error instanceof ContentError) reportContentIssue(error)
-  else console.error(error instanceof Error ? error.message : error)
-  process.exitCode = 1
+if (import.meta.main) {
+  const [command, chapter, ...blocks] = process.argv.slice(2)
+  try {
+    if (command === 'build' || command === 'check') {
+      const fixtures = chapter === '--fixtures'
+      const customContent = command === 'check' && chapter === '--content' && blocks.length === 1 ? blocks[0] : undefined
+      if (!customContent && ((chapter && !fixtures) || blocks.length)) {
+        throw new Error('Usage: content.ts build [--fixtures] | check [--fixtures | --content <dir>]')
+      }
+      const content = customContent ? resolve(customContent) : join(root, fixtures ? 'tests/fixtures/content' : 'content')
+      if (command === 'build') await build(content, join(root, fixtures ? '.generated-fixtures' : '.generated'))
+      else await check(content)
+    } else if (command === 'epub') {
+      if (blocks.length) throw new Error('Usage: content.ts epub [book-id|all]')
+      await build(join(root, 'content'), join(root, '.generated-epub'), chapter ?? 'all')
+    } else if (command === 'apply') await applyTranslations(chapter)
+    else if (command === 'status' || command === 'stamp' || command === 'queue') await translations(command, chapter, blocks)
+    else throw new Error('Use build, check, epub, status, stamp, queue or apply')
+  } catch (error) {
+    if (error instanceof ContentError) reportContentIssue(error)
+    else console.error(error instanceof Error ? error.message : error)
+    process.exitCode = 1
+  }
 }

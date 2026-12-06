@@ -31,7 +31,7 @@ export const reviewSpec = z.strictObject({
   seriesPlacement: z.enum(['insert', 'bind', 'move']).optional(),
 })
 const retirement = z.strictObject({ chapter: id, block: id, replacement: id.nullable() })
-const stateSpec = z.strictObject({
+export const stateSpec = z.strictObject({
   version: z.literal(1), compiler: z.literal('authoring-v1'), master: z.literal('markdown'), book: id,
   sources: z.object({ zh: z.string(), ja: z.string().optional() }),
   files: z.record(z.string(), z.string()),

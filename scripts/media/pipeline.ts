@@ -78,7 +78,7 @@ async function downloadVerified(client: ReturnType<typeof commonsClient>, origin
   return convert(input, width, origin.downloadMime, cache)
 }
 
-function approvalFor(item: Pick<RequestItem, 'href' | 'required' | 'kind' | 'uses'>, snapshot: Snapshot) {
+export function approvalFor(item: Pick<RequestItem, 'href' | 'required' | 'kind' | 'uses'>, snapshot: Snapshot) {
   return digest(stringify([item.href, item.required, item.kind, item.uses, snapshot]))
 }
 

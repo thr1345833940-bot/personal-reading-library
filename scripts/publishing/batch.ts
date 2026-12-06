@@ -92,10 +92,18 @@ export async function makePlan(cwd: string, remote: string, inputs: string[], ou
   } finally { await rm(root, { force: true, recursive: true }) }
 }
 
-export async function loadPlan(cwd: string, file: string) {
+export async function readPlan(file: string) {
   const plan = planSpec.parse(await readData(file, 2 * 1024 * 1024))
   const { approval, ...payload } = plan
   if (digest(stringify(payload)) !== approval) throw new Error('计划内容与批准摘要不符。')
+  return plan
+}
+
+export async function loadPlan(cwd: string, file: string) {
+  return validatePlan(cwd, await readPlan(file))
+}
+
+export function validatePlan(cwd: string, plan: Plan) {
   if (plan.target === plan.main) {
     if (plan.changes.length) throw new Error('无变动批次不能包含文件。')
     return plan
@@ -148,7 +156,7 @@ export function applyPlan(cwd: string, plan: Plan, approval: string) {
   return { status: 'recorded', sha: plan.target, main: plan.target }
 }
 
-function githubRepo(cwd: string, remote: string) {
+export function githubRepo(cwd: string, remote: string) {
   const url = git(cwd, ['config', '--get', 'remote.' + remote + '.url'])
   const repo = /^(?:https:\/\/github\.com\/|git@github\.com:|ssh:\/\/git@github\.com\/)([a-z0-9_.-]+\/[a-z0-9_.-]+?)(?:\.git)?$/i.exec(url)?.[1]
   if (!repo) throw new Error('GitHub Actions 查询需使用 GitHub 远端。')
@@ -163,7 +171,10 @@ const ghRuns = z.array(z.object({
 const ghRun = z.object({ jobs: ghJobs })
 
 export function publicationState(cwd: string, plan: Plan, gitOnly = false) {
-  const heads = refresh(cwd, plan.remote)
+  return publicationFromHeads(cwd, plan, refresh(cwd, plan.remote), gitOnly)
+}
+
+export function publicationFromHeads(cwd: string, plan: Plan, heads: ReturnType<typeof remoteHeads>, gitOnly = false) {
   const selected = plan.books.map(({ book }) => book)
   if (plan.target === plan.main) return { stage: 'already-present', heads, selected }
   if (heads.main !== plan.target && !ancestor(cwd, plan.target, heads.main)) {
@@ -176,11 +187,15 @@ export function publicationState(cwd: string, plan: Plan, gitOnly = false) {
   const runInfo = runs.find((item) => item.headSha === plan.target)
   if (!runInfo) return { stage: 'awaiting-ci', heads, selected }
   const { jobs } = ghRun.parse(readGh(cwd, ['run', 'view', String(runInfo.databaseId), '--repo', repo, '--json', 'jobs']))
-  const failed = jobs.find((job) => ['failure', 'cancelled', 'timed_out', 'action_required'].includes(job.conclusion ?? ''))
-  const stage = failed ? failed.name + '-failed' : runInfo.status !== 'completed' ? 'running'
-    : runInfo.conclusion === 'success' && ['build', 'deploy', 'verify'].every((name) => jobs.some((job) => job.name === name && job.conclusion === 'success'))
-      ? 'verified' : 'incomplete'
-  return { stage, heads, selected, run: runInfo, jobs }
+  return { stage: workflowStage(runInfo, jobs), heads, selected, run: runInfo, jobs }
+}
+
+export function workflowStage(runInfo: { status: string; conclusion?: string | null }, jobs: z.infer<typeof ghJobs>) {
+  const failed = jobs.find((job) => ['failure', 'cancelled', 'timed_out', 'action_required', 'startup_failure', 'stale'].includes(job.conclusion ?? ''))
+  if (failed) return failed.name + '-failed'
+  if (runInfo.status !== 'completed') return 'running'
+  return runInfo.conclusion === 'success' && ['build', 'deploy', 'verify'].every((name) =>
+    jobs.some((job) => job.name === name && job.conclusion === 'success')) ? 'verified' : 'incomplete'
 }
 
 export function retryPublication(cwd: string, plan: Plan, approval: string) {

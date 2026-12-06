@@ -54,15 +54,15 @@ export function hasCommit(cwd: string, sha: string) {
   return result.status === 0
 }
 
-export function stagingHeads(cwd: string, remote: string) {
-  const { main } = remoteHeads(cwd, remote)
+export function stagingHeads(cwd: string, remote: string, main = remoteHeads(cwd, remote).main) {
   const result = git(cwd, ['ls-remote', '--heads', remote, 'refs/heads/staging/*'])
   return result.split('\n').filter(Boolean).flatMap((entry) => {
     const match = /^([a-f0-9]{40})\trefs\/heads\/staging\/([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec(entry)
     if (!match) return []
-    const [, commit, book] = match
+    const commit = match[1]!
+    const book = match[2]!
     const state = commit === main ? 'in-main'
-      : hasCommit(cwd, main) && hasCommit(cwd, commit!) ? (ancestor(cwd, commit!, main) ? 'in-main' : 'needs-review')
+      : hasCommit(cwd, main) && hasCommit(cwd, commit) ? (ancestor(cwd, commit, main) ? 'in-main' : 'needs-review')
       : 'unknown'
     return [{ book, commit, state }]
   })

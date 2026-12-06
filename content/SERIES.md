@@ -41,6 +41,8 @@
 
 公开注册表只能放获准公开的计划标题和简介；未授权研究笔记及未发表正文不能随计划泄露。
 
+用 `pnpm content:production status --series <系列ID>` 核对计划、篇号和稿件状态，用 `pnpm content:production references --series <系列ID>` 查询公开主线已登记的共享资料。计划篇用稳定的系列篇目 ID 保存私人交接。详见[生产状态与系列资料](EDITORIAL.md#生产状态与系列资料)。
+
 ## 阅读行为
 
 - 系列目录页提供固定主标题、简介、顺序、语言状态及计划篇占位。可读篇目链接到该书首章。

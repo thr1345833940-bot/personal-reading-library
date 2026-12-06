@@ -14,10 +14,10 @@
     "preview": "vite preview --host 127.0.0.1",
     "content:build": "node --import tsx scripts/content.ts build",
     "content:check": "node --import tsx scripts/content.ts check",
-    "content:translations": "tsx scripts/content.ts status",
-    "content:translation-queue": "tsx scripts/content.ts queue",
-    "content:apply-translations": "tsx scripts/content.ts apply",
-    "content:stamp": "tsx scripts/content.ts stamp",
+    "content:translations": "node --import tsx scripts/content.ts status",
+    "content:translation-queue": "node --import tsx scripts/content.ts queue",
+    "content:apply-translations": "node --import tsx scripts/content.ts apply",
+    "content:stamp": "node --import tsx scripts/content.ts stamp",
     "test": "node --import tsx --test tests/*.test.ts",
     "build:fixtures": "node --import tsx scripts/content.ts build --fixtures && vite build --mode fixtures",
     "test:e2e": "playwright test && pnpm test:layout",
@@ -25,7 +25,8 @@
     "content:epub": "node --import tsx scripts/content.ts epub",
     "content:compile": "node --import tsx scripts/compile-authoring.ts",
     "content:media": "node --use-env-proxy --import tsx scripts/media.ts",
-    "content:publish": "node --import tsx scripts/publish.ts"
+    "content:publish": "node --import tsx scripts/publish.ts",
+    "content:production": "node --use-env-proxy --import tsx scripts/production.ts"
   },
   "dependencies": {
     "idb": "^8.0.4",
