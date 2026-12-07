@@ -1,0 +1,50 @@
+name: Prepare approved Acasta manuscript media
+on:
+  push:
+    branches: [staging/acasta-early-crust]
+    paths: [.github/workflows/staging-acasta-media.yml]
+permissions:
+  contents: write
+concurrency:
+  group: staging-acasta-media
+  cancel-in-progress: false
+jobs:
+  media:
+    if: github.ref == 'refs/heads/staging/acasta-early-crust'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Download approved originals
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd content/books/acasta-early-crust
+          mkdir -p media
+          download() {
+            curl --fail --show-error --silent --location --retry 2 --retry-delay 3 --max-time 40 --max-filesize 24000000 --proto '=https' --proto-redir '=https' -A 'Shuyu reading library educational media ingestion (GitHub repository thr1345833940-bot/personal-reading-library)' "$1" -o "$2"
+            test "$(file -b --mime-type "$2")" = image/jpeg
+            sha256sum "$2"
+          }
+          download 'https://upload.wikimedia.org/wikipedia/commons/1/1d/Acasta_Gneiss_from_Canada.jpg' media/acasta-orthogneiss.jpg
+          download 'https://upload.wikimedia.org/wikipedia/commons/c/cf/Nuvvuagittuq_belt_rocks.jpg' media/nuvvuagittuq-outcrop.jpg
+          download 'https://upload.wikimedia.org/wikipedia/commons/c/c9/Garnet_paragneiss_Nuvvuagittuq_Greenstone_Belt%2C_4.28_Ga.jpg' media/nuvvuagittuq-garnet.jpg
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+      - run: pnpm install --frozen-lockfile
+      - name: Validate manuscript and decode photographs
+        run: |
+          pnpm content:check
+          node --input-type=module -e 'import sharp from "sharp"; for (const name of ["acasta-orthogneiss.jpg","nuvvuagittuq-outcrop.jpg","nuvvuagittuq-garnet.jpg"]) { const image = sharp("content/books/acasta-early-crust/media/"+name); const m=await image.metadata(); if(m.format!=="jpeg") throw Error(name); await image.resize({width:32}).toBuffer(); console.log(name,m.width,m.height); }'
+      - name: Save only approved media and retire temporary workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- content/books/acasta-early-crust/media/acasta-orthogneiss.jpg content/books/acasta-early-crust/media/nuvvuagittuq-outcrop.jpg content/books/acasta-early-crust/media/nuvvuagittuq-garnet.jpg
+          git rm -- .github/workflows/staging-acasta-media.yml
+          git commit -m 'Register three licensed source photographs for Acasta manuscript'
+          git push origin HEAD:refs/heads/staging/acasta-early-crust
