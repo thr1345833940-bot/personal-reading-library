@@ -4,12 +4,12 @@
     "zh": "一粒沙里的冥古宙：44亿年前的地球已经有海了吗？"
   },
   "description": {
-    "zh": "从西澳大利亚杰克山的碎屑锆石出发，追踪U-Pb年龄、氧同位素与矿物内部结构，评估冥古宙早期地壳和液态水证据能够支持什么，又不能说明什么。"
+    "zh": "从西澳大利亚杰克山的碎屑锆石出发，沿着早期地球年代学、氧同位素、岩浆温度和水循环的证据链，检验冥古宙地壳、液态水与构造环境的各种解释。"
   },
   "tags": [
     "natural-science"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -72,6 +72,196 @@
       "title": "File:Jack Hills detrital zircons BSE micrographs.jpg",
       "publisher": "Wikimedia Commons; NASA/NAI; original micrographs by Aaron Cavosie and John Valley",
       "url": "https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg"
+    },
+    {
+      "id": "rewrite-froude",
+      "title": "Ion microprobe identification of 4,100–4,200 Myr-old terrestrial zircons",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/304616a0",
+      "year": 1983
+    },
+    {
+      "id": "rewrite-froude-2",
+      "title": "澳大利亚国立大学 SHRIMP 研究设施论文目录",
+      "publisher": "原始资料或相关研究",
+      "url": "https://earthsciences.anu.edu.au/research/facilities/anu-shrimp/publications"
+    },
+    {
+      "id": "rewrite-compston",
+      "title": "Jack Hills, evidence of more very old detrital zircons in Western Australia",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/321766a0",
+      "year": 1986
+    },
+    {
+      "id": "rewrite-jackstrat",
+      "title": "New constraints on the Hadean to Proterozoic history of the Jack Hills belt, Western Australia",
+      "publisher": "Gondwana Research",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1342937X17303556",
+      "year": 2018
+    },
+    {
+      "id": "rewrite-apt",
+      "title": "Hadean age for a post-magma-ocean zircon confirmed by atom-probe tomography",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/ngeo2075",
+      "year": 2014
+    },
+    {
+      "id": "rewrite-mojzsis-2",
+      "title": "Oxygen isotope ratios and rare earth elements in 3.3 to 4.4 Ga zircons",
+      "publisher": "DOI 资料入口",
+      "url": "https://doi.org/10.1016/S0016-7037(01"
+    },
+    {
+      "id": "rewrite-thermo",
+      "title": "Zircon thermometer reveals minimum melting conditions on earliest Earth",
+      "publisher": "Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15879213/",
+      "year": 2005
+    },
+    {
+      "id": "rewrite-thermocrit",
+      "title": "Comment on “Zircon thermometer reveals minimum melting conditions on earliest Earth” II",
+      "publisher": "Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16469904/",
+      "year": 2006
+    },
+    {
+      "id": "rewrite-atmosphere",
+      "title": "Earth's Earliest Atmospheres",
+      "publisher": "Cold Spring Harbor Perspectives in Biology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2944365/",
+      "year": 2010
+    },
+    {
+      "id": "rewrite-atmosphere-2",
+      "title": "The Hadean-Archaean Environment",
+      "publisher": "NCBI",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2869525/"
+    },
+    {
+      "id": "rewrite-condensation",
+      "title": "The timescale of forming Earth's earliest water ocean in the Hadean Eon",
+      "publisher": "National Science Review",
+      "url": "https://academic.oup.com/nsr/article/13/21/nwag626/8859089",
+      "year": 2026
+    },
+    {
+      "id": "rewrite-freshwater-comment",
+      "title": "Four-Billion-Year-Old Zircons May Contain Our Earliest Evidence of Fresh Water",
+      "publisher": "Eos",
+      "url": "https://doi.org/10.1029/2024EO240297",
+      "year": 2024
+    },
+    {
+      "id": "rewrite-hfearly",
+      "title": "Early (≥ 4.5 Ga) formation of terrestrial crust: Lu–Hf, δ¹⁸O, and Ti thermometry results for Hadean zircons",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://doi.org/10.1016/j.epsl.2008.02.011",
+      "year": 2008
+    },
+    {
+      "id": "rewrite-hfrevisit",
+      "title": "Hadean crustal evolution revisited: New constraints from Pb–Hf isotope systematics of the Jack Hills zircons",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012821X10002955",
+      "year": 2010
+    },
+    {
+      "id": "rewrite-granite",
+      "title": "Formation of Hadean granites by melting of igneous crust",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/ngeo2942",
+      "year": 2017
+    },
+    {
+      "id": "rewrite-drabon",
+      "title": "Destabilization of Long-Lived Hadean Protocrust and the Onset of Pervasive Hydrous Melting at 3.8 Ga",
+      "publisher": "AGU Advances",
+      "url": "https://doi.org/10.1029/2021AV000520",
+      "year": 2022
+    },
+    {
+      "id": "rewrite-arcmelt",
+      "title": "Eoarchean and Hadean melts reveal arc-like trace element and isotopic signatures",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-023-36538-5",
+      "year": 2023
+    },
+    {
+      "id": "rewrite-tectonic2026",
+      "title": "Contemporaneous mobile- and stagnant-lid tectonics on the Hadean Earth",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-025-10066-2",
+      "year": 2026
+    },
+    {
+      "id": "rewrite-tectonic2026-2",
+      "title": "公开全文",
+      "publisher": "NCBI",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12916489/"
+    },
+    {
+      "id": "rewrite-redox2026",
+      "title": "Oxidized Hadean magmas and Archean mobile-lid tectonics revealed by Jack Hills zircon",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2525466123",
+      "year": 2026
+    },
+    {
+      "id": "rewrite-cataclysm",
+      "title": "Isotopic evidence for a terminal lunar cataclysm",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://ntrs.nasa.gov/citations/19740048807",
+      "year": 1974
+    },
+    {
+      "id": "rewrite-lhb-review",
+      "title": "The Late Heavy Bombardment",
+      "publisher": "Annual Review of Earth and Planetary Sciences",
+      "url": "https://doi.org/10.1146/annurev-earth-063016-020131",
+      "year": 2017
+    },
+    {
+      "id": "rewrite-lhb-review-2",
+      "title": "Constraining the Evolutionary History of the Moon and the Inner Solar System: A Case for New Returned Lunar Samples",
+      "publisher": "DOI 资料入口",
+      "url": "https://doi.org/10.1007/s11214-019-0622-x"
+    },
+    {
+      "id": "rewrite-change6-chronology",
+      "title": "Lunar chronology model with the Chang'e-6 farside samples and implications for the early impact history",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871470/",
+      "year": 2026
+    },
+    {
+      "id": "rewrite-change6-chronology-2",
+      "title": "中国科学院研究成果介绍",
+      "publisher": "原始资料或相关研究",
+      "url": "https://english.cas.cn/newsroom/research-news/202602/t20260213_1150954.shtml"
+    },
+    {
+      "id": "rewrite-change6-argon",
+      "title": "The bombardment history on the lunar farside revealed by 40Ar/39Ar geochronology of Chang'e-6 impact melt rocks",
+      "publisher": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42490427/",
+      "year": 2026
+    },
+    {
+      "id": "rewrite-carbon",
+      "title": "Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4664351/",
+      "year": 2015
+    },
+    {
+      "id": "rewrite-sole",
+      "title": "Evidence for Hadean mafic intrusions in the Nuvvuagittuq Greenstone Belt, Canada",
+      "publisher": "Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40570127/",
+      "year": 2025
     }
   ],
   "chapters": [
@@ -80,7 +270,7 @@
       "title": {
         "zh": "一粒沙里的冥古宙"
       },
-      "description": "杰克山锆石怎样把地球最初五亿年的部分记录保存下来。",
+      "description": "从西澳大利亚杰克山的碎屑锆石出发，沿着早期地球年代学、氧同位素、岩浆温度和水循环的证据链，检验冥古宙地壳、液态水与构造环境的各种解释。",
       "sources": [
         "ics-hadean",
         "wilde-2001",
@@ -89,16 +279,45 @@
         "cameron-2024",
         "hydrological-cycle-2024",
         "nist-u-pb",
-        "jack-hills-zircon-image-source"
+        "jack-hills-location-source",
+        "jack-hills-zircon-image-source",
+        "rewrite-froude",
+        "rewrite-froude-2",
+        "rewrite-compston",
+        "rewrite-jackstrat",
+        "rewrite-apt",
+        "rewrite-mojzsis-2",
+        "rewrite-thermo",
+        "rewrite-thermocrit",
+        "rewrite-atmosphere",
+        "rewrite-atmosphere-2",
+        "rewrite-condensation",
+        "rewrite-freshwater-comment",
+        "rewrite-hfearly",
+        "rewrite-hfrevisit",
+        "rewrite-granite",
+        "rewrite-drabon",
+        "rewrite-arcmelt",
+        "rewrite-tectonic2026",
+        "rewrite-tectonic2026-2",
+        "rewrite-redox2026",
+        "rewrite-cataclysm",
+        "rewrite-lhb-review",
+        "rewrite-lhb-review-2",
+        "rewrite-change6-chronology",
+        "rewrite-change6-chronology-2",
+        "rewrite-change6-argon",
+        "rewrite-carbon",
+        "rewrite-sole"
       ],
       "figures": [
         {
-          "block": "jack-hills-location",
-          "asset": "jack-hills-location"
+          "asset": "jack-hills-location",
+          "block": "opening"
         },
         {
-          "block": "zircon-micrographs",
-          "asset": "jack-hills-zircons"
+          "asset": "jack-hills-zircons",
+          "block": "zircon-clock"
         }
       ]
     }
@@ -108,23 +327,25 @@
       "id": "jack-hills-location",
       "file": "media/jack-hills-location.jpg",
       "alt": {
-        "zh": "NASA卫星影像显示西澳大利亚的杰克山地区，位置以标记指出。"
+        "zh": "澳大利亚卫星图像上标示的杰克山位置"
       },
       "caption": {
-        "zh": "杰克山位于西澳大利亚的纳里尔地体，古老碎屑锆石在当地变质砾岩中被发现。卫星影像只说明采样地区的位置，不是冥古宙地貌的复原图。"
+        "zh": "NASA Earth Observatory 的澳大利亚卫星影像，标出了杰克山所在位置。图像说明的是现代采样区域的地理位置，不是冥古宙地貌复原。来源：Wikimedia Commons（https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg），NASA Earth Observatory，公有领域。另可参看NASA Terra 2009年发布的杰克山地区卫星影像（https://science.nasa.gov/photojournal/jack-hills-australia/）。"
       },
-      "credit": "NASA Earth Observatory，公版。来源：https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg"
+      "credit": "NASA Earth Observatory，公版。来源：https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg"
     },
     {
       "id": "jack-hills-zircons",
       "file": "media/jack-hills-detrital-zircons-bse.jpg",
       "alt": {
-        "zh": "两颗杰克山碎屑锆石的背散射电子显微图；上方颗粒磨圆明显，下方颗粒仍保留较多晶面。"
+        "zh": "杰克山两颗碎屑锆石的背散射电子显微图"
       },
       "caption": {
-        "zh": "杰克山变质沉积岩中两颗碎屑锆石的背散射电子图像。上方颗粒因搬运磨蚀而变圆，下方颗粒保留更多晶面；图中晶粒用于展示锆石的形貌和搬运痕迹，不是论文测得4.404 Ga年龄的那一颗特定晶粒。"
+        "zh": "上方锆石经过磨蚀后明显圆化，下方锆石仍保留较多原始晶面。两颗晶体展示碎屑锆石的不同保存与搬运状态，并非2001年论文中测得44.04亿年年龄的那颗特定晶体。来源：Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg），原始图像 Aaron Cavosie、John Valley，NASA/NAI 2014年度科学报告，Gretarsson 提取并重新排列；公有领域。"
       },
-      "credit": "NASA/NAI Annual Science Report；原始显微图像 Aaron Cavosie、John Valley，公开领域。来源：https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg"
+      "credit": "NASA/NAI Annual Science Report；原始显微图像 Aaron Cavosie、John Valley，公开领域。来源：https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg"
     }
   ],
   "cover": "jack-hills-zircons"
