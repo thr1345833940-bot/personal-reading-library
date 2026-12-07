@@ -14,6 +14,7 @@ test('series filter opens the directory and neighbours skip a planned episode', 
   await expect(rows.nth(1)).toContainText('计划中')
   await expect(rows.nth(1).locator('.book-meta')).toHaveCount(0)
   await expect(rows.first().locator('.book-meta')).toContainText(/中文正文 [\d,]+ 字/)
+  await expect(rows.first().locator('.book-meta')).toContainText('最近发布')
   await expect(rows.first().locator('time')).toHaveAttribute('datetime', '2026-11-29')
   await expect(rows.nth(1).getByRole('link')).toHaveCount(0)
   await rows.first().getByRole('link').click()

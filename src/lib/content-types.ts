@@ -57,6 +57,7 @@ export interface Book {
   tags: Tag[]
   series?: string
   published: string
+  latestPublished?: string
   cover?: Media
   featured: boolean
   chapters: ChapterSummary[]

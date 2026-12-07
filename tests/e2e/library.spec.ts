@@ -84,9 +84,10 @@ test('书库卡片与文章目录显示中文正文字数和登记发布日期',
   const meta = card.locator('.book-meta')
   await expect(meta).toContainText(/中文正文 [\d,]+ 字/)
   await expect(meta.locator('time')).toHaveAttribute('datetime', '2026-11-29')
-  const text = await meta.innerText()
+  const text = await meta.locator('span').first().innerText()
   await page.goto(toc)
-  await expect(page.locator('.book-intro .book-meta')).toHaveText(text.replace(/\s+/g, ' ').trim(), { useInnerText: true })
+  await expect(page.locator('.book-intro .book-meta').locator('span').first()).toHaveText(text)
+  await expect(page.locator('.book-intro .book-meta')).toContainText('最近发布')
   await expect(page.locator('.book-intro .book-meta time')).toHaveText('2026-11-29')
 })
 

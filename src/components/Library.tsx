@@ -20,7 +20,7 @@ const usedTags = new Set(catalog.books.flatMap((book) => book.tags.map((tag) => 
 const tags = catalog.tags.filter((tag) => usedTags.has(tag.id)).sort((a, b) => a.label.localeCompare(b.label, 'zh-CN'))
 const rootTags = tags.filter((tag) => !tag.parent)
 const series = [...new Set([...seriesIndex.byId.keys(), ...catalog.books.flatMap((book) => book.series ?? [])])]
-const ordered = [...catalog.books].sort((a, b) => b.published.localeCompare(a.published))
+const ordered = [...catalog.books].sort((a, b) => (b.latestPublished ?? b.published).localeCompare(a.latestPublished ?? a.published))
 const featured = ordered.find((book) => book.featured) ?? ordered[0]
 const totalChapters = catalog.books.reduce((sum, book) => sum + book.chapters.length, 0)
 const statusText = { auto: '自动', unread: '未读', later: '想读', reading: '阅读中', finished: '已读完' }

@@ -23,6 +23,7 @@ import { createTagIndex } from './tags'
 import type { Block, Book, Catalog, Chapter, Media, SearchPassage, Tag } from '../src/lib/content-types'
 import { cleanText, countBodyCharacters } from '../src/lib/text'
 import { chapterSearchPassages } from '../src/lib/search'
+import { latestPublicationDate } from './publication-date'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const epubReleaseBase = 'https://github.com/thr1345833940-bot/personal-reading-library/releases/download/epub-latest/'
@@ -387,6 +388,8 @@ async function build(content: string, output: string, epubBook?: string) {
     for (const { input, assets: sourceAssets, tags: bookTags, chapters } of books) {
       const { book, chapters: rendered } = await renderBook(stage, input, sourceAssets, chapters, compile, bookTags,
         registeredSeries.boundBooks.get(input.id) ?? input.series)
+      book.latestPublished = content === join(root, 'content')
+        ? latestPublicationDate(root, input.id, input.published) : input.published
       for (const chapter of rendered) {
         for (const passage of chapterSearchPassages(chapter)) search.push(passage)
         chaptersMap.set(input.id + '/' + chapter.id, chapter)

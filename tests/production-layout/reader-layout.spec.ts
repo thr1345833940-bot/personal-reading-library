@@ -47,7 +47,7 @@ test('地球深时的长系列目录可跳到第零篇、第一篇和末篇', as
   const third = books.find((book) => book.id === 'acasta-early-crust')!
   await expect(entries.nth(3)).toHaveAttribute('href', '#/read/acasta-early-crust/main')
   await expect(entries.nth(3).locator('.book-meta')).toContainText('中文正文 ' + third.chapters.reduce((sum, chapter) => sum + chapter.characters, 0).toLocaleString('zh-CN') + ' 字')
-  await expect(entries.nth(3).locator('time')).toHaveAttribute('datetime', third.published)
+  await expect(entries.nth(3).locator('time')).toHaveAttribute('datetime', third.latestPublished ?? third.published)
   await checkWidth(page, '地球深时系列目录')
   await entries.first().click()
   await expect(page.getByRole('heading', { level: 1 })).toContainText('第 0 篇：')
@@ -72,7 +72,8 @@ for (const book of books) {
         const characters = book.chapters.reduce((sum, chapter) => sum + chapter.characters, 0)
         expect(characters).toBeGreaterThan(0)
         await expect(meta).toContainText('中文正文 ' + characters.toLocaleString('zh-CN') + ' 字')
-        await expect(meta.locator('time')).toHaveAttribute('datetime', book.published)
+        await expect(meta).toContainText('最近发布')
+        await expect(meta.locator('time')).toHaveAttribute('datetime', book.latestPublished ?? book.published)
         await expect(page.locator('.book-intro .category')).toHaveText(book.tags.filter((tag) => !tag.parent).map((tag) => tag.label))
         const tags = page.getByRole('list', { name: '书籍标签' })
         const topics = book.tags.filter((tag) => tag.parent).map((tag) => tag.label)

@@ -41,7 +41,7 @@ export function BookMeta({ book }: { book: Book }) {
   const characters = book.chapters.reduce((sum, chapter) => sum + chapter.characters, 0)
   return <span className="book-meta" lang="zh">
     <span title="中文正文的非空白字符数，含标点，不含日文译文、脚注及图注">中文正文 {characters.toLocaleString('zh-CN')} 字</span>
-    <span>发布于 <time dateTime={book.published}>{book.published}</time></span>
+    <span>最近发布 <time dateTime={book.latestPublished ?? book.published}>{book.latestPublished ?? book.published}</time></span>
   </span>
 }
 
