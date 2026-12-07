@@ -1,15 +1,15 @@
 {
   "id": "acasta-early-crust",
   "title": {
-    "zh": "终于抓到“整块现场”：40亿年前的地壳"
+    "zh": "终于找到整块岩石：四十亿年前的地壳"
   },
   "description": {
-    "zh": "从加拿大西北部阿卡斯塔片麻岩复合体出发，辨认40.3亿年前的锆石年龄、岩石原岩与多期改造记录，理解地球为何终于留下了一段可直接研究的早期地壳，也厘清4.2 Ga继承锆石不能被误说成整块岩石年龄。"
+    "zh": "从阿卡斯塔片麻岩和努夫亚吉图克绿岩带的野外关系、锆石铀—铅时钟与两套钐—钕时钟出发，重建四十亿年前的地壳及其年代争议，追踪早期岩浆活动和大陆核的形成。"
   },
   "tags": [
     "natural-science"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -51,43 +51,346 @@
       "title": "File:4,030,000,000 Years Acasta Gneiss.jpg",
       "publisher": "Wikimedia Commons; photograph by Mike Beauregard",
       "url": "https://commons.wikimedia.org/wiki/File:4,030,000,000_Years_Acasta_Gneiss.jpg"
+    },
+    {
+      "id": "rewrite-bowring89",
+      "title": "3.96 Ga gneisses from the Slave province, Northwest Territories, Canada",
+      "publisher": "Geology",
+      "url": "https://pubs.geoscienceworld.org/geology/issue/17/11",
+      "year": 1989
+    },
+    {
+      "id": "rewrite-bowring89-2",
+      "title": "研究综述",
+      "publisher": "原始资料或相关研究",
+      "url": "https://academic.oup.com/book/53843/chapter-abstract/422184194"
+    },
+    {
+      "id": "rewrite-bowring99",
+      "title": "Priscoan (4.00–4.03 Ga) orthogneisses from northwestern Canada",
+      "publisher": "Contributions to Mineralogy and Petrology",
+      "url": "https://researchportalplus.anu.edu.au/en/publications/priscoan-400-403-ga-orthogneisses-from-northwestern-canada/",
+      "year": 1999
+    },
+    {
+      "id": "rewrite-mapping",
+      "title": "Geology and zircon geochronology of the Acasta Gneiss Complex, northwestern Canada: New constraints on its tectonothermal history",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301926806002737",
+      "year": 2007
+    },
+    {
+      "id": "rewrite-traverse",
+      "title": "Crystallization and Disturbance Histories of Single Zircon Crystals From Hadean-Eoarchean Acasta Gneisses Examined by LA-ICP-MS U-Pb Traverses",
+      "publisher": "Geochemistry, Geophysics, Geosystems",
+      "url": "https://doi.org/10.1002/2017GC007310",
+      "year": 2018
+    },
+    {
+      "id": "rewrite-xenocryst",
+      "title": "4.2 Ga zircon xenocryst in an Acasta gneiss from northwestern Canada: Evidence for early continental crust",
+      "publisher": "Geology",
+      "url": "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/34/4/245/129501/4-2-Ga-zircon-xenocryst-in-an-Acasta-gneiss-from",
+      "year": 2006
+    },
+    {
+      "id": "rewrite-wetherill",
+      "title": "Discordant uranium-lead ages, I",
+      "publisher": "Transactions, American Geophysical Union",
+      "url": "https://doi.org/10.1029/TR037i003p00320",
+      "year": 1956
+    },
+    {
+      "id": "rewrite-iceland",
+      "title": "Earth's earliest evolved crust generated in an Iceland-like setting",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/ngeo2170",
+      "year": 2014
+    },
+    {
+      "id": "rewrite-hf2016",
+      "title": "No evidence for Hadean continental crust within Earth's oldest evolved rock unit",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/ngeo2786",
+      "year": 2016
+    },
+    {
+      "id": "rewrite-impact",
+      "title": "An impact melt origin for Earth's oldest known evolved rocks",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-018-0206-5",
+      "year": 2018
+    },
+    {
+      "id": "rewrite-compare",
+      "title": "A comparison between zircons from the Acasta Gneiss Complex and the Jack Hills region",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://doi.org/10.1016/j.epsl.2019.115975",
+      "year": 2020
+    },
+    {
+      "id": "rewrite-quebec",
+      "title": "Nuvvuagittuq Belt",
+      "publisher": "Gouvernement du Québec",
+      "url": "https://gq.mines.gouv.qc.ca/lexique-stratigraphique/province-du-superieur/ceinture-de-nuvvuagittuq_en/"
+    },
+    {
+      "id": "rewrite-half-life",
+      "title": "The 146Sm half-life re-measured: consolidating the chronometer for events in the early Solar System",
+      "publisher": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-024-64104-6",
+      "year": 2024
+    },
+    {
+      "id": "rewrite-half-life-2",
+      "title": "公开全文",
+      "publisher": "NCBI",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11294585/"
+    },
+    {
+      "id": "rewrite-oneil2008",
+      "title": "Neodymium-142 evidence for Hadean mafic crust",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.1161925",
+      "year": 2008
+    },
+    {
+      "id": "rewrite-comment",
+      "title": "Comment on “Neodymium-142 evidence for Hadean mafic crust”",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.1169604",
+      "year": 2009
+    },
+    {
+      "id": "rewrite-comment-2",
+      "title": "O'Neil 等人的回复",
+      "publisher": "原始资料或相关研究",
+      "url": "https://carnegiescience.edu/response-comment-neodymium-142-evidence-hadean-mafic-crust"
+    },
+    {
+      "id": "rewrite-ngb2012",
+      "title": "Formation age and metamorphic history of the Nuvvuagittuq Greenstone Belt",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301926812001921",
+      "year": 2012
+    },
+    {
+      "id": "rewrite-cates",
+      "title": "Pre-3750 Ma supracrustal rocks from the Nuvvuagittuq supracrustal belt, northern Québec",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012821X0600851X",
+      "year": 2007
+    },
+    {
+      "id": "rewrite-sole",
+      "title": "Evidence for Hadean mafic intrusions in the Nuvvuagittuq Greenstone Belt, Canada",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.ads8461",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-sole-2",
+      "title": "PubMed摘要",
+      "publisher": "NCBI",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40570127/"
+    },
+    {
+      "id": "rewrite-sole-3",
+      "title": "包含完整年龄误差的摘要",
+      "publisher": "ScienceOpen",
+      "url": "https://www.scienceopen.com/document?vid=b087abe3-f044-419f-9d0e-040629428b46"
+    },
+    {
+      "id": "rewrite-sole-review",
+      "title": "Science：地球上唯一的冥古宙岩石？",
+      "publisher": "中国科学院古地磁与年代学实验室",
+      "url": "https://paleomag.ac.cn/cutting_edge/202606/t20260601_840303.html",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-sole-review-2",
+      "title": "Earth's oldest rocks may be at least 4.16 billion years old",
+      "publisher": "原始资料或相关研究",
+      "url": "https://www.sciencenews.org/article/earths-oldest-rocks-4-16-billion-years"
+    },
+    {
+      "id": "rewrite-garnet",
+      "title": "Paleoarchean metamorphism in the Acasta Gneiss Complex: Constraints from phase equilibrium modelling and in situ garnet Lu–Hf geochronology",
+      "publisher": "Journal of Metamorphic Geology",
+      "url": "https://doi.org/10.1111/jmg.12759",
+      "year": 2024
+    },
+    {
+      "id": "rewrite-titanite",
+      "title": "Eoarchean–Paleoproterozoic Tectonothermal History of the Acasta Gneiss Complex Constrained by Titanite and Apatite Petrochronology",
+      "publisher": "Geochemistry, Geophysics, Geosystems",
+      "url": "https://doi.org/10.1029/2025GC012294",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-craton",
+      "title": "The role of serpentine in preferential craton formation in the late Archean by lithosphere underthrusting",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://doi.org/10.1016/j.epsl.2008.02.010",
+      "year": 2008
+    },
+    {
+      "id": "rewrite-nucleus",
+      "title": "The birth of a cratonic nucleus: Lithogeochemical evolution of the 4.02–2.94 Ga Acasta Gneiss Complex",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301926816301929",
+      "year": 2016
+    },
+    {
+      "id": "rewrite-bauer",
+      "title": "Coupled zircon Lu–Hf and U–Pb isotopic analyses of the oldest terrestrial crust, the >4.03 Ga Acasta Gneiss Complex",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012821X16305933",
+      "year": 2017
+    },
+    {
+      "id": "rewrite-titanium",
+      "title": "Titanium isotopes constrain a magmatic transition at the Hadean-Archean boundary in the Acasta Gneiss Complex",
+      "publisher": "Science Advances",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33298445/",
+      "year": 2020
+    },
+    {
+      "id": "rewrite-sulfur-acasta",
+      "title": "Major-element, trace-element and sulfur-isotope evidence for arc-like magmatism in the 4.0–2.9 Ga Acasta Gneiss Complex",
+      "publisher": "Contributions to Mineralogy and Petrology",
+      "url": "https://doi.org/10.1007/s00410-025-02254-0",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-eskers",
+      "title": "Evaluating the Age Distribution of Exposed Crust in the Acasta Gneiss Complex Using Detrital Zircons in Pleistocene Eskers",
+      "publisher": "Geochemistry, Geophysics, Geosystems",
+      "url": "https://doi.org/10.1029/2022GC010380",
+      "year": 2022
+    },
+    {
+      "id": "rewrite-image-1",
+      "title": "阿卡斯塔河地区采集的变质花岗闪长岩标本",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg"
+    },
+    {
+      "id": "rewrite-image-2",
+      "title": "努夫亚吉图克绿岩带波波斯湾的变质火山—沉积岩露头",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nuvvuagittuq_belt_rocks.jpg"
+    },
+    {
+      "id": "rewrite-image-3",
+      "title": "努夫亚吉图克绿岩带的含石榴子石变质岩标本",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Garnet_paragneiss_Nuvvuagittuq_Greenstone_Belt,_4.28_Ga.jpg"
     }
   ],
   "chapters": [
     {
       "id": "main",
       "title": {
-        "zh": "终于抓到“整块现场”：40亿年前的地壳"
+        "zh": "终于找到整块岩石：四十亿年前的地壳"
       },
-      "description": "从加拿大西北部阿卡斯塔片麻岩复合体出发，辨认40.3亿年前的锆石年龄、岩石原岩与多期改造记录，理解地球为何终于留下了一段可直接研究的早期地壳，也厘清4.2 Ga继承锆石不能被误说成整块岩石年龄。",
+      "description": "从阿卡斯塔片麻岩和努夫亚吉图克绿岩带的野外关系、锆石铀—铅时钟与两套钐—钕时钟出发，重建四十亿年前的地壳及其年代争议，追踪早期岩浆活动和大陆核的形成。",
       "sources": [
         "stern-bleeker-1998",
         "gsc-acasta",
         "iizuka-2006-xenocryst",
         "iizuka-2007-complex",
         "reimink-2016-cratonic-nucleus",
-        "acasta-image-source"
+        "acasta-image-source",
+        "rewrite-bowring89",
+        "rewrite-bowring89-2",
+        "rewrite-bowring99",
+        "rewrite-mapping",
+        "rewrite-traverse",
+        "rewrite-xenocryst",
+        "rewrite-wetherill",
+        "rewrite-iceland",
+        "rewrite-hf2016",
+        "rewrite-impact",
+        "rewrite-compare",
+        "rewrite-quebec",
+        "rewrite-half-life",
+        "rewrite-half-life-2",
+        "rewrite-oneil2008",
+        "rewrite-comment",
+        "rewrite-comment-2",
+        "rewrite-ngb2012",
+        "rewrite-cates",
+        "rewrite-sole",
+        "rewrite-sole-2",
+        "rewrite-sole-3",
+        "rewrite-sole-review",
+        "rewrite-sole-review-2",
+        "rewrite-garnet",
+        "rewrite-titanite",
+        "rewrite-craton",
+        "rewrite-nucleus",
+        "rewrite-bauer",
+        "rewrite-titanium",
+        "rewrite-sulfur-acasta",
+        "rewrite-eskers",
+        "rewrite-image-1",
+        "rewrite-image-2",
+        "rewrite-image-3"
       ],
       "figures": [
         {
-          "block": "what-counts-as-oldest",
-          "asset": "acasta-specimen"
+          "asset": "acasta-orthogneiss",
+          "block": "opening"
+        },
+        {
+          "asset": "nuvvuagittuq-outcrop",
+          "block": "nuvvuagittuq"
+        },
+        {
+          "asset": "nuvvuagittuq-garnet",
+          "block": "nuvvuagittuq"
         }
       ]
     }
   ],
   "assets": [
     {
-      "id": "acasta-specimen",
-      "file": "media/acasta-gneiss-specimen.jpg",
+      "id": "acasta-orthogneiss",
+      "file": "media/acasta-orthogneiss.jpg",
       "alt": {
-        "zh": "一块手掌大小的阿卡斯塔片麻岩样品，浅深相间的矿物条带显示其经历过变形与变质。"
+        "zh": "阿卡斯塔河地区采集的变质花岗闪长岩标本"
       },
       "caption": {
-        "zh": "阿卡斯塔河附近采集的一块片麻岩样品。照片与地点说明用于展示阿卡斯塔岩石的外观；它不是4.03 Ga测年论文中用于同位素分析的那一件样品，也不单独证明整块样品的精确年龄。"
+        "zh": "阿卡斯塔正片麻岩标本，图像从上到下约59毫米。原始标本说明将其列为约40.31亿年的变质花岗闪长岩；照片展示的是岩性和构造，不能独立证明标本的年龄，也不代表整个阿卡斯塔杂岩都具有同一年龄。摄影：James St. John，2014年，Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg），CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
       },
-      "credit": "Mike Beauregard，CC BY 2.0。原始图片：https://commons.wikimedia.org/wiki/File:4,030,000,000_Years_Acasta_Gneiss.jpg；许可：https://creativecommons.org/licenses/by/2.0/；未修改。"
+      "credit": "James St. John，2014年，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/），原图未改动。 来源：https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg"
+    },
+    {
+      "id": "nuvvuagittuq-outcrop",
+      "file": "media/nuvvuagittuq-outcrop.jpg",
+      "alt": {
+        "zh": "努夫亚吉图克绿岩带波波斯湾的变质火山—沉积岩露头"
+      },
+      "caption": {
+        "zh": "2008年的努夫亚吉图克岩石露头照片。现场展示的是经过变形、变质的火山—沉积岩组合，而非2025年论文中某件已直接测得四十一亿年以上年龄的具体样品。来源：NASA Astrobiology Institute，2008年，Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Nuvvuagittuq_belt_rocks.jpg），公有领域。"
+      },
+      "credit": "NASA Astrobiology Institute，2008年，NASA 公有领域，原图未改动。 来源：https://commons.wikimedia.org/wiki/File:Nuvvuagittuq_belt_rocks.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuvvuagittuq_belt_rocks.jpg"
+    },
+    {
+      "id": "nuvvuagittuq-garnet",
+      "file": "media/nuvvuagittuq-garnet.jpg",
+      "alt": {
+        "zh": "努夫亚吉图克绿岩带的含石榴子石变质岩标本"
+      },
+      "caption": {
+        "zh": "James St. John 摄于2014年的努夫亚吉图克含石榴子石变质岩标本，最宽处约3厘米。原图说明使用了当时提出的42.8亿年年龄；这一数字的解释长期存在争议，不能由照片或标本标签独立验证，也不应将它视为2025年研究所分析的侵入岩样品。Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Garnet_paragneiss_Nuvvuagittuq_Greenstone_Belt,_4.28_Ga.jpg），CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+      },
+      "credit": "James St. John，2014年，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/），原图未改动。 来源：https://commons.wikimedia.org/wiki/File:Garnet_paragneiss_Nuvvuagittuq_Greenstone_Belt,_4.28_Ga.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garnet_paragneiss_Nuvvuagittuq_Greenstone_Belt,_4.28_Ga.jpg"
     }
   ],
-  "cover": "acasta-specimen"
+  "cover": "acasta-orthogneiss"
 }
