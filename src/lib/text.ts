@@ -10,6 +10,11 @@ export function cleanText(text: string) {
   return text.replace(/\s+/g, ' ').trim()
 }
 
+// Count visible Chinese-body Unicode characters, including punctuation but not whitespace.
+export function countBodyCharacters(text: string) {
+  return Array.from(text.replace(/\s/gu, '')).length
+}
+
 export function normalizeSearch(text: string) {
   return text.normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()
 }

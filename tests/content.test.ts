@@ -3,6 +3,7 @@ import { test } from 'node:test'
 import { contentHash, splitBlocks } from '../scripts/blocks'
 import { createCompiler } from '../scripts/markdown'
 import { createTagIndex } from '../scripts/tags'
+import { countBodyCharacters } from '../src/lib/text'
 
 test('semantic markers survive editing, fences, and CRLF normalization', () => {
   const input = '<!-- block: first -->\r\n\r\nParagraph\r\n\r\n```\r\n<!-- block: literal -->\r\n```\r\n<!-- block: second -->\r\n\r\nAnother paragraph\r\n\r\n<!-- references -->\r\n[x]: https://example.org'
@@ -68,4 +69,12 @@ test('tag registry rejects normalized duplicate names and invalid parents', () =
     { id: 'root', label: '一级' }, { id: 'sub', label: '二级', parent: 'root' },
     { id: 'third', label: '第三级', parent: 'sub' },
   ], 'tags.json'), { code: 'invalid-tag-parent' })
+})
+
+test('Chinese body character count ignores whitespace and compiled footnotes, not rare Han characters', async () => {
+  const { compile } = await createCompiler({}, false)
+  const passage = compile({ id: 'body', markdown: '## 海底\n\n中文 𠮷字。[^n]\n\n[资料](https://example.org)' },
+    '[^n]: 这里是长脚注，不计入正文。', 'zh', 'example')
+  assert.equal(countBodyCharacters(passage.text), 9)
+  assert.equal(countBodyCharacters(' 甲\n乙\t𠮷。'), 4)
 })

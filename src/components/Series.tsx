@@ -4,7 +4,7 @@ import { libraryLink, readerLink, seriesLink } from '../lib/routes'
 import { localizedSeriesText } from '../lib/series'
 import type { SeriesDirectory, SeriesPosition } from '../lib/series'
 import { usePersonal } from '../lib/use-personal'
-import { Empty } from './common'
+import { BookMeta, Empty } from './common'
 
 export function SeriesContext({ position, language }: { position: SeriesPosition; language?: Language }) {
   const { series } = position
@@ -72,6 +72,7 @@ export function SeriesOverview({ series, language: requestedLanguage }: {
           <span className="series-entry-number">第 {entry.number} 篇</span>
           <span className="series-entry-copy">
             <strong lang={entryTitle.lang}>{entryTitle.text}</strong>
+            {readable && <BookMeta book={entry.book} />}
             {plannedDescription && <span lang={plannedDescription.lang}>{plannedDescription.text}</span>}
           </span>
           <span className="series-entry-status">{readable

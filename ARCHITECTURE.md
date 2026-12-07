@@ -19,7 +19,7 @@ V3.0 是内容生产体系的设计版本，不是 `package.json` 的应用版�
 
 当前规范化内容见 [FORMAT](content/FORMAT.md)。`book.json` 与章节 Markdown 经校验生成临时输出，成功后替换 `.generated/`。Zod 校验结构；Markdown-it 解析正文，KaTeX 处理公式，Sharp 生成 WebP 图像，Kuromoji/IPADIC 在构建期提供日语读音。Vite 把网页写入 `dist/`。普通网页构建不生成 EPUB。
 
-`library/catalog.json` 公开书目、系列清单、构建提交和资源清单。章节 JSON 按需加载，全文索引和词库在使用时加载，媒体跨语种共用。URL 片段路由适用于 GitHub Pages 子路径。标签在构建时补齐父级并兼容旧分类，具体规则归 FORMAT。
+`library/catalog.json` 公开书目、系列清单、构建提交和资源清单。章节 JSON 按需加载，全文索引和词库在使用时加载，媒体跨语种共用。目录的每章 `characters` 由构建器从中文正文可读文本自动计算（非空白 Unicode 字符，含标点；不计日文、脚注、公式、图注），书库卡片、书目与系列目录汇总各章。发布日期复用书目 `published`，不是每次部署的时间。URL 片段路由适用于 GitHub Pages 子路径。标签在构建时补齐父级并兼容旧分类，具体规则归 FORMAT。
 
 构建器校验系列清单与书目双向关联，将已登记的旧名称映射为系列 ID。前端从同一目录解析各篇的位置和可读邻项，为书库、系列目录及阅读器提供统一查询。[系列规范](content/SERIES.md)
 

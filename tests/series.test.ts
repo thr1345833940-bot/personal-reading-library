@@ -18,7 +18,7 @@ const bound = (book: string, id = book) => ({ id, book })
 const planned = { id: 'planned-topic', planned: { title: { zh: '计划中的专题' } } }
 const publishedBook = (id: string): Book => ({
   id, title: { zh: id }, description: titles, series: 'example', published: '2026-12-04', featured: false, tags: [],
-  chapters: [{ id: 'main', title: titles, description: '介绍', count: 1, minutes: 1, hasJapanese: false }],
+  chapters: [{ id: 'main', title: titles, description: '介绍', count: 1, characters: 100, minutes: 1, hasJapanese: false }],
 })
 
 test('series validation connects old exact aliases and new IDs while retaining other legacy groups', () => {

@@ -78,6 +78,18 @@ test('书库、分类、收藏与语义搜索落点', async ({ page }) => {
   await expect(page.locator('#time-of-flight').getByRole('heading')).toBeVisible()
 })
 
+test('书库卡片与文章目录显示中文正文字数和登记发布日期', async ({ page }) => {
+  await page.goto(home)
+  const card = page.locator('.book-card').filter({ has: page.getByRole('heading', { name: '海底的互联网', exact: true }) })
+  const meta = card.locator('.book-meta')
+  await expect(meta).toContainText(/中文正文 [\d,]+ 字/)
+  await expect(meta.locator('time')).toHaveAttribute('datetime', '2026-11-29')
+  const text = await meta.innerText()
+  await page.goto(toc)
+  await expect(page.locator('.book-intro .book-meta')).toHaveText(text.replace(/\s+/g, ' ').trim(), { useInnerText: true })
+  await expect(page.locator('.book-intro .book-meta time')).toHaveText('2026-11-29')
+})
+
 test('未发布 EPUB 的书籍页不显示下载入口', async ({ page }) => {
   await page.goto(toc)
   await expect(page.getByRole('navigation', { name: '下载 EPUB' })).toHaveCount(0)

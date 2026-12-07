@@ -2,7 +2,7 @@ import { useEffect, useId, useRef } from 'react'
 import type { ButtonHTMLAttributes, ReactNode } from 'react'
 import { BookOpen, X } from 'lucide-react'
 import { resourceUrl } from '../lib/resources'
-import type { GlossaryEntry, Language, Media } from '../lib/content-types'
+import type { Book, GlossaryEntry, Language, Media } from '../lib/content-types'
 
 export function Brand() {
   return <a className="brand" href="#/library" aria-label="书屿书库">
@@ -35,6 +35,14 @@ export function Cover({ media, title, large, eager }: { media?: Media; title: st
     loading={eager ? 'eager' : 'lazy'}
     alt={media.alt.zh}
   />
+}
+
+export function BookMeta({ book }: { book: Book }) {
+  const characters = book.chapters.reduce((sum, chapter) => sum + chapter.characters, 0)
+  return <span className="book-meta" lang="zh">
+    <span title="中文正文的非空白字符数，含标点，不含日文译文、脚注及图注">中文正文 {characters.toLocaleString('zh-CN')} 字</span>
+    <span>发布于 <time dateTime={book.published}>{book.published}</time></span>
+  </span>
 }
 
 export function ProgressBar({ percent, label = '阅读进度' }: { percent: number; label?: string }) {

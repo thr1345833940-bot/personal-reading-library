@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { BookOpen, Bookmark, ChevronDown, Clock3, Download, Search, SlidersHorizontal, X } from 'lucide-react'
-import { Brand, Cover, Empty, IconButton, ProgressBar } from './common'
+import { BookMeta, Brand, Cover, Empty, IconButton, ProgressBar } from './common'
 import { OfflineBook } from './OfflineBook'
 import { SeriesContext } from './Series'
 import type { Book } from '../lib/content-types'
@@ -90,6 +90,7 @@ export function BookCard({ book }: { book: Book }) {
       <h3><a href={bookLink(book.id)}>{book.title.zh}</a></h3>
       {book.title.ja && <p className="jp-title" lang="ja">{book.title.ja}</p>}
       {collection && <a className="card-series-link" href={seriesLink(collection.id)}>{collection.title.zh}</a>}
+      <BookMeta book={book} />
       <p className="book-description">{book.description.zh}</p>
       <ul className="tag-list card-tags" aria-label="书籍标签">{book.tags.filter((tag) => tag.parent).map((tag) =>
         <li key={tag.id}>{tag.label}</li>)}</ul>
@@ -268,6 +269,7 @@ export function BookOverview({ book }: { book: Book }) {
         {position && <SeriesContext position={position} />}
         <h1>{position ? numberedTitle(position.current.number, book.title.zh) : book.title.zh}</h1>
         {book.title.ja && <p className="featured-ja" lang="ja">{book.title.ja}</p>}
+        <BookMeta book={book} />
         <p>{book.description.zh}</p>
         {topics.length > 0 && <ul className="tag-list" role="list" aria-label="书籍标签">{topics.map((tag) => <li key={tag.id}>{tag.label}</li>)}</ul>}
         <div className="featured-actions">

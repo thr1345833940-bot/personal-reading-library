@@ -34,6 +34,7 @@ export interface ChapterSummary {
   description: string
   minutes: number
   count: number
+  characters: number
   hasJapanese: boolean
 }
 

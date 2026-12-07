@@ -21,7 +21,7 @@ import type { BookSpec } from './spec'
 import { validateSeries } from './series'
 import { createTagIndex } from './tags'
 import type { Block, Book, Catalog, Chapter, Media, SearchPassage, Tag } from '../src/lib/content-types'
-import { cleanText } from '../src/lib/text'
+import { cleanText, countBodyCharacters } from '../src/lib/text'
 import { chapterSearchPassages } from '../src/lib/search'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
@@ -349,7 +349,8 @@ async function renderBook(stage: string, input: BookSpec, sourceAssets: SourceIm
     book.chapters.push({
       id: chapter.id, title: chapter.title, description: chapter.description,
       minutes: Math.max(1, Math.ceil(blocks.reduce((sum, block) => sum + cleanText(block.zh.text).length, 0) / 360)),
-      count: blocks.length, hasJapanese: blocks.some((block) => block.ja),
+      count: blocks.length, characters: blocks.reduce((sum, block) => sum + countBodyCharacters(block.zh.text), 0),
+      hasJapanese: blocks.some((block) => block.ja),
     })
   }
   return { book, chapters: rendered }
