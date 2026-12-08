@@ -64,7 +64,7 @@
 
 这并不意味着每逃走两个氢原子就会立即在大气中留下半个氧分子。地表产生的氧化能力可以被岩石和其他物质吸收，以铁矿物价态或其他化学成分的变化保存下来。可是，如果氢持续逃逸了数亿年，地表和地壳的整体氧化还原收支便可能发生实质变化。
 
-2006年，Mark Claire、David Catling和Kevin Zahnle等相关研究所讨论的方向之一，就是将这种累积氧化与有机碳埋藏、还原性气体通量、风化等过程放在动态模型中考察。[^claire2006] 地球即使暂时无法维持大量游离氧，也可能在逐渐改变下一阶段氧积累所需的条件。
+2006年，Mark Claire、David Catling和Kevin Zahnle的模型所讨论的方向之一，就是将这种累积氧化与有机碳埋藏、还原性气体通量、风化等过程放在动态模型中考察。[^claire2006] 地球即使暂时无法维持大量游离氧，也可能在逐渐改变下一阶段氧积累所需的条件。
 
 还有一个变量来自海洋营养。微生物的繁殖不仅需要光和二氧化碳，也需要磷、氮及多种微量元素。不同岩石暴露于地表、接受风化的范围发生变化，会改变河流输送的营养物质。海底矿物又可以吸附这些物质，或者在矿物发生还原时将它们重新释放出来。
 
@@ -126,7 +126,7 @@
 
 举一个纯粹的计算例子：假如某个硫矿物δ³⁴S约为正20‰，按照常用的质量相关参考关系，δ³³S应约为正10.25‰。若实际测得的是正12.25‰，那么Δ³³S便约为正2‰。科学家感兴趣的不是硫同位素比值是否不同于标准，而是多个同位素之间的变化是否遵循通常的质量关系。
 
-2000年，James Farquhar、鲍晖明（Huiming Bao）和Mark Thiemens在《Science》发表了一项具有转折意义的研究。他们发现在太古宙的若干硫化物及硫酸盐岩石中，硫同位素存在明显偏离通常质量相关规律的现象。这种信号在较年轻岩石中普遍不再以原有规模出现。[^farquhar2000]
+2000年，James Farquhar、鲍惠铭（Huiming Bao）和Mark Thiemens在《Science》发表了一项具有转折意义的研究。他们发现在太古宙的若干硫化物及硫酸盐岩石中，硫同位素存在明显偏离通常质量相关规律的现象。这种信号在较年轻岩石中普遍不再以原有规模出现。[^farquhar2000]
 
 这类现象被称作硫同位素非质量相关分馏（sulfur mass-independent fractionation，S-MIF）。对早期地球研究而言，它的重要性远超过重新认识硫元素本身。
 
@@ -210,7 +210,7 @@
 
 一块沙粒在沉积之后，孔隙中的溶液可以继续析出石英，在原来颗粒的表面形成与晶体结构相连续的增生层。这种胶结物让散沙逐渐变成坚固的砂岩。如果某些赤铁矿尘膜已经被这些增生层封在旧颗粒与新石英之间，那么铁氧化物就不是在整个砂岩完全固结之后才随意进入孔隙的。
 
-进一步结合尘膜与碎屑颗粒的关系、岩石属于陆相沉积的背景及地层年代，研究团队将有关红层解释为约23亿年前已经存在的早期氧化陆地记录。
+进一步结合尘膜与碎屑颗粒的关系、岩石属于陆相沉积的背景及地层年代，研究团队将有关红层解释为约23.1亿年前已经存在的早期氧化陆地记录。
 
 这项研究的意义不在于首次看到古老红色砂岩，而在于为它的颜色建立了时间关系。地质学家能够把氧化矿物的形成限制到沉积和早期成岩的历史之中，而不只是从岩石今天的外观推断古大气。
 
@@ -230,7 +230,7 @@
 
 这个过程消耗氧，但可能产生间接的生物反馈。硫酸盐进入海洋，可以支持某些利用硫酸盐进行无氧呼吸的微生物。磷等营养元素供应的改变，也可能影响初级生产和有机碳埋藏。氧化风化究竟会推动大气进一步氧化，还是主要增强氧消耗，取决于几种过程之间的净效应。
 
-2025年，Kenji T. Goto等人重新检查了休伦超群中的伊斯帕诺拉组（Espanola Formation）和瑟彭特组（Serpent Formation）等地层。后者形成于第三次休伦冰川活动之前，团队在砂岩中观察到了具有碎屑成因的次圆状黄铁矿颗粒，并分析了硫、钼同位素及其他元素数据。[^goto2025]
+2025年，Kosuke T. Goto等人重新检查了休伦超群中的伊斯帕诺拉组（Espanola Formation）和瑟彭特组（Serpent Formation）等地层。后者形成于第三次休伦冰川活动之前，团队在砂岩中观察到了具有碎屑成因的次圆状黄铁矿颗粒，并分析了硫、钼同位素及其他元素数据。[^goto2025]
 
 根据黄铁矿颗粒氧化和长距离沉积物搬运的模型，在其采用的物源距离、颗粒大小等条件下，研究者估计当时大气氧分压可能低于现代的5×10⁻⁴，即现代的万分之五。换算为氧分压约0.000105个标准大气压；若假定总气压为1个标准大气压，则相当于约105 ppm的氧体积分数。这个数值属于有条件的上限，并不意味着当时氧浓度已经达到105 ppm。
 
@@ -274,7 +274,7 @@
 
 现代冰川能够搬运从黏土到巨石的各种颗粒。岩块冻结在冰中时，不再受到普通水流按照粒径分选的限制。冰融化后，这些物质有机会一起沉积下来。如果冰山漂入湖泊或海洋，融化时释放的大岩块还可能穿入原来逐渐沉降的细粒泥层。研究者会检查岩块下方细层是否变形、上方是否被新沉积物覆盖，以及周围沉积物是否与冰川水域相符。
 
-不过，杂砾岩这个名称仅描述岩石成分与颗粒组织，并不自动指定其成因。海底滑坡和泥石流同样能够让大块岩石混在细粒物质中。古元古代戈旺达组的研究一直在区分直接冰川沉积、漂冰搬运以及受冰川供料影响的海底重力流。2024年一项新的沉积学研究就详细讨论了深水环境和相关重力流在这套地层形成过程中的作用。[^gowganda2024]
+不过，杂砾岩这个名称仅描述岩石成分与颗粒组织，并不自动指定其成因。海底滑坡和泥石流同样能够让大块岩石混在细粒物质中。古元古代戈旺达组的研究一直在区分直接冰川沉积、漂冰搬运以及受冰川供料影响的海底重力流。2025年一项新的沉积学研究就详细讨论了深水环境和相关重力流在这套地层形成过程中的作用。[^gowganda2024]
 
 书中这张照片还有一个很有意思的时间关系。里面那块已固结的古元古代岩石，记录了二十三亿年前附近的冰川影响；岩面上某些清晰的擦痕却是远晚于它的第四纪冰川经过时刻下的。两批地质过程发生在同一地点，留下的记录分别属于岩石内部和今天露出的表面。
 
@@ -380,7 +380,7 @@
 
 研究团队观察到铊同位素和一些氧化还原敏感元素的变化与同层硫同位素所指示的大气氧化阶段相呼应。某些氧化海洋信号随后又减弱。这使海洋与大气氧化发生联系、并可能共同波动的解释得到进一步支持。
 
-2025年12月，Aaron Heard等人使用另一种代理指标——钒同位素——研究约23.2亿至22.6亿年前的南非海相页岩。[^v2025]
+2025年12月，A. W. Heard等人使用另一种代理指标——钒同位素——研究约23.2亿至22.6亿年前的南非海相页岩。[^v2025]
 
 钒的化学行为与氧化还原状态密切相关。在不同氧化态下，它的溶解度、被矿物吸附的能力及进入沉积物的效率都会发生变化。海洋的钒同位素组成因此可以受到氧化与缺氧沉积汇共同控制。研究者依据岩石记录、实验和物质平衡模型推断，最初大气氧化时，浅水区并不一定普遍拥有较高的溶解氧；随后，能够持续保存较多氧的浅海环境出现了明显扩张。
 
@@ -464,7 +464,7 @@
 [^bif2017]: Konhauser, K. O. et al. (2017). [Iron formations: A global record of Neoarchean to Palaeoproterozoic environmental history](https://www.sciencedirect.com/science/article/pii/S0012825217302258). *Earth-Science Reviews*, 172, 140–177.
 [^bifmicrobial]: [Microbial processes during deposition and diagenesis of Banded Iron Formations](https://doi.org/10.1007/s12542-021-00598-z) (2022). *PalZ*.
 [^glaciation2013]: [Correlation of Paleoproterozoic glaciations based on U–Pb zircon ages for tuff beds in the Transvaal and Huronian Supergroups](https://www.sciencedirect.com/science/article/pii/S0012821X13004755) (2013). *Earth and Planetary Science Letters*.
-[^gowganda2024]: [The Paleoproterozoic (c. 2.3 Ga) Gowganda Formation: Deep water, glacially-influenced debrites and related mass flow along a passive margin](https://www.sciencedirect.com/science/article/pii/S0012825224003611) (2024). *Earth-Science Reviews*.
+[^gowganda2024]: [The Paleoproterozoic (c. 2.3 Ga) Gowganda Formation: Deep water, glacially-influenced debrites and related mass flow along a passive margin](https://doi.org/10.1016/j.earscirev.2024.105033) (2025). *Earth-Science Reviews*, 261, 105033.
 [^gumsley2017]: Gumsley, A. P. et al. (2017). [Timing and tempo of the Great Oxidation Event](https://doi.org/10.1073/pnas.1608824114). *Proceedings of the National Academy of Sciences*.
 [^nickel2009]: Konhauser, K. O. et al. (2009). [Oceanic nickel depletion and a methanogen famine before the Great Oxidation Event](https://doi.org/10.1038/nature07858). *Nature*, 458, 750–753.
 [^warke2020]: Warke, M. R. et al. (2020). [The Great Oxidation Event preceded a Paleoproterozoic “snowball Earth”](https://doi.org/10.1073/pnas.2003090117). *Proceedings of the National Academy of Sciences*.
