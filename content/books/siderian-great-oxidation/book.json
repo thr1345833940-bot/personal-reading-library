@@ -1,16 +1,16 @@
 {
   "id": "siderian-great-oxidation",
   "title": {
-    "zh": "成铁纪：地球第一次真正跨过氧化门槛"
+    "zh": "成铁纪：氧气怎样改变了一颗行星"
   },
   "description": {
-    "zh": "从黄铁矿、晶质铀矿与硫同位素，到休伦超群红层、条带状铁建造和古冰川，沿着独立岩石证据重建大氧化事件，并解释为何它是一段长期、不同步且可能反复波动的行星转折。"
+    "zh": "从古河流里的黄铁矿、古土壤与硫同位素出发，追踪地球在约25亿至22亿年前跨越氧化门槛的过程，解释净氧收支、铁建造、冰川与甲烷反馈、大陆风化及浅海氧化的联系，辨析大氧化事件的波动和证据限度。"
   },
   "tags": [
     "natural-science",
     "geology"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -32,7 +32,7 @@
       "title": "Atmospheric influence of Earth’s earliest sulfur cycle",
       "publisher": "Science",
       "year": 2000,
-      "url": "https://doi.org/10.1126/science.288.5466.658"
+      "url": "https://doi.org/10.1126/science.289.5480.756"
     },
     {
       "id": "gumsley-2018",
@@ -75,15 +75,161 @@
       "publisher": "Proceedings of the National Academy of Sciences",
       "year": 2019,
       "url": "https://doi.org/10.1073/pnas.1900325116"
+    },
+    {
+      "id": "rewrite-ics",
+      "title": "International Chronostratigraphic Chart",
+      "publisher": "International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/chart/"
+    },
+    {
+      "id": "rewrite-kump2007",
+      "title": "Increased subaerial volcanism and the rise of atmospheric oxygen 2.5 billion years ago",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature06058",
+      "year": 2007
+    },
+    {
+      "id": "rewrite-claire2006",
+      "title": "Biogeochemical modelling of the rise in atmospheric oxygen",
+      "publisher": "Geobiology",
+      "url": "https://doi.org/10.1111/j.1472-4669.2006.00084.x",
+      "year": 2006
+    },
+    {
+      "id": "rewrite-rasmussen1999",
+      "title": "Redox state of the Archean atmosphere: Evidence from detrital heavy minerals in ca. 3250–2750 Ma sandstones from the Pilbara Craton, Australia",
+      "publisher": "Geology",
+      "url": "https://research-repository.uwa.edu.au/en/publications/redox-state-of-the-archean-atmosphere-evidence-from-detrital-heav-2/",
+      "year": 1999
+    },
+    {
+      "id": "rewrite-rye1998",
+      "title": "Paleosols and the evolution of atmospheric oxygen: a critical review",
+      "publisher": "American Journal of Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11542256/",
+      "year": 1998
+    },
+    {
+      "id": "rewrite-photolysis2001",
+      "title": "Observation of wavelength-sensitive mass-independent sulfur isotope effects during SO₂ photolysis: Implications for the early atmosphere",
+      "publisher": "Journal of Geophysical Research: Planets",
+      "url": "https://doi.org/10.1029/2000JE001437",
+      "year": 2001
+    },
+    {
+      "id": "rewrite-pavlov2002",
+      "title": "Mass-independent fractionation of sulfur isotopes in Archean sediments: Strong evidence for an anoxic Archean atmosphere",
+      "publisher": "Astrobiology",
+      "url": "https://doi.org/10.1089/153110702753621321",
+      "year": 2002
+    },
+    {
+      "id": "rewrite-bekker2004",
+      "title": "Dating the rise of atmospheric oxygen",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature02260",
+      "year": 2004
+    },
+    {
+      "id": "rewrite-reconcile2023",
+      "title": "Reconciling discrepant minor sulfur isotope records of the Great Oxidation Event",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-023-35820-w",
+      "year": 2023
+    },
+    {
+      "id": "rewrite-bif2017",
+      "title": "Iron formations: A global record of Neoarchean to Palaeoproterozoic environmental history",
+      "publisher": "Earth-Science Reviews",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012825217302258",
+      "year": 2017
+    },
+    {
+      "id": "rewrite-bifmicrobial",
+      "title": "Microbial processes during deposition and diagenesis of Banded Iron Formations",
+      "publisher": "PalZ",
+      "url": "https://doi.org/10.1007/s12542-021-00598-z",
+      "year": 2022
+    },
+    {
+      "id": "rewrite-glaciation2013",
+      "title": "Correlation of Paleoproterozoic glaciations based on U–Pb zircon ages for tuff beds in the Transvaal and Huronian Supergroups",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012821X13004755",
+      "year": 2013
+    },
+    {
+      "id": "rewrite-gowganda2024",
+      "title": "The Paleoproterozoic (c. 2.3 Ga) Gowganda Formation: Deep water, glacially-influenced debrites and related mass flow along a passive margin",
+      "publisher": "Earth-Science Reviews",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012825224003611",
+      "year": 2024
+    },
+    {
+      "id": "rewrite-gumsley2017",
+      "title": "Timing and tempo of the Great Oxidation Event",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.1608824114",
+      "year": 2017
+    },
+    {
+      "id": "rewrite-nickel2009",
+      "title": "Oceanic nickel depletion and a methanogen famine before the Great Oxidation Event",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature07858",
+      "year": 2009
+    },
+    {
+      "id": "rewrite-osmium2011",
+      "title": "Osmium evidence for synchronicity between a rise in atmospheric oxygen and Palaeoproterozoic deglaciation",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/ncomms1507",
+      "year": 2011
+    },
+    {
+      "id": "rewrite-nutrient2026",
+      "title": "A nutrient control on oxygenation dynamics during Earth’s Great Oxidation Episode",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-76597-y",
+      "year": 2026
+    },
+    {
+      "id": "rewrite-goldblatt2006",
+      "title": "Bistability of atmospheric oxygen and the Great Oxidation",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature05169",
+      "year": 2006
+    },
+    {
+      "id": "rewrite-tl2024",
+      "title": "Onset of coupled atmosphere–ocean oxygenation 2.3 billion years ago",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-024-07551-5",
+      "year": 2024
+    },
+    {
+      "id": "rewrite-v2025",
+      "title": "Onset of persistent surface ocean oxygenation during the Great Oxidation Event",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-025-66323-5",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-phosphorus2025",
+      "title": "Marine phosphorus and atmospheric oxygen were coupled during the Great Oxidation Event",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-025-64194-4",
+      "year": 2025
     }
   ],
   "chapters": [
     {
       "id": "main",
       "title": {
-        "zh": "成铁纪与大氧化事件"
+        "zh": "成铁纪：氧气怎样改变了一颗行星"
       },
-      "description": "地表的氧化能力如何跨过太古宙低氧门槛，以及大气、海洋、陆地与气候如何不同步地响应。",
+      "description": "从古河流里的黄铁矿、古土壤与硫同位素出发，追踪地球在约25亿至22亿年前跨越氧化门槛的过程，解释净氧收支、铁建造、冰川与甲烷反馈、大陆风化及浅海氧化的联系，辨析大氧化事件的波动和证据限度。",
       "sources": [
         "goe-review-2026",
         "early-atmosphere-2026",
@@ -93,7 +239,28 @@
         "huronian-2025",
         "snowball-2020",
         "poulton-2021",
-        "lomagundi-2019"
+        "lomagundi-2019",
+        "rewrite-ics",
+        "rewrite-kump2007",
+        "rewrite-claire2006",
+        "rewrite-rasmussen1999",
+        "rewrite-rye1998",
+        "rewrite-photolysis2001",
+        "rewrite-pavlov2002",
+        "rewrite-bekker2004",
+        "rewrite-reconcile2023",
+        "rewrite-bif2017",
+        "rewrite-bifmicrobial",
+        "rewrite-glaciation2013",
+        "rewrite-gowganda2024",
+        "rewrite-gumsley2017",
+        "rewrite-nickel2009",
+        "rewrite-osmium2011",
+        "rewrite-nutrient2026",
+        "rewrite-goldblatt2006",
+        "rewrite-tl2024",
+        "rewrite-v2025",
+        "rewrite-phosphorus2025"
       ],
       "figures": [
         {
@@ -105,7 +272,7 @@
           "asset": "gowganda-tillite"
         },
         {
-          "block": "new-earth-system",
+          "block": "oxygen-levels",
           "asset": "oxygen-evidence-pathways"
         }
       ]
@@ -143,7 +310,7 @@
       "caption": {
         "zh": "书屿绘制的证据关系示意图。不同代理指标记录的空间位置与过程不同，彼此并不意味着同步变化；图中没有绘制大气氧浓度曲线。"
       },
-      "credit": "书屿据Farquhar等（2000）、Gumsley等（2018）、Shawwa等（2024）、Poulton等（2021）及Crockford等（2026）所列来源绘制。概念示意，不按比例。"
+      "credit": "书屿据Farquhar等（2000）、Philippot等（2018）、Shawwa等（2024）、Poulton等（2021）及Crockford等（2026）所列来源绘制。概念示意，不按比例。"
     }
   ],
   "cover": "dales-gorge-bif"
