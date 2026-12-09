@@ -53,106 +53,124 @@
       "id": "brumaire",
       "title": "马克思：《路易·波拿巴的雾月十八日》",
       "url": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/index.htm",
-      "year": 1852
+      "year": 1852,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "commune",
       "title": "马克思：《法兰西内战》及恩格斯1891年导言",
       "url": "https://www.marxists.org/archive/marx/works/1871/civil-war-france/",
-      "year": 1871
+      "year": 1871,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "gotha",
       "title": "马克思：《哥达纲领批判》",
       "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/ghdi:document-1845",
-      "year": 1875
+      "year": 1875,
+      "publisher": "German History in Documents and Images（GHDI）"
     },
     {
       "id": "bakunin",
       "title": "巴枯宁：《国家制度和无政府状态》",
       "url": "https://en.theanarchistlibrary.org/library/mikhail-bakunin-statism-and-anarchy",
-      "year": 1873
+      "year": 1873,
+      "publisher": "The Anarchist Library"
     },
     {
       "id": "notes",
       "title": "马克思：《巴枯宁〈国家制度和无政府状态〉一书摘要》",
       "url": "https://marx-zh-cn.github.io/en/MECW/24/MECW24-067.html",
-      "year": 1874
+      "year": 1874,
+      "publisher": "Marx & Engels Collected Works（在线文本库）"
     },
     {
       "id": "marx-sep",
       "title": "斯坦福哲学百科全书：Karl Marx（国家与政治部分）",
-      "url": "https://plato.stanford.edu/entries/marx/"
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "publisher": "Stanford Encyclopedia of Philosophy"
     },
     {
       "id": "lenin",
       "title": "列宁：《国家与革命》",
       "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/index.htm",
-      "year": 1917
+      "year": 1917,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "assembly",
       "title": "第一次世界大战国际百科全书：俄国政府、议会与政党",
       "url": "https://encyclopedia.1914-1918-online.net/article/governments-parliaments-and-parties-russian-empire/",
-      "year": 2014
+      "year": 2014,
+      "publisher": "1914-1918-online: International Encyclopedia of the First World War"
     },
     {
       "id": "luxemburg",
       "title": "罗莎·卢森堡：《俄国革命》",
       "url": "https://www.rosalux.de/stiftung/rosa-luxemburg-1/on-the-russian-revolution",
-      "year": 1918
+      "year": 1918,
+      "publisher": "Rosa-Luxemburg-Stiftung"
     },
     {
       "id": "unions",
       "title": "列宁：《论工会、目前局势及托洛茨基的错误》",
       "url": "https://www.marxists.org/archive/lenin/works/1920/dec/30.htm",
-      "year": 1920
+      "year": 1920,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "unity",
       "title": "俄共（布）第十次代表大会记录与决议",
       "url": "https://www.marxists.org/archive/lenin/works/1921/10thcong/index.htm",
-      "year": 1921
+      "year": 1921,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "nep",
       "title": "列宁：《新经济政策条件下工会的作用和任务》草案",
       "url": "https://www.marxists.org/archive/lenin/works/1921/dec/30b.htm",
-      "year": 1921
+      "year": 1921,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "archives",
       "title": "美国国会图书馆：俄罗斯档案揭秘——苏联内部运作",
-      "url": "https://www.loc.gov/exhibits/archives/intn.html"
+      "url": "https://www.loc.gov/exhibits/archives/intn.html",
+      "publisher": "Library of Congress"
     },
     {
       "id": "montesquieu",
       "title": "孟德斯鸠：《论法的精神》第十一卷",
       "url": "https://oll.libertyfund.org/titles/montesquieu-complete-works-vol-1-the-spirit-of-laws",
-      "year": 1748
+      "year": 1748,
+      "publisher": "Online Library of Liberty / Liberty Fund"
     },
     {
       "id": "michels",
       "title": "罗伯特·米歇尔斯：《政党》1915年英译版",
       "url": "https://www.loc.gov/resource/gdcmassbookdig.politicalparties00mich/?st=brief",
-      "year": 1911
+      "year": 1911,
+      "publisher": "Library of Congress"
     },
     {
       "id": "amiens",
       "title": "法国总工会社会史研究所：《关于亚眠宪章》",
-      "url": "https://www.ihs.cgt.fr/a-propos-de-la-charte-damiens/"
+      "url": "https://www.ihs.cgt.fr/a-propos-de-la-charte-damiens/",
+      "publisher": "Institut CGT d'histoire sociale"
     },
     {
       "id": "ostrom",
       "title": "埃莉诺·奥斯特罗姆：超越市场与国家——复杂经济系统的多中心治理（诺贝尔奖演讲）",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
-      "year": 2009
+      "year": 2009,
+      "publisher": "Nobel Prize Outreach"
     },
     {
       "id": "peaceful",
       "title": "马克思：1872年海牙大会后阿姆斯特丹演讲（收入海牙大会文献）",
       "url": "https://www.marxists.org/archive/marx/works/download/Marx_The_Hague_Congress.pdf",
-      "year": 1872
+      "year": 1872,
+      "publisher": "Marxists Internet Archive"
     }
   ],
   "chapters": [

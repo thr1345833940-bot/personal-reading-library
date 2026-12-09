@@ -32,102 +32,120 @@
       "id": "amsterdam",
       "title": "马克思：1872年阿姆斯特丹演说",
       "url": "https://www.dhspriory.org/kenny/PhilTexts/Marx/www.marxists.org/archive/marx/works/1872/09/08.htm",
-      "year": 1872
+      "year": 1872,
+      "publisher": "Marxists Internet Archive（DHS Priory 镜像）"
     },
     {
       "id": "gotha",
       "title": "马克思：《哥达纲领批判》第四部分",
       "url": "https://www.marxists.org/archive/marx/works/1875/gotha/ch04.htm",
-      "year": 1875
+      "year": 1875,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "gotha-program",
       "title": "德国社会主义工人党：《哥达纲领》",
       "url": "https://www.marxists.org/history/international/social-democracy/1875/gotha-program.htm",
-      "year": 1875
+      "year": 1875,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "zasulich",
       "title": "马克思与查苏利奇通信及草稿",
       "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/index.htm",
-      "year": 1881
+      "year": 1881,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "manifesto",
       "title": "马克思、恩格斯：《共产党宣言》各版序言",
       "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm",
-      "year": 1882
+      "year": 1882,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "imperial-message",
       "title": "威廉一世：关于社会政策的皇帝诏书，1881年11月17日",
       "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/kaiser-wilhelm-i-s-royal-proclamation-on-social-policy-november-17-1881",
-      "year": 1881
+      "year": 1881,
+      "publisher": "German History in Documents and Images（GHDI）"
     },
     {
       "id": "insurance",
       "title": "德国联邦政治教育中心：社会政策的历史、规范与原则",
-      "url": "https://www.bpb.de/shop/zeitschriften/izpb/sozialpolitik-327/214326/geschichte-der-sozialpolitik-normen-und-prinzipien/"
+      "url": "https://www.bpb.de/shop/zeitschriften/izpb/sozialpolitik-327/214326/geschichte-der-sozialpolitik-normen-und-prinzipien/",
+      "publisher": "Bundeszentrale für politische Bildung"
     },
     {
       "id": "repression",
       "title": "德国联邦政治教育中心：特别法与社会改革之间的社会民主主义",
-      "url": "https://www.bpb.de/themen/kolonialismus-imperialismus/kaiserreich/139650/sozialdemokratie-zwischen-ausnahmegesetzen-und-sozialreformen/"
+      "url": "https://www.bpb.de/themen/kolonialismus-imperialismus/kaiserreich/139650/sozialdemokratie-zwischen-ausnahmegesetzen-und-sozialreformen/",
+      "publisher": "Bundeszentrale für politische Bildung"
     },
     {
       "id": "elections-early",
       "title": "German History in Documents and Images：1871—1890年帝国议会选举统计",
-      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/elections-to-the-german-reichstag-1871-1890-a-statistical-overview"
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/elections-to-the-german-reichstag-1871-1890-a-statistical-overview",
+      "publisher": "German History in Documents and Images（GHDI）"
     },
     {
       "id": "elections-late",
       "title": "German History in Documents and Images：1890—1912年帝国议会选举统计",
-      "url": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/elections-to-the-reichstag-1890-1912"
+      "url": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/elections-to-the-reichstag-1890-1912",
+      "publisher": "German History in Documents and Images（GHDI）"
     },
     {
       "id": "engels",
       "title": "恩格斯：《1848年至1850年的法兰西阶级斗争》1895年导言（含删节说明）",
       "url": "https://www.marxists.org/archive/marx/works/1895/03/06.htm",
-      "year": 1895
+      "year": 1895,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "letters",
       "title": "马克思恩格斯书信目录：1895年4月1日致考茨基等",
-      "url": "https://www.marxists.org/archive/marx/letters/date/"
+      "url": "https://www.marxists.org/archive/marx/letters/date/",
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "living",
       "title": "《剑桥现代英国经济史》：1860—1939年生活水平",
-      "url": "https://www.cambridge.org/core/books/abs/cambridge-economic-history-of-modern-britain/living-standards-18601939/DB0F9BC095B3FF30CF993912200F851A"
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-economic-history-of-modern-britain/living-standards-18601939/DB0F9BC095B3FF30CF993912200F851A",
+      "publisher": "Cambridge University Press"
     },
     {
       "id": "feinstein",
       "title": "Charles Feinstein：1870—1914年生活费用的新研究",
-      "url": "https://www.cambridge.org/core/books/abs/new-perspectives-on-the-late-victorian-economy/new-look-at-the-cost-of-living-18701914/24F77E3DC3EBFD41CA12612A4F044CA2"
+      "url": "https://www.cambridge.org/core/books/abs/new-perspectives-on-the-late-victorian-economy/new-look-at-the-cost-of-living-18701914/24F77E3DC3EBFD41CA12612A4F044CA2",
+      "publisher": "Cambridge University Press"
     },
     {
       "id": "bernstein",
       "title": "伯恩施坦：《社会主义的前提和社会民主党的任务》",
       "url": "https://www.marxists.org/reference/archive/bernstein/works/1899/evsoc/index.htm",
-      "year": 1899
+      "year": 1899,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "luxemburg",
       "title": "卢森堡：《社会改良还是社会革命？》导言",
       "url": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/intro.htm",
-      "year": 1899
+      "year": 1899,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "mass-strike",
       "title": "卢森堡：《群众罢工、政党和工会》",
       "url": "https://www.marxists.org/archive/luxemburg/1906/mass-strike/index.htm",
-      "year": 1906
+      "year": 1906,
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "kautsky",
       "title": "考茨基：《取得政权的道路》",
       "url": "https://www.marxists.org/archive/kautsky/1909/power/index.htm",
-      "year": 1909
+      "year": 1909,
+      "publisher": "Marxists Internet Archive"
     }
   ],
   "chapters": [

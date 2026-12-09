@@ -82,7 +82,8 @@
     {
       "id": "bourgeoisie",
       "title": "马克思：《资产阶级和反革命》（1848），MECW 第8卷",
-      "url": "https://marx-zh-cn.github.io/en/MECW/8/MECW08-060.html"
+      "url": "https://marx-zh-cn.github.io/en/MECW/8/MECW08-060.html",
+      "publisher": "Marx & Engels Collected Works（在线文本库）"
     },
     {
       "id": "commune-text",
@@ -105,27 +106,32 @@
     {
       "id": "zasulich-question",
       "title": "维拉·查苏利奇致马克思，1881年2月16日",
-      "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/zasulich.htm"
+      "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/zasulich.htm",
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "zasulich-reply",
       "title": "马克思致查苏利奇，1881年3月8日",
-      "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/reply.htm"
+      "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/reply.htm",
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "zasulich-drafts",
       "title": "查苏利奇通信及复信草稿",
-      "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/index.htm"
+      "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/index.htm",
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "manifesto-preface",
       "title": "马克思、恩格斯：《共产党宣言》各版序言（含1882年俄文版）",
-      "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm"
+      "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm",
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "engels-1895",
       "title": "恩格斯：1895年《法兰西阶级斗争》导言",
-      "url": "https://www.marxists.org/archive/marx/works/1895/03/06.htm"
+      "url": "https://www.marxists.org/archive/marx/works/1895/03/06.htm",
+      "publisher": "Marxists Internet Archive"
     },
     {
       "id": "suffrage",
