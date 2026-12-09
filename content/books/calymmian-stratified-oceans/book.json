@@ -1,16 +1,16 @@
 {
   "id": "calymmian-stratified-oceans",
   "title": {
-    "zh": "卡利姆纪与分层海洋：中元古代的氧化脉冲与“无聊十亿年”之争"
+    "zh": "盖层纪：大陆披上沉积外衣，海洋进入漫长的分层时代"
   },
   "description": {
-    "zh": "从卡利姆纪的时间尺度、海洋氧化还原分层和下马岭组地层，追踪约十四亿年前的海洋氧化争论。结合气候、磷循环、铁建造、钼同位素及最新研究，辨析局地缺氧与全球氧化如何并存，以及代理指标能够支持到什么程度。"
+    "zh": "从北美贝尔特—珀塞尔盆地的沉积盖层和水下泥裂争论出发，沿着古海洋分层、铁硫磷循环、钼同位素质量平衡及华北高于庄、铁岭、下马岭、白舒沟组的研究，理解盖层纪和延展纪早期的海洋氧化变化及真核生物生态。"
   },
   "tags": [
     "natural-science",
     "geology"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -96,6 +96,131 @@
       "publisher": "Communications Earth & Environment",
       "url": "https://doi.org/10.1038/s43247-026-03607-8",
       "year": 2026
+    },
+    {
+      "id": "glacier-geology",
+      "title": "Geologic Formations – Glacier National Park",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/glac/learn/nature/geologicformations.htm"
+    },
+    {
+      "id": "middle-earth-review",
+      "title": "Oxygenation, Life, and the Planetary System during Earth's Middle History: An Overview",
+      "publisher": "Astrobiology",
+      "url": "https://doi.org/10.1089/ast.2020.2418",
+      "year": 2021
+    },
+    {
+      "id": "belt-usgs",
+      "title": "Tectonic and sedimentary linkages between the Belt-Purcell basin and southwestern Laurentia during the Mesoproterozoic ca. 1.60–1.40 Ga",
+      "publisher": "Lithosphere / USGS",
+      "url": "https://pubs.usgs.gov/publication/70155921",
+      "year": 2015
+    },
+    {
+      "id": "grinnell-2019",
+      "title": "Sedimentation, earthquakes, and tsunamis in a shallow, muddy epeiric sea: Grinnell Formation (Belt Supergroup, ca. 1.45 Ga), western North America",
+      "publisher": "GSA Bulletin",
+      "url": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/131/9-10/1411/568842/Sedimentation-earthquakes-and-tsunamis-in-a",
+      "year": 2019
+    },
+    {
+      "id": "canfield-1998",
+      "title": "A new model for Proterozoic ocean chemistry",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/24839",
+      "year": 1998
+    },
+    {
+      "id": "poulton-2010",
+      "title": "Spatial variability in oceanic redox structure 1.8 billion years ago",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/ngeo889",
+      "year": 2010
+    },
+    {
+      "id": "reinhard-2013",
+      "title": "Proterozoic ocean redox and biogeochemical stasis",
+      "publisher": "PNAS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23515332/",
+      "year": 2013
+    },
+    {
+      "id": "iron-speciation",
+      "title": "Development of Iron Speciation Reference Materials for Palaeoredox Analysis",
+      "publisher": "Geostandards and Geoanalytical Research",
+      "url": "https://doi.org/10.1111/ggr.12342",
+      "year": 2020
+    },
+    {
+      "id": "weathering-157",
+      "title": "Enhanced Weathering Triggered the Transient Oxygenation Event at ∼1.57 Ga",
+      "publisher": "Geophysical Research Letters",
+      "url": "https://doi.org/10.1029/2022GL099018",
+      "year": 2022
+    },
+    {
+      "id": "gaoyuzhuang-2026",
+      "title": "Dynamic redox fluctuations and transient oxygenation during deposition of the ∼1.56 Ga Gaoyuzhuang Formation, North China Craton",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301926826000768",
+      "year": 2026
+    },
+    {
+      "id": "xiamaling-orbit",
+      "title": "Orbital forcing of climate 1.4 billion years ago",
+      "publisher": "PNAS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25775605/",
+      "year": 2015
+    },
+    {
+      "id": "mills-sponge",
+      "title": "Oxygen requirements of the earliest animals",
+      "publisher": "PNAS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24550467/",
+      "year": 2014
+    },
+    {
+      "id": "zhang-reply",
+      "title": "Reply to Planavsky et al.: Strong evidence for high atmospheric oxygen levels 1,400 million years ago",
+      "publisher": "PNAS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27099296/",
+      "year": 2016
+    },
+    {
+      "id": "aerobic-diagenesis",
+      "title": "The aerobic diagenesis of Mesoproterozoic organic matter",
+      "publisher": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-018-31378-6",
+      "year": 2018
+    },
+    {
+      "id": "magmatism-2025",
+      "title": "Mafic magmatism triggered the Mesoproterozoic oxygenation event: Re-Os-PGE evidence from the Xiamaling Formation in North China and Velkerri Formation in North Australia",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012821X25003103",
+      "year": 2025
+    },
+    {
+      "id": "anbar-knoll",
+      "title": "Proterozoic ocean chemistry and evolution: a bioinorganic bridge?",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.1069651",
+      "year": 2002
+    },
+    {
+      "id": "protosterols-2023",
+      "title": "Lost world of complex life and the late rise of the eukaryotic crown",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-023-06170-w",
+      "year": 2023
+    },
+    {
+      "id": "xiamaling-microfossils",
+      "title": "Remarkable Preservation of Microfossils and Biofilms in Mesoproterozoic Silicified Bitumen Concretions from Northern China",
+      "publisher": "Geofluids",
+      "url": "https://doi.org/10.1155/2017/4818207",
+      "year": 2017
     }
   ],
   "assets": [
@@ -137,9 +262,9 @@
     {
       "id": "main",
       "title": {
-        "zh": "卡利姆纪与分层海洋：中元古代的氧化脉冲与“无聊十亿年”之争"
+        "zh": "沉积盖层、海洋分层与氧化历史"
       },
-      "description": "从海洋分层与代理指标入手，以华北下马岭组、铁岭组和白舒沟组为例，讨论约十四亿年前氧化增强的证据、争议及其推断边界。",
+      "description": "从北美贝尔特—珀塞尔盆地的沉积盖层和水下泥裂争论出发，沿着古海洋分层、铁硫磷循环、钼同位素质量平衡及华北高于庄、铁岭、下马岭、白舒沟组的研究，理解盖层纪和延展纪早期的海洋氧化变化及真核生物生态。",
       "sources": [
         "ics-chart-2026",
         "ics-gssp-list",
@@ -152,7 +277,25 @@
         "zhang-oxygen-2016",
         "planavsky-2016",
         "yan-global-oxygenation-2025",
-        "jia-protracted-oxygenation-2026"
+        "jia-protracted-oxygenation-2026",
+        "glacier-geology",
+        "middle-earth-review",
+        "belt-usgs",
+        "grinnell-2019",
+        "canfield-1998",
+        "poulton-2010",
+        "reinhard-2013",
+        "iron-speciation",
+        "weathering-157",
+        "gaoyuzhuang-2026",
+        "xiamaling-orbit",
+        "mills-sponge",
+        "zhang-reply",
+        "aerobic-diagenesis",
+        "magmatism-2025",
+        "anbar-knoll",
+        "protosterols-2023",
+        "xiamaling-microfossils"
       ],
       "figures": [
         {
