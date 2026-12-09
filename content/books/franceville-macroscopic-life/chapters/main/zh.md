@@ -124,7 +124,7 @@ $$
 
 再想象两种黏度相差很大的流体在沉积物中相互推动。如果较低黏度的流体进入较高黏度的介质，原先平滑的界面可能变得不稳定，向外形成指状分叉。这一类流体力学不稳定性有机会制造带有波状边界的矿物沉淀区域。它并不要求有一组细胞按照共同的生长计划去制造这些边缘。
 
-2016年，Evan Anderson等人发表了美国密歇根州铜港组（Copper Harbor Formation）约十一亿年前的宏观结构研究。他们将这些具有某些类似生物外观的结构解释为成岩结核，并指出这类矿物体为其他古老大型化石候选提供了有价值的对照。[^anderson2016]
+2016年，Ross P. Anderson等人发表了美国密歇根州铜港组（Copper Harbor Formation）约十一亿年前的宏观结构研究。他们将这些具有某些类似生物外观的结构解释为成岩结核，并指出这类矿物体为其他古老大型化石候选提供了有价值的对照。[^anderson2016]
 
 铜港组的沉积环境和矿物历史与弗朗斯维尔并不完全相同，因此发现那里的结核不是生物，不能直接证明加蓬的标本也不是生物。真正的意义是为竞争模型提供了已知实例，使研究者必须检验具体的生长机制，而不是仅凭形态复杂或者反复出现来判断生物成因。
 
@@ -422,7 +422,7 @@ Chi Fru等人的模型尝试把构造演化、热液蚀变以及海水磷富集�
 [^reos2024]: [The first application of Re–Os dating on Paleoproterozoic Francevillian sediments (Gabon)](https://doi.org/10.5802/crgeos.264) (2024). *Comptes Rendus Géoscience*.
 [^euk2023]: Porter, S. M. & Riedman, L. A. (2023). [Frameworks for Interpreting the Early Fossil Record of Eukaryotes](https://doi.org/10.1146/annurev-micro-032421-113254). *Annual Review of Microbiology*, 77.
 [^euk2025]: [Early eukaryote diversity: a review and a reinterpretation](https://www.cambridge.org/core/journals/paleobiology/article/early-eukaryote-diversity-a-review-and-a-reinterpretation/C7B988250FE367D3AD938110BAB70E80) (2025). *Paleobiology*.
-[^anderson2016]: Anderson et al. (2016). [Macroscopic structures in the 1.1 Ga continental Copper Harbor Formation: Concretions or fossils?](https://doi.org/10.2110/palo.2016.013). *PALAIOS*.
+[^anderson2016]: Anderson, R. P. et al. (2016). [Macroscopic structures in the 1.1 Ga continental Copper Harbor Formation: Concretions or fossils?](https://doi.org/10.2110/palo.2016.013). *PALAIOS*.
 [^paiste2024]: Paiste, K., Fike, D. A., Mayika, K. B. et al. (2024). [Sulfur isotopes from the Paleoproterozoic Francevillian Basin record multigenerational pyrite formation, not depositional conditions](https://doi.org/10.1038/s43247-024-01498-1). *Communications Earth & Environment*, 5, 328.
 [^pyrite2025]: El Khoury, A. et al. (2025). [Pyrite morphology and sulfur isotopes refine taphonomic models for the 2.1 Ga Francevillian biota, Gabon](https://doi.org/10.1038/s41598-025-04512-4). *Scientific Reports*. 2025年6月5日发表；见方法、图2与图3及讨论。
 [^arsenic2025]: El Khoury, A. et al. (2025). [A battle against arsenic toxicity by Earth’s earliest complex life forms](https://doi.org/10.1038/s41467-025-59760-9). *Nature Communications*. 2025年5月19日发表；砷富集及细胞内隔离属于作者基于矿物证据提出的生物化学模型。
