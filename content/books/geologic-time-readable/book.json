@@ -1,15 +1,15 @@
 {
   "id": "geologic-time-readable",
   "title": {
-    "zh": "地球历史为什么能被“读”出来？"
+    "zh": "导言：地球历史为什么能被读出来？"
   },
   "description": {
-    "zh": "地质学家怎样从岩层叠覆、切割、不整合、化石与放射性同位素中，先重建事件先后，再把相对时间校准为地质年代表。"
+    "zh": "从斯丹诺、赫顿与威廉·史密斯的地层学出发，追溯开尔文与佩里的地球年龄争论、放射性定年和帕特森陨石研究，解释地层保存偏差、地质时间标准、同位素时钟及早期地球证据链，作为《地球深时》系列的第零篇导言。"
   },
   "tags": [
     "natural-science"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -97,31 +97,205 @@
       "publisher": "Science",
       "url": "https://doi.org/10.1126/science.1226919",
       "year": 2012
+    },
+    {
+      "id": "rewrite-siccar",
+      "title": "Hutton's Unconformity – Siccar Point",
+      "publisher": "Edinburgh Geological Society",
+      "url": "https://edinburghgeolsoc.org/edinburghs-geology/huttons-unconformity/"
+    },
+    {
+      "id": "rewrite-playfair",
+      "title": "The Abyss of Time",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-abyss-of-time-92598/",
+      "year": 2018
+    },
+    {
+      "id": "rewrite-steno-history",
+      "title": "Nicolaus Steno (1638–1686)",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/nicolaus-steno/",
+      "year": 2004
+    },
+    {
+      "id": "rewrite-hutton1788",
+      "title": "Theory of the Earth; or an Investigation of the Laws observable in the Composition, Dissolution, and Restoration of Land upon the Globe",
+      "publisher": "Royal Society of Edinburgh / Vancouver Island University",
+      "url": "https://web.viu.ca/johnstoi/essays/hutton.htm",
+      "year": 1788
+    },
+    {
+      "id": "rewrite-hutton1795",
+      "title": "Theory of the Earth, Volume I",
+      "publisher": "Project Gutenberg / James Hutton",
+      "url": "https://www.gutenberg.org/files/12861/12861-h/12861-h.htm",
+      "year": 1795
+    },
+    {
+      "id": "rewrite-sadler",
+      "title": "Sediment Accumulation Rates and the Completeness of Stratigraphic Sections",
+      "publisher": "Journal of Geology",
+      "url": "https://doi.org/10.1086/628623",
+      "year": 1981
+    },
+    {
+      "id": "rewrite-strat-filter",
+      "title": "Time Not Our Time: Physical Controls on the Preservation and Measurement of Geologic Time",
+      "publisher": "Annual Review of Earth and Planetary Sciences",
+      "url": "https://doi.org/10.1146/annurev-earth-082517-010129",
+      "year": 2018
+    },
+    {
+      "id": "rewrite-smith-2",
+      "title": "原图及出版历史",
+      "publisher": "Geological Society of London",
+      "url": "https://www.geolsoc.org.uk/the-library/online-exhibitions/william-strata-smith/the-map/a-delineation-of-the-strata-of-england-and-wales-with-part-of-scotland/"
+    },
+    {
+      "id": "rewrite-darwin",
+      "title": "On the Origin of Species, first edition, chapter IX",
+      "publisher": "Darwin Online",
+      "url": "https://darwin-online.org.uk/content/frameset?itemID=F373&viewtype=text&pageseq=1",
+      "year": 1859
+    },
+    {
+      "id": "rewrite-perry2007",
+      "title": "John Perry's neglected critique of Kelvin's age for the Earth: A missed opportunity in geodynamics",
+      "publisher": "GSA Today",
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A7854d3c6-676f-445a-918d-0a28ecb9b6a0",
+      "year": 2007
+    },
+    {
+      "id": "rewrite-holmes",
+      "title": "The Age of the Earth",
+      "publisher": "Project Gutenberg / Arthur Holmes",
+      "url": "https://www.gutenberg.org/files/78241/78241-h/78241-h.htm",
+      "year": 1913
+    },
+    {
+      "id": "rewrite-holmes-history",
+      "title": "Benchmarks: March 1913: The first complete geologic timescale is published",
+      "publisher": "EARTH Magazine",
+      "url": "https://www.earthmagazine.org/article/benchmarks-march-1913-first-complete-geologic-timescale-published/",
+      "year": 2015
+    },
+    {
+      "id": "rewrite-holmes-history-2",
+      "title": "杜伦大学霍姆斯档案目录",
+      "publisher": "Durham University",
+      "url": "https://reed.dur.ac.uk/xtf/view?docId=ark%2F32150_s1gt54kn119.xml"
+    },
+    {
+      "id": "rewrite-wetherill",
+      "title": "Discordant uranium-lead ages, I",
+      "publisher": "Transactions, American Geophysical Union",
+      "url": "https://doi.org/10.1029/TR037i003p00320",
+      "year": 1956
+    },
+    {
+      "id": "rewrite-patterson",
+      "title": "Age of meteorites and the earth",
+      "publisher": "Geochimica et Cosmochimica Acta",
+      "url": "https://doi.org/10.1016/0016-7037(56",
+      "year": 1956
+    },
+    {
+      "id": "rewrite-patterson-memoir",
+      "title": "Clair Cameron Patterson, Biographical Memoirs",
+      "publisher": "National Academy of Sciences",
+      "url": "https://www.nationalacademies.org/read/6201/chapter/16",
+      "year": 1998
+    },
+    {
+      "id": "rewrite-usgs-age",
+      "title": "Geologic Time: Age of the Earth",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/gip/geotime/age.html"
+    },
+    {
+      "id": "rewrite-hadean-boundary",
+      "title": "Ratification of the base of the ICS Geological Time Scale: the Global Standard Stratigraphic Age (GSSA) for the Hadean lower boundary",
+      "publisher": "Episodes",
+      "url": "https://doi.org/10.18814/epiiugs/2024/024002",
+      "year": 2024
+    },
+    {
+      "id": "rewrite-sole2025",
+      "title": "Evidence for Hadean mafic intrusions in the Nuvvuagittuq Greenstone Belt, Canada",
+      "publisher": "Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40570127/",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-wilde2001",
+      "title": "Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/35051550",
+      "year": 2001
+    },
+    {
+      "id": "rewrite-mojzsis2001",
+      "title": "Oxygen-isotope evidence from ancient zircons for liquid water at the Earth's surface 4,300 Myr ago",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/35051557",
+      "year": 2001
+    },
+    {
+      "id": "rewrite-farquhar2000",
+      "title": "Atmospheric influence of Earth's earliest sulfur cycle",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.289.5480.756",
+      "year": 2000
     }
   ],
   "chapters": [
     {
       "id": "main",
       "title": {
-        "zh": "地球历史为什么能被“读”出来？"
+        "zh": "导言：地球历史为什么能被读出来？"
       },
-      "description": "从地层相对年代到放射性同位素，理解地质年代表如何建立。",
+      "description": "从斯丹诺、赫顿与威廉·史密斯的地层学出发，追溯开尔文与佩里的地球年龄争论、放射性定年和帕特森陨石研究，解释地层保存偏差、地质时间标准、同位素时钟及早期地球证据链，作为《地球深时》系列的第零篇导言。",
       "sources": [
         "ics-chart",
         "ics-gssps",
         "steno",
         "siccar-history",
+        "siccar-photo",
         "smith-map-history",
+        "smith-map-image",
         "kelvin-perry",
         "perry",
         "nist-dating",
         "boltwood-holmes",
         "patterson",
-        "cai-age"
+        "cai-age",
+        "rewrite-siccar",
+        "rewrite-playfair",
+        "rewrite-steno-history",
+        "rewrite-hutton1788",
+        "rewrite-hutton1795",
+        "rewrite-sadler",
+        "rewrite-strat-filter",
+        "rewrite-smith-2",
+        "rewrite-darwin",
+        "rewrite-perry2007",
+        "rewrite-holmes",
+        "rewrite-holmes-history",
+        "rewrite-holmes-history-2",
+        "rewrite-wetherill",
+        "rewrite-patterson",
+        "rewrite-patterson-memoir",
+        "rewrite-usgs-age",
+        "rewrite-hadean-boundary",
+        "rewrite-sole2025",
+        "rewrite-wilde2001",
+        "rewrite-mojzsis2001",
+        "rewrite-farquhar2000"
       ],
       "figures": [
         {
-          "block": "siccar-point",
+          "block": "opening",
           "asset": "siccar-point"
         },
         {
