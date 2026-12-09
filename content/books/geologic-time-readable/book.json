@@ -194,13 +194,6 @@
       "year": 1956
     },
     {
-      "id": "rewrite-patterson",
-      "title": "Age of meteorites and the earth",
-      "publisher": "Geochimica et Cosmochimica Acta",
-      "url": "https://doi.org/10.1016/0016-7037(56",
-      "year": 1956
-    },
-    {
       "id": "rewrite-patterson-memoir",
       "title": "Clair Cameron Patterson, Biographical Memoirs",
       "publisher": "National Academy of Sciences",
@@ -247,6 +240,53 @@
       "publisher": "Science",
       "url": "https://doi.org/10.1126/science.289.5480.756",
       "year": 2000
+    },
+    {
+      "id": "intro-powell",
+      "title": "Grand Canyon by John Wesley Powell (1875)",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/media/images/grand-canyon-john-wesley-powell-1875"
+    },
+    {
+      "id": "intro-grand-canyon",
+      "title": "Geology of Grand Canyon National Park",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-grand-canyon-national-park"
+    },
+    {
+      "id": "intro-ics-update",
+      "title": "2026/06 Chart Update",
+      "publisher": "International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/news/156",
+      "year": 2026
+    },
+    {
+      "id": "intro-harding",
+      "title": "Preserved carbon isotope compositions in 3.7 billion year old detrital organic matter from the Isua Supracrustal Belt",
+      "publisher": "Communications Earth & Environment",
+      "url": "https://doi.org/10.1038/s43247-025-02215-2",
+      "year": 2025
+    },
+    {
+      "id": "intro-franceville2010",
+      "title": "Large colonial organisms with coordinated growth in oxygenated environments 2.1 Gyr ago",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature09166",
+      "year": 2010
+    },
+    {
+      "id": "intro-franceville2024",
+      "title": "Sulfur isotopes from the Paleoproterozoic Francevillian Basin record multigenerational pyrite formation, not depositional conditions",
+      "publisher": "Communications Earth & Environment",
+      "url": "https://doi.org/10.1038/s43247-024-01498-1",
+      "year": 2024
+    },
+    {
+      "id": "intro-franceville2025",
+      "title": "A battle against arsenic toxicity by Earth’s earliest complex life forms",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-025-59760-9",
+      "year": 2025
     }
   ],
   "chapters": [
@@ -284,14 +324,20 @@
         "rewrite-holmes-history",
         "rewrite-holmes-history-2",
         "rewrite-wetherill",
-        "rewrite-patterson",
         "rewrite-patterson-memoir",
         "rewrite-usgs-age",
         "rewrite-hadean-boundary",
         "rewrite-sole2025",
         "rewrite-wilde2001",
         "rewrite-mojzsis2001",
-        "rewrite-farquhar2000"
+        "rewrite-farquhar2000",
+        "intro-powell",
+        "intro-grand-canyon",
+        "intro-ics-update",
+        "intro-harding",
+        "intro-franceville2010",
+        "intro-franceville2024",
+        "intro-franceville2025"
       ],
       "figures": [
         {
@@ -301,6 +347,46 @@
         {
           "block": "fossil-mapping",
           "asset": "william-smith-map"
+        },
+        {
+          "block": "meteorite-age",
+          "asset": "allende-meteorite"
+        },
+        {
+          "block": "next",
+          "asset": "hl-tau-disk"
+        },
+        {
+          "block": "clock-checks",
+          "asset": "jack-hills-zircons"
+        },
+        {
+          "block": "geological-calendar",
+          "asset": "acasta-orthogneiss"
+        },
+        {
+          "block": "evidence-convergence",
+          "asset": "isua-graphite-inclusions"
+        },
+        {
+          "block": "evidence-convergence",
+          "asset": "dales-gorge-bif"
+        },
+        {
+          "block": "incomplete-record",
+          "asset": "gowganda-tillite"
+        },
+        {
+          "block": "fossil-record",
+          "asset": "microfossil-schreiber"
+        },
+        {
+          "block": "competing-explanations",
+          "asset": "francevillian-forms-2014"
+        },
+        {
+          "block": "geography",
+          "asset": "paleomagnetism-evidence"
         }
       ]
     }
@@ -327,6 +413,118 @@
         "zh": "威廉·史密斯1815年出版的《英格兰和威尔士地层图，附苏格兰部分地区》。他利用化石组合识别并对比不同地区的岩层，把零散露头组织成可追索的相对地层序列。"
       },
       "credit": "作者 William Smith（1769–1839）；原图公版，扫描件标注 Public Domain Mark。来源：https://commons.wikimedia.org/wiki/File:Geological_map_Britain_William_Smith_1815.jpg；公版说明：https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "allende-meteorite",
+      "file": "media/allende-meteorite-ca-is.jpg",
+      "alt": {
+        "zh": "阿连德碳质球粒陨石切片中可见圆形球粒和一块不规则的浅色钙铝质包体。"
+      },
+      "caption": {
+        "zh": "阿连德陨石切片。圆形颗粒是球粒，左侧偏中的浅色不规则区域是钙铝质包体（CAI）；陨石保存了太阳系早期固体的矿物与结构。"
+      },
+      "credit": "James St. John（Shiny Things），CC BY 2.0。图像缩小为 1400 像素宽，未裁剪或调色。来源：https://commons.wikimedia.org/wiki/File:Allende_meteorite,_carbonaceous_chondrite_(14787764392).jpg；许可：https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "hl-tau-disk",
+      "file": "media/hl-tau-protoplanetary-disk.jpg",
+      "alt": {
+        "zh": "阿塔卡马大型毫米／亚毫米阵列观测到年轻恒星 HL Tauri 周围的原行星盘，盘面呈现同心亮环和暗带。"
+      },
+      "caption": {
+        "zh": "ALMA 于 2014 年以 1.28 毫米波段观测到距地球约 450 光年的 HL Tauri 原行星盘。它是另一个恒星系统的观测实例，不是太阳系诞生时的影像；盘内暗带也不能单独证明其中已有行星。"
+      },
+      "credit": "ALMA (ESO/NAOJ/NRAO)，ESO CC BY 4.0。来源：https://www.eso.org/public/images/eso1436a/；许可：https://www.eso.org/public/copyright/"
+    },
+    {
+      "id": "jack-hills-zircons",
+      "file": "media/jack-hills-detrital-zircons-bse.jpg",
+      "alt": {
+        "zh": "杰克山两颗碎屑锆石的背散射电子显微图"
+      },
+      "caption": {
+        "zh": "上方锆石经过磨蚀后明显圆化，下方锆石仍保留较多原始晶面。两颗晶体展示碎屑锆石的不同保存与搬运状态，并非2001年论文中测得44.04亿年年龄的那颗特定晶体。来源：Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg），原始图像 Aaron Cavosie、John Valley，NASA/NAI 2014年度科学报告，Gretarsson 提取并重新排列；公有领域。"
+      },
+      "credit": "NASA/NAI Annual Science Report；原始显微图像 Aaron Cavosie、John Valley，公开领域。来源：https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg"
+    },
+    {
+      "id": "acasta-orthogneiss",
+      "file": "media/acasta-orthogneiss.jpg",
+      "alt": {
+        "zh": "阿卡斯塔河地区采集的变质花岗闪长岩标本"
+      },
+      "caption": {
+        "zh": "阿卡斯塔正片麻岩标本，图像从上到下约59毫米。原始标本说明将其列为约40.31亿年的变质花岗闪长岩；照片展示的是岩性和构造，不能独立证明标本的年龄，也不代表整个阿卡斯塔杂岩都具有同一年龄。摄影：James St. John，2014年，Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg），CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+      },
+      "credit": "James St. John，2014年，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/），原图未改动。 来源：https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg"
+    },
+    {
+      "id": "isua-graphite-inclusions",
+      "file": "media/isua-graphite-inclusions-2025.png",
+      "alt": {
+        "zh": "偏光与反射光显微图显示石墨沿层状纹理被包裹在石榴子石、角闪石和斜长石等变质矿物内部，箭头标出石墨。"
+      },
+      "caption": {
+        "zh": "Harding等人2025年论文图2，展示 Isua 变沉积岩中变质矿物内的石墨包裹体。包裹关系帮助区分沉积层相关石墨与后期脉体石墨，但图像本身不能单独证明碳的生物成因。"
+      },
+      "credit": "Harding 等，2025，《Preserved carbon isotope compositions in 3.7 billion year old detrital organic matter from the Isua Supracrustal Belt》，图2；Communications Earth & Environment，CC BY 4.0，原图未修改。来源：https://doi.org/10.1038/s43247-025-02215-2；许可：https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "dales-gorge-bif",
+      "file": "media/dales-gorge-banded-iron-formation.jpg",
+      "alt": {
+        "zh": "西澳大利亚皮尔巴拉戴尔斯峡谷段条带状铁建造露头，富铁层和浅色硅质层沿岩壁延伸。"
+      },
+      "caption": {
+        "zh": "戴尔斯峡谷段条带状铁建造。层状铁矿是海洋铁循环和沉积环境变化的记录，不能单独作为大气氧浓度的刻度。"
+      },
+      "credit": "Geomartin，CC BY-SA 3.0，图片未改绘。来源：https://commons.wikimedia.org/wiki/File:Pilbara_dales_gorge_formation.jpg；许可：https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "gowganda-tillite",
+      "file": "media/gowganda-tillite.jpg",
+      "alt": {
+        "zh": "加拿大安大略省戈旺达组杂砾岩露头，浅色碎屑嵌在细粒基质中，岩面有较年轻冰川留下的擦痕。"
+      },
+      "caption": {
+        "zh": "休伦超群戈旺达组杂砾岩露头。岩石记录古元古代冰川搬运和沉积；可见擦痕则由远晚于它的更新世冰川刻出。照片展示冰成沉积与后期改造共存。"
+      },
+      "credit": "James St. John，CC BY 2.0。缩小至1600像素宽，未裁切。来源：https://commons.wikimedia.org/wiki/File:Glacially-smoothed_%26_striated_tillite_outcrop_(Coleman_Member,_Gowganda_Formation,_Paleoproterozoic,_~2.3_Ga;_Straight_Lake_West_roadcut,_north_of_Temagami,_Ontario,_Canada)_9_(47035680044).jpg；许可：https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "microfossil-schreiber",
+      "file": "media/gunflint-microfossils-schreiber.png",
+      "alt": {
+        "zh": "冈弗林燧石的透射光显微图像，显示多个有机质微化石；圆圈标出后续三维成像选取的细丝区域，比例尺为5微米。"
+      },
+      "caption": {
+        "zh": "施赖伯海滩冈弗林燧石中的有机质微化石。圆圈标示同步辐射叠层相干 X 射线计算断层成像选取的区域；比例尺为 5 微米。"
+      },
+      "credit": "图像由 Maldanis 等人发表于 Scientific Reports (2020)，经 Wikimedia Commons 发布，CC BY 4.0；未修改。来源：https://commons.wikimedia.org/wiki/File:Microfossils_Gunflint_Chert_1.88_Ga.png；许可：https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "francevillian-forms-2014",
+      "file": "media/francevillian-forms-2014.jpg",
+      "alt": {
+        "zh": "黑色页岩中保存的瓣状和细长结构的多幅实物照片，部分结构边缘呈波状，内部可见放射状纹理，图中标尺为一厘米。"
+      },
+      "caption": {
+        "zh": "弗朗斯维尔群FB2黑色页岩中的黄铁矿化结构。原论文图版显示瓣状与细长样品的外形，标尺为一厘米；形态本身不能单独判定生物成因。"
+      },
+      "credit": "改编自El Albani等，2014，PLOS ONE，图5；原文依据Creative Commons Attribution开放许可。图像缩小至1600像素宽，未裁切。来源：https://doi.org/10.1371/journal.pone.0099438；许可：https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "paleomagnetism-evidence",
+      "file": "media/nuna-paleomagnetism-evidence.png",
+      "alt": {
+        "zh": "古地磁推断流程图：从岩石定年与原生磁信号检验，得到古磁极并比较不同大陆；说明古地磁可约束古纬度和相对旋转，但不能单独确定古经度、完整古地图或唯一模型。"
+      },
+      "caption": {
+        "zh": "古地磁证据链及其推断边界。定年、原生信号检验、构造校正和跨克拉通比较共同构成重建依据；古地磁能够约束相对纬度与旋转，但通常不能单独确定古经度。"
+      },
+      "credit": "本项目原创概念图，根据 Kirscher et al. (2022) 与 Wang et al. (2025) 研究的方法和结论整理；用于解释一般推断流程，不是特定样品或真实古地理地图。"
     }
   ],
   "cover": "siccar-point"

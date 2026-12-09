@@ -96,6 +96,10 @@
 
 因此，今天能看见的岩石不是从历史中均匀抽取的样本。某个时期找不到化石、岩石或者一种特定的沉积物，有时候确实说明当时尚未出现相应现象，但也可能只是保存和取样不足。要把缺席解释为历史事实，就需要先研究本来应该怎样保存证据。
 
+在美国科罗拉多大峡谷，鲍威尔于1875年发表的地质剖面已经将古老变质基底、前寒武纪沉积岩和较年轻的古生代地层区分开来。美国地质调查局保存的原始图示与现代照片对照，特别清楚地显示了这些岩层之间的不整合关系。[^grand-canyon] 在一些地方，寒武纪砂岩直接覆盖约十七亿年前的基底；在另一些地方，两者之间仍保存部分较年轻的前寒武纪沉积岩。接触面两边的岩石年龄有时相差超过十一亿年。这不是说侵蚀必定连续持续十一亿年，而是说明如此漫长的历史未在当地留下连续地层。
+
+类似地，加拿大戈旺达组古元古代杂砾岩中的大小碎屑，记录的是二十多亿年前的沉积过程；露头表面较新鲜的冰川擦痕却来自第四纪。两种相隔极久的地质现象可以留在同一块石头上。要从中恢复气候历史，必须先把它们分别放回正确的时代。
+
 <!-- block: fossil-mapping -->
 
 ## 威廉·史密斯怎样把矿井和运河连成一张地图
@@ -312,6 +316,12 @@ $$
 
 需要理解这一点，是因为本系列会沿年代单位逐步推进，同时经常跨越正式边界追踪同一个地质过程。大氧化事件不是在2500 Ma准确开始、2300 Ma准确结束的一项瞬时变化。它的开始、回落、持续氧化以及海洋响应都可能拥有各自的时间范围。地质纪提供的是组织历史的坐标，而不应取代真实的事件年代。
 
+可以把45.67亿年的历史等比例压缩成一天。显生宙的开始大约相当于晚上九点十分，前寒武纪占据此前约88.2%的时间。仅冥古宙一宙的时长，就与整个显生宙大致相同。过去的通俗地质史常从大型动物的化石记录开始讲，不是因为此前没有丰富的历史，而是因为后来可识别、可对比的生物化石显著增加了。
+
+进入本系列之前，先把这些主要阶段的数字放在同一把尺上。太古宙分为始太古代（Eoarchean，4031—3600 Ma）、古太古代（Paleoarchean，3600—3200 Ma）、中太古代（3200—2800 Ma）、新太古代（2800—2500 Ma）；中文译名在不同资料中可能不一致，以英文名称和数值年龄区分最稳妥。古元古代的四个纪之后，中元古代还有盖层纪（1600—1400 Ma）、延展纪（1400—1200 Ma）和狭带纪（1200—1000 Ma）；新元古代则包含拉伸纪（1000—约720 Ma）、成冰纪（约720—635 Ma）和埃迪卡拉纪（635—538.8 Ma）。Ma代表百万年前，Ga代表十亿年前。
+
+例如埃迪卡拉纪的金钉子位于澳大利亚弗林德斯山脉，取马里诺冰期沉积物上方盖帽碳酸盐的底部作为界线；寒武纪的金钉子位于加拿大纽芬兰东南部的Fortune Head，利用特定遗迹化石的出现层位作为主要标志。这些位置均可在ICS的正式界线表中查询。[^ics-boundaries] 本篇使用2026年6月更新后的年代尺度。[^ics-update]
+
 <!-- block: evidence-convergence -->
 
 ## 怎样从一粒晶体推断一个已经消失的海洋
@@ -336,6 +346,10 @@ $$
 
 真正值得关注的不只是有哪种新仪器，而是新仪器使这条证据链中的哪一段变得更容易检验。
 
+伊苏阿的碳质物质和条带状铁建造还能进一步说明代理指标的边界。石墨的轻碳同位素组成与许多生物固碳过程相符，却不能排除所有非生物机制。2025年有关伊苏阿的研究将变质矿物内的石墨包裹体与后来穿过岩层的脉体区分，正是为了避免把不同历史的碳混在一起解释。[^harding2025]
+
+条带状铁建造也是如此。今天能直接观察的是明暗相间的富铁与富硅层、矿物的组成及其空间关系。要从这些资料恢复海水的铁循环，还要分析初始沉淀和后期成岩。某些铁氧化过程可以由不产氧的光合作用参与完成，因此古老铁建造不是一只可以直接读出大气氧含量的仪表。
+
 <!-- block: competing-explanations -->
 
 ## 证据数量增加，不一定意味着争论自然消失
@@ -354,9 +368,37 @@ $$
 
 一项暂未解决的科学问题不等于研究没有成果。知道几种假说中真正的区别发生在哪里，知道岩石提供了什么限制，本身便是一种历史知识。
 
+<!-- block: fossil-record -->
+
+## 一枚细胞的痕迹与一具恐龙骨架
+
+加拿大苏必利尔湖周边的冈弗林燧石，形成于约十八亿八千万年前。显微镜下可以看到细丝、圆形和其他微小的有机质结构。与那些很难识别原来外形的古老碳质物质相比，这批微化石提供了相当丰富的形态信息。二氧化硅矿物能够在沉积物尚未完全腐烂和压实以前保存这些细小结构。
+
+不过矿物结晶也可能产生圆球、细丝与分叉。判断一枚微化石，需要把形态与它在岩石中的分布、碳质物质、埋藏历史及不同标本之间的共同特征结合起来。现代的同步辐射成像还可以恢复部分微化石的三维组织，检查有机物与包围它的矿物的关系。这个过程与辨认具有丰富骨骼解剖特征的恐龙化石有很大不同。
+
+2010年，加蓬弗朗斯维尔盆地的研究者提出约21亿年前的黑色页岩中存在厘米级、可能具有协调生长能力的古生物。[^franceville2010] 2024年独立研究发现，全岩硫同位素可能反映多代黄铁矿的形成，而不只是古海水成分；2025年另一研究则利用微区砷分布等证据尝试区分不同矿化过程。[^franceville2024][^franceville2025] 这些研究并不意味着化石身份已经确定。它们提出的是可以进一步检验的生物成因和矿物成因假说。因而确认年代、确认生物身份和确认多细胞组织，需要分别进行。
+
+<!-- block: geography -->
+
+## 还有一种历史无法只在时间轴上表达
+
+今天的北美、澳大利亚和华北，并不总是在现在的位置。地质学家要恢复它们的古代空间关系，需要使用岩石中磁性矿物保留的方向记录，也需要造山带、岩墙群、沉积物源及其他线索。
+
+在长时间平均的轴向偶极地磁场近似下，磁倾角I与古纬度φ之间有如下关系：
+
+$
+\tan I=2\tan\phi
+$
+
+这使古地磁成为量化古纬度和大陆姿态的重要工具。可是同一纬度上的不同经度，在理想轴向偶极场中具有相同的磁倾角，因此仅靠古地磁不能恢复唯一的古大陆地图。需要检查不同岩块的相对旋转、古磁极能否在多个时间点吻合，以及地质带是否可以实际接续。
+
+本系列第十四篇将通过北澳克拉通和华北岩墙的研究，具体解释努纳超大陆为什么可能是多阶段组装的结果。第十五篇则将转向大陆内部的沉积盆地及分层海洋。这些文章不要求读者先记住一张确定的古地图，而是要看到科学家如何一步步缩小可能的古地理配置。
+
 <!-- block: next -->
 
 ## 从哪里开始阅读这颗行星
+
+现有系列目录以本篇为第零篇，后续十五篇沿时间推进，主要覆盖太阳系形成至中元古代早期。本批篇目尚不是延伸至人类出现的完整全地球编年史。
 
 这套系列将以地球形成以来的时间次序为主要线索，但它并不是一本只需要记住地质年代名称的年表。
 
@@ -403,3 +445,9 @@ $$
 [^wilde2001]: Wilde, S. A. et al. (2001). [Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago](https://doi.org/10.1038/35051550). *Nature*, 409, 175–178。
 [^mojzsis2001]: Mojzsis, S. J., Harrison, T. M. & Pidgeon, R. T. (2001). [Oxygen-isotope evidence from ancient zircons for liquid water at the Earth's surface 4,300 Myr ago](https://doi.org/10.1038/35051557). *Nature*, 409, 178–181。
 [^farquhar2000]: Farquhar, J., Bao, H. & Thiemens, M. (2000). [Atmospheric influence of Earth's earliest sulfur cycle](https://doi.org/10.1126/science.289.5480.756). *Science*, 289, 756–758。
+[^grand-canyon]: U.S. Geological Survey. [Grand Canyon by John Wesley Powell (1875)](https://www.usgs.gov/media/images/grand-canyon-john-wesley-powell-1875)；[Geology of Grand Canyon National Park](https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-grand-canyon-national-park)。
+[^ics-update]: International Commission on Stratigraphy (2026). [2026/06 Chart Update](https://stratigraphy.org/news/156)。
+[^harding2025]: Harding et al. (2025). [Preserved carbon isotope compositions in 3.7 billion year old detrital organic matter from the Isua Supracrustal Belt](https://doi.org/10.1038/s43247-025-02215-2)。*Communications Earth & Environment*。
+[^franceville2010]: El Albani et al. (2010). [Large colonial organisms with coordinated growth in oxygenated environments 2.1 Gyr ago](https://doi.org/10.1038/nature09166)。*Nature*。
+[^franceville2024]: Paiste et al. (2024). [Sulfur isotopes from the Paleoproterozoic Francevillian Basin record multigenerational pyrite formation, not depositional conditions](https://doi.org/10.1038/s43247-024-01498-1)。*Communications Earth & Environment*。
+[^franceville2025]: El Khoury et al. (2025). [A battle against arsenic toxicity by Earth’s earliest complex life forms](https://doi.org/10.1038/s41467-025-59760-9)。*Nature Communications*；生物身份属于原论文的解释，仍有争议。
