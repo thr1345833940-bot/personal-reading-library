@@ -1,16 +1,16 @@
 {
   "id": "oklo-natural-reactor",
   "title": {
-    "zh": "奥克洛：地球如何自行造出天然核反应堆"
+    "zh": "奥克洛：两十亿年前的天然核反应堆"
   },
   "description": {
-    "zh": "从1972年铀同位素异常开始，沿着加蓬弗朗斯维尔盆地的砂岩铀矿、地下水慢化、反应区的周期性运行与裂变产物迁移，重建奥克洛天然核反应堆的形成过程，并说明天然类比对核废料研究的价值和边界。"
+    "zh": "从1972年法国工厂的铀同位素异常出发，沿着弗朗斯维尔盆地的地质演化、铀的氧化还原迁移、氙同位素记录、裂变产物矿物封闭及基本物理常数研究，重建奥克洛天然核反应堆的发现史和地球科学意义。"
   },
   "tags": [
     "natural-science",
     "geology"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -152,6 +152,62 @@
       "publisher": "Original diagram by this project; based on Meshik et al. 2004 and Gauthier-Lafaye et al. 2011",
       "url": "https://doi.org/10.1103/PhysRevLett.93.182302",
       "year": 2026
+    },
+    {
+      "id": "discovery-history",
+      "title": "Nuclear fission is no invention of humans: The natural reactor of Oklo two billion years ago",
+      "publisher": "IAEA INIS",
+      "url": "https://inis.iaea.org/records/fbaf2-14e75",
+      "year": 2004
+    },
+    {
+      "id": "kuroda-retrospective",
+      "title": "天然原子炉の可能性に対する解析",
+      "publisher": "日本原子力学会誌",
+      "url": "https://doi.org/10.3327/jaesj.19.225",
+      "year": 1977
+    },
+    {
+      "id": "franceville-review",
+      "title": "Natural fission reactors in the Franceville basin, Gabon: A review of the conditions and results of a 'critical event' in a geologic system",
+      "publisher": "Geochimica et Cosmochimica Acta",
+      "url": "https://doi.org/10.1016/S0016-7037(96)00245-1",
+      "year": 1996
+    },
+    {
+      "id": "fluid-history",
+      "title": "Alteration of monazite and zircon and lead migration as geochemical tracers of fluid paleocirculations around the Oklo–Okélobondo and Bangombé natural nuclear reaction zones",
+      "publisher": "Chemical Geology",
+      "url": "https://doi.org/10.1016/S0009-2541(00)00245-X",
+      "year": 2000
+    },
+    {
+      "id": "cs-tc-retention",
+      "title": "Long-term retention and chemical fractionation of fissionogenic Cs and Tc in Oklo natural nuclear reactor fuel",
+      "publisher": "Applied Geochemistry",
+      "url": "https://doi.org/10.1016/j.apgeochem.2021.105047",
+      "year": 2021
+    },
+    {
+      "id": "bangombe-weathering",
+      "title": "Redistribution of REE, Pb and U by supergene weathering studied from in-situ isotopic analyses of the Bangombé natural reactor, Gabon",
+      "publisher": "Geochimica et Cosmochimica Acta",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0016703707004310",
+      "year": 2007
+    },
+    {
+      "id": "alpha-reappraisal",
+      "title": "Reappraisal of the limit on the variation in α implied by the Oklo natural fission reactors",
+      "publisher": "Physical Review C",
+      "url": "https://doi.org/10.1103/PhysRevC.92.014319",
+      "year": 2015
+    },
+    {
+      "id": "constants-review",
+      "title": "Fundamental constants: from measurement to the universe, a window on gravitation and cosmology",
+      "publisher": "Living Reviews in Relativity",
+      "url": "https://doi.org/10.1007/s41114-025-00059-y",
+      "year": 2025
     }
   ],
   "chapters": [
@@ -160,7 +216,7 @@
       "title": {
         "zh": "奥克洛天然核反应堆"
       },
-      "description": "以同位素异常为线索，重建奥克洛天然反应区的地质背景、核物理条件、运行机制及裂变产物的长期迁移。",
+      "description": "从1972年法国工厂的铀同位素异常出发，沿着弗朗斯维尔盆地的地质演化、铀的氧化还原迁移、氙同位素记录、裂变产物矿物封闭及基本物理常数研究，重建奥克洛天然核反应堆的发现史和地球科学意义。",
       "sources": [
         "ics-chart",
         "iaea-history",
@@ -181,7 +237,15 @@
         "brookins-retention",
         "brookins-mobility",
         "oklo-geology-image",
-        "image-cycle-sources"
+        "image-cycle-sources",
+        "discovery-history",
+        "kuroda-retrospective",
+        "franceville-review",
+        "fluid-history",
+        "cs-tc-retention",
+        "bangombe-weathering",
+        "alpha-reappraisal",
+        "constants-review"
       ],
       "figures": [
         {
