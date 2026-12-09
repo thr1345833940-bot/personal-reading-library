@@ -1,16 +1,16 @@
 {
   "id": "franceville-macroscopic-life",
   "title": {
-    "zh": "弗朗斯维尔大型结构争议：化石还是成岩产物？"
+    "zh": "二十一亿年前的复杂生命试验：弗朗斯维尔的化石争议"
   },
   "description": {
-    "zh": "加蓬弗朗斯维尔群约二十一亿年前的瓣状、圆盘状和细长结构，曾被解释为大型群体生物乃至可移动的复杂生命。本篇从沉积地层、样品形态、黄铁矿与硫同位素、成岩结核反例及近年的年代和环境研究出发，逐层区分生物成因、个体组织、多细胞性、真核身份与运动痕迹各自需要的证据。"
+    "zh": "从弗朗斯维尔黑色页岩中的厘米级结构出发，追溯发现史、年代约束、黄铁矿化与成岩结核的竞争解释，通过三维结构、微区硫同位素、砷与锌研究辨析宏观个体性和运动证据，并考察古元古代局部海盆的氧化及营养条件。"
   },
   "tags": [
     "natural-science",
     "geology"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -96,15 +96,78 @@
       "publisher": "Precambrian Research",
       "year": 2026,
       "url": "https://doi.org/10.1016/j.precamres.2026.108064"
+    },
+    {
+      "id": "rewrite-basin2016",
+      "title": "The role of the early diagenetic dolomitic concretions in the preservation of the 2.1-Ga paleoenvironmental signal: The Paleoproterozoic of the Franceville Basin, Gabon",
+      "publisher": "Comptes Rendus Geoscience",
+      "year": 2016,
+      "url": "https://doi.org/10.1016/j.crte.2016.08.002"
+    },
+    {
+      "id": "rewrite-tectonics2026",
+      "title": "Tectonic evolution of the Paleoproterozoic Francevillian Basin and implications for the Lomagundi Carbon Isotope Excursion",
+      "publisher": "Earth and Planetary Science Letters",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.epsl.2026.119947"
+    },
+    {
+      "id": "rewrite-reos2024",
+      "title": "The first application of Re–Os dating on Paleoproterozoic Francevillian sediments (Gabon)",
+      "publisher": "Comptes Rendus Géoscience",
+      "year": 2024,
+      "url": "https://doi.org/10.5802/crgeos.264"
+    },
+    {
+      "id": "rewrite-euk2023",
+      "title": "Frameworks for Interpreting the Early Fossil Record of Eukaryotes",
+      "publisher": "Annual Review of Microbiology",
+      "year": 2023,
+      "url": "https://doi.org/10.1146/annurev-micro-032421-113254"
+    },
+    {
+      "id": "rewrite-euk2025",
+      "title": "Early eukaryote diversity: a review and a reinterpretation",
+      "publisher": "Paleobiology",
+      "year": 2025,
+      "url": "https://www.cambridge.org/core/journals/paleobiology/article/early-eukaryote-diversity-a-review-and-a-reinterpretation/C7B988250FE367D3AD938110BAB70E80"
+    },
+    {
+      "id": "rewrite-paiste2024",
+      "title": "Sulfur isotopes from the Paleoproterozoic Francevillian Basin record multigenerational pyrite formation, not depositional conditions",
+      "publisher": "Communications Earth & Environment",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s43247-024-01498-1"
+    },
+    {
+      "id": "rewrite-zinc2023",
+      "title": "Zinc enrichment and isotopic fractionation in a marine habitat of the c. 2.1 Ga Francevillian Group: A signature of zinc utilization by eukaryotes?",
+      "publisher": "Earth and Planetary Science Letters",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.epsl.2023.118147"
+    },
+    {
+      "id": "rewrite-nutrients2026-2",
+      "title": "卡迪夫大学开放存档及摘要",
+      "publisher": "Cardiff University ORCA",
+      "year": 2026,
+      "url": "https://orca.cardiff.ac.uk/id/eprint/185793/"
+    },
+    {
+      "id": "rewrite-yoshida2026",
+      "title": "Constraints on bio-essential elements in the Paleoproterozoic seawater: Estimation from in situ analyses of the carbonate rocks, Francevillian Group, Gabon",
+      "publisher": "Geoscience Frontiers",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.gsf.2026.102290"
     }
   ],
   "chapters": [
     {
       "id": "main",
       "title": {
-        "zh": "弗朗斯维尔大型结构：证据与争议"
+        "zh": "二十一亿年前的复杂生命试验：弗朗斯维尔的化石争议"
       },
-      "description": "从黑色页岩中的实物结构出发，辨析年代、矿化、成岩替代解释与生物复杂性主张。",
+      "description": "从弗朗斯维尔黑色页岩中的厘米级结构出发，追溯发现史、年代约束、黄铁矿化与成岩结核的竞争解释，通过三维结构、微区硫同位素、砷与锌研究辨析宏观个体性和运动证据，并考察古元古代局部海盆的氧化及营养条件。",
       "sources": [
         "elalbani-2010",
         "elalbani-2014",
@@ -117,7 +180,16 @@
         "elkhoury-2025-sulfur",
         "elkhoury-2025-arsenic",
         "paleosalinity-2025",
-        "elkhoury-2026"
+        "elkhoury-2026",
+        "rewrite-basin2016",
+        "rewrite-tectonics2026",
+        "rewrite-reos2024",
+        "rewrite-euk2023",
+        "rewrite-euk2025",
+        "rewrite-paiste2024",
+        "rewrite-zinc2023",
+        "rewrite-nutrients2026-2",
+        "rewrite-yoshida2026"
       ],
       "figures": [
         {
@@ -158,7 +230,7 @@
         "zh": "弗朗斯维尔群黑色页岩中圆盘状结构的实物照片与微型断层扫描图，圆盘中心有放射状纹理，外缘形成较薄的环状边部。"
       },
       "caption": {
-        "zh": "弗朗斯维尔FB2层位的非黄铁矿化或弱黄铁矿化圆盘状结构。原论文图版将实物照片、不同投影的三维重建和内部层理关系并列，显示该生物群的形态并非只有一种。"
+        "zh": "弗朗斯维尔FB2层位的非黄铁矿化或弱黄铁矿化圆盘状结构。照片与三维重建显示样品的内部层理关系；不同形态不自动等同于不同物种。"
       },
       "credit": "改编自El Albani等，2014，PLOS ONE，图7；原文依据Creative Commons Attribution开放许可。图像缩小至1600像素宽，未裁切。来源：https://doi.org/10.1371/journal.pone.0099438；许可：https://creativecommons.org/licenses/by/4.0/"
     },
@@ -169,7 +241,7 @@
         "zh": "弗朗斯维尔群的简化地层剖面图，显示含奥克洛天然核反应堆的FA组在下方，FB组在其上，含争议性大型结构的FB2b黑色页岩位于FB组内，FC组覆盖其上；旁侧标出沉积年龄约束。"
       },
       "caption": {
-        "zh": "书屿据地层与年代学研究绘制的弗朗斯维尔群位置示意。FA至FC只表示相对地层关系，不按厚度或年代比例绘制；锆石年龄给出最大沉积年龄，早期成岩黄铁矿年龄给出最小沉积年龄。"
+        "zh": "据地层与年代学研究绘制的位置示意图。FA至FC只表示相对地层关系，不按厚度或年代比例绘制；2132±4 Ma的碎屑锆石与2077±17 Ma的早期成岩黄铁矿年龄是沉积年代的两侧约束，而不是化石的直接年龄。"
       },
       "credit": "书屿据El Albani等（2014）、Ossa Ossa等（2025）及法国维利安群地层资料绘制。原创概念图，地层厚度与横向年龄不按比例。"
     },

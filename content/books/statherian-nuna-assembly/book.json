@@ -1,16 +1,16 @@
 {
   "id": "statherian-nuna-assembly",
   "title": {
-    "zh": "斯塔瑟纪与努纳超大陆：大陆拼合的证据与争议"
+    "zh": "固结纪：大陆怎样获得自己的内部——努纳超大陆的形成"
   },
   "description": {
-    "zh": "从斯塔瑟纪的时间尺度、造山带与克拉通拼合，到北澳和华北的古地磁研究，说明努纳／哥伦比亚超大陆如何被重建、组装年代为何存在争议，以及现有证据能确定到什么程度。"
+    "zh": "从巴拉布石英岩与古元古代造山带出发，解释努纳超大陆的分阶段组装、古地磁与岩墙群重建、碎屑锆石源—汇系统、华北裂谷和成熟砂岩形成，追踪稳定大陆内部与沉积盖层的出现。"
   },
   "tags": [
     "natural-science",
     "geology"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -68,6 +68,185 @@
       "publisher": "Geophysical Research Letters",
       "url": "https://doi.org/10.1029/2025GL116097",
       "year": 2025
+    },
+    {
+      "id": "rewrite-rogers2002",
+      "title": "Configuration of Columbia, a Mesoproterozoic Supercontinent",
+      "publisher": "Gondwana Research",
+      "url": "https://doi.org/10.1016/S1342-937X(05",
+      "year": 2002
+    },
+    {
+      "id": "rewrite-zhao2002",
+      "title": "Review of global 2.1–1.8 Ga orogens: implications for a pre-Rodinia supercontinent",
+      "publisher": "Earth-Science Reviews",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012825202000739",
+      "year": 2002
+    },
+    {
+      "id": "rewrite-transaustralian",
+      "title": "The Paleoproterozoic Trans-Australian Orogen: Its magmatic and tectonothermal record, links to northern Laurentia, and implications for supercontinent assembly",
+      "publisher": "GSA Bulletin",
+      "url": "https://pubs.geoscienceworld.org/gsa/gsabulletin/article/137/1-2/495/646245/The-Paleoproterozoic-Trans-Australian-Orogen-Its",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-zhang2012",
+      "title": "Pre-Rodinia supercontinent Nuna shaping up: A global synthesis with new paleomagnetic results from North China",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012821X12004098",
+      "year": 2012
+    },
+    {
+      "id": "rewrite-hart2019",
+      "title": "Paleomagnetism of the Hart Dolerite (Kimberley, Western Australia) – A two-stage assembly of the supercontinent Nuna?",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301926818302183",
+      "year": 2019
+    },
+    {
+      "id": "rewrite-finalassembly",
+      "title": "Dating the final assembly of supercontinent Nuna",
+      "publisher": "Curtin University",
+      "url": "https://geodynamics.curtin.edu.au/research/research-highlights/dating-final-assembly-supercontinent-nuna/"
+    },
+    {
+      "id": "rewrite-lip2019",
+      "title": "Fragments of 1.79–1.75 Ga Large Igneous Provinces in reconstructing Columbia (Nuna): a Statherian supercontinent-superplume coupling?",
+      "publisher": "Episodes",
+      "url": "https://doi.org/10.18814/epiiugs/2019/019006",
+      "year": 2019
+    },
+    {
+      "id": "rewrite-dynamic2023",
+      "title": "A dynamic 2000–540 Ma Earth history: From cratonic amalgamation to the age of supercontinent cycle",
+      "publisher": "Earth-Science Reviews",
+      "url": "https://doi.org/10.1016/j.earscirev.2023.104336",
+      "year": 2023
+    },
+    {
+      "id": "rewrite-plates2024",
+      "title": "Earth’s tectonic and plate boundary evolution over 1.8 billion years",
+      "publisher": "Geoscience Frontiers",
+      "url": "https://doi.org/10.1016/j.gsf.2024.101922",
+      "year": 2024
+    },
+    {
+      "id": "rewrite-xionger",
+      "title": "Detrital zircon geochronology and whole-rock geochemistry of the 1.8–1.7 Ga Xiong’er volcanic-sedimentary succession in the southern North China craton and their implications for basin evolution",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301926824003218"
+    },
+    {
+      "id": "rewrite-basin2020",
+      "title": "Sedimentary sequence and evolutionary history of the Proterozoic basin at the southern margin of the North China Craton",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0301926819304449",
+      "year": 2020
+    },
+    {
+      "id": "rewrite-ordos2024",
+      "title": "Sedimentary paleoenvironment and its control on organic matter enrichment in the Mesoproterozoic hydrocarbon source rocks in the Ordos Basin, southern margin of the North China Craton",
+      "publisher": "Petroleum Science",
+      "url": "https://doi.org/10.1016/j.petsci.2024.03.009",
+      "year": 2024
+    },
+    {
+      "id": "rewrite-source2026",
+      "title": "Reconstructing ancient sedimentary source-to-sink systems—Examples from southern Laurentia’s Proterozoic accretionary orogens",
+      "publisher": "GSA Bulletin",
+      "url": "https://doi.org/10.1130/B38713.1",
+      "year": 2026
+    },
+    {
+      "id": "rewrite-source2026-2",
+      "title": "USGS登记及摘要",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/70276281",
+      "year": 2026
+    },
+    {
+      "id": "rewrite-source2025",
+      "title": "Re-evaluating the tectonic affinity of Proterozoic crustal provinces in the Southwest USA: Detrital zircon evidence for a Laurentian source for the Yavapai and Mojave Provinces",
+      "publisher": "GSA Bulletin",
+      "url": "https://doi.org/10.1130/B37882.1",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-baraboo1877",
+      "title": "USGS Geolex原始文献登记",
+      "publisher": "USGS Geolex",
+      "url": "https://ngmdb.usgs.gov/Geolex/UnitRefs/BarabooRefs_6670.html",
+      "year": 1877
+    },
+    {
+      "id": "rewrite-baraboo2021",
+      "title": "Revised Provenance, Depositional Environment, and Maximum Depositional Age for the Baraboo and Dake Quartzites, Baraboo Hills, Wisconsin",
+      "publisher": "Journal of Geology",
+      "url": "https://doi.org/10.1086/713687",
+      "year": 2021
+    },
+    {
+      "id": "rewrite-baraboo2003",
+      "title": "Late Paleoproterozoic Climate, Tectonics, and Metamorphism in the Southern Lake Superior Region and Proto–North America: Evidence from Baraboo Interval Quartzites",
+      "publisher": "Journal of Geology",
+      "url": "https://doi.org/10.1086/373967",
+      "year": 2003
+    },
+    {
+      "id": "rewrite-baraboo2004",
+      "title": "Detrital Zircon Ages from Early Proterozoic Quartzites, Wisconsin, Support Rapid Weathering and Deposition of Mature Quartz Arenites",
+      "publisher": "Journal of Geology",
+      "url": "https://doi.org/10.1086/382761",
+      "year": 2004
+    },
+    {
+      "id": "rewrite-vanhise1893",
+      "title": "Project Gutenberg原刊全文",
+      "publisher": "Project Gutenberg / Journal of Geology",
+      "url": "https://www.gutenberg.org/files/59419/59419-h/59419-h.htm",
+      "year": 1893
+    },
+    {
+      "id": "rewrite-vanhise1893-2",
+      "title": "威斯康星大学关于Van Hise Rock的历史介绍",
+      "publisher": "University of Wisconsin–Madison",
+      "url": "https://news.wisc.edu/van-hise-monolith-gains-national-historic-status/"
+    },
+    {
+      "id": "rewrite-map2025",
+      "title": "Geology of the Baraboo Hills, Sauk and Columbia Counties, Wisconsin",
+      "publisher": "Wisconsin Geological and Natural History Survey",
+      "url": "https://doi.org/10.54915/jkkg8792",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-archean2021",
+      "title": "Archean geodynamics: Ephemeral supercontinents or long-lived supercratons",
+      "publisher": "Geology",
+      "url": "https://pubs.geoscienceworld.org/gsa/geology/article/49/7/794/595625/Archean-geodynamics-Ephemeral-supercontinents-or",
+      "year": 2021
+    },
+    {
+      "id": "rewrite-duration2021",
+      "title": "Paleomagnetic constraints on the duration of the Australia-Laurentia connection in the core of the Nuna supercontinent",
+      "publisher": "Geology",
+      "url": "https://doi.org/10.1130/G47823.1",
+      "year": 2021
+    },
+    {
+      "id": "rewrite-breakup2025",
+      "title": "Stepwise breakup of supercontinent Nuna: A synthesis with new ca. 1236 Ma paleomagnetic data from the North China craton",
+      "publisher": "Geology",
+      "url": "https://doi.org/10.1130/G53039.1",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-carbon2024",
+      "title": "Nuna supercontinent assembly linked to carbon cycling in shear zones 1.9–1.7 billion years ago",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-024-01519-w",
+      "year": 2024
     }
   ],
   "assets": [
@@ -92,15 +271,26 @@
         "zh": "古地磁证据链及其推断边界。定年、原生信号检验、构造校正和跨克拉通比较共同构成重建依据；古地磁能够约束相对纬度与旋转，但通常不能单独确定古经度。"
       },
       "credit": "本项目原创概念图，根据 Kirscher et al. (2022) 与 Wang et al. (2025) 研究的方法和结论整理；用于解释一般推断流程，不是特定样品或真实古地理地图。"
+    },
+    {
+      "id": "baraboo-ripples",
+      "file": "media/baraboo-ripples.jpg",
+      "alt": {
+        "zh": "美国威斯康星州魔鬼湖南岸巴拉布石英岩表面，保存成列的古水流不对称波痕。"
+      },
+      "caption": {
+        "zh": "巴拉布石英岩中的不对称波痕，约17亿年前的砂质沉积构造。岩石后来固结、变质并发生构造变形，不能把今天的照片方位直接视为古水流方向。"
+      },
+      "credit": "James St. John，2015，Wikimedia Commons，CC BY 2.0。原图来源：https://commons.wikimedia.org/wiki/File%3AAsymmetrical_ripple_marks_in_quartzite_%28Baraboo_Quartzite%2C_upper_Paleoproterozoic%2C_~1.7_Ga%3B_southern_shore_of_Devil%27s_Lake%2C_Devil%27s_Lake_State_Park%2C_Wisconsin%2C_USA%29_2_%2818635072300%29.jpg；许可：https://creativecommons.org/licenses/by/2.0/。入库仅按需要缩放并重新编码，未作内容修改。"
     }
   ],
   "chapters": [
     {
       "id": "main",
       "title": {
-        "zh": "斯塔瑟纪与努纳超大陆：大陆拼合的证据与争议"
+        "zh": "固结纪：大陆怎样获得自己的内部——努纳超大陆的形成"
       },
-      "description": "通过造山带、古地磁与克拉通案例，解释努纳／哥伦比亚超大陆的分阶段组装假说、核心参与者和仍未解决的古地理问题。",
+      "description": "从巴拉布石英岩与古元古代造山带出发，解释努纳超大陆的分阶段组装、古地磁与岩墙群重建、碎屑锆石源—汇系统、华北裂谷和成熟砂岩形成，追踪稳定大陆内部与沉积盖层的出现。",
       "sources": [
         "ics-chart-2026",
         "shields-2022",
@@ -108,8 +298,34 @@
         "pisarevsky-2014",
         "evans-mitchell-2011",
         "kirscher-2022",
+        "supercontinent-cycle",
         "wang-2025",
-        "supercontinent-cycle"
+        "rewrite-rogers2002",
+        "rewrite-zhao2002",
+        "rewrite-transaustralian",
+        "rewrite-zhang2012",
+        "rewrite-hart2019",
+        "rewrite-finalassembly",
+        "rewrite-lip2019",
+        "rewrite-dynamic2023",
+        "rewrite-plates2024",
+        "rewrite-xionger",
+        "rewrite-basin2020",
+        "rewrite-ordos2024",
+        "rewrite-source2026",
+        "rewrite-source2026-2",
+        "rewrite-source2025",
+        "rewrite-baraboo1877",
+        "rewrite-baraboo2021",
+        "rewrite-baraboo2003",
+        "rewrite-baraboo2004",
+        "rewrite-vanhise1893",
+        "rewrite-vanhise1893-2",
+        "rewrite-map2025",
+        "rewrite-archean2021",
+        "rewrite-duration2021",
+        "rewrite-breakup2025",
+        "rewrite-carbon2024"
       ],
       "figures": [
         {
@@ -119,6 +335,10 @@
         {
           "block": "cratons-and-reconstruction",
           "asset": "assembly-timeline"
+        },
+        {
+          "block": "baraboo-sand",
+          "asset": "baraboo-ripples"
         }
       ]
     }
