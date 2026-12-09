@@ -1,16 +1,16 @@
 {
   "id": "rhyacian-lomagundi-oxygen-overshoot",
   "title": {
-    "zh": "层侵纪：碳循环与氧气过冲"
+    "zh": "层侵纪：地球曾经氧化过头吗？洛马贡迪—贾图利事件"
   },
   "description": {
-    "zh": "从 Lomagundi–Jatuli 正碳同位素事件追踪碳、氧、硫和磷循环的联动，比较有机碳埋藏、浅海甲烷逸散与火山—海水缓冲等机制，并说明氧气过冲、局部沉积信号和全球年代框架之间仍有哪些争论。"
+    "zh": "从洛马贡迪和贾图利白云岩发现史出发，解释碳同位素质量平衡与氧收支，比较有机碳埋藏、甲烷逸散、火山—碱度与受限水体分馏模型，再以蒸发岩、铁锰循环、磷和重晶石检验氧气过冲及其后续演化。"
   },
   "tags": [
     "natural-science",
     "geology"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -82,15 +82,120 @@
       "publisher": "Proceedings of the National Academy of Sciences",
       "year": 2020,
       "url": "https://doi.org/10.1073/pnas.2003090117"
+    },
+    {
+      "id": "rewrite-schidlowski1976",
+      "title": "Carbon isotope geochemistry of the Precambrian Lomagundi carbonate province, Rhodesia",
+      "publisher": "Geochimica et Cosmochimica Acta",
+      "year": 1976,
+      "url": "https://www.sciencedirect.com/science/article/pii/0016703776900107"
+    },
+    {
+      "id": "rewrite-karhu1996",
+      "title": "Carbon isotopes and the rise of atmospheric oxygen",
+      "publisher": "Geology",
+      "year": 1996,
+      "url": "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/24/10/867/206380/Carbon-isotopes-and-the-rise-of-atmospheric-oxygen"
+    },
+    {
+      "id": "rewrite-timing2026-2",
+      "title": "公开全文",
+      "publisher": "PubMed Central",
+      "year": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799107/"
+    },
+    {
+      "id": "rewrite-lastoursville2026",
+      "title": "Carbonate diagenesis and Mn-carbonate formation in the Paleoproterozoic Francevillian succession (Lastoursville sub-basin) of Gabon",
+      "publisher": "Journal of African Earth Sciences",
+      "year": 2026,
+      "url": "https://www.sciencedirect.com/science/article/pii/S1464343X25004388"
+    },
+    {
+      "id": "rewrite-franceville2025",
+      "title": "Time constraints for the Lomagundi excursion and the earliest known Paleoproterozoic macroscopic organisms from the Francevillian Group, Gabon",
+      "publisher": "Chemical Geology",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.chemgeo.2025.122749"
+    },
+    {
+      "id": "rewrite-franceville2026",
+      "title": "Tectonic evolution of the Paleoproterozoic Francevillian Basin and implications for the Lomagundi Carbon Isotope Excursion",
+      "publisher": "Earth and Planetary Science Letters",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.epsl.2026.119947"
+    },
+    {
+      "id": "rewrite-jana2026",
+      "title": "Can CO₂ outgassing and carbonate precipitation explain the Lomagundi Excursion?",
+      "publisher": "Geochemical Perspectives Letters",
+      "year": 2026,
+      "url": "https://doi.org/10.7185/geochemlet.2627"
+    },
+    {
+      "id": "rewrite-blattler2018",
+      "title": "Two-billion-year-old evaporites capture Earth's great oxidation",
+      "publisher": "Science",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29567810/"
+    },
+    {
+      "id": "rewrite-blattler2018-2",
+      "title": "普林斯顿大学的研究介绍",
+      "publisher": "Princeton University",
+      "year": 2018,
+      "url": "https://www.princeton.edu/news/2018/03/22/two-billion-year-old-salt-rock-reveals-rise-oxygen-ancient-atmosphere"
+    },
+    {
+      "id": "rewrite-phosphorus2025",
+      "title": "Marine phosphorus and atmospheric oxygen were coupled during the Great Oxidation Event",
+      "publisher": "Nature Communications",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s41467-025-64194-4"
+    },
+    {
+      "id": "rewrite-nutrient2026",
+      "title": "A nutrient control on oxygenation dynamics during Earth’s Great Oxidation Episode",
+      "publisher": "Nature Communications",
+      "year": 2026,
+      "url": "https://doi.org/10.1038/s41467-026-76597-y"
+    },
+    {
+      "id": "rewrite-hodgskiss2019",
+      "title": "A productivity collapse to end Earth’s Great Oxidation",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "year": 2019,
+      "url": "https://doi.org/10.1073/pnas.1900325116"
+    },
+    {
+      "id": "rewrite-kreitsmann2020",
+      "title": "Oxygenated conditions in the aftermath of the Lomagundi-Jatuli Event: The carbon isotope and rare earth element signatures of the Paleoproterozoic Zaonega Formation, Russia",
+      "publisher": "Precambrian Research",
+      "year": 2020,
+      "url": "https://research-repository.st-andrews.ac.uk/handle/10023/23503"
+    },
+    {
+      "id": "rewrite-india2026",
+      "title": "Aftermath of the Great Oxidation and Lomagundi–Jatuli events: Geochemical and Isotopic Constraints on Earth's early Habitability",
+      "publisher": "Chemical Geology",
+      "year": 2026,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0009254126005875"
+    },
+    {
+      "id": "rewrite-goe2026",
+      "title": "Revisiting the greatness of Earth’s great oxidation",
+      "publisher": "Communications Earth & Environment",
+      "year": 2026,
+      "url": "https://doi.org/10.1038/s43247-026-03518-8"
     }
   ],
   "chapters": [
     {
       "id": "main",
       "title": {
-        "zh": "层侵纪的碳循环与氧气过冲"
+        "zh": "层侵纪：地球曾经氧化过头吗？洛马贡迪—贾图利事件"
       },
-      "description": "围绕 Lomagundi–Jatuli 正碳同位素事件，重建碳循环与大气、海洋氧化之间的联系，并辨析全球信号、局部机制与年代模型。",
+      "description": "从洛马贡迪和贾图利白云岩发现史出发，解释碳同位素质量平衡与氧收支，比较有机碳埋藏、甲烷逸散、火山—碱度与受限水体分馏模型，再以蒸发岩、铁锰循环、磷和重晶石检验氧气过冲及其后续演化。",
       "sources": [
         "lje-review",
         "grandest",
@@ -101,11 +206,26 @@
         "oxygen-overshoot",
         "oxygenated-oceans",
         "iron-2025",
-        "paleoclimate"
+        "paleoclimate",
+        "rewrite-schidlowski1976",
+        "rewrite-karhu1996",
+        "rewrite-timing2026-2",
+        "rewrite-lastoursville2026",
+        "rewrite-franceville2025",
+        "rewrite-franceville2026",
+        "rewrite-jana2026",
+        "rewrite-blattler2018",
+        "rewrite-blattler2018-2",
+        "rewrite-phosphorus2025",
+        "rewrite-nutrient2026",
+        "rewrite-hodgskiss2019",
+        "rewrite-kreitsmann2020",
+        "rewrite-india2026",
+        "rewrite-goe2026"
       ],
       "figures": [
         {
-          "block": "ages-and-global-record",
+          "block": "timeline-figure",
           "asset": "lomagundi-timeline"
         },
         {
@@ -164,7 +284,7 @@
         "zh": "三栏示意对照有机碳埋藏、浅海甲烷逸散、火山二氧化碳与海水碱度三种 LJE 成因模型，以及它们对碳酸盐碳同位素和氧气收支的不同含义。"
       },
       "caption": {
-        "zh": "LJE 的三类代表性解释路径。图示仅概括假说逻辑：有机碳埋藏可增加地表净氧化能力；浅水甲烷逸散可造成局部碳十三富集；火山—碱度模型强调碳源、海水化学和风化营养盐。各机制可能部分并存，图中不表示已确定的相对贡献。"
+        "zh": "LJE 的三类代表性解释路径。图示仅概括假说逻辑：有机碳埋藏可增加地表净氧化能力；浅水甲烷逸散可造成局部碳十三富集；火山—碱度模型强调碳源、海水化学和风化营养盐。各机制可能部分并存，图中不表示已确定的相对贡献。 此图早于2026年受限水体逸气与碳酸盐沉淀模型，正文另行讨论该模型。"
       },
       "credit": "书屿据Hodgskiss等（2023）、Sumner（2024）及Blichert-Toft等（2025）所列研究绘制，概念示意，不按比例。"
     }
