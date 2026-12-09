@@ -1,0 +1,65 @@
+name: Stage deep-time introduction media and validate content
+on:
+  push:
+    branches: [staging/geologic-time-readable]
+    paths: [.github/workflows/staging-geologic-intro-media.yml]
+permissions:
+  contents: write
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
+        with:
+          version: 11.25.0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 24.22.3
+      - name: Generate data chart, retrieve public-domain photo, verify and stage
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'thr1345833940-bot/personal-reading-library'
+          test "$GITHUB_REF" = 'refs/heads/staging/geologic-time-readable'
+          test "$(git ls-remote --refs origin refs/heads/staging/geologic-time-readable | cut -f1)" = "$GITHUB_SHA"
+          pnpm install --frozen-lockfile
+          if curl --fail --location --silent --show-error --retry 1 --max-time 30 --max-filesize 25000000 --proto '=https' --proto-redir '=https' 'https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/great%20unconformity-recent%20pic%20and%20Powell%27s%20drawing.jpg' -o "$RUNNER_TEMP/canyon.jpg" && test "$(file -b --mime-type "$RUNNER_TEMP/canyon.jpg")" = image/jpeg; then export CANYON_OK=1; else export CANYON_OK=0; echo "::warning::USGS source download unavailable; preserve other 13 assets"; fi
+          node --input-type=module <<'JS'
+          import fs from 'node:fs/promises';
+          import sharp from 'sharp';
+          const root='content/books/geologic-time-readable';
+          const bookPath=root+'/book.json'; const b=JSON.parse(await fs.readFile(bookPath,'utf8'));
+          const W=1600,H=720,x=100,y=188,w=1400,h=126;
+          const boundaries=[4567,4031,2500,538.8,0],names=['HADEAN','ARCHEAN','PROTEROZOIC','PHANEROZOIC'],colors=['#80536d','#92604a','#357f89','#5479b2'];
+          const X=a=>x+w*(4567-a)/4567;
+          let svg='<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720"><rect width="1600" height="720" fill="#faf8f3"/><g font-family="DejaVu Sans, sans-serif"><text x="100" y="72" font-size="44" font-weight="bold" fill="#202935">Earth’s deep time</text><text x="100" y="112" font-size="24" fill="#4c5966">Four eons on a single linear time scale · ages in million years before present (Ma)</text>';
+          for(let i=0;i<4;i++){const left=X(boundaries[i]),right=X(boundaries[i+1]),mid=(left+right)/2,percent=((boundaries[i]-boundaries[i+1])/4567*100).toFixed(1);svg+='<rect x="'+left+'" y="'+y+'" width="'+(right-left)+'" height="'+h+'" fill="'+colors[i]+'"/><text x="'+mid+'" y="'+(y+48)+'" text-anchor="middle" font-size="'+(i===3?15:22)+'" font-weight="bold" fill="white">'+names[i]+'</text><text x="'+mid+'" y="'+(y+86)+'" text-anchor="middle" font-size="25" fill="white">'+percent+'%</text>';}
+          for(const a of boundaries){svg+='<line x1="'+X(a)+'" x2="'+X(a)+'" y1="165" y2="188" stroke="#202935" stroke-width="2"/><text x="'+X(a)+'" y="155" font-size="22" text-anchor="middle" fill="#202935">'+a+'</text>';}
+          const end=X(538.8);svg+='<path d="M100 334 V354 H'+end+' V334" fill="none" stroke="#354251" stroke-width="3"/><text x="'+((x+end)/2)+'" y="393" font-size="27" text-anchor="middle" fill="#354251">Precambrian · 88.2% of elapsed time</text>';
+          const rangeEnd=X(1400);svg+='<rect x="100" y="458" width="1400" height="38" rx="8" fill="#deded7"/><rect x="100" y="458" width="'+(rangeEnd-100)+'" height="38" rx="8" fill="#293c49"/><text x="100" y="438" font-size="22" font-weight="bold" fill="#293c49">Current series coverage (to end of Calymmian)</text><line x1="'+rangeEnd+'" x2="'+rangeEnd+'" y1="450" y2="507" stroke="#293c49" stroke-width="2"/><text x="'+rangeEnd+'" y="540" font-size="22" text-anchor="middle" fill="#293c49">1400 Ma</text><text x="100" y="605" font-size="22" fill="#4c5966">The Phanerozoic occupies less than one eighth of the full time axis.</text><text x="100" y="655" font-size="18" fill="#4c5966">Source: International Chronostratigraphic Chart, ICS 2026/06. Rounded ages and proportions.</text></g></svg>';
+          await sharp(Buffer.from(svg)).png().toFile(root+'/media/deep-time-proportions.png');
+          b.assets.push({"id":"deep-time-proportions","file":"media/deep-time-proportions.png","alt":{"zh":"按实际持续时长等比例绘制的四宙时间轴，冥古宙约11.7%，太古宙约33.5%，元古宙约42.9%，显生宙约11.8%；下方标示当前系列从4567至约1400 Ma的研究范围。"},"caption":{"zh":"按2026年6月国际年代地层表绘制的深时比例图。四宙长度按4567、4031、2500、538.8、0 Ma计算，四舍五入后的百分比可能不严格相加为100%。前寒武纪约占88.2%；本系列当前主线至盖层纪（约1400 Ma），不是完整的显生宙编年史。"},"credit":"书屿原创数据图，依据International Commission on Stratigraphy 2026/06年代地层表，https://stratigraphy.org/chart/；图形为数值比例示意，非官方图表复制。"});
+          b.chapters[0].figures.push({block:'ranks-and-boundaries',asset:'deep-time-proportions'});
+          if(process.env.CANYON_OK==='1'){
+            try {const src=process.env.RUNNER_TEMP+'/canyon.jpg'; const m=await sharp(src).metadata();if(m.format!=='jpeg'||m.width<300||m.height<200)throw Error('Unexpected dimensions');await sharp(src).rotate().resize({width:2000,height:1800,fit:'inside',withoutEnlargement:true}).jpeg({quality:92}).toFile(root+'/media/grand-canyon-powell.jpg');await sharp(root+'/media/grand-canyon-powell.jpg').raw().toBuffer();
+          b.assets.push({"id":"grand-canyon-powell","file":"media/grand-canyon-powell.jpg","alt":{"zh":"现代大峡谷不整合面照片与鲍威尔1875年绘制的地质剖面对照。"},"caption":{"zh":"左侧现代照片的红线标示大不整合面；右侧是鲍威尔1875年的地质剖面，A为古老变质基底，B为大峡谷超群，C为古生代地层。两图共同显示地质记录中的时间间断。"},"credit":"Ann Scott / USGS；John Wesley Powell，1875年。USGS明确标注公有领域。来源：https://www.usgs.gov/media/images/grand-canyon-john-wesley-powell-1875；入库仅按需要缩放与重新编码。"});
+          b.chapters[0].figures.push({block:'incomplete-record',asset:'grand-canyon-powell'});
+            }catch(e){console.warn('USGS photo not registered:',e.message);await fs.rm(root+'/media/grand-canyon-powell.jpg',{force:true});}
+          }
+          const ids=new Set(b.assets.map(a=>a.id));if(ids.size!==b.assets.length)throw Error('duplicate asset');
+          for(const a of b.assets){const f=root+'/'+a.file;const m=await sharp(f).metadata();if(!m.width||!m.height)throw Error('invalid image '+a.file);await sharp(f).raw().toBuffer();console.log('Verified image',a.file,m.width,m.height,(await fs.stat(f)).size)}
+          await fs.writeFile(bookPath,JSON.stringify(b,null,2)+'\n');
+          JS
+          pnpm content:check
+          rm '.github/workflows/staging-geologic-intro-media.yml'
+          git add -- 'content/books/geologic-time-readable/book.json' 'content/books/geologic-time-readable/media/deep-time-proportions.png' '.github/workflows/staging-geologic-intro-media.yml'
+          if [ -f 'content/books/geologic-time-readable/media/grand-canyon-powell.jpg' ]; then git add -- 'content/books/geologic-time-readable/media/grand-canyon-powell.jpg'; fi
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add proportional deep-time chart, licensed USGS image when available, and validate intro"
+          git push --porcelain origin HEAD:refs/heads/staging/geologic-time-readable
