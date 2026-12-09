@@ -1,15 +1,15 @@
 {
   "id": "paleoarchean-greenstone-and-land",
   "title": {
-    "zh": "古太古代的“完整世界”——35亿到32亿年前"
+    "zh": "古太古代的完整世界：三十五亿年前的熔岩、陆地与海洋"
   },
   "description": {
-    "zh": "从巴伯顿的科马提岩和皮尔巴拉的侵蚀面出发，重建古太古代地表。高镁熔岩、热泉与礁体、撞击球粒和古地磁各自保存了一段历史，使研究者能够分别追问地幔的热、陆地的出露和地壳的移动。"
+    "zh": "南非巴伯顿与西澳皮尔巴拉保存了古太古代的岩浆、陆地出露、热泉、浅海生态、撞击及地块运动记录。沿着这些证据重建约35亿至32亿年前运行中的地球，理解早期地幔、海陆循环和构造体制的研究边界。"
   },
   "tags": [
     "natural-science"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -149,6 +149,69 @@
       "title": "Komatiite Lava in South Africa, ScienceImage 11033",
       "publisher": "CSIRO ScienceImage / Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Komatiite_Lava_in_South_Africa_-_CSIRO_ScienceImage_11033.jpg"
+    },
+    {
+      "id": "komatiite-association",
+      "title": "Igneous Rock Associations 10. Komatiites",
+      "publisher": "Geoscience Canada",
+      "url": "https://journals.lib.unb.ca/index.php/GC/article/download/11074/11722?inline=1",
+      "year": 2008
+    },
+    {
+      "id": "herzberg-2007",
+      "title": "Temperatures in ambient mantle and plumes: Constraints from basalts, picrites, and komatiites",
+      "publisher": "Geochemistry, Geophysics, Geosystems",
+      "url": "https://doi.org/10.1029/2006GC001390",
+      "year": 2007
+    },
+    {
+      "id": "herzberg-thermal",
+      "title": "Thermal history of the Earth and its petrological expression",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012821X10000567",
+      "year": 2010
+    },
+    {
+      "id": "pilbara-recycling",
+      "title": "Growth and recycling of early Archaean continental crust: geochemical evidence from the Coonterunah and Warrawoona Groups, Pilbara Craton, Australia",
+      "publisher": "Tectonophysics",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0040195100000585",
+      "year": 2000
+    },
+    {
+      "id": "dresser-field",
+      "title": "A Reconstructed Subaerial Hot Spring Field in the ~3.5 Billion-Year-Old Dresser Formation, North Pole Dome, Pilbara Craton, Western Australia",
+      "publisher": "Astrobiology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33270491/",
+      "year": 2021
+    },
+    {
+      "id": "feulner-2012",
+      "title": "The faint young Sun problem",
+      "publisher": "Reviews of Geophysics",
+      "url": "https://doi.org/10.1029/2011RG000375",
+      "year": 2012
+    },
+    {
+      "id": "goldblatt-2011",
+      "title": "Faint young Sun paradox remains",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/nature09961",
+      "year": 2011
+    },
+    {
+      "id": "archean-oxygen-review",
+      "title": "Oxygen isotope insights into the Archean ocean and atmosphere",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012821X22002394",
+      "year": 2022
+    },
+    {
+      "id": "brenner-relative-2026",
+      "title": "Paleomagnetic detection of relative plate motions and an infrequently reversing core dynamo at 3.5 Ga",
+      "publisher": "Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41855341/",
+      "year": 2026
     }
   ],
   "chapters": [
@@ -157,7 +220,7 @@
       "title": {
         "zh": "科马提岩、陆地与海洋"
       },
-      "description": "从巴伯顿的科马提岩和皮尔巴拉的侵蚀面出发，重建古太古代地表。高镁熔岩、热泉与礁体、撞击球粒和古地磁各自保存了一段历史，使研究者能够分别追问地幔的热、陆地的出露和地壳的移动。",
+      "description": "南非巴伯顿与西澳皮尔巴拉保存了古太古代的岩浆、陆地出露、热泉、浅海生态、撞击及地块运动记录。沿着这些证据重建约35亿至32亿年前运行中的地球，理解早期地幔、海陆循环和构造体制的研究边界。",
       "sources": [
         "ics-chart",
         "barberton-unesco",
@@ -178,7 +241,16 @@
         "east-pilbara-experiments",
         "brenner-motion",
         "nasa-barberton",
-        "csiro-spinifex"
+        "csiro-spinifex",
+        "komatiite-association",
+        "herzberg-2007",
+        "herzberg-thermal",
+        "pilbara-recycling",
+        "dresser-field",
+        "feulner-2012",
+        "goldblatt-2011",
+        "archean-oxygen-review",
+        "brenner-relative-2026"
       ],
       "figures": [
         {
@@ -186,11 +258,11 @@
           "asset": "barberton-landsat"
         },
         {
-          "block": "komatiite-discovery",
+          "block": "spinifex",
           "asset": "komatiite-spinifex"
         },
         {
-          "block": "pilbara-land",
+          "block": "dresser-springs",
           "asset": "dresser-outcrop"
         }
       ]

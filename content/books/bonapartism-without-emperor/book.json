@@ -1,0 +1,201 @@
+{
+  "id": "bonapartism-without-emperor",
+  "title": {
+    "zh": "没有皇帝的波拿巴主义"
+  },
+  "description": {
+    "zh": "从1848年男性普选、第二帝国和布朗热危机到戴高乐与第五共和国，追踪法国个人化人民授权、反议会政治和强行政权的历史转型，辨析政治风格与宪政制度的区别。"
+  },
+  "series": "法国历史与革命思想·独立专题",
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "published": "2026-12-03",
+  "cover": "boulanger-poster",
+  "assets": [
+    {
+      "id": "boulanger-poster",
+      "file": "media/boulanger-poster.jpg",
+      "alt": {
+        "zh": "黄色纸面印有布朗热将军姓名、解散议会、修宪、制宪会议及共和国万岁的1889年竞选海报"
+      },
+      "caption": {
+        "zh": "1889年1月27日塞纳省补选海报。要求解散议会、修宪、召开制宪会议，却以共和国万岁为号召，说明反议会政治与共和语言可以并存。"
+      },
+      "credit": "巴黎卡纳瓦莱博物馆（Musée Carnavalet），Morris父子印刷所，馆藏 AFF4295，1889年，CC0。https://commons.wikimedia.org/wiki/File:Election_l%C3%A9gislative_du_27_Janvier_1889_G%C3%A9n%C3%A9ral_BOULANGER_DISSOLUTION_-_REVISION_-_CONSTITUANTE_VIVE_LA_REPUBLIQUE,_AFF4295.jpg"
+    },
+    {
+      "id": "napoleon-iii",
+      "file": "media/napoleon-iii.jpg",
+      "alt": {
+        "zh": "拿破仑三世身着常服的历史肖像"
+      },
+      "caption": {
+        "zh": "约1865至1870年的拿破仑三世肖像。第二帝国后期，反对派选举竞争逐渐迫使行政权开放部分议会空间。"
+      },
+      "credit": "摄影者不详，约1865—1870年，Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:Napoleon_III_in_normal_attire.jpg"
+    },
+    {
+      "id": "degaulle-kennedy",
+      "file": "media/degaulle-kennedy.jpg",
+      "alt": {
+        "zh": "1961年6月2日戴高乐与美国总统肯尼迪在爱丽舍宫会谈结束后合影"
+      },
+      "caption": {
+        "zh": "1961年6月2日，法国总统戴高乐与美国总统肯尼迪结束在爱丽舍宫的会谈。国家元首的外交代表权是戴高乐式总统权威的重要来源之一。"
+      },
+      "credit": "John Fitzgerald Kennedy Library, Boston；USIA Paris，PX 96-33:11，1961年6月2日，美国联邦政府作品，公版。https://commons.wikimedia.org/wiki/File:President_Kennedy_and_President_De_Gaulle_at_the_conclusion_of_their_talks_at_Elysee_Palace,_Paris,_France.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "boulanger-bio",
+      "title": "Georges, Ernest, Jean-Marie Boulanger — 议员档案",
+      "publisher": "Assemblée nationale",
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/1047"
+    },
+    {
+      "id": "boulanger-crisis",
+      "title": "La République modérée et la crise boulangiste",
+      "publisher": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-republique-moderee-et-la-crise-boulangiste"
+    },
+    {
+      "id": "second-republic",
+      "title": "Deuxième République",
+      "publisher": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-republique"
+    },
+    {
+      "id": "coup",
+      "title": "Coup d’État de Louis-Napoléon Bonaparte",
+      "publisher": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-republique/coup-d-etat-de-louis-napoleon-bonaparte"
+    },
+    {
+      "id": "empire",
+      "title": "1852–1870 : le second empire, ou le dévoiement du suffrage universel",
+      "publisher": "Assemblée nationale",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1852-1870-le-second-empire-ou-le-devoiement-du-suffrage-universel"
+    },
+    {
+      "id": "marx",
+      "title": "Karl Marx, The Eighteenth Brumaire of Louis Bonaparte (1852)",
+      "publisher": "Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/index.htm",
+      "year": 1852
+    },
+    {
+      "id": "third-republic",
+      "title": "1870–1940 : la IIIème république, ou l’avènement du suffrage universel masculin",
+      "publisher": "Assemblée nationale",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1870-1940-la-iiieme-republique-ou-l-avenement-du-suffrage-universel-masculin"
+    },
+    {
+      "id": "passmore-boulanger",
+      "title": "Kevin Passmore, From Conservatisme to Boulangism (1884–1889)",
+      "publisher": "Oxford University Press（章节摘要）",
+      "url": "https://academic.oup.com/book/7430/chapter-abstract/152302566"
+    },
+    {
+      "id": "antiparliament",
+      "title": "Développement de l’antiparlementarisme – ministère d’union nationale de Gaston Doumergue",
+      "publisher": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/developpement-de-l-antiparlementarisme-ministere-d-union-nationale-de-gaston-doumergue"
+    },
+    {
+      "id": "interwar",
+      "title": "1918–1945 : De l'entre-deux-guerres à l'effondrement de la IIIe République",
+      "publisher": "Assemblée nationale",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/juniors/histoire/1918-1945-de-l-entre-deux-guerres-a-l-effondrement-de-la-iiie-republique"
+    },
+    {
+      "id": "degaulle",
+      "title": "Charles de Gaulle — 生平与总统任期",
+      "publisher": "Élysée",
+      "url": "https://www.elysee.fr/en/charles-de-gaulle"
+    },
+    {
+      "id": "fifth-history",
+      "title": "La Constitution de la Cinquième République",
+      "publisher": "Élysée",
+      "url": "https://www.elysee.fr/la-presidence/la-constitution-de-la-cinquieme-republique"
+    },
+    {
+      "id": "constitution",
+      "title": "La Constitution du 4 octobre 1958（现行合并文本）",
+      "publisher": "Conseil constitutionnel",
+      "url": "https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958"
+    },
+    {
+      "id": "revisions",
+      "title": "Les révisions de la Constitution sous la Ve République",
+      "publisher": "Vie publique",
+      "url": "https://vie-publique.fr/dossier/267859-les-revisions-de-la-constitution-sous-la-ve-republique"
+    },
+    {
+      "id": "remond-review",
+      "title": "René Rémond, La droite en France de la première Restauration à la Ve République — 1964年书评",
+      "publisher": "Revue française de science politique / Persée",
+      "url": "https://www.persee.fr/doc/rfsp_0035-2950_1964_num_14_2_418412_t1_0354_0000_001",
+      "year": 1964
+    },
+    {
+      "id": "passmore",
+      "title": "Kevin Passmore, The Right in France from the Third Republic to Vichy — Introduction",
+      "publisher": "Oxford University Press（章节摘要）",
+      "url": "https://academic.oup.com/book/7430/chapter-abstract/152297450"
+    },
+    {
+      "id": "comparison",
+      "title": "Jack Hayward, Bonapartist and Gaullist Heroic Leadership: Comparing Crisis Appeals to an Impersonated People",
+      "publisher": "Cambridge University Press（章节摘要）",
+      "url": "https://doi.org/10.1017/CBO9781139052429.011",
+      "year": 2004
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "从拿破仑三世到第五共和国"
+      },
+      "description": "在王朝消失以后，领袖、人民与国家权力如何重新结合。",
+      "sources": [
+        "boulanger-bio",
+        "boulanger-crisis",
+        "second-republic",
+        "coup",
+        "empire",
+        "marx",
+        "third-republic",
+        "passmore-boulanger",
+        "antiparliament",
+        "interwar",
+        "degaulle",
+        "fifth-history",
+        "constitution",
+        "revisions",
+        "remond-review",
+        "passmore",
+        "comparison"
+      ],
+      "figures": [
+        {
+          "block": "opening",
+          "asset": "boulanger-poster"
+        },
+        {
+          "block": "coup-and-empire",
+          "asset": "napoleon-iii"
+        },
+        {
+          "block": "crisis-1958",
+          "asset": "degaulle-kennedy"
+        }
+      ]
+    }
+  ]
+}

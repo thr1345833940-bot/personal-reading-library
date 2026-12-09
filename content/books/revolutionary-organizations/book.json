@@ -1,0 +1,208 @@
+{
+  "id": "revolutionary-organizations",
+  "title": {
+    "zh": "为什么革命组织越成功，反而越难革命？"
+  },
+  "description": {
+    "zh": "从法国工团主义与人民阵线出发，追踪普选、会员利益、组织资源、寡头化与制度回报如何改变群众政治，并以德国革命和波兰团结工会检验这一解释的边界。"
+  },
+  "tags": [
+    "institutions",
+    "social-history"
+  ],
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "id": "michels",
+      "title": "Robert Michels, Political Parties: A Sociological Study of the Oligarchical Tendencies of Modern Democracy（1915 年英译本，德文初版 1911）",
+      "publisher": "Library of Congress",
+      "year": 1915,
+      "url": "https://www.loc.gov/item/16002000/"
+    },
+    {
+      "id": "amiens",
+      "title": "《亚眠宪章》及其历史背景",
+      "publisher": "Institut CGT d'histoire sociale",
+      "url": "https://www.ihs.cgt.fr/a-propos-de-la-charte-damiens/"
+    },
+    {
+      "id": "amiens-text",
+      "title": "1906 : la Charte d’Amiens（决议全文及历史说明）",
+      "publisher": "Institutions professionnelles",
+      "url": "https://institutions-professionnelles.fr/reperes/documents/127-1906-la-charte-damiens-enterine-la-creation-de-la-premiere-confederation-ouvriere"
+    },
+    {
+      "id": "resources",
+      "title": "John D. McCarthy and Mayer N. Zald, Resource Mobilization and Social Movements: A Partial Theory",
+      "publisher": "American Journal of Sociology 82(6), 1212–1241",
+      "year": 1977,
+      "url": "https://doi.org/10.1086/226464"
+    },
+    {
+      "id": "jenkins",
+      "title": "J. Craig Jenkins, Resource Mobilization Theory and the Study of Social Movements",
+      "publisher": "Annual Review of Sociology 9",
+      "year": 1983,
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev.so.09.080183.002523"
+    },
+    {
+      "id": "tilly",
+      "title": "Charles Tilly, Popular Contention in Great Britain, 1758–1834",
+      "publisher": "Harvard University Press（1995）；Routledge 书目",
+      "year": 1995,
+      "url": "https://www.routledge.com/Popular-Contention-in-Great-Britain-1758-1834-1st-Edition/Tilly/p/book/9781315632698"
+    },
+    {
+      "id": "union-democracy",
+      "title": "Seymour Martin Lipset, Martin A. Trow and James S. Coleman, Union Democracy: The Internal Politics of the International Typographical Union",
+      "publisher": "Free Press；Princeton University Industrial Relations Section 书目",
+      "year": 1956,
+      "url": "https://irs.princeton.edu/union-democracy-internal-politics-international-typographical-union"
+    },
+    {
+      "id": "war-labor",
+      "title": "Labour Movements and Strikes, Social Conflict and Control, Protest and Repression (France)",
+      "publisher": "1914-1918 Online: International Encyclopedia of the First World War",
+      "url": "https://encyclopedia.1914-1918-online.net/article/labour-movements-and-strikes-social-conflict-and-control-protest-and-repression-france/"
+    },
+    {
+      "id": "front-election",
+      "title": "1935–1936：人民阵线纲领与选举胜利",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/adoption-et-publication-du-programme-du-rassemblement-populaire-victoire-du-front-populaire"
+    },
+    {
+      "id": "front-strikes",
+      "title": "Une ouverture de la législature sur fond de grèves",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/une-ouverture-de-la-legislature-sur-fond-de-greves"
+    },
+    {
+      "id": "front-laws",
+      "title": "从马提尼翁协议到五部社会法律",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/des-accords-de-matignon-aux-cinq-premieres-lois-adoptees"
+    },
+    {
+      "id": "collective-agreements",
+      "title": "Les conventions collectives",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/des-accords-de-matignon-aux-cinq-premieres-lois-adoptees/les-lois-adoptees/les-conventions-collectives"
+    },
+    {
+      "id": "front-holidays",
+      "title": "Les congés payés",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique/des-accords-de-matignon-aux-cinq-premieres-lois-adoptees/les-lois-adoptees/les-conges-payes"
+    },
+    {
+      "id": "front-research",
+      "title": "Stalin, the Comintern and the Popular Front in Britain, France and Spain, 1935–1939: Some Historiographical and Political Reflections",
+      "publisher": "Critique",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/03017605.2023.2292855"
+    },
+    {
+      "id": "front-rollback",
+      "title": "1938–1940：从达拉第政府的法令到维希政权",
+      "publisher": "法国国民议会",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/des-decrets-lois-du-gouvernement-daladier-au-vote-par-la-chambre-des-deputes-et-le-senat-des-pleins-pouvoirs-au-marechal-petain"
+    },
+    {
+      "id": "front-overview",
+      "title": "Front populaire",
+      "publisher": "Larousse",
+      "url": "https://www.larousse.fr/encyclopedie/divers/Front_populaire/120463"
+    },
+    {
+      "id": "stinnes",
+      "title": "The Stinnes–Legien Agreement (November 15, 1918)",
+      "publisher": "German History in Documents and Images",
+      "year": 1918,
+      "url": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/stinnes-legien-agreement-november-15-1918"
+    },
+    {
+      "id": "german-revolution",
+      "title": "Vom Kaiserreich zur Republik 1918/19",
+      "publisher": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/themen/nationalsozialismus-zweiter-weltkrieg/dossier-nationalsozialismus/168748/vom-kaiserreich-zur-republik-1918-19/"
+    },
+    {
+      "id": "solidarity",
+      "title": "The Long Route to Poland’s Round Table Agreement",
+      "publisher": "Polish History",
+      "url": "https://polishhistory.pl/the-long-route-to-polands-round-table-agreement/"
+    },
+    {
+      "id": "solidarity-transition",
+      "title": "Solidarity Comes to Power",
+      "publisher": "Making the History of 1989, George Mason University",
+      "url": "https://1989.rrchnm.org/exhibits/solidarity-comes-to-power/introduction.html"
+    }
+  ],
+  "assets": [
+    {
+      "id": "capacity-and-cost",
+      "file": "media/capacity-and-cost.png",
+      "alt": {
+        "zh": "两条随组织规模增长的示意曲线，分别表示行动能力与失败成本；非经验统计"
+      },
+      "caption": {
+        "zh": "组织成长的两条反馈链。蓝线代表可能增长的行动资源，赭线代表可能上升的组织责任和不可逆失败成本；曲线仅表示理论关系，不代表历史测量，也不意味着两者必然相交。"
+      },
+      "credit": "书屿 · 原创概念示意图，非统计图"
+    },
+    {
+      "id": "front-seats",
+      "file": "media/front-seats.png",
+      "alt": {
+        "zh": "1936年法国众议院608席的构成：社会党149、共产党72、激进党109、其他左翼56、其余222"
+      },
+      "caption": {
+        "zh": "1936年法国人民阵线386席并非单一革命纲领的授权。图按法国国民议会历史页面所列席位绘制；608席为总数，席位划分依该页面口径。"
+      },
+      "credit": "书屿 · 据法国国民议会 1935–1936 年人民阵线选举资料绘制（来源见正文）"
+    }
+  ],
+  "cover": "capacity-and-cost",
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "组织的力量与革命的代价"
+      },
+      "description": "群众政治如何在组织成长中改变行动目标、风险与制度关系。",
+      "sources": [
+        "michels",
+        "amiens",
+        "amiens-text",
+        "resources",
+        "jenkins",
+        "tilly",
+        "union-democracy",
+        "war-labor",
+        "front-election",
+        "front-strikes",
+        "front-laws",
+        "collective-agreements",
+        "front-holidays",
+        "front-research",
+        "front-rollback",
+        "front-overview",
+        "stinnes",
+        "german-revolution",
+        "solidarity",
+        "solidarity-transition"
+      ],
+      "figures": [
+        {
+          "block": "success-feedback",
+          "asset": "capacity-and-cost"
+        },
+        {
+          "block": "1936-coalition",
+          "asset": "front-seats"
+        }
+      ]
+    }
+  ]
+}

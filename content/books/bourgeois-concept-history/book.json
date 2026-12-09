@@ -1,0 +1,198 @@
+{
+  "id": "bourgeois-concept-history",
+  "title": {
+    "zh": "一个词怎样改变了一套历史理论"
+  },
+  "description": {
+    "zh": "从中世纪市民身份、黑格尔的市民社会到马克思的阶级分析，再到近代东亚的翻译竞争，逐段辨析 bürgerlich、Bourgeoisie 与中文“资产阶级”的历史语义，检验概念、革命行动者和制度结果之间的关系。"
+  },
+  "tags": [
+    "history",
+    "social-history",
+    "institutions"
+  ],
+  "series": "马克思与革命思想",
+  "published": "2026-12-02",
+  "cover": "word-map",
+  "assets": [
+    {
+      "id": "word-map",
+      "file": "media/word-map.png",
+      "alt": {
+        "zh": "词义分层示意：Bürger 指个人身份，Bürgertum 指社会阶层，bürgerlich 描述属性，Bourgeoisie 在马克思的特定经济语境中指资本家阶级。"
+      },
+      "caption": {
+        "zh": "词族不是一一对应的同义词。四个框分别展示个人身份、社会群体、形容属性和马克思主义核心经济语境。实际词义仍应结合原句。"
+      },
+      "credit": "书屿 · 原创概念示意图（非历史图像）"
+    },
+    {
+      "id": "revolution-questions",
+      "file": "media/revolution-questions.png",
+      "alt": {
+        "zh": "五个独立问题：领导者、支持者、目标、制度结果、长期受益者。"
+      },
+      "caption": {
+        "zh": "判断革命性质需要分别研究五类问题。各项之间可能有关联，但不能用结果直接推出领导主体。"
+      },
+      "credit": "书屿 · 原创分析框架图（非史料）"
+    }
+  ],
+  "sources": [
+    {
+      "id": "hegel-text",
+      "title": "黑格尔：《法哲学原理》第182节起，市民社会（英译）",
+      "publisher": "Marxists Internet Archive",
+      "url": "https://openstax.marxists.info/reference/archive/hegel/works/pr/prcivils.htm",
+      "year": 1821
+    },
+    {
+      "id": "hegel-sep",
+      "title": "Hegel’s Social and Political Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+    },
+    {
+      "id": "jewish-de",
+      "title": "马克思：《论犹太人问题》德文原作",
+      "publisher": "Projekt Gutenberg-DE",
+      "url": "https://projekt-gutenberg.org/authors/karl-marx/books/zur-judenfrage/chapter/2/",
+      "year": 1844
+    },
+    {
+      "id": "jewish-zh",
+      "title": "马克思：《论犹太人问题》，《马克思恩格斯文集》第一卷",
+      "publisher": "中文马克思主义文库",
+      "url": "https://www.marxists.org/chinese/marx-engels2/01/02.htm",
+      "year": 1844
+    },
+    {
+      "id": "jewish-en",
+      "title": "On the Jewish Question（英文译本）",
+      "publisher": "Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1844/jewish-question/",
+      "year": 1844
+    },
+    {
+      "id": "ideology-zh",
+      "title": "马克思、恩格斯：《德意志意识形态》节选，《马克思恩格斯文集》第一卷",
+      "publisher": "中文马克思主义文库",
+      "url": "https://www.marxists.org/chinese/marx-engels2/01/16.htm"
+    },
+    {
+      "id": "preface-de",
+      "title": "马克思：《政治经济学批判》序言（德文）",
+      "publisher": "Escuela de marxismo，德文原作档案",
+      "url": "https://www.marxismo.school/archivo/marx-engels/originales/1859%20Zur%20Kritik%20der%20politischen%20%C3%96konomie.%20Vorwort",
+      "year": 1859
+    },
+    {
+      "id": "preface-zh",
+      "title": "马克思：《政治经济学批判》序言（中文）",
+      "publisher": "中文马克思主义文库",
+      "url": "https://www.marxists.org/chinese/marx/06.htm",
+      "year": 1859
+    },
+    {
+      "id": "manifesto-de",
+      "title": "马克思、恩格斯：《共产党宣言》德文",
+      "publisher": "Marxists Internet Archive",
+      "url": "https://www.marxists.org/deutsch/archiv/marx-engels/1848/manifest/index.htm",
+      "year": 1848
+    },
+    {
+      "id": "manifesto-en",
+      "title": "Manifesto of the Communist Party（英译及恩格斯1888年注释）",
+      "publisher": "Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/",
+      "year": 1848
+    },
+    {
+      "id": "manifesto-zh",
+      "title": "马克思、恩格斯：《共产党宣言》中文译本",
+      "publisher": "中文马克思主义文库",
+      "url": "https://www.marxists.org/chinese/marx/01.htm",
+      "year": 1848
+    },
+    {
+      "id": "counter-de",
+      "title": "马克思：《资产阶级和反革命》德文原作（重点：1848年12月15日）",
+      "publisher": "Escuela de marxismo，德文原作档案",
+      "url": "https://marxismo.school/archivo/marx-engels/originales/1848%20Die%20Bourgeoisie%20und%20die%20Kontrerevolution",
+      "year": 1848
+    },
+    {
+      "id": "counter-zh",
+      "title": "马克思：《资产阶级和反革命》，《马克思恩格斯文集》第二卷",
+      "publisher": "中文马克思主义文库",
+      "url": "https://www.marxists.org/chinese/marx-engels2/02/03.htm",
+      "year": 1848
+    },
+    {
+      "id": "brumaire-de",
+      "title": "马克思：《路易·波拿巴的雾月十八日》德文原作",
+      "publisher": "Escuela de marxismo，德文原作档案",
+      "url": "https://marxismo.school/archivo/marx-engels/originales/1852%20Der%20achtzehnte%20Brumaire%20des%20Louis%20Bonaparte",
+      "year": 1852
+    },
+    {
+      "id": "brumaire-zh",
+      "title": "马克思：《路易·波拿巴的雾月十八日》，《马克思恩格斯文集》第二卷",
+      "publisher": "中文马克思主义文库",
+      "url": "https://www.marxists.org/chinese/marx-engels2/02/09.htm",
+      "year": 1852
+    },
+    {
+      "id": "wang",
+      "title": "王春茵：《“资产阶级”的翻译及其中国化》",
+      "publisher": "成都理工大学学报（社会科学版），2020年第1期；参考网转载",
+      "url": "https://www.fx361.com/page/2020/0401/6510737.shtml",
+      "year": 2020
+    },
+    {
+      "id": "xu",
+      "title": "徐天娜：《近代中国的“资本家”：以其概念之生成、演变为中心》",
+      "publisher": "南京大学学衡研究院转载",
+      "url": "https://xueheng.nju.edu.cn/xsxx/20200516/i76488.html",
+      "year": 2020
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "市民、资产阶级与革命"
+      },
+      "description": "以德中英文本对读为主线，解释历史术语的多义性、翻译定型和经验检验。",
+      "sources": [
+        "hegel-text",
+        "hegel-sep",
+        "jewish-de",
+        "jewish-zh",
+        "jewish-en",
+        "ideology-zh",
+        "preface-de",
+        "preface-zh",
+        "manifesto-de",
+        "manifesto-en",
+        "manifesto-zh",
+        "counter-de",
+        "counter-zh",
+        "brumaire-de",
+        "brumaire-zh",
+        "wang",
+        "xu"
+      ],
+      "figures": [
+        {
+          "block": "word-family",
+          "asset": "word-map"
+        },
+        {
+          "block": "five-questions",
+          "asset": "revolution-questions"
+        }
+      ]
+    }
+  ]
+}

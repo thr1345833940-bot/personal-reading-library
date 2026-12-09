@@ -1,15 +1,15 @@
 {
   "id": "mesoarchean-cratons-and-coasts",
   "title": {
-    "zh": "中太古代——大陆终于开始“承载世界”"
+    "zh": "中太古代：大陆如何承载海岸、生命与气候"
   },
   "description": {
-    "zh": "从约32.2亿年前的穆迪斯群砂岩进入中太古代，沿着潮汐韵律、微生物席、克拉通稳定化和卡普瓦尔浅海的化学记录，追问大陆怎样持续改变海岸、岩石循环与早期气候。"
+    "zh": "从约32.2亿年前穆迪斯群的河流、潮坪和微生物席出发，沿着潮汐层束的地月轨道反演、克拉通深根及风化反馈、蓬戈拉浅海氧化和29亿年前冰川记录，考察大陆怎样成为长期运转的地球系统的一部分。"
   },
   "tags": [
     "natural-science"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -144,6 +144,102 @@
       "publisher": "James St. John / Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Proglacial_lacustrine_argillite_with_dropstone_(Konnarock_Formation,_Neoproterozoic,_~750_Ma;_roadcut_at_Rt._58-Rt._755_intersection,_west_of_Konnarock,_Virginia,_USA)_3_(30934170782).jpg",
       "year": 2016
+    },
+    {
+      "id": "nasa-lunar-ranging",
+      "title": "The Apollo Experiment That Keeps on Giving",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-11/the-apollo-experiment-that-keeps-on-giving/",
+      "year": 2019
+    },
+    {
+      "id": "farhat-tides",
+      "title": "The resonant tidal evolution of the Earth-Moon distance",
+      "publisher": "Astronomy & Astrophysics",
+      "url": "https://doi.org/10.1051/0004-6361/202243445",
+      "year": 2022
+    },
+    {
+      "id": "daylength-resonance",
+      "title": "Mid-Proterozoic day length stalled by tidal resonance",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-023-01202-6",
+      "year": 2023
+    },
+    {
+      "id": "homann-land",
+      "title": "Microbial life and biogeochemical cycling on land 3,220 million years ago",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-018-0190-9",
+      "year": 2018
+    },
+    {
+      "id": "mats-comment",
+      "title": "A comment on 'Metamorphic origin of anastomosing and wavy laminas overprinting putative microbial deposits from the 3.22 Ga Moodies Group (Barberton Greenstone Belt)'",
+      "publisher": "UCL Discovery / Precambrian Research",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10135590/"
+    },
+    {
+      "id": "mounds-2023",
+      "title": "Stromatolite-like Structures Within Microbially Laminated Sandstones of the Paleoarchean Moodies Group, Barberton Greenstone Belt, South Africa",
+      "publisher": "Astrobiology",
+      "url": "https://doi.org/10.1089/ast.2023.0014",
+      "year": 2023
+    },
+    {
+      "id": "deep-continental-roots",
+      "title": "Deep continental roots and cratons",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-021-03600-5",
+      "year": 2021
+    },
+    {
+      "id": "craton-nature-nurture",
+      "title": "Nature Versus Nurture: Preservation and Destruction of Archean Cratons",
+      "publisher": "Tectonics",
+      "url": "https://doi.org/10.1029/2021TC006714",
+      "year": 2021
+    },
+    {
+      "id": "craton-instability",
+      "title": "Periodic instability and restoration of cratonic lithosphere",
+      "publisher": "National Science Review",
+      "url": "https://doi.org/10.1093/nsr/nwaf027",
+      "year": 2025
+    },
+    {
+      "id": "ncc-inversion",
+      "title": "Extent and Mechanisms of the North China Craton Lithospheric Destruction Revealed by Multi-Geophysical Inversions",
+      "publisher": "Journal of Geophysical Research: Solid Earth",
+      "url": "https://doi.org/10.1029/2025JB031104",
+      "year": 2025
+    },
+    {
+      "id": "ncc-review",
+      "title": "How was the North China Craton destroyed: a review of models and observations",
+      "publisher": "International Geology Review",
+      "url": "https://doi.org/10.1080/00206814.2026.2727598",
+      "year": 2026
+    },
+    {
+      "id": "pongola-magmatism",
+      "title": "A Mesoarchean Large Igneous Province on the Eastern Kaapvaal Craton (Southern Africa) Confirmed by Metavolcanic Rocks from Kubuta, Eswatini",
+      "publisher": "Lithosphere",
+      "url": "https://doi.org/10.2113/2022/5729877",
+      "year": 2022
+    },
+    {
+      "id": "pongola-dating",
+      "title": "Precise U-Pb baddeleyite age dating of the Usushwana Complex, southern Africa – Implications for the Mesoarchaean magmatic and sedimentological evolution of the Pongola Supergroup, Kaapvaal Craton",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301926815002235",
+      "year": 2015
+    },
+    {
+      "id": "pongola-weathering",
+      "title": "Modern weathering in outcrop samples versus ancient paleoredox information in drill core samples from a Mesoarchaean marine oxygen oasis in Pongola Supergroup, South Africa",
+      "publisher": "Geochimica et Cosmochimica Acta",
+      "url": "https://www.sciencedirect.com/science/article/pii/S001670371930568X"
     }
   ],
   "chapters": [
@@ -152,7 +248,7 @@
       "title": {
         "zh": "从穆迪斯潮坪到蓬戈拉冰川"
       },
-      "description": "从约32.2亿年前的穆迪斯群砂岩进入中太古代，沿着潮汐韵律、微生物席、克拉通稳定化和卡普瓦尔浅海的化学记录，追问大陆怎样持续改变海岸、岩石循环与早期气候。",
+      "description": "从约32.2亿年前穆迪斯群的河流、潮坪和微生物席出发，沿着潮汐层束的地月轨道反演、克拉通深根及风化反馈、蓬戈拉浅海氧化和29亿年前冰川记录，考察大陆怎样成为长期运转的地球系统的一部分。",
       "sources": [
         "ics-chart",
         "base-drilling",
@@ -172,15 +268,29 @@
         "wu-oxidative-weathering",
         "young-mozaan",
         "hofmann-bindeman-glaciation",
-        "konnarock-photo"
+        "konnarock-photo",
+        "nasa-lunar-ranging",
+        "farhat-tides",
+        "daylength-resonance",
+        "homann-land",
+        "mats-comment",
+        "mounds-2023",
+        "deep-continental-roots",
+        "craton-nature-nurture",
+        "craton-instability",
+        "ncc-inversion",
+        "ncc-review",
+        "pongola-magmatism",
+        "pongola-dating",
+        "pongola-weathering"
       ],
       "figures": [
         {
-          "block": "moodies-coast",
+          "block": "base-drilling",
           "asset": "moodies-core"
         },
         {
-          "block": "microbial-mats",
+          "block": "stromatolitic-mounds",
           "asset": "moodies-mounds"
         },
         {

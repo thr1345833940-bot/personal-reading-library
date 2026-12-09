@@ -1,0 +1,168 @@
+{
+  "id": "marx-after-1883",
+  "title": {
+    "zh": "马克思死在了历史转弯之前：普选、工人政党与福利国家的理论分岔"
+  },
+  "description": {
+    "zh": "从1848年的革命经验到1914年的群众政治，追踪马克思晚年的修正、俾斯麦社会保险、德国社民党选举增长，以及恩格斯、伯恩施坦、考茨基和卢森堡面对新社会条件的分歧。"
+  },
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "series": "马克思与革命思想",
+  "published": "2026-12-02",
+  "cover": "election-growth",
+  "assets": [
+    {
+      "id": "election-growth",
+      "file": "media/election-growth.png",
+      "alt": {
+        "zh": "德国社会主义者在1871、1874、1877、1884、1887、1890和1912年帝国议会选举的票数柱形图，从约10万增加到425万票"
+      },
+      "caption": {
+        "zh": "德国社会主义者在选定年份的帝国议会选举得票数，单位为千票。图中横轴为选定选举年份，非等距时间轴；1871—1890年使用恩格斯1895年导言中的约数，1912年使用历史统计。得票并非党员人数。"
+      },
+      "credit": "书屿 · 根据恩格斯1895年导言与 German History in Documents and Images 的帝国议会选举统计自行绘制（非历史照片）"
+    }
+  ],
+  "sources": [
+    {
+      "id": "amsterdam",
+      "title": "马克思：1872年阿姆斯特丹演说",
+      "url": "https://www.dhspriory.org/kenny/PhilTexts/Marx/www.marxists.org/archive/marx/works/1872/09/08.htm",
+      "year": 1872
+    },
+    {
+      "id": "gotha",
+      "title": "马克思：《哥达纲领批判》第四部分",
+      "url": "https://www.marxists.org/archive/marx/works/1875/gotha/ch04.htm",
+      "year": 1875
+    },
+    {
+      "id": "gotha-program",
+      "title": "德国社会主义工人党：《哥达纲领》",
+      "url": "https://www.marxists.org/history/international/social-democracy/1875/gotha-program.htm",
+      "year": 1875
+    },
+    {
+      "id": "zasulich",
+      "title": "马克思与查苏利奇通信及草稿",
+      "url": "https://www.marxists.org/archive/marx/works/1881/zasulich/index.htm",
+      "year": 1881
+    },
+    {
+      "id": "manifesto",
+      "title": "马克思、恩格斯：《共产党宣言》各版序言",
+      "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm",
+      "year": 1882
+    },
+    {
+      "id": "imperial-message",
+      "title": "威廉一世：关于社会政策的皇帝诏书，1881年11月17日",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/kaiser-wilhelm-i-s-royal-proclamation-on-social-policy-november-17-1881",
+      "year": 1881
+    },
+    {
+      "id": "insurance",
+      "title": "德国联邦政治教育中心：社会政策的历史、规范与原则",
+      "url": "https://www.bpb.de/shop/zeitschriften/izpb/sozialpolitik-327/214326/geschichte-der-sozialpolitik-normen-und-prinzipien/"
+    },
+    {
+      "id": "repression",
+      "title": "德国联邦政治教育中心：特别法与社会改革之间的社会民主主义",
+      "url": "https://www.bpb.de/themen/kolonialismus-imperialismus/kaiserreich/139650/sozialdemokratie-zwischen-ausnahmegesetzen-und-sozialreformen/"
+    },
+    {
+      "id": "elections-early",
+      "title": "German History in Documents and Images：1871—1890年帝国议会选举统计",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/elections-to-the-german-reichstag-1871-1890-a-statistical-overview"
+    },
+    {
+      "id": "elections-late",
+      "title": "German History in Documents and Images：1890—1912年帝国议会选举统计",
+      "url": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/elections-to-the-reichstag-1890-1912"
+    },
+    {
+      "id": "engels",
+      "title": "恩格斯：《1848年至1850年的法兰西阶级斗争》1895年导言（含删节说明）",
+      "url": "https://www.marxists.org/archive/marx/works/1895/03/06.htm",
+      "year": 1895
+    },
+    {
+      "id": "letters",
+      "title": "马克思恩格斯书信目录：1895年4月1日致考茨基等",
+      "url": "https://www.marxists.org/archive/marx/letters/date/"
+    },
+    {
+      "id": "living",
+      "title": "《剑桥现代英国经济史》：1860—1939年生活水平",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-economic-history-of-modern-britain/living-standards-18601939/DB0F9BC095B3FF30CF993912200F851A"
+    },
+    {
+      "id": "feinstein",
+      "title": "Charles Feinstein：1870—1914年生活费用的新研究",
+      "url": "https://www.cambridge.org/core/books/abs/new-perspectives-on-the-late-victorian-economy/new-look-at-the-cost-of-living-18701914/24F77E3DC3EBFD41CA12612A4F044CA2"
+    },
+    {
+      "id": "bernstein",
+      "title": "伯恩施坦：《社会主义的前提和社会民主党的任务》",
+      "url": "https://www.marxists.org/reference/archive/bernstein/works/1899/evsoc/index.htm",
+      "year": 1899
+    },
+    {
+      "id": "luxemburg",
+      "title": "卢森堡：《社会改良还是社会革命？》导言",
+      "url": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/intro.htm",
+      "year": 1899
+    },
+    {
+      "id": "mass-strike",
+      "title": "卢森堡：《群众罢工、政党和工会》",
+      "url": "https://www.marxists.org/archive/luxemburg/1906/mass-strike/index.htm",
+      "year": 1906
+    },
+    {
+      "id": "kautsky",
+      "title": "考茨基：《取得政权的道路》",
+      "url": "https://www.marxists.org/archive/kautsky/1909/power/index.htm",
+      "year": 1909
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "从革命时代到群众政治"
+      },
+      "description": "从马克思晚年的文本与欧洲社会变迁，理解社会主义的理论分岔。",
+      "sources": [
+        "amsterdam",
+        "gotha",
+        "gotha-program",
+        "zasulich",
+        "manifesto",
+        "imperial-message",
+        "insurance",
+        "repression",
+        "elections-early",
+        "elections-late",
+        "engels",
+        "letters",
+        "living",
+        "feinstein",
+        "bernstein",
+        "luxemburg",
+        "mass-strike",
+        "kautsky"
+      ],
+      "figures": [
+        {
+          "block": "election-growth",
+          "asset": "election-growth"
+        }
+      ]
+    }
+  ]
+}

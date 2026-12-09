@@ -1,0 +1,257 @@
+{
+  "id": "european-socialist-paths",
+  "title": {
+    "zh": "同一种社会主义，为何在欧洲长成不同形态？"
+  },
+  "description": {
+    "zh": "从英国工党、法国革命工团主义、德国社会民主党到红色维也纳、瑞典劳资协商与俄国革命，比较十九世纪后期至两次世界大战间的劳动者组织、选举制度、国家权力和社会冲突。"
+  },
+  "tags": [
+    "history",
+    "institutions",
+    "social-history"
+  ],
+  "series": "马克思与欧洲革命传统·独立专题",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "id": "national-integration",
+      "title": "The National Integration of European Working Classes (1871–1914): Exploring the Causal Configuration",
+      "publisher": "International Review of Social History",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/national-integration-of-european-working-classes-18711914/34EEAB56142304EC9C3A72FEB87B9CF9"
+    },
+    {
+      "id": "british-labour",
+      "title": "The politics of labour: socialism and trade unionism",
+      "publisher": "Routledge",
+      "url": "https://routledgelearning.com/rhr-politicalhistory/subject-essays/the-politics-of-labour-socialism-and-trade-unionism/"
+    },
+    {
+      "id": "uk-franchise",
+      "title": "Representation of the People Act 1918",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/parliament-and-the-first-world-war/legislation-and-acts-of-war/acts-of-war---representation-of-the-people-act-1918--/"
+    },
+    {
+      "id": "amiens",
+      "title": "1906 : la Charte d’Amiens",
+      "publisher": "Institutions professionnelles",
+      "url": "https://institutions-professionnelles.fr/reperes/documents/127-1906-la-charte-d-amiens-enterine-la-creation-de-la-premiere-confederation-ouvriere"
+    },
+    {
+      "id": "direct-action",
+      "title": "Direct Action: The Invention of a Transnational Concept",
+      "publisher": "International Review of Social History",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/direct-action-the-invention-of-a-transnational-concept/12505D4E6288B6BC01859740280AA6D4"
+    },
+    {
+      "id": "german-parliament",
+      "title": "The Empire (1871–1918)",
+      "publisher": "German Bundestag",
+      "url": "https://www.bundestag.de/en/parliament/history/parliamentarism/empire"
+    },
+    {
+      "id": "anti-socialist-law",
+      "title": "Anti-Socialist Law (October 21, 1878)",
+      "publisher": "German History in Documents and Images",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/anti-socialist-law-october-21-1878"
+    },
+    {
+      "id": "spd-parliament",
+      "title": "Finding Meaning in the Rules of the Game? German Social Democrats and Parliamentary Debate, 1860–90",
+      "publisher": "Central European History",
+      "url": "https://www.cambridge.org/core/journals/central-european-history/article/finding-meaning-in-the-rules-of-the-game-german-social-democrats-and-parliamentary-debate-186090/771BC042FFA4242F8BD29F18848C65FF"
+    },
+    {
+      "id": "luxemburg",
+      "title": "The Mass Strike, the Political Party and the Trade Unions (1906)",
+      "publisher": "Rosa Luxemburg / Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/luxemburg/1906/mass-strike/index.htm"
+    },
+    {
+      "id": "vienna",
+      "title": "From Red Vienna to the Ständestaat (1918 to 1938)",
+      "publisher": "City of Vienna",
+      "url": "https://www.wien.gv.at/en/education/history-red-vienna"
+    },
+    {
+      "id": "vienna-architecture",
+      "title": "Municipal Socialism and Housing in Red Vienna (1919–1934)",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/rebuilding-cities-and-citizens/municipal-socialism-and-housing-in-red-vienna-19191934/9B60DB0A0D312006BC65F16E7F181575"
+    },
+    {
+      "id": "linz",
+      "title": "1926: Linz Programme of the Social Democratic Workers' Party",
+      "publisher": "Haus der Geschichte Österreich",
+      "url": "https://hdgoe.at/linz-programme_en"
+    },
+    {
+      "id": "sweden-democracy",
+      "title": "The development of democracy in Sweden",
+      "publisher": "Sveriges riksdag",
+      "url": "https://www.riksdagen.se/en/how-the-riksdag-works/the-history-of-the-riksdag/the-development-of-democracy-in-sweden2/"
+    },
+    {
+      "id": "sweden-workplace",
+      "title": "The Origins and Myths of the Swedish Model of Workplace Democracy",
+      "publisher": "Contemporary European History",
+      "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/origins-and-myths-of-the-swedish-model-of-workplace-democracy/9BC3465BED4345ABCC64289DF6B6ACB9"
+    },
+    {
+      "id": "sweden-party",
+      "title": "Vår historia",
+      "publisher": "Socialdemokraterna",
+      "url": "https://www.socialdemokraterna.se/vart-parti/om-partiet/var-historia/"
+    },
+    {
+      "id": "sweden-strikes",
+      "title": "Social Democracy and the Decline of Strikes",
+      "publisher": "Lund Papers in Economic History, no. 222",
+      "url": "https://swopec.hhs.se/luekhi/abs/luekhi0222.htm"
+    },
+    {
+      "id": "sweden-comparison",
+      "title": "The Swedish Sonderweg in Question: Democratization and Inequality in Comparative Perspective, c.1750–1920",
+      "publisher": "Past & Present",
+      "url": "https://academic.oup.com/past/article/244/1/123/5498958"
+    },
+    {
+      "id": "lenin",
+      "title": "What Is To Be Done? (1902)",
+      "publisher": "V. I. Lenin / Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/lenin/works/1901/witbd/index.htm"
+    },
+    {
+      "id": "russian-workers",
+      "title": "Roots of Rebellion: Workers' Politics and Organizations in St. Petersburg and Moscow, 1900–1914",
+      "publisher": "JSTOR",
+      "url": "https://www.jstor.org/stable/jj.5233051"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "六种道路的形成"
+      },
+      "description": "欧洲社会主义的共同问题与六国政治社会结构的分化。",
+      "sources": [
+        "national-integration",
+        "british-labour",
+        "uk-franchise",
+        "amiens",
+        "direct-action",
+        "german-parliament",
+        "anti-socialist-law",
+        "spd-parliament",
+        "luxemburg",
+        "vienna",
+        "vienna-architecture",
+        "linz",
+        "sweden-democracy",
+        "sweden-workplace",
+        "sweden-party",
+        "sweden-strikes",
+        "sweden-comparison",
+        "lenin",
+        "russian-workers"
+      ],
+      "figures": [
+        {
+          "block": "britain",
+          "asset": "hardie"
+        },
+        {
+          "block": "france",
+          "asset": "eight-hours"
+        },
+        {
+          "block": "germany",
+          "asset": "bebel-mayday"
+        },
+        {
+          "block": "austria",
+          "asset": "karl-marx-hof"
+        },
+        {
+          "block": "sweden",
+          "asset": "swedish-strike"
+        },
+        {
+          "block": "russia",
+          "asset": "petersburg-soviet"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "hardie",
+      "file": "media/hardie.webp",
+      "alt": {
+        "zh": "基尔·哈迪肖像"
+      },
+      "caption": {
+        "zh": "1909年，英国工党创建者之一基尔·哈迪。工人组织通过独立议会代表争取立法影响。"
+      },
+      "credit": "George Grantham Bain；美国国会图书馆（ggbain.01224）；Adam Cuerden 修复；公版。https://commons.wikimedia.org/wiki/File:Keir_Hardie_by_George_Grantham_Bain.jpg"
+    },
+    {
+      "id": "eight-hours",
+      "file": "media/eight-hours.webp",
+      "alt": {
+        "zh": "巴黎劳动交易所外墙上的八小时工作制标语"
+      },
+      "caption": {
+        "zh": "1906年巴黎劳动交易所。横幅宣布从5月1日起每天只工作八小时，显示工团主义将劳动时间诉求转为直接行动。"
+      },
+      "credit": "作者未详；Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:1906_-_Gr%C3%A8ve_pour_les_8_heures.jpg"
+    },
+    {
+      "id": "bebel-mayday",
+      "file": "media/bebel-mayday.webp",
+      "alt": {
+        "zh": "1890年德累斯顿五一集会人群合影"
+      },
+      "caption": {
+        "zh": "1890年5月1日德累斯顿工人节活动，照片中的倍倍尔与保罗·辛格是德国社会民主主义运动的重要组织者。"
+      },
+      "credit": "作者未详；Geschichte der deutschen Arbeiterbewegung, Bd. 1（1966）转载；Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:Bebel_1890.jpg"
+    },
+    {
+      "id": "karl-marx-hof",
+      "file": "media/karl-marx-hof.webp",
+      "alt": {
+        "zh": "卡尔·马克思大院的拱门与广场"
+      },
+      "caption": {
+        "zh": "约1930年，维也纳卡尔·马克思大院。市政住宅将社会主义的地方治理实践落实为住房和公共空间。"
+      },
+      "credit": "维也纳市政厅图书馆 B-344322；作者未详；Wikimedia Commons，CC0。https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_(ca._1930).jpg"
+    },
+    {
+      "id": "swedish-strike",
+      "file": "media/swedish-strike.webp",
+      "alt": {
+        "zh": "斯德哥尔摩林地中的罢工集会"
+      },
+      "caption": {
+        "zh": "1909年8月6日，瑞典大罢工期间的斯德哥尔摩集会。瑞典后来形成的协商体系并非没有经历大规模劳资冲突。"
+      },
+      "credit": "作者未详；Klass i rörelse – arbetarrörelsen i svensk samhällsomvandling（2004）第39页转载；Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:Storstrejk.jpg"
+    },
+    {
+      "id": "petersburg-soviet",
+      "file": "media/petersburg-soviet.webp",
+      "alt": {
+        "zh": "1905年圣彼得堡工人代表苏维埃合影"
+      },
+      "caption": {
+        "zh": "1905年圣彼得堡工人代表苏维埃。工厂代表形成的跨行业组织与各种社会主义政党发生联系，但不能简单等同于一个政党的下属机关。"
+      },
+      "credit": "俄国《田野》杂志（Нива）；Wikimedia Commons，公版。https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%B2%D0%B5%D1%82_%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D1%85_%D0%B4%D0%B5%D0%BF%D1%83%D1%82%D0%B0%D1%82%D0%BE%D0%B2_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_(1905).jpg"
+    }
+  ],
+  "cover": "swedish-strike"
+}

@@ -1,15 +1,15 @@
 {
   "id": "isua-life-evidence",
   "title": {
-    "zh": "在一块38亿年前的石头里，怎样证明“这里曾有生命”？"
+    "zh": "怎样从岩石中辨认最早的生命：从伊苏阿的石墨到德雷瑟的微生物席"
   },
   "description": {
-    "zh": "Isua 的石墨、碳同位素、包裹体和争议中的叠层石，提供了迄今最早生命证据的重要候选。本文按证据链检验沉积背景、同位素分馏、变质封存和非生物替代解释，并纳入2025—2026年研究，说明早期微生物生态可以推到哪里、还不能推到哪里。"
+    "zh": "从格陵兰伊苏阿石墨的碳同位素、无机成因争论与矿物包裹体研究出发，检验早期生命和无氧代谢的证据；再与约34.8亿年前德雷瑟组叠层石及热泉沉积比较，解释古老生命记录的时间断层。"
   },
   "tags": [
     "natural-science"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -66,15 +66,161 @@
       "title": "File:Graphitic BIF (meta-BIF) (Eoarchean, 3.8 Ga; Isua Supracrustal Belt, southwestern Greenland) (15056531391).jpg",
       "publisher": "Wikimedia Commons; photograph by James St. John, Field Museum specimen FMNH Li 9223",
       "url": "https://commons.wikimedia.org/wiki/File:Graphitic_BIF_(meta-BIF)_(Eoarchean,_3.8_Ga;_Isua_Supracrustal_Belt,_southwestern_Greenland)_(15056531391).jpg"
+    },
+    {
+      "id": "rewrite-schidlowski1979",
+      "title": "Carbon isotope geochemistry of the 3.7 × 10⁹-yr-old Isua sediments, West Greenland: implications for the Archaean carbon and oxygen cycles",
+      "publisher": "Geochimica et Cosmochimica Acta",
+      "url": "https://www.sciencedirect.com/science/article/pii/0016703779902382",
+      "year": 1979
+    },
+    {
+      "id": "rewrite-microbialreview",
+      "title": "Reconstructing Early Microbial Life",
+      "publisher": "Annual Review of Microbiology",
+      "url": "https://doi.org/10.1146/annurev-micro-041522-103400",
+      "year": 2024
+    },
+    {
+      "id": "rewrite-siderite2003",
+      "title": "Graphite and carbonates in the 3.8 Ga old Isua Supracrustal Belt, southern West Greenland",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301926803001037",
+      "year": 2003
+    },
+    {
+      "id": "rewrite-mojzsis1996",
+      "title": "Evidence for life on Earth before 3,800 million years ago",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/384055a0",
+      "year": 1996
+    },
+    {
+      "id": "rewrite-fedo2002",
+      "title": "Metasomatic origin of quartz-pyroxene rock, Akilia, Greenland, and implications for Earth's earliest life",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.296.5572.1384",
+      "year": 2002
+    },
+    {
+      "id": "rewrite-akilia2005",
+      "title": "Questioning the evidence for Earth's earliest life—Akilia revisited",
+      "publisher": "Geology",
+      "url": "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/33/1/77/129282/Questioning-the-evidence-for-Earth-s-earliest-life",
+      "year": 2005
+    },
+    {
+      "id": "rewrite-ohtomo2014",
+      "title": "Evidence for biogenic graphite in early Archaean Isua metasedimentary rocks",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/ngeo2025",
+      "year": 2014
+    },
+    {
+      "id": "rewrite-hassenkam2017",
+      "title": "Elements of Eoarchean life trapped in mineral inclusions",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature23261",
+      "year": 2017
+    },
+    {
+      "id": "rewrite-nutman2019",
+      "title": "Cross-examining Earth's oldest stromatolites: Seeing through the effects of heterogeneous deformation, metamorphism and metasomatism affecting Isua (Greenland) ∼3700 Ma sedimentary rocks",
+      "publisher": "Precambrian Research",
+      "url": "https://doi.org/10.1016/j.precamres.2019.105347",
+      "year": 2019
+    },
+    {
+      "id": "rewrite-zawaski2020",
+      "title": "Reappraisal of purported ca. 3.7 Ga stromatolites from the Isua Supracrustal Belt (West Greenland) from detailed chemical and structural analysis",
+      "publisher": "Earth and Planetary Science Letters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012821X20303538",
+      "year": 2020
+    },
+    {
+      "id": "rewrite-stromreview",
+      "title": "A review of 3.7 Ga stromatolites from the Isua Supracrustal Belt, West Greenland",
+      "publisher": "Earth-Science Reviews",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012825224003623"
+    },
+    {
+      "id": "rewrite-baumgartner2019",
+      "title": "Nano-porous pyrite and organic matter in 3.5-billion-year-old stromatolites record primordial life",
+      "publisher": "Geology",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10087275/",
+      "year": 2019
+    },
+    {
+      "id": "rewrite-baumgartner2024",
+      "title": "Pyritic stromatolites from the Paleoarchean Dresser Formation, Pilbara Craton: Resolving biogenicity and hydrothermally influenced ecosystem dynamics",
+      "publisher": "Geobiology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38979799/",
+      "year": 2024
+    },
+    {
+      "id": "rewrite-dresser2022",
+      "title": "The oldest evidence of life on Earth could help us discover ancient life on Mars",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2022/november/oldest-evidence-life-earth-could-help-discover-ancient-life-mars.html",
+      "year": 2022
+    },
+    {
+      "id": "rewrite-strelley2006",
+      "title": "Stromatolite reef from the Early Archaean era of Australia",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature04764",
+      "year": 2006
+    },
+    {
+      "id": "rewrite-strelley2006-2",
+      "title": "3.43 billion-year-old stromatolite reef from the Pilbara Craton of Western Australia: Ecosystem-scale insights to early life on Earth",
+      "publisher": "Precambrian Research",
+      "url": "https://doi.org/10.1016/j.precamres.2007.04.013",
+      "year": 2007
+    },
+    {
+      "id": "rewrite-djokic2017",
+      "title": "Earliest signs of life on land preserved in ca. 3.5 Ga hot spring deposits",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/ncomms15263",
+      "year": 2017
+    },
+    {
+      "id": "rewrite-bell2015",
+      "title": "Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4664351/",
+      "year": 2015
+    },
+    {
+      "id": "rewrite-dodd2017",
+      "title": "Evidence for early life in Earth's oldest hydrothermal vent precipitates",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature21377",
+      "year": 2017
+    },
+    {
+      "id": "rewrite-earliestreview",
+      "title": "What the earliest evidence for life tells us about the early evolution of the biosphere",
+      "publisher": "Philosophical Transactions of the Royal Society B",
+      "url": "https://doi.org/10.1098/rstb.2024.0106",
+      "year": 2025
+    },
+    {
+      "id": "rewrite-earliestreview-2",
+      "title": "Assessing the Earliest Evidence for Life in the Geologic and Genomic Records",
+      "publisher": "Astrobiology",
+      "url": "https://doi.org/10.1177/15311074261454242",
+      "year": 2026
     }
   ],
   "chapters": [
     {
       "id": "main",
       "title": {
-        "zh": "在一块38亿年前的石头里，怎样证明“这里曾有生命”？"
+        "zh": "怎样从岩石中辨认最早的生命：从伊苏阿的石墨到德雷瑟的微生物席"
       },
-      "description": "Isua 的石墨、碳同位素、包裹体和争议中的叠层石，提供了迄今最早生命证据的重要候选。本文按证据链检验沉积背景、同位素分馏、变质封存和非生物替代解释，并纳入2025—2026年研究，说明早期微生物生态可以推到哪里、还不能推到哪里。",
+      "description": "从格陵兰伊苏阿石墨的碳同位素、无机成因争论与矿物包裹体研究出发，检验早期生命和无氧代谢的证据；再与约34.8亿年前德雷瑟组叠层石及热泉沉积比较，解释古老生命记录的时间断层。",
       "sources": [
         "rosing-1999-isua-carbon",
         "van-zuilen-2002-isua-life",
@@ -83,19 +229,40 @@
         "stueeken-2021-isua-review",
         "harding-2025-isua-graphite",
         "boyd-2026-isua-metabolism",
-        "bif-photo"
+        "bif-photo",
+        "rewrite-schidlowski1979",
+        "rewrite-microbialreview",
+        "rewrite-siderite2003",
+        "rewrite-mojzsis1996",
+        "rewrite-fedo2002",
+        "rewrite-akilia2005",
+        "rewrite-ohtomo2014",
+        "rewrite-hassenkam2017",
+        "rewrite-nutman2019",
+        "rewrite-zawaski2020",
+        "rewrite-stromreview",
+        "rewrite-baumgartner2019",
+        "rewrite-baumgartner2024",
+        "rewrite-dresser2022",
+        "rewrite-strelley2006",
+        "rewrite-strelley2006-2",
+        "rewrite-djokic2017",
+        "rewrite-bell2015",
+        "rewrite-dodd2017",
+        "rewrite-earliestreview",
+        "rewrite-earliestreview-2"
       ],
       "figures": [
-        {
-          "block": "trapped-graphite",
-          "asset": "isua-graphite-inclusions"
-        },
         {
           "block": "early-claims",
           "asset": "isua-graphite-veins"
         },
         {
-          "block": "metabolism-2026",
+          "block": "trapped-graphite",
+          "asset": "isua-graphite-inclusions"
+        },
+        {
+          "block": "sulfur-metabolism",
           "asset": "isua-anaerobic-metabolism-model"
         }
       ]

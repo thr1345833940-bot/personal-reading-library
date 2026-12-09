@@ -1,15 +1,15 @@
 {
   "id": "neoarchean-oxygen-oases",
   "title": {
-    "zh": "新太古代——氧气已经出现，但世界仍然拒绝被氧化"
+    "zh": "新太古代的氧气绿洲：生命已经产氧，为什么大气依然缺氧？"
   },
   "description": {
-    "zh": "威特沃特斯兰德河砂、皮尔巴拉叠层石和海底的铊、氮及硫同位素，分别记录了不同空间尺度的氧。本文比较麦克雷山页岩的争论与其他海盆的独立线索，追踪大氧化事件前氧气的去向。"
+    "zh": "从威特沃特斯兰德的碎屑黄铁矿、晶质铀矿和硫同位素出发，研究新太古代局部产氧、海底铁锰与氮循环、磷再循环、麦克雷山页岩的成因争论，以及大氧化事件前自由氧长期无法积累的地球化学机制。"
   },
   "tags": [
     "natural-science"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -213,15 +213,78 @@
       "publisher": "NASA/JPL-Caltech Photojournal",
       "url": "https://science.nasa.gov/photojournal/tumbiana-stromatolite/",
       "year": 2021
+    },
+    {
+      "id": "rand-discovery",
+      "title": "Discovery of the Witwatersrand goldfields—contrasting opinions after 100 years",
+      "publisher": "Australian Journal of Earth Sciences",
+      "url": "https://doi.org/10.1080/08120099.2025.2479681",
+      "year": 2025
+    },
+    {
+      "id": "rand-reos",
+      "title": "A detrital model for the origin of gold and sulfides in the Witwatersrand basin based on Re-Os isotopes",
+      "publisher": "Geochimica et Cosmochimica Acta",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0016703701005889",
+      "year": 2002
+    },
+    {
+      "id": "water-oxidation",
+      "title": "Progress Toward a Molecular Mechanism of Water Oxidation in Photosystem II",
+      "publisher": "Annual Review of Physical Chemistry",
+      "url": "https://doi.org/10.1146/annurev-physchem-052516-044820",
+      "year": 2017
+    },
+    {
+      "id": "fournier-clock",
+      "title": "The Archean origin of oxygenic photosynthesis and extant cyanobacterial lineages",
+      "publisher": "Proceedings of the Royal Society B",
+      "url": "https://doi.org/10.1098/rspb.2021.0675",
+      "year": 2021
+    },
+    {
+      "id": "olson-oases",
+      "title": "Quantifying the areal extent and dissolved oxygen concentrations of Archean oxygen oases",
+      "publisher": "Chemical Geology",
+      "url": "https://doi.org/10.1016/j.chemgeo.2013.08.012",
+      "year": 2013
+    },
+    {
+      "id": "oxygen-first-breaths",
+      "title": "First breaths of a hospitable Earth",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-025-01708-1",
+      "year": 2025
+    },
+    {
+      "id": "phosphorus-oases",
+      "title": "Archaean oxygen oases driven by pulses of enhanced phosphorus recycling in the ocean",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-025-01678-4",
+      "year": 2025
+    },
+    {
+      "id": "phosphorus-goe",
+      "title": "Earth’s Great Oxidation Event facilitated by the rise of sedimentary phosphorus recycling",
+      "publisher": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-022-00906-5",
+      "year": 2022
+    },
+    {
+      "id": "goldblatt-bistability",
+      "title": "Bistability of atmospheric oxygen and the Great Oxidation",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature05169",
+      "year": 2006
     }
   ],
   "chapters": [
     {
       "id": "main",
       "title": {
-        "zh": "河砂、铁建造与氧绿洲"
+        "zh": "从金矿、古湖泊到氧化还原收支"
       },
-      "description": "威特沃特斯兰德河砂、皮尔巴拉叠层石和海底的铊、氮及硫同位素，分别记录了不同空间尺度的氧。本文比较麦克雷山页岩的争论与其他海盆的独立线索，追踪大氧化事件前氧气的去向。",
+      "description": "从威特沃特斯兰德的碎屑黄铁矿、晶质铀矿和硫同位素出发，研究新太古代局部产氧、海底铁锰与氮循环、磷再循环、麦克雷山页岩的成因争论，以及大氧化事件前自由氧长期无法积累的地球化学机制。",
       "sources": [
         "ics-chart",
         "frimmel-witwatersrand",
@@ -251,7 +314,16 @@
         "french-clean-cores",
         "vaal-reef-photo",
         "dales-formation-photo",
-        "tumbiana-nasa-image"
+        "tumbiana-nasa-image",
+        "rand-discovery",
+        "rand-reos",
+        "water-oxidation",
+        "fournier-clock",
+        "olson-oases",
+        "oxygen-first-breaths",
+        "phosphorus-oases",
+        "phosphorus-goe",
+        "goldblatt-bistability"
       ],
       "figures": [
         {
