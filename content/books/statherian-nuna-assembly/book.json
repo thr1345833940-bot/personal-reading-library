@@ -271,6 +271,17 @@
         "zh": "古地磁证据链及其推断边界。定年、原生信号检验、构造校正和跨克拉通比较共同构成重建依据；古地磁能够约束相对纬度与旋转，但通常不能单独确定古经度。"
       },
       "credit": "本项目原创概念图，根据 Kirscher et al. (2022) 与 Wang et al. (2025) 研究的方法和结论整理；用于解释一般推断流程，不是特定样品或真实古地理地图。"
+    },
+    {
+      "id": "baraboo-ripples",
+      "file": "media/baraboo-ripples.jpg",
+      "alt": {
+        "zh": "美国威斯康星州魔鬼湖南岸巴拉布石英岩表面，保存成列的古水流不对称波痕。"
+      },
+      "caption": {
+        "zh": "巴拉布石英岩中的不对称波痕，约17亿年前的砂质沉积构造。岩石后来固结、变质并发生构造变形，不能把今天的照片方位直接视为古水流方向。"
+      },
+      "credit": "James St. John，2015，Wikimedia Commons，CC BY 2.0。原图来源：https://commons.wikimedia.org/wiki/File%3AAsymmetrical_ripple_marks_in_quartzite_%28Baraboo_Quartzite%2C_upper_Paleoproterozoic%2C_~1.7_Ga%3B_southern_shore_of_Devil%27s_Lake%2C_Devil%27s_Lake_State_Park%2C_Wisconsin%2C_USA%29_2_%2818635072300%29.jpg；许可：https://creativecommons.org/licenses/by/2.0/。入库仅按需要缩放并重新编码，未作内容修改。"
     }
   ],
   "chapters": [
@@ -324,6 +335,10 @@
         {
           "block": "cratons-and-reconstruction",
           "asset": "assembly-timeline"
+        },
+        {
+          "block": "baraboo-sand",
+          "asset": "baraboo-ripples"
         }
       ]
     }
