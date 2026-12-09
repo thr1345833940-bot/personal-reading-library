@@ -387,6 +387,14 @@
         {
           "block": "geography",
           "asset": "paleomagnetism-evidence"
+        },
+        {
+          "block": "ranks-and-boundaries",
+          "asset": "deep-time-proportions"
+        },
+        {
+          "block": "incomplete-record",
+          "asset": "grand-canyon-powell"
         }
       ]
     }
@@ -525,6 +533,28 @@
         "zh": "古地磁证据链及其推断边界。定年、原生信号检验、构造校正和跨克拉通比较共同构成重建依据；古地磁能够约束相对纬度与旋转，但通常不能单独确定古经度。"
       },
       "credit": "本项目原创概念图，根据 Kirscher et al. (2022) 与 Wang et al. (2025) 研究的方法和结论整理；用于解释一般推断流程，不是特定样品或真实古地理地图。"
+    },
+    {
+      "id": "deep-time-proportions",
+      "file": "media/deep-time-proportions.png",
+      "alt": {
+        "zh": "按实际持续时长等比例绘制的四宙时间轴，冥古宙约11.7%，太古宙约33.5%，元古宙约42.9%，显生宙约11.8%；下方标示当前系列从4567至约1400 Ma的研究范围。"
+      },
+      "caption": {
+        "zh": "按2026年6月国际年代地层表绘制的深时比例图。四宙长度按4567、4031、2500、538.8、0 Ma计算，四舍五入后的百分比可能不严格相加为100%。前寒武纪约占88.2%；本系列当前主线至盖层纪（约1400 Ma），不是完整的显生宙编年史。"
+      },
+      "credit": "书屿原创数据图，依据International Commission on Stratigraphy 2026/06年代地层表，https://stratigraphy.org/chart/；图形为数值比例示意，非官方图表复制。"
+    },
+    {
+      "id": "grand-canyon-powell",
+      "file": "media/grand-canyon-powell.jpg",
+      "alt": {
+        "zh": "现代大峡谷不整合面照片与鲍威尔1875年绘制的地质剖面对照。"
+      },
+      "caption": {
+        "zh": "左侧现代照片的红线标示大不整合面；右侧是鲍威尔1875年的地质剖面，A为古老变质基底，B为大峡谷超群，C为古生代地层。两图共同显示地质记录中的时间间断。"
+      },
+      "credit": "Ann Scott / USGS；John Wesley Powell，1875年。USGS明确标注公有领域。来源：https://www.usgs.gov/media/images/grand-canyon-john-wesley-powell-1875；入库仅按需要缩放与重新编码。"
     }
   ],
   "cover": "siccar-point"
