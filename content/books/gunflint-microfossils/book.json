@@ -1,16 +1,16 @@
 {
   "id": "gunflint-microfossils",
   "title": {
-    "zh": "冈弗林：铁海中的微生物，以及真核生命证据的边界"
+    "zh": "从冈弗林铁海到真核细胞：生命怎样获得新的内部结构"
   },
   "description": {
-    "zh": "以约18.8亿年前的冈弗林铁建造为中心，追踪微化石的发现、叠层石与海洋铁循环，辨析铁氧化的多种可能路径，并说明为何这些化石不能直接证明真核生物已经出现。"
+    "zh": "从苏必利尔湖的冈弗林燧石、微化石的三维与分子保存和富铁浅海生态出发，追踪真核细胞的共生起源、阿斯加德古菌培养、2026年基因复制定年及早期真核化石的证据，辨析氧气、能量与细胞复杂性之间的关系。"
   },
   "tags": [
     "geology",
     "ecology"
   ],
-  "series": "地球深时：从碎片证据到行星史",
+  "series": "earth-deep-time",
   "published": "2026-12-03",
   "sources": [
     {
@@ -117,6 +117,167 @@
       "publisher": "Wikimedia Commons; image from Maldanis et al. 2020",
       "url": "https://commons.wikimedia.org/wiki/File:Microfossils_Gunflint_Chert_1.88_Ga.png",
       "year": 2020
+    },
+    {
+      "id": "barghoorn-memoir",
+      "title": "Elso Sterrenberg Barghoorn: A Biographical Memoir",
+      "publisher": "National Academy of Sciences",
+      "url": "https://www.nationalacademies.org/read/11522/chapter/6",
+      "year": 2005
+    },
+    {
+      "id": "tyler-1954",
+      "title": "Occurrence of Structurally Preserved Plants in Pre-Cambrian Rocks of the Canadian Shield",
+      "publisher": "Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17777442/",
+      "year": 1954
+    },
+    {
+      "id": "schopf-history",
+      "title": "Solution to Darwin's dilemma: Discovery of the missing Precambrian record of life",
+      "publisher": "PNAS",
+      "url": "https://doi.org/10.1073/pnas.97.13.6947",
+      "year": 2000
+    },
+    {
+      "id": "alleon-2016",
+      "title": "Molecular preservation of 1.88 Ga Gunflint organic microfossils as a function of temperature and mineralogy",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/ncomms11977",
+      "year": 2016
+    },
+    {
+      "id": "wacey-2013",
+      "title": "Nanoscale analysis of pyritized microfossils reveals differential heterotrophic consumption in the ~1.9-Ga Gunflint chert",
+      "publisher": "PNAS",
+      "url": "https://doi.org/10.1073/pnas.1221965110",
+      "year": 2013
+    },
+    {
+      "id": "grypania-1992",
+      "title": "Megascopic eukaryotic algae from the 2.1-billion-year-old Negaunee iron-formation, Michigan",
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.1631544",
+      "year": 1992
+    },
+    {
+      "id": "spang-2015",
+      "title": "Complex archaea that bridge the gap between prokaryotes and eukaryotes",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature14447",
+      "year": 2015
+    },
+    {
+      "id": "imachi-2020",
+      "title": "Isolation of an archaeon at the prokaryote–eukaryote interface",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-019-1916-6",
+      "year": 2020
+    },
+    {
+      "id": "lokiactin-2023",
+      "title": "Actin cytoskeleton and complex cell architecture in an Asgard archaeon",
+      "publisher": "Nature",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36544020/",
+      "year": 2023
+    },
+    {
+      "id": "heimdall-2026",
+      "title": "Eukaryotes’ closest relatives are internally simple syntrophic peptidotrophic archaea",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-026-11170-7",
+      "year": 2026
+    },
+    {
+      "id": "jamstec-2026",
+      "title": "Capturing our closest archaeal relatives offers clues to the origin of eukaryotes",
+      "publisher": "JAMSTEC",
+      "url": "https://www.jamstec.go.jp/e/about/press_release/20261029/",
+      "year": 2026
+    },
+    {
+      "id": "kay-2026",
+      "title": "Dated gene duplications elucidate the evolutionary assembly of eukaryotes",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-025-09808-z",
+      "year": 2026
+    },
+    {
+      "id": "asgard-contribution-2026",
+      "title": "Dominant contribution of Asgard archaea to eukaryogenesis",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-025-09960-6",
+      "year": 2026
+    },
+    {
+      "id": "leca-proteome-2026",
+      "title": "Gene ancestries reveal diverse microbial associations during eukaryogenesis",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-026-10639-9",
+      "year": 2026
+    },
+    {
+      "id": "lane-martin",
+      "title": "The energetics of genome complexity",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/nature09486",
+      "year": 2010
+    },
+    {
+      "id": "lynch-marinov",
+      "title": "The bioenergetic costs of a gene",
+      "publisher": "PNAS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26575626/",
+      "year": 2015
+    },
+    {
+      "id": "mills-2022",
+      "title": "Eukaryogenesis and oxygen in Earth history",
+      "publisher": "Nature Ecology & Evolution",
+      "url": "https://doi.org/10.1038/s41559-022-01733-y",
+      "year": 2022
+    },
+    {
+      "id": "asgard-ancestor-2025",
+      "title": "Deep origin of eukaryotes outside Heimdallarchaeia within Asgardarchaeota",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-025-08955-7",
+      "year": 2025
+    },
+    {
+      "id": "appler-2026",
+      "title": "Oxygen metabolism in descendants of the archaeal-eukaryotic ancestor",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-026-10128-z",
+      "year": 2026
+    },
+    {
+      "id": "mcdermott-2025",
+      "title": "A diverse Palaeoproterozoic microbial ecosystem implies early eukaryogenesis",
+      "publisher": "Philosophical Transactions of the Royal Society B",
+      "url": "https://doi.org/10.1098/rstb.2024.0092",
+      "year": 2025
+    },
+    {
+      "id": "protosterols-2023",
+      "title": "Lost world of complex life and the late rise of the eukaryotic crown",
+      "publisher": "Nature",
+      "url": "https://doi.org/10.1038/s41586-023-06170-w",
+      "year": 2023
+    },
+    {
+      "id": "gaoyuzhuang-2016",
+      "title": "Decimetre-scale multicellular eukaryotes from the 1.56-billion-year-old Gaoyuzhuang Formation in North China",
+      "publisher": "Nature Communications",
+      "url": "https://doi.org/10.1038/ncomms11500",
+      "year": 2016
+    },
+    {
+      "id": "gaoyuzhuang-2023",
+      "title": "Carbonaceous macrofossils from the early Mesoproterozoic Gaoyuzhuang Formation in the Yanshan Range, North China",
+      "publisher": "Precambrian Research",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301926823001146",
+      "year": 2023
     }
   ],
   "assets": [
@@ -158,9 +319,9 @@
     {
       "id": "main",
       "title": {
-        "zh": "冈弗林：铁海中的微生物，以及真核生命证据的边界"
+        "zh": "从铁海中的微生物到真核细胞起源"
       },
-      "description": "从地层年代与微化石保存出发，分析古海洋铁循环和微生物代谢的多种解释，再检验冈弗林化石与真核生命起源之间的证据距离。",
+      "description": "从苏必利尔湖的冈弗林燧石、微化石的三维与分子保存和富铁浅海生态出发，追踪真核细胞的共生起源、阿斯加德古菌培养、2026年基因复制定年及早期真核化石的证据，辨析氧气、能量与细胞复杂性之间的关系。",
       "sources": [
         "gunflint-original",
         "cloud-1965",
@@ -176,7 +337,30 @@
         "french-2015",
         "miao-2024",
         "image-stromatolite",
-        "image-microfossils"
+        "image-microfossils",
+        "barghoorn-memoir",
+        "tyler-1954",
+        "schopf-history",
+        "alleon-2016",
+        "wacey-2013",
+        "grypania-1992",
+        "spang-2015",
+        "imachi-2020",
+        "lokiactin-2023",
+        "heimdall-2026",
+        "jamstec-2026",
+        "kay-2026",
+        "asgard-contribution-2026",
+        "leca-proteome-2026",
+        "lane-martin",
+        "lynch-marinov",
+        "mills-2022",
+        "asgard-ancestor-2025",
+        "appler-2026",
+        "mcdermott-2025",
+        "protosterols-2023",
+        "gaoyuzhuang-2016",
+        "gaoyuzhuang-2023"
       ],
       "figures": [
         {
