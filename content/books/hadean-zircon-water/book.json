@@ -1,10 +1,12 @@
 {
   "id": "hadean-zircon-water",
   "title": {
-    "zh": "一粒沙里的冥古宙：44亿年前的地球已经有海了吗？"
+    "zh": "一粒沙里的冥古宙：44亿年前的地球已经有海了吗？",
+    "ja": "砂粒に残る冥王代――44億年前の地球にはすでに海があったのか？"
   },
   "description": {
-    "zh": "从西澳大利亚杰克山的碎屑锆石出发，沿着早期地球年代学、氧同位素、岩浆温度和水循环的证据链，检验冥古宙地壳、液态水与构造环境的各种解释。"
+    "zh": "从西澳大利亚杰克山的碎屑锆石出发，沿着早期地球年代学、氧同位素、岩浆温度和水循环的证据链，检验冥古宙地壳、液态水与构造环境的各种解释。",
+    "ja": "西オーストラリアのジャック・ヒルズの砕屑性ジルコンを出発点に、初期地球の年代学、酸素同位体、マグマの温度、水循環の証拠をたどり、冥王代の地殻、液体の水、テクトニクス環境についてのさまざまな解釈を検証する。"
   },
   "tags": [
     "natural-science"
@@ -268,7 +270,8 @@
     {
       "id": "main",
       "title": {
-        "zh": "一粒沙里的冥古宙"
+        "zh": "一粒沙里的冥古宙",
+        "ja": "砂粒に残る冥王代"
       },
       "description": "从西澳大利亚杰克山的碎屑锆石出发，沿着早期地球年代学、氧同位素、岩浆温度和水循环的证据链，检验冥古宙地壳、液态水与构造环境的各种解释。",
       "sources": [
@@ -327,10 +330,12 @@
       "id": "jack-hills-location",
       "file": "media/jack-hills-location.jpg",
       "alt": {
-        "zh": "澳大利亚卫星图像上标示的杰克山位置"
+        "zh": "澳大利亚卫星图像上标示的杰克山位置",
+        "ja": "オーストラリアの衛星画像に示されたジャック・ヒルズの位置"
       },
       "caption": {
-        "zh": "NASA Earth Observatory 的澳大利亚卫星影像，标出了杰克山所在位置。图像说明的是现代采样区域的地理位置，不是冥古宙地貌复原。来源：Wikimedia Commons（https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg），NASA Earth Observatory，公有领域。另可参看NASA Terra 2009年发布的杰克山地区卫星影像（https://science.nasa.gov/photojournal/jack-hills-australia/）。"
+        "zh": "NASA Earth Observatory 的澳大利亚卫星影像，标出了杰克山所在位置。图像说明的是现代采样区域的地理位置，不是冥古宙地貌复原。来源：Wikimedia Commons（https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg），NASA Earth Observatory，公有领域。另可参看NASA Terra 2009年发布的杰克山地区卫星影像（https://science.nasa.gov/photojournal/jack-hills-australia/）。",
+        "ja": "NASA Earth Observatoryのオーストラリア衛星画像。ジャック・ヒルズの位置が示されている。現在の試料採取地域の地理的位置を示すもので、冥王代の地形の復元図ではない。出典：Wikimedia Commons（https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg）、NASA Earth Observatory、パブリックドメイン。NASAのTerraによる2009年公開のジャック・ヒルズ地域の衛星画像（https://science.nasa.gov/photojournal/jack-hills-australia/）も参照。"
       },
       "credit": "NASA Earth Observatory，公版。来源：https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:JackHills_Location.jpg"
@@ -339,10 +344,12 @@
       "id": "jack-hills-zircons",
       "file": "media/jack-hills-detrital-zircons-bse.jpg",
       "alt": {
-        "zh": "杰克山两颗碎屑锆石的背散射电子显微图"
+        "zh": "杰克山两颗碎屑锆石的背散射电子显微图",
+        "ja": "ジャック・ヒルズの二粒の砕屑性ジルコンの反射電子顕微鏡画像"
       },
       "caption": {
-        "zh": "上方锆石经过磨蚀后明显圆化，下方锆石仍保留较多原始晶面。两颗晶体展示碎屑锆石的不同保存与搬运状态，并非2001年论文中测得44.04亿年年龄的那颗特定晶体。来源：Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg），原始图像 Aaron Cavosie、John Valley，NASA/NAI 2014年度科学报告，Gretarsson 提取并重新排列；公有领域。"
+        "zh": "上方锆石经过磨蚀后明显圆化，下方锆石仍保留较多原始晶面。两颗晶体展示碎屑锆石的不同保存与搬运状态，并非2001年论文中测得44.04亿年年龄的那颗特定晶体。来源：Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg），原始图像 Aaron Cavosie、John Valley，NASA/NAI 2014年度科学报告，Gretarsson 提取并重新排列；公有领域。",
+        "ja": "上のジルコンは摩耗によって明瞭に丸みを帯び、下のジルコンは初生の結晶面をより多く残している。二粒の結晶は砕屑性ジルコンの異なる保存・運搬状態を示すもので、2001年の論文で44億400万年前と測定された特定の結晶ではない。出典：Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg）、元画像 Aaron Cavosie、John Valley、NASA/NAI 2014年度科学報告。Gretarssonが抽出・再配置。パブリックドメイン。"
       },
       "credit": "NASA/NAI Annual Science Report；原始显微图像 Aaron Cavosie、John Valley，公开领域。来源：https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg"

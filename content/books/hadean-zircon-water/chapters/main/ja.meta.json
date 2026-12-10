@@ -1,0 +1,24 @@
+{
+  "source": {
+    "opening": "1d19cfeade0ee120fe567bbee78f4caa4b15c353cbd4404f6d0778c944c29de9",
+    "jack-hills-location": "77353845649f6abd09319361ff687d51ad439bf72913f143eda58b845f7728a9",
+    "preservation": "c6907449777538f733df00941ede9237078cc78c50c174ede217ee1bc3a541ad",
+    "discovery-history": "6d67e172e35aebbf755b099101fc42ddaba11b8e5796a1a48ace1febd92a8930",
+    "zircon-clock": "05949465021795cebd277ace0007a76c96c4ba175d822a059702180f655144fa",
+    "zircon-micrographs": "87aafa40707454ad5d04ba3c7cb377c3636f1472da434cf3fafd27425d990eb2",
+    "age-validation": "88550f81e297740484143222b5e15f5213a672f57313958a00454c43a7e33dc4",
+    "oxygen-isotopes": "2c65ad66967d28272a049251090b833da0d5fcf97ebc2c200aaa0948c308cbc4",
+    "oxygen-reassessment": "10cb8e89051bd8523d127c365a93b19f28678939b7fbebdc34481993a744fcaf",
+    "zircon-thermometer": "39a8117e09f919aee85f84d487e4d89fdc90abcdc9ce86b51ec8b77add8c4e54",
+    "early-surface": "7a12b5c7f48718bf017c685137b3fb5b95dd5c7c393509f9a6578e2e28dbf393",
+    "freshwater-cycle": "4b93522a8893e12ea4cb3346c939883715ebf59db6a5d2fc44d9a847611485a2",
+    "hadean-crust": "7b42f1e4567cd0bd805999e2436c79baa174a7cd4e36fff277287c737155fd2a",
+    "tectonic-regimes": "1f0057ba9ab52d9cc17e9c9530208f16c8384853bcc4d439479d44d0b1d59ca8",
+    "other-terranes": "856735aca5ca4378aca7ce5b070a67fc5f36b1a499188b2fdaa858fe240c23c8",
+    "impact-history": "44ee3a25b423f4e5c3408798435c5fb8401ac7efefa4880debab3622c795bff5",
+    "life-evidence": "04024b546c87613448086570a7222eae24b0074adb9e28052b6c1ee7dd739c1b",
+    "limits": "4e89e2571c53b9e4a0753b9f5386b4c4134327da8182db35e7e9d4799325388e",
+    "next": "b745137ee18ac6ebed9dfa30265e87fd7bae4c6e06bee68af942c693bb543186"
+  },
+  "context": {}
+}
