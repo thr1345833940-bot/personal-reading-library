@@ -1,0 +1,20 @@
+{
+  "source": {
+    "opening": "04a8876c22a89fe149b34aa760afd384371d6513595e51992346d5d8594506be",
+    "locating-isua": "2ea856f2f0e22cd1919c02f4994fddc847e3781fbefd92e2af4ec886c63acb45",
+    "underwater-lava": "6e2bdcc49774da445dad571c05f951af74bb2e55acef06c5bd89be2b10a0a2e9",
+    "hydrothermal-circulation": "74fbf0213a863326e8ac715e5bb64b917d8c5c043ea9b74c304e4e3be9866109",
+    "iron-formation": "c1dcf23f5abcdf8bfed8fc1ab6fee5773aa79b48d500f1ce85554bd8befb1721",
+    "iron-redox": "6bcbb874328932e5d084bde2c96d1de37862c4ff9b31cee8ac13f1ce89e4c5a8",
+    "sediments-and-currents": "618cb406863f27926abcc306a0fa316b750c00230b4369a0110931a66d896d6d",
+    "transgression": "a47dc9581fae597ab12d341527a6a0682e235132beec827d72bba098f45c9ad3",
+    "metamorphic-filter": "345773ff227cb05fd4a8e3d051e45ef9946f361eb150bef4332ee1e3d60b23e4",
+    "tectonics-debate": "90bc0ada3f10a639ef7ff2bb67388e2259b476db5318440bd080ca014f03cac8",
+    "vertical-tectonics": "1f1e0f3322eb4c227e0a7990953c0a633d82681dacd3c68bd0ecb2ad17bc9cab",
+    "forearc-2024": "0295f4e964b62a5be5a0fb5d1b0b056055f548b5d7c5fb27cd302fb20b1a311c",
+    "ancient-magnetic-field": "b5fccb7de8ce370dd075a8067927f0665a74efcd3de0c03ad7b0252fdd86628d",
+    "ocean-chemistry-limits": "02cbe0fcedb94c4b49fccee78d705a78dd8bc53c942e98734d6fc5eb7a58ef7f",
+    "early-ocean-reconstruction": "0c39808d912e4a9a8e0b9422190f61bc76ad7ec88b4a59edce6702313ba6fc3d"
+  },
+  "context": {}
+}
