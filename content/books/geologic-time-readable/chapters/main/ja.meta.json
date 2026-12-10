@@ -1,0 +1,15 @@
+{
+  "source": {
+    "opening": "abffe9b966a4c2d85f0a85cd75397fcfe00116f543ef7023dab4d73e53912750",
+    "reading-sequence": "09e1a2cac64ce844c279797188e94e6a992fc7515caa17f46e018ab7d45eb250",
+    "siccar-point": "5aee1eeea8832a5d6cb22c154d39cdae908a08b89e579d75eec9c05886fcc237",
+    "fossil-mapping": "595ae22c3f6a56ec07a8e8854e18c22054e95f850c2c548a9bf737931101c6a8",
+    "relative-before-numeric": "07c6ee5c3a9f9ca74fdbd60c81971177cd5974e8de25f15078d878b83d2cc986",
+    "kelvin-model": "212c2fecd46d654b57b54b3cdbb19e721537350651adff0dfc792b25aca0aed4",
+    "radiometric-clock": "fc48b8a2af76e7fcf417ce52406a7a63a720babbc0ed330d0ab4311cc8411f69",
+    "meteorite-age": "269d613d2b075e71ebec4cc856d2256ac70bb88364ae5e8cf3b2a89f7edd5026",
+    "evidence-convergence": "921b325cc4023524987d6956ad2c9823bed010a207ffa90c68c892bbbe3c8553",
+    "next": "dad675db5d95ffe0e28975b678ede9d1160bbb5c2a5ebb5095ff583037560c95"
+  },
+  "context": {}
+}

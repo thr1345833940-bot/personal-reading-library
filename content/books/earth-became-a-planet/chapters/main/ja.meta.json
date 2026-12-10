@@ -1,0 +1,28 @@
+{
+  "source": {
+    "opening": "2fb109b548fa538335a5aab01ed5342461f6dbdcb172dd61b40eff71a57e4846",
+    "first-solids": "edd4d7cfd1c980082f1c6b4642a1a4d93033511f39900f4702db640295b9cfa5",
+    "first-clock": "343a8c5e44b48b15ef7650bcf97bd8302950d4e5cd3910250c5ec1ba05e6d716",
+    "earth-age-history": "d5a1a598ba25a3434ebf549261091594fac967f1c9b292728bb0582c93de8cbc",
+    "solar-nebula": "47759d6b27adc4f0b04b59573baa57f67d1a1c45746c583dc883e52f67ca0bf2",
+    "disk-gradients": "7778aae49364314b18b3e7618115fd2e1bb311669c7553cfb6f2aa0f47fbfb2e",
+    "growth-barrier": "209c1c1e1ab054325bc3a9ab72db5bc7514639127c246f0db79a5a56a9d4b4d2",
+    "embryos": "cacdc91c67ea2832d1e69ee7796cc40334075cbe20333945e9515368f08e9aba",
+    "early-differentiation": "f87320328ac6c7a91965261f860c5e4f081b773c5c723f93d5c98230b02071ba",
+    "impact-heating": "a6d3ec6ac2838da0ae6d83ea46b21292768cdef03c876e22c30424b4148a5726",
+    "core-detection": "22b8dd506ac9cdee24f297567b25c1577b766c11c888bc5ead77dc742f68cb84",
+    "core-clock": "9c607d0febdbdb3049d97c800f8c1fe2846370b4fbf8ae0018da98ac07f455b8",
+    "accretion-clock": "f4ed1259cd9b63a6b83517de0017f6d5ada488143de12090aa81b069ae25c1dc",
+    "lunar-origin-history": "0f6f1304cd33c0baafc3d5f477f0b626aa9a281a7cccb6828fe770cd9285ad60",
+    "lunar-record": "12a61e9ac28b4dfa057e289a314243643845bc0490f44b8afe30a951db66cea5",
+    "moon-forming-impact": "cc38dac377997635a6870503c08870316a146dd88764749d1a02b48a9f592975",
+    "isotope-method": "bb50c4a36687d204cb70e71277bc133814c7c444ba568b4d06f3b58033c9e7f1",
+    "building-blocks": "5b9661cbb82a2cdc7d6c1dde15fc0e243e497f4ea14fc711dea295ada13ddb8b",
+    "moon-isotope-constraint": "b973042c0590c0eab020f3161deb0b3408eb959c12fe1f9ffc80576280d86b67",
+    "moon-models": "0fd82aba350bf51f267d03d1d30db6d9f73f14893ed23aa361d6daffdad086a9",
+    "lunar-chronology": "3245243fcc660d2c02653fe8a7c002af3daf0869f0cef7a552023f59ac4a5a99",
+    "early-tides": "cc088bef1011e73ef8184230a0d738c84e5bad584b7035310aa6eb14fd223f3b",
+    "next-question": "4d68d7a0b8e0b9fecb2554221ec80ba765f81294d5188d63bca93e809da9b67c"
+  },
+  "context": {}
+}
