@@ -1,10 +1,12 @@
 {
   "id": "acasta-early-crust",
   "title": {
-    "zh": "终于找到整块岩石：四十亿年前的地壳"
+    "zh": "终于找到整块岩石：四十亿年前的地壳",
+    "ja": "ついに岩石そのものが見つかった――40億年前の地殻"
   },
   "description": {
-    "zh": "从阿卡斯塔片麻岩和努夫亚吉图克绿岩带的野外关系、锆石铀—铅时钟与两套钐—钕时钟出发，重建四十亿年前的地壳及其年代争议，追踪早期岩浆活动和大陆核的形成。"
+    "zh": "从阿卡斯塔片麻岩和努夫亚吉图克绿岩带的野外关系、锆石铀—铅时钟与两套钐—钕时钟出发，重建四十亿年前的地壳及其年代争议，追踪早期岩浆活动和大陆核的形成。",
+    "ja": "アカスタ片麻岩とヌブアギトゥク・グリーンストーン帯の野外での関係、ジルコンのウラン・鉛時計、二つのサマリウム・ネオジム時計から、40億年前の地殻とその年代論争を復元し、初期のマグマ活動と大陸核の形成をたどる。"
   },
   "tags": [
     "natural-science"
@@ -292,7 +294,8 @@
     {
       "id": "main",
       "title": {
-        "zh": "终于找到整块岩石：四十亿年前的地壳"
+        "zh": "终于找到整块岩石：四十亿年前的地壳",
+        "ja": "ついに岩石そのものが見つかった――40億年前の地殻"
       },
       "description": "从阿卡斯塔片麻岩和努夫亚吉图克绿岩带的野外关系、锆石铀—铅时钟与两套钐—钕时钟出发，重建四十亿年前的地壳及其年代争议，追踪早期岩浆活动和大陆核的形成。",
       "sources": [
@@ -359,10 +362,12 @@
       "id": "acasta-orthogneiss",
       "file": "media/acasta-orthogneiss.jpg",
       "alt": {
-        "zh": "阿卡斯塔河地区采集的变质花岗闪长岩标本"
+        "zh": "阿卡斯塔河地区采集的变质花岗闪长岩标本",
+        "ja": "アカスタ川地域で採取された変成花崗閃緑岩の標本"
       },
       "caption": {
-        "zh": "阿卡斯塔正片麻岩标本，图像从上到下约59毫米。原始标本说明将其列为约40.31亿年的变质花岗闪长岩；照片展示的是岩性和构造，不能独立证明标本的年龄，也不代表整个阿卡斯塔杂岩都具有同一年龄。摄影：James St. John，2014年，Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg），CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+        "zh": "阿卡斯塔正片麻岩标本，图像从上到下约59毫米。原始标本说明将其列为约40.31亿年的变质花岗闪长岩；照片展示的是岩性和构造，不能独立证明标本的年龄，也不代表整个阿卡斯塔杂岩都具有同一年龄。摄影：James St. John，2014年，Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg），CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。",
+        "ja": "アカスタ正片麻岩の標本。画像の上下方向は約59ミリメートル。元の標本説明では約40億3100万年前の変成花崗閃緑岩とされている。写真は岩質と構造を示すものであり、標本の年代を独立に証明するものではなく、アカスタ複合岩体全体が同じ年代を持つことも意味しない。撮影：James St. John、2014年、Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg）、CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
       },
       "credit": "James St. John，2014年，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/），原图未改动。 来源：https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acasta_Gneiss_from_Canada.jpg"
@@ -371,10 +376,12 @@
       "id": "nuvvuagittuq-outcrop",
       "file": "media/nuvvuagittuq-outcrop.jpg",
       "alt": {
-        "zh": "努夫亚吉图克绿岩带波波斯湾的变质火山—沉积岩露头"
+        "zh": "努夫亚吉图克绿岩带波波斯湾的变质火山—沉积岩露头",
+        "ja": "ヌブアギトゥク・グリーンストーン帯、ポーポイズ湾の変成火山岩・堆積岩の露頭"
       },
       "caption": {
-        "zh": "2008年的努夫亚吉图克岩石露头照片。现场展示的是经过变形、变质的火山—沉积岩组合，而非2025年论文中某件已直接测得四十一亿年以上年龄的具体样品。来源：NASA Astrobiology Institute，2008年，Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Nuvvuagittuq_belt_rocks.jpg），公有领域。"
+        "zh": "2008年的努夫亚吉图克岩石露头照片。现场展示的是经过变形、变质的火山—沉积岩组合，而非2025年论文中某件已直接测得四十一亿年以上年龄的具体样品。来源：NASA Astrobiology Institute，2008年，Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Nuvvuagittuq_belt_rocks.jpg），公有领域。",
+        "ja": "2008年に撮影されたヌブアギトゥクの岩石露頭。変形と変成作用を受けた火山岩・堆積岩の組み合わせを示すものであり、2025年の論文で41億年以上前と直接年代測定された特定の試料ではない。出典：NASA Astrobiology Institute、2008年、Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Nuvvuagittuq_belt_rocks.jpg）、パブリックドメイン。"
       },
       "credit": "NASA Astrobiology Institute，2008年，NASA 公有领域，原图未改动。 来源：https://commons.wikimedia.org/wiki/File:Nuvvuagittuq_belt_rocks.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuvvuagittuq_belt_rocks.jpg"
@@ -383,10 +390,12 @@
       "id": "nuvvuagittuq-garnet",
       "file": "media/nuvvuagittuq-garnet.jpg",
       "alt": {
-        "zh": "努夫亚吉图克绿岩带的含石榴子石变质岩标本"
+        "zh": "努夫亚吉图克绿岩带的含石榴子石变质岩标本",
+        "ja": "ヌブアギトゥク・グリーンストーン帯のざくろ石を含む変成岩標本"
       },
       "caption": {
-        "zh": "James St. John 摄于2014年的努夫亚吉图克含石榴子石变质岩标本，最宽处约3厘米。原图说明使用了当时提出的42.8亿年年龄；这一数字的解释长期存在争议，不能由照片或标本标签独立验证，也不应将它视为2025年研究所分析的侵入岩样品。Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Garnet_paragneiss_Nuvvuagittuq_Greenstone_Belt,_4.28_Ga.jpg），CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
+        "zh": "James St. John 摄于2014年的努夫亚吉图克含石榴子石变质岩标本，最宽处约3厘米。原图说明使用了当时提出的42.8亿年年龄；这一数字的解释长期存在争议，不能由照片或标本标签独立验证，也不应将它视为2025年研究所分析的侵入岩样品。Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Garnet_paragneiss_Nuvvuagittuq_Greenstone_Belt,_4.28_Ga.jpg），CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。",
+        "ja": "James St. Johnが2014年に撮影したヌブアギトゥクのざくろ石を含む変成岩標本。最も幅の広い部分は約3センチメートル。元の画像説明には当時提案されていた42億8000万年という年代が使われているが、この数値の解釈は長い間論争の対象となってきた。写真や標本のラベルから独立に検証することはできず、2025年の研究が分析した貫入岩試料とみなすべきでもない。Wikimedia Commons（https://commons.wikimedia.org/wiki/File:Garnet_paragneiss_Nuvvuagittuq_Greenstone_Belt,_4.28_Ga.jpg）、CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。"
       },
       "credit": "James St. John，2014年，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/），原图未改动。 来源：https://commons.wikimedia.org/wiki/File:Garnet_paragneiss_Nuvvuagittuq_Greenstone_Belt,_4.28_Ga.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garnet_paragneiss_Nuvvuagittuq_Greenstone_Belt,_4.28_Ga.jpg"
