@@ -52,3 +52,8 @@ export function cueAt(cues: AudioCue[], sample: number) {
   }
   return cues[Math.max(0, low - 1)]
 }
+
+export function cueForText(cues: AudioCue[], block: string, offset: number) {
+  const inBlock = cues.filter((cue) => cue.block === block)
+  return inBlock.find((cue) => offset < cue.end) ?? inBlock.at(-1)
+}

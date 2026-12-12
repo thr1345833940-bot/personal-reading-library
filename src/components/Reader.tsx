@@ -8,7 +8,7 @@ import 'katex/dist/katex.min.css'
 import { Figure, GlossaryDefinition, IconButton, Modal, ProgressBar } from './common'
 import { AudiobookPlayer } from './AudiobookPlayer'
 import type { AudiobookControls } from './AudiobookPlayer'
-import { loadAudioEdition } from '../lib/audiobook'
+import { cueForText, loadAudioEdition } from '../lib/audiobook'
 import type { AudioCue, AudioEdition } from '../lib/audiobook'
 import { NoteEditor } from './Notes'
 import { EditorialEditor } from './Editorial'
@@ -261,6 +261,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const [playerOpen, setPlayer] = useState(false)
   const [audioEditions, setAudioEditions] = useState<AudioEdition[]>([])
   const [audioLanguage, setAudioLanguage] = useState<Language>()
+  const [audioStart, setAudioStart] = useState<number>()
   const edition = audioEditions.find((item) => item.language === audioLanguage)
   const audioPlayer = useRef<AudiobookControls>(null)
   const [audioFocus, setAudioFocus] = useState<{ cue: AudioCue; playing: boolean }>()
@@ -300,6 +301,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
 
   const mode = override ?? focused?.anchor.language ?? route.language ?? prefs.mode
   const language = mode === 'ja' || mode === 'with-zh' ? 'ja' : 'zh'
+  const suggestedEdition = audioEditions.find((item) => item.language === language) ?? audioEditions[0]
   const seriesPosition = seriesIndex.byBook.get(book.id)
   const heading = localizedSeriesText(seriesPosition ? book.title : chapter.title, language)
   const chapterTitle = localizedSeriesText(chapter.title, language)
@@ -339,11 +341,12 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
     return () => { controller.abort() }
   }, [chapter])
 
-  function openEdition(language: Language) {
+  function openEdition(language: Language, initialSeconds?: number) {
     speech.stop()
     setPlayer(false)
     setListen(false)
     setAudioFocus(undefined)
+    setAudioStart(initialSeconds)
     setAudioLanguage(language)
     if (mode === 'zh' || mode === 'ja' || mode === 'with-zh') {
       pending.current = reading.sample().position
@@ -354,6 +357,22 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   function closeEdition() {
     setAudioLanguage(undefined)
     setAudioFocus(undefined)
+  }
+
+  function locateEdition(target: AudioEdition, block: string, offset: number) {
+    if (edition === target) {
+      audioPlayer.current?.seekText(block, offset)
+      return
+    }
+    const cue = cueForText(target.cues, block, offset)
+    if (cue) openEdition(target.language, cue.from / target.rate)
+  }
+
+  function toggleReaderAudio() {
+    if (edition) closeEdition()
+    else if (playerOpen) { speech.stop(); setPlayer(false); setListen(false) }
+    else if (suggestedEdition) openEdition(suggestedEdition.language)
+    else setPlayer(true)
   }
 
   useEffect(() => {
@@ -554,7 +573,8 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const audio = edition && <AudiobookPlayer key={edition.version} edition={edition} playerRef={audioPlayer}
     languages={audioEditions.map((item) => item.language)} rate={prefs.rate} follow={prefs.follow}
     onRate={(rate) => void updatePreferences({ rate })} onFollow={(follow) => void updatePreferences({ follow })}
-    onLanguage={openEdition} onCue={audioCue} onClose={closeEdition} />
+    initialSeconds={audioStart} onLanguage={openEdition} onCue={audioCue} onClose={closeEdition}
+    onLiveSpeech={() => { closeEdition(); setPlayer(true) }} />
   const contentsProps = { book, chapter, mode, activeBlock: reading.view.blockId, onJump: jump, onNavigate: () => setMenu(undefined) }
   return <div className={'reader-page' + (playerOpen || edition ? ' player-open' : '')}>
     <header className="reader-header" data-hidden={headerHidden} aria-hidden={headerHidden} inert={headerHidden}>
@@ -576,8 +596,9 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
           </label>
           <IconButton label="阅读设置" onClick={() => setMenu('settings')}><Type size={21} /></IconButton>
           <IconButton label="添加书签" onClick={bookmark}><Bookmark size={20} /></IconButton>
-          <IconButton label={playerOpen ? '收起朗读' : '语音朗读'} className={playerOpen ? 'active-control' : ''}
-            aria-expanded={playerOpen} onClick={() => { closeEdition(); if (playerOpen) speech.stop(); setPlayer(!playerOpen) }}><Headphones size={21} /></IconButton>
+          <IconButton label={edition ? '关闭预生成音轨' : playerOpen ? '收起朗读' : suggestedEdition ? '打开预生成音轨' : '语音朗读'}
+            className={playerOpen || edition ? 'active-control' : ''} aria-expanded={Boolean(playerOpen || edition)}
+            onClick={toggleReaderAudio}><Headphones size={21} /></IconButton>
           <a className="icon-button reader-notes-link" href={notesLink(book.id)} title="我的标注" aria-label="我的标注"><NotebookPen size={20} /></a>
         </div>
       </div>
@@ -604,10 +625,9 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
               })}
             </nav>}
             <h1 lang={heading.lang}>{title}</h1>
-            {audioEditions.length > 0 && <button type="button" className="button outline" aria-expanded={Boolean(edition)}
-              onClick={() => edition ? closeEdition() : openEdition(
-                (audioEditions.find((item) => item.language === language) ?? audioEditions[0]!).language)}>
-              <Headphones size={17} />{edition ? '收起有声阅读' : '有声阅读'}
+            {suggestedEdition && <button type="button" className="button outline" aria-expanded={Boolean(edition)}
+              onClick={() => edition ? closeEdition() : openEdition(suggestedEdition.language)}>
+              <Headphones size={17} />{edition ? '收起有声阅读' : '有声阅读 · 预生成音轨'}
             </button>}
             {seriesPosition && book.chapters.length > 1 && chapterTitle.text !== heading.text &&
               <h2 className="series-chapter-title" lang={chapterTitle.lang}>{chapterTitle.text}</h2>}
@@ -620,13 +640,15 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
           {chapter.blocks.map((block) => {
             const count = positioned.filter(({ target }) => target.blockId === block.id).length
             const playing = playingBlock === block.id
+            const paragraphEdition = edition ?? suggestedEdition
+            const hasAudioCue = paragraphEdition?.cues.some((cue) => cue.block === block.id)
             return <section id={block.id} data-semantic="" key={block.id}
               className={`semantic-block${playing ? ' speaking' : ''}`} aria-label={block.zh.heading ?? '引言'}>
               <div className="block-tools">
                 {count > 0 && <a href={notesLink(book.id)} className="block-note-count" aria-label={`本段 ${count} 条标注`}><Highlighter size={14} />{count}</a>}
-                <IconButton label={edition ? '有声定位到此段' : '从此段朗读'} onClick={() => {
-                  if (edition) audioPlayer.current?.seekText(block.id, 0)
-                  else { setPlayer(true); speech.start(block.id) }
+                <IconButton label={hasAudioCue ? '有声定位到此段' : '从此段朗读'} onClick={() => {
+                  if (paragraphEdition && hasAudioCue) locateEdition(paragraphEdition, block.id, 0)
+                  else { closeEdition(); setPlayer(true); speech.start(block.id) }
                 }}><Play size={15} /></IconButton>
               </div>
               <Translation block={block} mode={mode} />
@@ -683,11 +705,17 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
       {selectionButton('高亮', <Highlighter size={16} />, (anchor) => add('highlight', anchor))}
       {selectionButton('笔记', <NotebookPen size={16} />, (anchor) => { setEditor(anchor); clearSelection() })}
       {selectionButton('给 AI 批注', <MessageSquareText size={16} />, (anchor) => { setEditorialAnchor(anchor); clearSelection() })}
-      {selectionButton('从这里朗读', <Headphones size={16} />, (anchor) => {
-        if (edition && anchor.language === edition.language) {
-          audioPlayer.current?.seekText(anchor.blockId, anchor.start); clearSelection(); return
+      {selectionButton(audioEditions.some((item) => item.language === selected.language
+        && item.cues.some((cue) => cue.block === selected.blockId)) ? '有声定位到选区' : '从这里朗读',
+      <Headphones size={16} />, (anchor) => {
+        const target = audioEditions.find((item) => item.language === anchor.language
+          && item.cues.some((cue) => cue.block === anchor.blockId))
+        clearSelection()
+        if (target) locateEdition(target, anchor.blockId, anchor.start)
+        else {
+          closeEdition(); setPlayer(true)
+          speech.start(anchor.blockId, anchor.language === prefs.speechLanguage ? anchor.start : 0)
         }
-        closeEdition(); clearSelection(); setPlayer(true); speech.start(anchor.blockId, anchor.language === prefs.speechLanguage ? anchor.start : 0)
       })}
     </div>}
     {crossBlock && <div className="selection-bar" role="status"><TextCursorInput size={17} />请在同一语义区块内选择文字</div>}

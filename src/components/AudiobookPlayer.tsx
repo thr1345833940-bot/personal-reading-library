@@ -2,7 +2,7 @@ import { useEffect, useImperativeHandle, useRef, useState } from 'react'
 import type { Ref } from 'react'
 import { Headphones, Pause, Play, X } from 'lucide-react'
 import { IconButton } from './common'
-import { cueAt } from '../lib/audiobook'
+import { cueAt, cueForText } from '../lib/audiobook'
 import type { AudioCue, AudioEdition } from '../lib/audiobook'
 import type { Language } from '../lib/content-types'
 
@@ -10,15 +10,16 @@ export interface AudiobookControls { seekText(block: string, offset: number): bo
 
 const timeLabel = (seconds: number) => Math.floor(seconds / 60) + ':' + String(Math.floor(seconds % 60)).padStart(2, '0')
 
-export function AudiobookPlayer({ edition, languages, rate, follow, playerRef, onRate, onFollow, onLanguage, onCue, onClose }: {
-  edition: AudioEdition; languages: Language[]; rate: number; follow: boolean; playerRef: Ref<AudiobookControls>
+export function AudiobookPlayer({ edition, languages, rate, follow, initialSeconds, playerRef, onRate, onFollow, onLanguage, onCue, onClose, onLiveSpeech }: {
+  edition: AudioEdition; languages: Language[]; rate: number; follow: boolean; initialSeconds?: number; playerRef: Ref<AudiobookControls>
   onRate(rate: number): void; onFollow(follow: boolean): void; onLanguage(language: Language): void
-  onCue(cue: AudioCue | undefined, playing: boolean): void; onClose(): void
+  onCue(cue: AudioCue | undefined, playing: boolean): void; onClose(): void; onLiveSpeech(): void
 }) {
   const audio = useRef<HTMLAudioElement>(null)
   const duration = edition.samples / edition.rate
   const key = 'shuyu-audiobook:' + edition.key + ':' + edition.language + ':' + edition.version
   const [initial] = useState(() => {
+    if (initialSeconds !== undefined) return initialSeconds
     try {
       const saved = Number(localStorage.getItem(key))
       if (Number.isFinite(saved) && saved > 0 && saved < duration - 1) return saved
@@ -69,8 +70,7 @@ export function AudiobookPlayer({ edition, languages, rate, follow, playerRef, o
 
   useImperativeHandle(playerRef, () => ({
     seekText(block, offset) {
-      const cues = edition.cues.filter((cue) => cue.block === block)
-      const target = cues.find((cue) => offset < cue.end) ?? cues.at(-1)
+      const target = cueForText(edition.cues, block, offset)
       if (!target) return false
       seek(target.from / edition.rate)
       return true
@@ -95,7 +95,7 @@ export function AudiobookPlayer({ edition, languages, rate, follow, playerRef, o
       onEnded={() => { setPlaying(false); onCue(undefined, false); store(0, true) }}
       onError={() => { setPlaying(false); onCue(undefined, false); setError('无法载入这一版音频。') }} />
     <div className="audio-body">
-      <div className="audio-status"><Headphones size={19} /><div><strong>有声阅读</strong><span>{timeLabel(time)} / {timeLabel(duration)}</span></div></div>
+      <div className="audio-status"><Headphones size={19} /><div><strong>预生成音轨</strong><span>{timeLabel(time)} / {timeLabel(duration)}</span></div></div>
       <IconButton label={playing ? '暂停有声阅读' : '播放有声阅读'} className="primary play-button" onClick={toggle}>
         {playing ? <Pause size={21} /> : <Play size={21} />}
       </IconButton>
@@ -113,6 +113,9 @@ export function AudiobookPlayer({ edition, languages, rate, follow, playerRef, o
     <div className="audiobook-progress">
       <input aria-label="有声进度" type="range" min={0} max={duration} step={0.1} value={time}
         aria-valuetext={timeLabel(time)} onChange={(event) => seek(+event.target.value)} />
+    </div>
+    <div className="audio-shortcuts">
+      <button type="button" className="audio-restart" onClick={onLiveSpeech}>切换到即时朗读</button>
     </div>
     {error && <p className="audio-error" role="alert">{error}</p>}
   </section>

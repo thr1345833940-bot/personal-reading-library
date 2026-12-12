@@ -12,7 +12,7 @@ test('real MP3 playback, seeking, text sync, and recovery', async ({ page, reque
   expect((await range.body()).length).toBe(1024)
 
   await page.goto('./' + route)
-  await page.getByRole('button', { name: '有声阅读', exact: true }).click()
+  await page.getByRole('button', { name: '打开预生成音轨' }).click()
   const player = page.getByRole('region', { name: '有声阅读播放器' })
   const audio = player.locator('audio')
   await expect.poll(() => audio.evaluate((element: HTMLAudioElement) => element.readyState)).toBeGreaterThan(0)
@@ -48,7 +48,7 @@ test('real MP3 playback, seeking, text sync, and recovery', async ({ page, reque
   await expect(page.locator('.semantic-block.speaking')).toHaveAttribute('id', cue.block)
 
   await page.reload()
-  await page.getByRole('button', { name: '有声阅读', exact: true }).click()
+  await page.getByRole('button', { name: '有声阅读 · 预生成音轨', exact: true }).click()
   await expect.poll(async () => Math.abs(await audio.evaluate((element: HTMLAudioElement) => element.currentTime) - saved)).toBeLessThan(1)
   await expect(audio).toHaveJSProperty('paused', true)
   await player.getByLabel('有声版本').selectOption('ja')
@@ -69,7 +69,7 @@ test('an obsolete timeline is hidden while regular reader remains available', as
   await page.goto('./' + route)
   await checked
   await expect(page.getByRole('button', { name: '语音朗读', exact: true })).toBeVisible()
-  await expect(page.getByRole('button', { name: '有声阅读', exact: true })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: '有声阅读 · 预生成音轨', exact: true })).toHaveCount(0)
 })
 
 test('the technical Chinese article plays and seeks to one of its later sections', async ({ page, request }) => {
@@ -78,7 +78,7 @@ test('the technical Chinese article plays and seeks to one of its later sections
   const manifest = await (await request.get('audio/editions/' + index.edition + '/player.json')).json()
   const cue = manifest.cues[Math.floor(manifest.cues.length * 0.65)]
   await page.goto('./#/read/earth-became-a-planet/main')
-  await page.getByRole('button', { name: '有声阅读', exact: true }).click()
+  await page.getByRole('button', { name: '有声阅读 · 预生成音轨', exact: true }).click()
   const audio = page.getByRole('region', { name: '有声阅读播放器' }).locator('audio')
   await expect.poll(() => audio.evaluate((element: HTMLAudioElement) => element.readyState)).toBeGreaterThan(0)
   const section = page.locator(`[id="${cue.block}"]`)
@@ -90,4 +90,17 @@ test('the technical Chinese article plays and seeks to one of its later sections
   expect(time).toBeGreaterThan(60)
   await page.getByRole('button', { name: '播放有声阅读' }).click()
   await expect.poll(() => audio.evaluate((element: HTMLAudioElement) => element.currentTime)).toBeGreaterThan(time + 0.3)
+})
+
+test('a paragraph opens its pre-generated track and live speech is an explicit switch', async ({ page }) => {
+  await page.goto('./#/read/earth-became-a-planet/main')
+  const section = page.locator('#earth-age-history')
+  const locate = section.getByRole('button', { name: '有声定位到此段' })
+  await locate.press('Enter')
+  const player = page.getByRole('region', { name: '有声阅读播放器' })
+  const media = player.locator('audio')
+  await expect.poll(() => media.evaluate((element: HTMLAudioElement) => element.currentTime)).toBeGreaterThan(60)
+  await expect(media).toHaveAttribute('src', /\/audio\/editions\/.+\/audio\.mp3$/)
+  await player.getByRole('button', { name: '切换到即时朗读' }).click()
+  await expect(page.getByRole('region', { name: '语音播放器' })).toBeVisible()
 })
