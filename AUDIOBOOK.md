@@ -29,6 +29,8 @@ pnpm audiobook scan --series earth-deep-time
 
 相同命令和输出目录可续跑。工作目录默认位于 `~/Documents/ChatGPT/开发/mac-workstation-local/shuyu-audio/`；可用 `--output` 指定外部绝对目录。试点读法配置见 [地质第 2 篇读法](scripts/audiobook-readings/hadean-zircon-water.zh.json)。回执的读法键对应阅读器正文，替换只应用于朗读计划。使用本机 9B 试点的默认安装路径，也可用 `SHUYU_LLM_ASSIST` 指定已有适配器，或用 `SHUYU_LLM_PYTHON` 选择 Python。
 
+日文使用同一入口，将选择器改为 `hadean-zircon-water/main:ja`。每个语种的候选读法单独维护；地质第 2 篇日文见 [日文读法候选](scripts/audiobook-readings/hadean-zircon-water.ja.json)。若默认预览端口已由另一语种使用，可传 `--port 4189` 等空闲端口。
+
 成功时命令输出预览地址，并在作业目录保存 `preview-check.json`。可在同一台 Mac 的浏览器打开地址人工检查。如需停止预览，先核对 `preview-check.json` 中记录的 PID 和当前进程的命令行，再结束对应的 `audiobook-preview.mjs` 服务。生成失败时先找终端末尾、`state/`、`last-run.json` 或 `llm-*.log` 中相应阶段的证据。正常作业由脚本执行，Codex 用于调用与异常复盘。
 
 ## 新音轨优先用固定参考
