@@ -16,6 +16,21 @@ pnpm audiobook scan --series earth-deep-time
 
 每条命令先构建馆藏，沿用 Markdown 编译器、语义区块和阅读器的可见文本。扫描以本地 `origin/main` 中存在的章节源文件确定正式馆藏范围。预览构建完成后，可检查网络对应的 Pages 运行记录来确定实际在线版本，或者用 `--published-ref <已部署提交>` 固定扫描基线。日文只选语义区块齐全、登记为当前中文版本的章节。
 
+## 单篇本地自动生产
+
+地质系列第 2 篇《一粒沙里的冥古宙》的中文试点使用一条命令。从书屿根目录运行。
+
+```sh
+~/Developer/workspace/mac-workstation-setup/dev-local node24 \
+  pnpm audiobook local hadean-zircon-water/main:zh
+```
+
+`local` 接收一个精确的 `书目/章节:语种`。它对照 `origin/main` 的正文版本，也可用 `--published-ref` 固定到已部署的提交。由本机 9B 从该书登记的候选读法中选择，回执保存在输出目录。随后依次生成音频、对齐、准备本地预览资源及验证浏览器播放和同步。预览默认使用回环端口 4188，可用 `--port` 选择其他端口。
+
+相同命令和输出目录可续跑。工作目录默认位于 `~/Documents/ChatGPT/开发/mac-workstation-local/shuyu-audio/`；可用 `--output` 指定外部绝对目录。试点读法配置见 [地质第 2 篇读法](scripts/audiobook-readings/hadean-zircon-water.zh.json)。回执的读法键对应阅读器正文，替换只应用于朗读计划。使用本机 9B 试点的默认安装路径，也可用 `SHUYU_LLM_ASSIST` 指定已有适配器，或用 `SHUYU_LLM_PYTHON` 选择 Python。
+
+成功时命令输出预览地址，并在作业目录保存 `preview-check.json`。可在同一台 Mac 的浏览器打开地址人工检查。如需停止预览，先核对 `preview-check.json` 中记录的 PID 和当前进程的命令行，再结束对应的 `audiobook-preview.mjs` 服务。生成失败时先找终端末尾、`state/`、`last-run.json` 或 `llm-*.log` 中相应阶段的证据。正常作业由脚本执行，Codex 用于调用与异常复盘。
+
 ## 新音轨优先用固定参考
 
 《地球如何成为一颗行星》的中日整篇试听通过后，后续长篇采用这套方案。每个语种使用同语种的参考 WAV 与逐字稿。本机已选定的中日两组都是离线合成短样，保存在 Qwen 本地安装的 `reference-presets/shuyu`。其他机器可以在仓库外准备等效的干净参考。目录中的 `zh.wav` 与 `zh.txt` 对应中文，`ja.wav` 与 `ja.txt` 对应日文。保留 WAV 和逐字稿配对，换参考后先做短样试听。

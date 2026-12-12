@@ -116,6 +116,37 @@ export function planSegments(chapter: Chapter, language: Language, readings: Rea
   return output
 }
 
+export function checkSpeechMapping(chapter: Chapter, language: Language, segments: Segment[], readings: Readings) {
+  const blocks = new Map(chapter.blocks.map((block) => [block.id, block[language]?.text]))
+  const applied = new Map([...readings.keys()].map((term) => [term, 0]))
+  for (const segment of segments) {
+    const text = blocks.get(segment.block)
+    const spoken = Array.from(segment.spoken)
+    if (!text || segment.mapping.length !== spoken.length || segment.end > text.length) {
+      throw new Error('朗读映射长度不符：' + segment.block)
+    }
+    let previous = segment.start
+    for (let index = 0; index < spoken.length;) {
+      const [start, end] = segment.mapping[index]!
+      if (start < previous || start >= end || end > segment.end) {
+        throw new Error('朗读映射超出正文范围：' + segment.block)
+      }
+      let next = index + 1
+      while (next < spoken.length && segment.mapping[next]![0] === start && segment.mapping[next]![1] === end) next++
+      const term = text.slice(start, end)
+      const reading = readings.get(term)
+      if (reading !== undefined) {
+        if (spoken.slice(index, next).join('') !== reading) throw new Error('朗读映射与所选读法不一致：' + term)
+        applied.set(term, applied.get(term)! + 1)
+      }
+      previous = end
+      index = next
+    }
+  }
+  if ([...applied.values()].some((count) => count === 0)) throw new Error('所选读法未进入朗读计划。')
+  return Object.fromEntries(applied)
+}
+
 export function digest(value: unknown) {
   return createHash('sha256').update(JSON.stringify(value)).digest('hex')
 }
