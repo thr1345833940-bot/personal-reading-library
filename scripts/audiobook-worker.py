@@ -20,7 +20,10 @@ from timeline_text import document_view, model_view
 
 RATE = 24000
 LANGUAGES = {"zh": "Chinese", "ja": "Japanese"}
-TTS_REPO = model_repo("CustomVoice")
+VARIANT = "CustomVoice"
+BATCH_SIZE = 4
+REFERENCES = {}
+TTS_REPO = model_repo(VARIANT)
 PROFILE = {
     "contract": 1, "tts": [TTS_REPO, MODELS[TTS_REPO]["revision"]],
     "aligner": [ALIGNER, MODEL["revision"]],
@@ -28,6 +31,32 @@ PROFILE = {
     "rate": RATE, "temperature": 0.9, "top_p": 1.0, "top_k": 50, "repetition_penalty": 1.05,
     "bitrate": "96k",
 }
+
+
+def configure_fixed_reference(directory, languages):
+    global VARIANT, BATCH_SIZE
+    for language in LANGUAGES:
+        wav = directory / (language + ".wav")
+        transcript = directory / (language + ".txt")
+        if not wav.is_file() or not transcript.is_file():
+            if language in languages:
+                raise ValueError(f"Missing same-language WAV and transcript for {language}: {directory}")
+            continue
+        words = transcript.read_text(encoding="utf-8").strip()
+        info = sf.info(wav)
+        if not words or info.format != "WAV" or info.channels != 1 or info.frames <= 0:
+            raise ValueError(f"Expected a mono WAV and nonempty verbatim transcript for {language}: {directory}")
+        REFERENCES[language] = (wav.resolve(), words)
+    VARIANT = "Base"
+    BATCH_SIZE = 3
+    repo = model_repo(VARIANT)
+    PROFILE.update(
+        variant=VARIANT, batchSize=BATCH_SIZE, seedAlgorithm="sha256-32",
+        references={language: {"wavSha256": sha_file(wav), "text": text}
+                    for language, (wav, text) in REFERENCES.items()},
+        tts=[repo, MODELS[repo]["revision"]], temperature=0.35, top_p=0.85, top_k=20,
+        repetition_penalty=1.5, serialCacheCompatible=True,
+    )
 
 
 def digest(value):
@@ -39,6 +68,8 @@ def read(path):
 
 
 def cache_id(language, text):
+    if REFERENCES:
+        return digest([PROFILE, language, text])
     name = LANGUAGES[language]
     return digest([PROFILE, language, VOICES[name], STYLE[name], text])
 
@@ -74,14 +105,15 @@ def generate(clips, cache, failures, attempts, seed_offset=0):
     pending = [key for key in clips if not cache_record(cache, key)]
     if not pending:
         return
-    model, details = load("CustomVoice")
+    model, details = load(VARIANT)
     report("tts_model", **details)
     for language, name in LANGUAGES.items():
+        reference, transcript = REFERENCES.get(language, (None, None))
         keys = [key for key in pending if clips[key][0] == language]
-        # Similar lengths limit padding in the validated four-item native batches.
+        # Similar lengths limit padding in native batches.
         keys.sort(key=lambda key: len(clips[key][1]))
-        for start in range(0, len(keys), 4):
-            group = keys[start:start + 4]
+        for start in range(0, len(keys), BATCH_SIZE):
+            group = keys[start:start + BATCH_SIZE]
             for attempt in range(attempts):
                 todo = [key for key in group if not cache_record(cache, key)]
                 batches = [todo] if attempt == 0 else [[key] for key in todo]
@@ -92,8 +124,9 @@ def generate(clips, cache, failures, attempts, seed_offset=0):
                     mx.random.seed((int(batch[0][:8], 16) + attempt + seed_offset) % (2**32))
                     try:
                         for idx, result in synthesize(
-                            model, inputs, variant="CustomVoice", language=name, voice=VOICES[name],
-                            instruct=STYLE[name], ref_audio=None, ref_text=None, max_tokens=limit,
+                            model, inputs, variant=VARIANT, language=name, voice=None if reference else VOICES[name],
+                            instruct=None if reference else STYLE[name], ref_audio=str(reference) if reference else None,
+                            ref_text=transcript, max_tokens=limit,
                             **{key: PROFILE[key] for key in ("temperature", "top_p", "top_k", "repetition_penalty")},
                         ):
                             key = batch[idx]
@@ -156,7 +189,11 @@ def align(clips, cache, failures):
 
 
 def version_dir(root, item):
-    version = digest([PROFILE, item["planHash"], VOICES[LANGUAGES[item["language"]]], STYLE[LANGUAGES[item["language"]]]])
+    voice = LANGUAGES[item["language"]]
+    settings = [PROFILE, item["planHash"]]
+    if not REFERENCES:
+        settings.extend((VOICES[voice], STYLE[voice]))
+    version = digest(settings)
     return root / "versions" / item["key"] / item["language"] / version
 
 
@@ -338,9 +375,12 @@ def run(command, plan, root):
 
 
 if __name__ == "__main__":
-    command, plan, root = sys.argv[1:]
+    command, plan, root, *reference = sys.argv[1:]
     if command not in {"generate", "retry", "update", "check", "prepare"}:
         raise SystemExit("Unknown worker command")
+    if reference:
+        plan_languages = {item["language"] for item in read(Path(plan))["items"]}
+        configure_fixed_reference(Path(reference[0]), plan_languages)
     with (Path(root) / ".production.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         raise SystemExit(run(command, Path(plan), Path(root)))

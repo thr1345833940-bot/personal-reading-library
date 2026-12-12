@@ -11,7 +11,7 @@ const { positionals: [command, ...selectors], values } = parseArgs({
   allowPositionals: true,
   options: {
     output: { type: 'string' }, series: { type: 'string' }, all: { type: 'boolean' },
-    launcher: { type: 'string' }, readings: { type: 'string' }, 'published-ref': { type: 'string', default: 'origin/main' },
+    launcher: { type: 'string' }, 'reference-dir': { type: 'string' }, readings: { type: 'string' }, 'published-ref': { type: 'string', default: 'origin/main' },
   },
 })
 const git = (...args: string[]) => execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim()
@@ -19,9 +19,11 @@ const read = async <T>(path: string) => JSON.parse(await readFile(path, 'utf8'))
 const generated = join(root, '.generated')
 const expected = new Set(['scan', 'plan', 'generate', 'retry', 'update', 'check', 'prepare'])
 if (!command || !expected.has(command)) {
-  throw new Error('用法：pnpm audiobook <scan|plan|generate|retry|update|check|prepare> [book[/chapter][:zh|ja] ...] [--series ID | --all] [--output 绝对路径]')
+  throw new Error('用法：pnpm audiobook <scan|plan|generate|retry|update|check|prepare> [book[/chapter][:zh|ja] ...] [--series ID | --all] [--output 绝对路径] [--reference-dir 目录]')
 }
 if (!selectors.length && !values.series && !values.all && command !== 'scan') throw new Error('请选择书目、系列，或显式使用 --all。')
+const referenceDir = values['reference-dir'] ?? process.env.SHUYU_AUDIO_REFERENCE_DIR
+const referenceArgs = referenceDir ? [resolve(referenceDir)] : []
 const published = git('rev-parse', '--verify', values['published-ref'] + '^{commit}')
 const build = spawnSync('pnpm', ['content:build'], { cwd: root, stdio: ['ignore', 2, 2] })
 if (build.status !== 0) throw new Error('正文构建失败。')
@@ -59,7 +61,7 @@ for (const book of catalog.books) {
       if (language === 'ja' && (!paths.has(sourceDir + '/ja.md') || translations !== chapter.blocks.length)) continue
       chosen.forEach((selector) => matched.add(selector))
       const blocks = chapter.blocks.map((block) => ({ id: block.id, revision: block[language]!.version, length: block[language]!.text.length }))
-      const segments = planSegments(chapter, language, readings[language])
+      const segments = planSegments(chapter, language, readings[language], referenceDir ? 192 : 112)
       const info = { key, language, title: chapter.title[language] ?? chapter.title.zh, series: book.series,
         publishedSource, blocks, contentHash: digest(blocks) }
       const plan = { ...info, planHash: digest([info.contentHash, segments]), segments }
@@ -95,7 +97,7 @@ if (command === 'scan') {
   if (command !== 'plan') {
     const launcher = values.launcher ?? process.env.SHUYU_TTS_LAUNCHER
     if (!launcher || !isAbsolute(launcher)) throw new Error('请设置 SHUYU_TTS_LAUNCHER 为本机 tts 启动器的绝对路径。')
-    const result = spawnSync(launcher, ['python', join(root, 'scripts/audiobook-worker.py'), command, file, output], { stdio: 'inherit' })
+    const result = spawnSync(launcher, ['python', join(root, 'scripts/audiobook-worker.py'), command, file, output, ...referenceArgs], { stdio: 'inherit' })
     if (result.error) throw result.error
     process.exitCode = result.status ?? 1
   }

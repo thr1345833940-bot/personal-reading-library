@@ -73,7 +73,7 @@ function sentences(text: string, start: number, end: number): Sentence[] {
   return rows.filter((row) => /[\p{L}\p{N}]/u.test(text.slice(row.start, row.end)))
 }
 
-export function planSegments(chapter: Chapter, language: Language, readings: Readings = new Map()): Segment[] {
+export function planSegments(chapter: Chapter, language: Language, readings: Readings = new Map(), limit = 112): Segment[] {
   const regex = pronunciationRules(readings)
   const output: Segment[] = []
   for (const block of chapter.blocks) {
@@ -97,17 +97,17 @@ export function planSegments(chapter: Chapter, language: Language, readings: Rea
       }
       for (const sentence of ranges) {
         let left = sentence.start
-        while (sentence.end - left > 112) {
+        while (sentence.end - left > limit) {
           emit(0.12)
-          const window = text.slice(left, left + 112)
+          const window = text.slice(left, left + limit)
           const clause = [...window.matchAll(/[，、；：,;\s]/gu)].at(-1)
-          let split = clause && clause.index > 66 ? clause.index + 1 : window.length
+          let split = clause && clause.index > Math.ceil(limit * 7 / 12) ? clause.index + 1 : window.length
           if (/[\uD800-\uDBFF]/u.test(window[split - 1] ?? '')) split--
           chunk = [{ start: left, end: left + split }]
           emit(0.09)
           left += split
         }
-        if (chunk.length && sentence.end - chunk[0]!.start > 112) emit(0.12)
+        if (chunk.length && sentence.end - chunk[0]!.start > limit) emit(0.12)
         if (/[\p{L}\p{N}]/u.test(text.slice(left, sentence.end))) chunk.push({ start: left, end: sentence.end })
       }
       emit(0.24)

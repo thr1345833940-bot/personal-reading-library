@@ -16,6 +16,21 @@ pnpm audiobook scan --series earth-deep-time
 
 每条命令先构建馆藏，沿用 Markdown 编译器、语义区块和阅读器的可见文本。扫描以本地 `origin/main` 中存在的章节源文件确定正式馆藏范围。预览构建完成后，可检查网络对应的 Pages 运行记录来确定实际在线版本，或者用 `--published-ref <已部署提交>` 固定扫描基线。日文只选语义区块齐全、登记为当前中文版本的章节。
 
+## 新音轨优先用固定参考
+
+《地球如何成为一颗行星》的中日整篇试听通过后，后续长篇采用这套方案。每个语种使用同语种的参考 WAV 与逐字稿。本机已选定的中日两组都是离线合成短样，保存在 Qwen 本地安装的 `reference-presets/shuyu`。其他机器可以在仓库外准备等效的干净参考。目录中的 `zh.wav` 与 `zh.txt` 对应中文，`ja.wav` 与 `ja.txt` 对应日文。保留 WAV 和逐字稿配对，换参考后先做短样试听。
+
+```sh
+export SHUYU_AUDIO_REFERENCE_DIR="$HOME/Documents/ChatGPT/开发/qwen3-tts-local/reference-presets/shuyu"
+pnpm audiobook scan --series earth-deep-time
+pnpm audiobook generate earth-became-a-planet/main:zh earth-became-a-planet/main:ja
+pnpm audiobook check earth-became-a-planet/main:zh earth-became-a-planet/main:ja
+```
+
+使用环境变量或给各条命令传 `--reference-dir <目录>`。固定参考配置使用 Qwen3-TTS Base 1.7B 8bit、原生批大小 3、`temperature=0.35`、`top_k=20`、`top_p=0.85`。合成优先按自然段，较长段落按约 192 个正文字符的窗口切开，之后通过 ForcedAligner 保留逐句定位。生成、重试、增量、复查及待发布准备均使用同一份参考配置。参考音频摘要与逐字稿进入本地缓存身份，不随发布目录上传。
+
+复现 V0.1 旧音轨时，在未设置 `SHUYU_AUDIO_REFERENCE_DIR` 的环境运行下节命令，沿用旧 CustomVoice 配置和已有版本。正式发布仍按本页发布流程处理。
+
 ## 命令
 
 书目选择器接受 `书目ID`、`书目ID/章节ID` 或带语种的 `书目ID/章节ID:zh`、`书目ID/章节ID:ja`。可一次提供多个选择器，或按 `--series ID` 筛选。全库操作要求显式传 `--all`。

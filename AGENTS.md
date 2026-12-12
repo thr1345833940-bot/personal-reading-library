@@ -17,7 +17,7 @@
 | 双语、增量翻译、注音与词义 | [翻译规范](content/TRANSLATION.md) |
 | 修订、研究任务、给 AI 的批注 | [编辑交接](content/EDITORIAL.md) |
 | 保存、分支、归集、检查、网页或 EPUB 出版 | [出版规范](content/PUBLISHING.md) |
-| 有声阅读、离线配音和音频质检 | [有声阅读生产](AUDIOBOOK.md) |
+| 有声阅读、离线配音和音频质检 | [有声阅读生产](AUDIOBOOK.md)。新增长篇音轨优先使用已通过试听的同语种固定参考 |
 | 工程设计与后续开发 | [架构](ARCHITECTURE.md)、[路线图](ROADMAP.md)、[已知限制](KNOWN_ISSUES.md) |
 | 私人同步与托管 | [GitHub 同步](GITHUB_SYNC.md)、[私人托管](PRIVATE.md) |
 

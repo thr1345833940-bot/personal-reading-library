@@ -17,12 +17,15 @@ test('spoken number and unit substitutions retain atomic DOM offsets', () => {
   assert.equal(raw.slice(normalized.mapping[index]![0] - 7, normalized.mapping[index]![1] - 7), '0.5%')
 })
 
-test('an edit in one reader paragraph preserves the other narration clips', () => {
-  const chapter = (text: string): Chapter => ({
+function chapter(text: string): Chapter {
+  return {
     bookId: 'test', id: 'main', title: { zh: '测试' }, description: '', sources: [],
     blocks: [{ id: 'stable', zh: { text, html: '', version: 'test', heading: null }, translation: 'missing',
       figures: [], links: [], glossaryContext: {} }],
-  })
+  }
+}
+
+test('an edit in one reader paragraph preserves the other narration clips', () => {
   const before = planSegments(chapter('甲段：这是正文。\n乙段：保持原来的措辞。'), 'zh')
   const after = planSegments(chapter('甲段：补充几个不同的字。\n乙段：保持原来的措辞。'), 'zh')
   assert.notEqual(before[0]?.spoken, after[0]?.spoken)
@@ -41,4 +44,14 @@ test('editor pronunciation overrides are literal and map all syllables to the or
   const row = normalizeSpeech('前文 CAI。', 0, 'zh', new Map([['CAI', '西诶艾']]))
   assert.equal(row.spoken, '前文 西诶艾。')
   assert.deepEqual(row.mapping.slice(3, 6), [[3, 6], [3, 6], [3, 6]])
+})
+
+
+test('fixed-reference windows keep multiple sentences together and preserve their original anchors', () => {
+  const sentences = ['第一句描述岩层关系'.repeat(7) + '。', '第二句补充地形线索'.repeat(7) + '。']
+  const text = sentences.join('')
+  assert.equal(planSegments(chapter(text), 'zh').length, 2)
+  const longer = planSegments(chapter(text), 'zh', undefined, 192)
+  assert.equal(longer.length, 1)
+  assert.deepEqual(longer[0]?.sentences.map(({ start, end }) => text.slice(start, end)), sentences)
 })
