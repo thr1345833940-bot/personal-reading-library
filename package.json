@@ -13,6 +13,7 @@
     "private:serve": "tsx scripts/private-server.ts",
     "preview": "vite preview --host 127.0.0.1",
     "content:build": "node --import tsx scripts/content.ts build",
+    "audiobook": "node --import tsx scripts/audiobook.ts",
     "content:check": "node --import tsx scripts/content.ts check",
     "content:translations": "node --import tsx scripts/content.ts status",
     "content:translation-queue": "node --import tsx scripts/content.ts queue",

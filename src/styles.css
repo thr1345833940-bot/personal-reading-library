@@ -574,3 +574,10 @@ a.series-entry:hover, a.series-entry:focus-visible { background: var(--soft); }
 .study-terms h2 { color: var(--ink); font-family: var(--serif); margin-bottom: 6px; }
 .filter-panel input[type=search] { min-width: 0; max-width: 100%; border: 1px solid var(--line); border-radius: 6px; padding: 6px 9px; background: var(--paper); color: var(--ink); }
 .note-actions { flex-wrap: wrap; }
+
+.audiobook-progress { padding: 0 12px 6px; }
+.audiobook-progress input { display: block; width: 100%; min-height: 26px; accent-color: var(--accent); }
+@media (max-width: 560px) {
+  .audiobook-player .audio-body { display: flex; flex-wrap: wrap; justify-content: space-between; }
+  .audiobook-player .audio-preferences { margin-inline-start: auto; }
+}

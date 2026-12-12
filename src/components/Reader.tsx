@@ -6,6 +6,10 @@ import {
 } from 'lucide-react'
 import 'katex/dist/katex.min.css'
 import { Figure, GlossaryDefinition, IconButton, Modal, ProgressBar } from './common'
+import { AudiobookPlayer } from './AudiobookPlayer'
+import type { AudiobookControls } from './AudiobookPlayer'
+import { loadAudioEdition } from '../lib/audiobook'
+import type { AudioCue, AudioEdition } from '../lib/audiobook'
 import { NoteEditor } from './Notes'
 import { EditorialEditor } from './Editorial'
 import { SeriesContext, SeriesNeighbours } from './Series'
@@ -255,6 +259,14 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const engine = useMemo(() => revision ? createAudioSpeech(revision) : undefined, [revision])
   const [menu, setMenu] = useState<'contents' | 'settings'>()
   const [playerOpen, setPlayer] = useState(false)
+  const [audioEditions, setAudioEditions] = useState<AudioEdition[]>([])
+  const [audioLanguage, setAudioLanguage] = useState<Language>()
+  const edition = audioEditions.find((item) => item.language === audioLanguage)
+  const audioPlayer = useRef<AudiobookControls>(null)
+  const [audioFocus, setAudioFocus] = useState<{ cue: AudioCue; playing: boolean }>()
+  const audioCue = useCallback((cue: AudioCue | undefined, playing: boolean) => {
+    setAudioFocus(cue ? { cue, playing } : undefined)
+  }, [])
   const [listenOpen, setListen] = useState(false)
   const [figure, setFigure] = useState<Media>()
   const [glossary, setGlossary] = useState<GlossaryTarget>()
@@ -297,11 +309,15 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   const chapterSummary = book.chapters[chapterIndex]!
   const previous = book.chapters[chapterIndex - 1]
   const next = book.chapters[chapterIndex + 1]
-  const playingBlock = speech.state.status !== 'idle' ? speech.state.cursor?.blockId : undefined
+  const playingBlock = edition ? audioFocus?.cue.block
+    : speech.state.status !== 'idle' ? speech.state.cursor?.blockId : undefined
   const currentSpeechBlock = chapter.blocks.find((block) => block.id === (speech.state.cursor?.blockId ?? reading.view.blockId))
   const listeningLanguage = speech.state.cursor?.language ?? prefs.speechLanguage
   const listeningMedia = currentSpeechBlock?.figures[0] ?? book.cover
-  const segment = speech.state.segment
+  const segment = useMemo(() => edition && audioFocus
+    ? { ...audioFocus.cue, language: edition.language } : speech.state.segment,
+  [edition, audioFocus, speech.state.segment])
+  const followingAudio = edition ? audioFocus?.playing : speech.state.status === 'playing'
   useReaderMediaSession(playerOpen, speech, reading.view.blockId, book, chapter, listeningMedia)
   const chapterHasJapanese = chapter.blocks.some((block) => block.ja)
   const trail = route.trail ?? (route.back ? [route.back] : [])
@@ -311,6 +327,33 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
     const entry = bookIndex.get(target.book)?.chapters.find((chapter) => chapter.id === target.chapter)
     return { href: readerLink(target.book, target.chapter, target.block, { at: target.at, trail: trail.slice(0, index) }),
       label: entry?.title.zh ?? target.chapter }
+  }
+
+  useEffect(() => {
+    const controller = new AbortController()
+    void Promise.all((['zh', 'ja'] as const).map((language) =>
+      loadAudioEdition(chapter, language, controller.signal).catch(() => undefined)
+    )).then((editions) => {
+      if (!controller.signal.aborted) setAudioEditions(editions.filter((item) => item !== undefined))
+    })
+    return () => { controller.abort() }
+  }, [chapter])
+
+  function openEdition(language: Language) {
+    speech.stop()
+    setPlayer(false)
+    setListen(false)
+    setAudioFocus(undefined)
+    setAudioLanguage(language)
+    if (mode === 'zh' || mode === 'ja' || mode === 'with-zh') {
+      pending.current = reading.sample().position
+      setOverride(language)
+    }
+  }
+
+  function closeEdition() {
+    setAudioLanguage(undefined)
+    setAudioFocus(undefined)
   }
 
   useEffect(() => {
@@ -348,7 +391,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
   }, [focusTarget?.blockId, focusTarget?.start, focused?.id])
 
   useEffect(() => {
-    if (!playingBlock || !prefs.follow || listenOpen || speech.state.status !== 'playing') return
+    if (!playingBlock || !prefs.follow || listenOpen || !followingAudio) return
     const element = document.getElementById(playingBlock)
     const root = segment && element?.querySelector<HTMLElement>(`[data-passage][data-lang="${segment.language}"]`)
     const sentence = root && segment && rangeForOffsets(root, segment.start, segment.end)?.getBoundingClientRect()
@@ -358,7 +401,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
       if (sentence?.height) window.scrollBy({ top: rect.top - header - 60, behavior: 'instant' })
       else reading.move({ blockId: playingBlock, fraction: 0 })
     }
-  }, [playingBlock, prefs.follow, listenOpen, speech.state.status, segment, reading.move])
+  }, [playingBlock, prefs.follow, listenOpen, followingAudio, segment, reading.move])
 
   useLayoutEffect(() => {
     if (!playingBlock || !segment || !('highlights' in CSS) || typeof Highlight === 'undefined') return
@@ -462,11 +505,30 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
     return true
   }
 
+  function seekFromClick(event: ReactMouse<HTMLElement>, target: Element) {
+    if (!edition || !audioPlayer.current) return
+    const passage = target.closest<HTMLElement>('[data-passage]')
+    if (passage?.dataset.lang !== edition.language) return
+    const block = passage.closest<HTMLElement>('[data-semantic]')?.id
+    if (!block) return
+    const { clientX, clientY } = event
+    const position = document.caretPositionFromPoint?.(clientX, clientY)
+    let range = document.caretRangeFromPoint?.(clientX, clientY)
+    if (position) {
+      range = document.createRange()
+      range.setStart(position.offsetNode, position.offset)
+      range.collapse(true)
+    }
+    const offsets = range && selectionOffsets(passage, range)
+    if (offsets) audioPlayer.current.seekText(block, offsets.start)
+  }
+
   function bodyClick(event: ReactMouse<HTMLElement>) {
     if (!(event.target instanceof Element) || !document.getSelection()?.isCollapsed) return
     if (openGlossary(event.target)) return
     const href = event.target.closest<HTMLAnchorElement>('a')?.getAttribute('href')
-    if (!href?.startsWith('#') || href.startsWith('#/')) return
+    if (!href) { seekFromClick(event, event.target); return }
+    if (!href.startsWith('#') || href.startsWith('#/')) return
     const anchor = document.getElementById(href.slice(1))
     if (anchor) {
       event.preventDefault()
@@ -489,8 +551,12 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
     chapter={chapter} neuralAvailable={Boolean(supportedRevision)} onListen={listenOpen ? undefined : () => setListen(true)}
     onClose={() => { speech.stop(); setPlayer(false); setListen(false) }} />
 
+  const audio = edition && <AudiobookPlayer key={edition.version} edition={edition} playerRef={audioPlayer}
+    languages={audioEditions.map((item) => item.language)} rate={prefs.rate} follow={prefs.follow}
+    onRate={(rate) => void updatePreferences({ rate })} onFollow={(follow) => void updatePreferences({ follow })}
+    onLanguage={openEdition} onCue={audioCue} onClose={closeEdition} />
   const contentsProps = { book, chapter, mode, activeBlock: reading.view.blockId, onJump: jump, onNavigate: () => setMenu(undefined) }
-  return <div className={'reader-page' + (playerOpen ? ' player-open' : '')}>
+  return <div className={'reader-page' + (playerOpen || edition ? ' player-open' : '')}>
     <header className="reader-header" data-hidden={headerHidden} aria-hidden={headerHidden} inert={headerHidden}>
       <div className="reader-header-content">
         <div className="reader-breadcrumb">
@@ -511,7 +577,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
           <IconButton label="阅读设置" onClick={() => setMenu('settings')}><Type size={21} /></IconButton>
           <IconButton label="添加书签" onClick={bookmark}><Bookmark size={20} /></IconButton>
           <IconButton label={playerOpen ? '收起朗读' : '语音朗读'} className={playerOpen ? 'active-control' : ''}
-            aria-expanded={playerOpen} onClick={() => { if (playerOpen) speech.stop(); setPlayer(!playerOpen) }}><Headphones size={21} /></IconButton>
+            aria-expanded={playerOpen} onClick={() => { closeEdition(); if (playerOpen) speech.stop(); setPlayer(!playerOpen) }}><Headphones size={21} /></IconButton>
           <a className="icon-button reader-notes-link" href={notesLink(book.id)} title="我的标注" aria-label="我的标注"><NotebookPen size={20} /></a>
         </div>
       </div>
@@ -538,6 +604,11 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
               })}
             </nav>}
             <h1 lang={heading.lang}>{title}</h1>
+            {audioEditions.length > 0 && <button type="button" className="button outline" aria-expanded={Boolean(edition)}
+              onClick={() => edition ? closeEdition() : openEdition(
+                (audioEditions.find((item) => item.language === language) ?? audioEditions[0]!).language)}>
+              <Headphones size={17} />{edition ? '收起有声阅读' : '有声阅读'}
+            </button>}
             {seriesPosition && book.chapters.length > 1 && chapterTitle.text !== heading.text &&
               <h2 className="series-chapter-title" lang={chapterTitle.lang}>{chapterTitle.text}</h2>}
             {language === 'zh' && <p>{chapter.description}</p>}
@@ -553,7 +624,10 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
               className={`semantic-block${playing ? ' speaking' : ''}`} aria-label={block.zh.heading ?? '引言'}>
               <div className="block-tools">
                 {count > 0 && <a href={notesLink(book.id)} className="block-note-count" aria-label={`本段 ${count} 条标注`}><Highlighter size={14} />{count}</a>}
-                <IconButton label="从此段朗读" onClick={() => { setPlayer(true); speech.start(block.id) }}><Play size={15} /></IconButton>
+                <IconButton label={edition ? '有声定位到此段' : '从此段朗读'} onClick={() => {
+                  if (edition) audioPlayer.current?.seekText(block.id, 0)
+                  else { setPlayer(true); speech.start(block.id) }
+                }}><Play size={15} /></IconButton>
               </div>
               <Translation block={block} mode={mode} />
               {block.figures.map((image) => <Figure key={image.id} media={image} lang={language} onOpen={() => setFigure(image)} />)}
@@ -594,6 +668,7 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
         </article>
       </main>
     </div>
+    {audio}
     {listenOpen ? <Modal title="仅收听" className="listen-dialog" onClose={() => setListen(false)}>
       {listeningMedia && <img className="listen-art" src={resourceUrl(listeningMedia.src)}
         alt={listeningMedia.alt[listeningLanguage] ?? listeningMedia.alt.zh} />}
@@ -609,7 +684,10 @@ function ChapterReader({ book, chapter, route }: { book: Book; chapter: Chapter;
       {selectionButton('笔记', <NotebookPen size={16} />, (anchor) => { setEditor(anchor); clearSelection() })}
       {selectionButton('给 AI 批注', <MessageSquareText size={16} />, (anchor) => { setEditorialAnchor(anchor); clearSelection() })}
       {selectionButton('从这里朗读', <Headphones size={16} />, (anchor) => {
-        clearSelection(); setPlayer(true); speech.start(anchor.blockId, anchor.language === prefs.speechLanguage ? anchor.start : 0)
+        if (edition && anchor.language === edition.language) {
+          audioPlayer.current?.seekText(anchor.blockId, anchor.start); clearSelection(); return
+        }
+        closeEdition(); clearSelection(); setPlayer(true); speech.start(anchor.blockId, anchor.language === prefs.speechLanguage ? anchor.start : 0)
       })}
     </div>}
     {crossBlock && <div className="selection-bar" role="status"><TextCursorInput size={17} />请在同一语义区块内选择文字</div>}
