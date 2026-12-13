@@ -4,7 +4,7 @@ V3.0 六阶段任务定义见[路线图](ROADMAP.md)，实际完成和验收证�
 
 ## 有声生产试点接续
 
-- 地质系列第 2 篇中日文均已由 [单篇本地自动生产](AUDIOBOOK.md#单篇本地自动生产) 生成并在本机阅读器验证。中文预览为 `http://127.0.0.1:4188/#/read/hadean-zircon-water/main`，日文为 `http://127.0.0.1:4189/#/read/hadean-zircon-water/main`。两者音色与内容听审由用户完成；反馈前暂停后续阶段。
+- 地质系列第 1、2 篇的中日音轨均已在本机准备完成，按用户指令进入公开站试播。正式发布检查以 Pages 的 build、deploy、verify 和实际播放器验证为准。入口为[《地球如何成为一颗行星》](https://thr1345833940-bot.github.io/personal-reading-library/#/read/earth-became-a-planet/main)和[《一粒沙里的冥古宙》](https://thr1345833940-bot.github.io/personal-reading-library/#/read/hadean-zircon-water/main)。
 - 用户听审后再按反馈调整读法或参数；无修改需求时，由用户明确决定是否进入小批试点。后续阶段和采用条件见 [本地语音生产路线图](ROADMAP.md#本地语音生产路线图)。
 
 ## 接续实际稿件

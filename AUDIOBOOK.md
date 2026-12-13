@@ -104,4 +104,6 @@ pnpm exec playwright test --config playwright.audiobook.config.ts
 
 预留方案是用户批准的现有静态托管或独立对象存储。应支持 HTTPS、`audio/mpeg`、`application/json` 和 Range 206。异源索引和时间轴需允许站点 Origin 的 CORS。先上传 `editions/<hash>/` 的不可变资源并核对校验值、可播放性与 Range，再更新 `catalog/<book>/<chapter>/<lang>.json`。版本目录可长期缓存，小索引短缓存，回退时恢复旧索引。无索引、版本过期或外部服务异常时，阅读器保持已有语音朗读入口。构建时没有 `VITE_SHUYU_AUDIO_BASE` 就不会请求音频服务。
 
-本次交付以本机预览验证。付费存储、外部上传和正式站点开关需单独授权。
+经授权试播的音轨登记在 [公开音频包清单](content/audiobook-release.json)。本次包括《地球如何成为一颗行星》和《一粒沙里的冥古宙》的中日版本。音频包保存在 GitHub Release。正式 Pages 构建核对 SHA-256 后将它们复制到同站相对路径 `./audio/`，并将音频、索引和时间轴纳入上线字节核对。Git 中只存放清单和代码。
+
+本机可下载清单中的 ZIP 到同一目录，再用 `SHUYU_AUDIO_ARCHIVES=/absolute/path/to/archives pnpm build` 重建试播版。保留 ZIP 文件名和字节。更新音轨时先准备和校验新包，再以新 Release 版本和摘要更新清单。正式上架仍按[出版规范](content/PUBLISHING.md)核对授权范围。
