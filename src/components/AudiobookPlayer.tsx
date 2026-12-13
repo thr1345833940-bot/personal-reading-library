@@ -53,7 +53,7 @@ export function AudiobookPlayer({ edition, languages, rate, follow, initialSecon
     position.current = bounded
     setTime(bounded)
     store(bounded, force)
-    const cue = cueAt(edition.cues, bounded * edition.rate)
+    const cue = cueAt(edition.cues, Math.round(bounded * edition.rate))
     if (current.current !== cue || playingRef.current !== active || force) {
       current.current = cue
       playingRef.current = active

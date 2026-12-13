@@ -1,5 +1,10 @@
 # 开发进度
 
+## 地球深时有声阅读公开试播（2026-12-14）
+
+- 以正文 `7be8ad7` 为基线，按用户指令准备上架《地球如何成为一颗行星》和《一粒沙里的冥古宙》的四条中日音轨。使用已生成的固定参考版本。压缩包和校验值见[音频清单](content/audiobook-release.json)，音频产物由 [GitHub Release](https://github.com/thr1345833940-bot/personal-reading-library/releases/tag/audiobook-hadean-zircon-water-v1) 提供。
+- Pages 组装同源音频并在线核对 MP3、时间轴、播放索引和对应正文。浏览器将播放器时间换回最接近的 PCM 采样点，避免跳到精确句界时仍高亮上一句。线上状态以 [Pages 运行](https://github.com/thr1345833940-bot/personal-reading-library/actions/workflows/pages.yml) 和 [试播入口](NEXT_TASK.md#有声生产试点接续) 为准。
+
 ## 单篇本地语音生产试点（2026-12-12）
 
 - 地质系列第 2 篇《一粒沙里的冥古宙》中文，以已部署正文 `7be8ad7` 生成完整音轨。Qwen3.5-9B 从有限读法中选择 7 项，共覆盖 15 个原文位置。保留括号中的英文和缩写，实际书稿字节与发布基线一致。
