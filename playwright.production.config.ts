@@ -5,6 +5,7 @@ import base from './playwright.config'
 export default defineConfig({
   ...base,
   testDir: './tests/production-layout',
+  workers: 4,
   timeout: 45_000,
   use: { ...base.use, baseURL: 'http://127.0.0.1:4182/personal-reading-library/' },
   webServer: {
