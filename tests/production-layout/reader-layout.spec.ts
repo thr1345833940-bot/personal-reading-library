@@ -56,7 +56,8 @@ test('地球深时的长系列目录可跳到第零篇、第一篇和末篇', as
   await expect(page.getByRole('navigation', { name: '系列篇目导航' }).getByRole('link', { name: /上一篇.*第 0 篇/ })).toHaveAttribute('href', '#/read/geologic-time-readable/main')
   await page.goto('./#/series/earth-deep-time')
   await entries.last().click()
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('第 15 篇：卡利姆纪')
+  const lastBook = books.find((book) => book.id === 'calymmian-stratified-oceans')!
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('第 15 篇：' + lastBook.title.zh)
   const neighbours = page.getByRole('navigation', { name: '系列篇目导航' })
   await expect(neighbours.getByRole('link', { name: /上一篇.*第 14 篇/ })).toHaveAttribute('href', '#/read/statherian-nuna-assembly/main')
   await expect(neighbours.getByRole('link', { name: /下一篇/ })).toHaveCount(0)
