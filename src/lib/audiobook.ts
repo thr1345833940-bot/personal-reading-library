@@ -13,6 +13,15 @@ const timeline = z.object({
 export type AudioCue = z.infer<typeof cue>
 export type AudioEdition = z.infer<typeof timeline> & { url: string }
 
+export function resolveAudioUrl(dir: URL, audio: string, audioUrl?: string) {
+  if (!audioUrl) return new URL(audio, dir).href
+  const resolved = new URL(audioUrl)
+  if (resolved.protocol !== 'https:' && !(resolved.protocol === 'http:' && ['localhost', '127.0.0.1'].includes(resolved.hostname))) {
+    throw new Error('Unsupported audioUrl protocol: ' + resolved.protocol)
+  }
+  return resolved.href
+}
+
 export async function loadAudioEdition(chapter: Chapter, language: Language, signal: AbortSignal): Promise<AudioEdition | undefined> {
   const configured = import.meta.env.VITE_SHUYU_AUDIO_BASE as string | undefined
   if (!configured || (language === 'ja' && chapter.blocks.some((block) => block.translation !== 'current'))) return
@@ -22,7 +31,7 @@ export async function loadAudioEdition(chapter: Chapter, language: Language, sig
   const key = chapter.bookId + '/' + chapter.id
   const indexResponse = await fetch(new URL('catalog/' + key + '/' + language + '.json', base), { signal })
   if (!indexResponse.ok) return
-  const index = z.object({ schema: z.literal(1), edition: hash }).parse(await indexResponse.json())
+  const index = z.object({ schema: z.literal(1), edition: hash, audioUrl: z.string().url().optional() }).parse(await indexResponse.json())
   const dir = new URL('editions/' + index.edition + '/', base)
   const response = await fetch(new URL('player.json', dir), { signal })
   if (!response.ok) return
@@ -39,7 +48,7 @@ export async function loadAudioEdition(chapter: Chapter, language: Language, sig
       || item.end > (limits.get(item.block) ?? 0)) return
     previous = item.to
   }
-  return { ...data, url: new URL(data.audio, dir).href }
+  return { ...data, url: resolveAudioUrl(dir, data.audio, index.audioUrl) }
 }
 
 export function cueAt(cues: AudioCue[], sample: number) {

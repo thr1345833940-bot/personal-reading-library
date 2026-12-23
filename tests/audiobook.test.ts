@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { normalizeSpeech, planSegments } from '../scripts/audiobook-plan'
-import { cueAt } from '../src/lib/audiobook'
+import { cueAt, resolveAudioUrl } from '../src/lib/audiobook'
 import type { Chapter } from '../src/lib/content-types'
 
 test('spoken number and unit substitutions retain atomic DOM offsets', () => {
@@ -54,4 +54,12 @@ test('fixed-reference windows keep multiple sentences together and preserve thei
   const longer = planSegments(chapter(text), 'zh', undefined, 192)
   assert.equal(longer.length, 1)
   assert.deepEqual(longer[0]?.sentences.map(({ start, end }) => text.slice(start, end)), sentences)
+})
+
+test('resolveAudioUrl prefers direct https release URL and falls back to same-origin audio', () => {
+  const dir = new URL('https://reader.example/audio/editions/' + 'a'.repeat(64) + '/')
+  const releaseUrl = 'https://media.example/releases/download/audiobook-media-v1/sample.mp3'
+  assert.equal(resolveAudioUrl(dir, 'audio.mp3'), dir.href + 'audio.mp3')
+  assert.equal(resolveAudioUrl(dir, 'audio.mp3', releaseUrl), releaseUrl)
+  assert.throws(() => resolveAudioUrl(dir, 'audio.mp3', 'http://example.com/sample.mp3'), /Unsupported audioUrl protocol/)
 })

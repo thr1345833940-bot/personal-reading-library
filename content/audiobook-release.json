@@ -1,10 +1,18 @@
 [
   {
     "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-hadean-zircon-water-v1/earth-became-a-planet.zip",
-    "sha256": "4bb1d94d0da3dde591f488706609ee5d900d01bccfb3cf36d99e64a9a0e8c206"
+    "sha256": "4bb1d94d0da3dde591f488706609ee5d900d01bccfb3cf36d99e64a9a0e8c206",
+    "media": {
+      "b6251df7972d9df7d20b8807bf3e0900b5649f86a7934c65498d819b588dec19": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/earth-became-a-planet--main--zh--b6251df7972d.mp3",
+      "45841636f83594ebf1d6d82af7311b53b45cff4f27540d3b26ed74e035b481d1": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/earth-became-a-planet--main--ja--45841636f835.mp3"
+    }
   },
   {
     "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-hadean-zircon-water-v1/hadean-zircon-water.zip",
-    "sha256": "2e70e7d1276d411c6b6529eff3653c6aec4e5b5f2ebc4e0d95f6ce6010748ca0"
+    "sha256": "2e70e7d1276d411c6b6529eff3653c6aec4e5b5f2ebc4e0d95f6ce6010748ca0",
+    "media": {
+      "dcc8b118532f4bbafb493fdbbb736333f9035d709ee7fb3b87e41548398d68a7": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/hadean-zircon-water--main--zh--dcc8b118532f.mp3",
+      "23cccfb2576c47fc284f143f7b864c17461eefc884a7d6c947a2e037b4bd486c": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/hadean-zircon-water--main--ja--23cccfb2576c.mp3"
+    }
   }
 ]
