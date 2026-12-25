@@ -14,5 +14,13 @@
       "dcc8b118532f4bbafb493fdbbb736333f9035d709ee7fb3b87e41548398d68a7": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/hadean-zircon-water--main--zh--dcc8b118532f.mp3",
       "23cccfb2576c47fc284f143f7b864c17461eefc884a7d6c947a2e037b4bd486c": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/hadean-zircon-water--main--ja--23cccfb2576c.mp3"
     }
+  },
+  {
+    "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-catalog-v1/geologic-time-readable.zip",
+    "sha256": "0054dcac17399dcd4952519080f9d57bd497a87cb85f2b72cc7ce1e77ca2aaec",
+    "media": {
+      "697b2b83d601bcc5ed6f8fbb6f86a95c109ff509cef3b434d541ff919de2b0fd": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/geologic-time-readable--main--ja--697b2b83d601.mp3",
+      "669ab153a914c45b1b6bed1ed6705df6e79d2ae195833c837c98ca89c19c5a59": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/geologic-time-readable--main--zh--669ab153a914.mp3"
+    }
   }
 ]
