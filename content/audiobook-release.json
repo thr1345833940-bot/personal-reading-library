@@ -30,5 +30,29 @@
       "33a5f9c2c2fd53372417157d0c4bbf03b8b03c6e7c708d88314fa79c91212605": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/acasta-early-crust--main--ja--33a5f9c2c2fd.mp3",
       "d2cc466c846406bbbdad2b772026ebce2a853dbd44e98f8b7451068a10845c92": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/acasta-early-crust--main--zh--d2cc466c8464.mp3"
     }
+  },
+  {
+    "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-catalog-v1/isua-ancient-ocean.zip",
+    "sha256": "cc14579f09a8391b71ce03efa426865571698a1bcef073660fc43e0d74778986",
+    "media": {
+      "574a818558fa3ebfbb3681767b6ca628fc2956ac5e41b132ee736f22521b396a": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/isua-ancient-ocean--main--ja--574a818558fa.mp3",
+      "55d32657e0772698d15ddc37cfe156e6d56ac8ff678628e9abf02df4a9bfb80a": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/isua-ancient-ocean--main--zh--55d32657e077.mp3"
+    }
+  },
+  {
+    "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-catalog-v1/isua-life-evidence.zip",
+    "sha256": "0be4fc91aa56a6e9fec5a2b8a3a0b0eecdbc15fe2b99cc37c4d41c5ff04e28e4",
+    "media": {
+      "7546fa730a995b5329b8fef1d88fc765ea6f1a10b70ef9236b60613fb386841e": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/isua-life-evidence--main--ja--7546fa730a99.mp3",
+      "cd6f772dd18d5902157807fe8540860ce71bc7def16a60282693afc4c235122e": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/isua-life-evidence--main--zh--cd6f772dd18d.mp3"
+    }
+  },
+  {
+    "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-catalog-v1/paleoarchean-greenstone-and-land.zip",
+    "sha256": "2028e7232bfe83b551fac913cc31c1cff1b0976657356499e937784762d52223",
+    "media": {
+      "4721c1aad103bb126343a4c830d665eebb15579007894398cd1d60a338296c1c": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/paleoarchean-greenstone-and-land--main--ja--4721c1aad103.mp3",
+      "936e7fa4b7743d4e09181a39d1116fb17d7458fa597e2c7b694cd170a8ab7b2d": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/paleoarchean-greenstone-and-land--main--zh--936e7fa4b774.mp3"
+    }
   }
 ]
