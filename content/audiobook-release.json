@@ -54,5 +54,53 @@
       "4721c1aad103bb126343a4c830d665eebb15579007894398cd1d60a338296c1c": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/paleoarchean-greenstone-and-land--main--ja--4721c1aad103.mp3",
       "936e7fa4b7743d4e09181a39d1116fb17d7458fa597e2c7b694cd170a8ab7b2d": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/paleoarchean-greenstone-and-land--main--zh--936e7fa4b774.mp3"
     }
+  },
+  {
+    "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-catalog-v1/mesoarchean-cratons-and-coasts.zip",
+    "sha256": "fd447b0d790ac99bbae6a5beae81554c61557d19fcb93bbe265c52466ccd675a",
+    "media": {
+      "c710016488bce0944b0ba560becb3d2ecbe13c801dca9ee84720103f1f214088": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/mesoarchean-cratons-and-coasts--main--ja--c710016488bc.mp3",
+      "3fc9168e0e4471daa630dda893dfcbc8bb39bab7000e05c76a5d7e306b614647": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/mesoarchean-cratons-and-coasts--main--zh--3fc9168e0e44.mp3"
+    }
+  },
+  {
+    "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-catalog-v1/neoarchean-oxygen-oases.zip",
+    "sha256": "61253ff7a95f14224547958dca0d1911c0390ae04355642c48c5798b040f7a97",
+    "media": {
+      "ff6ff65ff9654848f0e6b6a2172d0fc08d84f503c628cd7bbeb83f122d5cc805": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/neoarchean-oxygen-oases--main--ja--ff6ff65ff965.mp3",
+      "e55aa612c406caadebe5bc98f5f9a7cb50615defbd576894456658f3742617a5": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/neoarchean-oxygen-oases--main--zh--e55aa612c406.mp3"
+    }
+  },
+  {
+    "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-catalog-v1/franceville-macroscopic-life.zip",
+    "sha256": "ddc9bbcc58123e85625a68e19bb0acff7dbaac5fd85573d0d51c91e52d0699f8",
+    "media": {
+      "445c2744bc50708738716f58db1fb4246f654b1959fafe3d5977eab03f9a90f6": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/franceville-macroscopic-life--main--ja--445c2744bc50.mp3",
+      "d4d1f5b221782242012d89b48f8c7dce906a320ff5889387c37d5b5656f09288": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/franceville-macroscopic-life--main--zh--d4d1f5b22178.mp3"
+    }
+  },
+  {
+    "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-catalog-v1/oklo-natural-reactor.zip",
+    "sha256": "e29dac4fd1337648ebb1ec7492c62361cc319bef5dde8b7c9464e676802e0539",
+    "media": {
+      "a3f8d6a04576633aa9865e5f9f7ddd27dd4367b27944ff8414a4bc1059d326cb": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/oklo-natural-reactor--main--ja--a3f8d6a04576.mp3",
+      "3062c51fb43d486dbac48d1220149fbc6033a141ae16d5c51091f7e636b8ec8d": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/oklo-natural-reactor--main--zh--3062c51fb43d.mp3"
+    }
+  },
+  {
+    "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-catalog-v1/gunflint-microfossils.zip",
+    "sha256": "41b308b4f2f1b366fd7f4ea78adf95781b58d76787b0d58e4061c471e9bcab2e",
+    "media": {
+      "38952e262e69d2a787d01550af90b552b98d0e97d39dcf8a2ff123bb92e1c688": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/gunflint-microfossils--main--ja--38952e262e69.mp3",
+      "96995e3fe9d35090d3ff8b0350efc707ac422b87283898bb2e3fbbdbea7cdf99": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/gunflint-microfossils--main--zh--96995e3fe9d3.mp3"
+    }
+  },
+  {
+    "url": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-catalog-v1/calymmian-stratified-oceans.zip",
+    "sha256": "b43da2a8c02ce74a20360c32b55f5f205bfc28ab0ccf14c18d536ad183bff92e",
+    "media": {
+      "3ab33da7904545220059e4cc2561ee0805f54e40f51add9fbf63590f9db34c04": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/calymmian-stratified-oceans--main--ja--3ab33da79045.mp3",
+      "d405e0913ddaca4ed78138b215150819d2fcf64eec911310148c1947ce23038a": "https://github.com/thr1345833940-bot/personal-reading-library/releases/download/audiobook-media-v1/calymmian-stratified-oceans--main--zh--d405e0913dda.mp3"
+    }
   }
 ]
