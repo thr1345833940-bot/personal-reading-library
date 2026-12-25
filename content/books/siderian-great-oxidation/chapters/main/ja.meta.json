@@ -1,0 +1,27 @@
+{
+  "source": {
+    "entering-siderian": "e0116d3a7345819574dfe6c96bef47619ac28b92690aed5addfc220ca2fb7313",
+    "names-and-timescales": "08a2f48943a9543ce044ec600fd2db3a67ca75bc5edcf70ca58f7111972f46ec",
+    "oxygen-budget": "014d4f3132ccb49f446b33ecd00a6d790cb7efcf7d4bbe52e6a874996870c7e9",
+    "source-sink-change": "7a68e5213f63f90607e41e03874bc13ce14cdc8430b97c990482e081b551f88d",
+    "detrital-minerals": "f01f4e27311cb21b3f6a9313ffb681f8d332a20524fff4eb87910c7bfe11417c",
+    "paleosols": "8c42520657d528036147c3416d49d94afe4773c53ee0cf4f0fbda6b6deadd259",
+    "sulfur-isotopes": "8df1b4884c278cfaa96ba99dd0fc01772ee0d24a13cb0780232a1e55836cd19b",
+    "photochemical-printer": "cebd95dc81874713fa9ab7d00ae2499997b399bde426594d69d4d029e1e33260",
+    "threshold": "586a0c7888bac5f108f7d44d993bde6a6b44aa85982c8d10bc196287a9778d61",
+    "not-single-switch": "00c4e3d3a06a24c1b559d1277ad6550e7147ded3b6e51187230d3b00bd4e4ed8",
+    "red-beds": "c315b7dc292db348b9cc331044beb496aedb9fb80de2eca0eaac95cd7581454f",
+    "weathering-acid": "814c433e687a41dfb5d52fb73faf5489546e931965032630883974064aedd8d2",
+    "iron-formations": "6ff7d8a9b8723a0791e12fee27c02b1cba70bb133bbb68621076c5a40b979b39",
+    "glaciations": "40eef2fc0e583748c4fc913669ebba93f2dc9a861247a30f9e7488092d4fe4d8",
+    "snowball": "0a2edaaa0fcb5c4d118a395cd81d8399ace547d9ccb3cce97bad6a7fcf5bd291",
+    "methane-climate": "b19110eb3d99f70ff2e5dcda65b4b4ab748573c939cc95fe4f50b061e5f7baac",
+    "glacial-chronology": "cb3bd5f820c0dd5b64e8e6f0ed7a118d17fd678b02f9b045e95df1af1d9934e1",
+    "oxygen-delays": "1399bac27c5c06ee4feee119619243a6ecee06d96d76a5d1124c6cb7c0e431d0",
+    "ocean-response": "a8f055f8b3948bcdf0277a78db0580a4d89a95cbd62547fdf625c7d8febc8ef7",
+    "new-earth-system": "c56148869005cfade8aec966330ab482a563a3edb0477b7ac61d69d07f3846ff",
+    "oxygen-levels": "9415f3aa24f88f77fe6a929e0cb63b193c886f9939148d651b0b2799a8043bc6",
+    "transition-to-rhyacian": "0e5a4a6932b97fdf26788e95db090fce64d7186020da06b9e8808782f106a1a6"
+  },
+  "context": {}
+}

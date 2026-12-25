@@ -1,0 +1,19 @@
+{
+  "source": {
+    "opening": "db4c2c74f0bba9f5b9ca30dfc77466477ed956f2956dabd151e56e7c3f6b66a3",
+    "common-problems": "d965457c6a0e506eee22db2b9a5ed6ac09685e3d5ceb5e30f90f602320d2b56c",
+    "britain": "1807895a977945400f1e6c9cd5376b70439a28b0b657ecb4cc652e73a4a7e3a8",
+    "france": "d97cd328538171566e265bc55ebc4af8ce2082acc3f132f35272fef52dc21880",
+    "germany": "62f99ec7c9cd60a223f8e1cd89cc65f98773d406f43f214e7bffddf41171cb0b",
+    "austria": "81e1ec9686f47d691a75471aff8ce25efc25e7538b6ee86ed7380d3f7d8c44bc",
+    "sweden": "8b568d1cc5767a77ebd424799e8ac2c32a1e9d265060339ab842e2606c9997a1",
+    "russia": "b79b0fe75cbc4e8931b773348225c7cd54ed8135fd1baee777ff2fad60d2d656",
+    "international": "09c72d3cab38839c0e73d4bf7575bb513b13472c7f91dae1687d1eaf51f3b396",
+    "comparison": "0f199ff5ad4766547b8f20e5510e2d1a9f02fb684138fea19af42ae0885b299b",
+    "moderation": "e0f83a34160b84684c6dcb69b44f40d26ebe895afcc427f40ac787b05abb08f6",
+    "democratic-communism": "b30747e8522ebe43f4521ebeaa4250f662db5758207564b52c7156c19230aa8c",
+    "limits": "154183f851f4553f8b56f5515c3146414d98b18a3d9dbd823c1add41700a6b42",
+    "conclusion": "8260b81a37488760cf4516a5bf6ddaf95cd9b3769f7608babfeb5490acefcbe0"
+  },
+  "context": {}
+}

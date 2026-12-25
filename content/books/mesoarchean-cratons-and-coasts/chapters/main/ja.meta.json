@@ -1,0 +1,30 @@
+{
+  "source": {
+    "moodies-coast": "bd344da3bae4bdb80baeeac2afb88d2415b9958ca10034c2ce6555713e3b5070",
+    "base-drilling": "1bf8e3cf52125ae4aeedc0e6b467cb4786f73edf4c20f89b4b224d59884ca60d",
+    "sand-and-time": "ef216cb15f3fa151b6f8cccad9043167a266f5672c32f56d089f5f3408023834",
+    "tidal-clock": "f56239a780d9c483c8b36aafdb0d71819d963edc13a85d2e8b80fc3af9c68f8a",
+    "tide-reassessment": "07389b3923861496853b7f8aca63605a0b7f46009569ccafec50e92623912774",
+    "lunar-orbit": "7fba938d69af4957c96091b13ca66dd91c2bd366257029bf6d58ac0f921ed2fd",
+    "tidal-evolution": "b481a0867261d3d21a5177f724145caef84e50f78ec83982abb38e4ce7326f96",
+    "microbial-mats": "042dd0c00db385c6bb2e6bc3be5c30a1f1e181a165f574891964ed37a5e5b5a8",
+    "metamorphic-overprint": "9d37d81c14dc124d05d8a7dd76fc3a6308dfbcd2d336ed5b29777578bb7f2e50",
+    "stromatolitic-mounds": "e54300316254db33de603730d95497367c5d579b13e56ce5356aec84f0093211",
+    "basins-and-continents": "17edd71139b8c80c67f0440c89dde64e71ee44556c4aba277c1c3261d6fae250",
+    "craton-roots": "90d0a71a9bbb04451be0bbfccab4162cb46f9fd16f2f46c58eb5006d7db0edfc",
+    "craton-buoyancy": "18eb83b2c34d4cc3895db4c681a266debc14c36c8e5410f1452fccd8744e2661",
+    "root-fluids": "53f140b857c6b681027f4988885e5abdf7f476e41737c9657615d344fac03442",
+    "craton-destruction": "3ad6fa2425a8117a8e532ff3e1c4f09ef15c64dc901e5ba31b9a1d39ca20d8fd",
+    "weathering-craton": "4510185ce4737ee402b594d66f993452250ddf4d361924585b64a9352b3cc8c2",
+    "pongola-basin": "dcdb3af37bb8ef345492fe2baffbdee98e11a317276279afe80439f614170549",
+    "pongola-oxygen": "f30b6f3e28ca4ea6c3cf791d597d1b8ccd95c6b55913c67e522e04173a72e38e",
+    "iron-sulfur": "1662925b4f29b054f8205c3029d7cf35fa9ac6b6cb666f472f5f18653c016c92",
+    "nitrogen-cycle": "4190e42309e5d9562b77cf2296152c9be74bf142a1d212f155da5afe5666db5e",
+    "oxidative-weathering": "c87e043d83a067926b6a78c7bf7ec33843dfbd580948751b34e12db17db4e652",
+    "pongola-glaciation": "48a39b88ba8f6eb3f07ed1beb61279c322a70823c79117dd1308acf38e29ca11",
+    "triple-oxygen": "041c67143521d2a1b1b52b644624eb13efac123bb72ce36cb69683131ffa4dcc",
+    "early-climate": "d15a4d8b8c88602914ae726d39e206cfede9095ac5b76f39c0519ad09fe0d913",
+    "closing": "6c955ccf49ed831aaf424a06715664de87972803d9762d87a9e6388b108dde32"
+  },
+  "context": {}
+}

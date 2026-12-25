@@ -1,0 +1,27 @@
+{
+  "source": {
+    "black-shale-puzzle": "a91bd8b51ed893517eb269c60e89e3c80b2f2e7454d87e387737892b17addb39",
+    "basin-architecture": "47d503f597ee687853852a8c499a09e2bc5a5d0b22568692e8059c2d94be5633",
+    "the-fossil-bearing-interval": "77ec6772e25535814d59dd54335aa6a54251096b1eb36488e1d024b3bfc16d2b",
+    "age-bracket": "78d4bdd687ab12e484f0665a37bd438c24e909256f9bb4a9e673c1bfc5a14d93",
+    "evidence-and-interpretation": "118d38831f34cf3bcfea43f3edf22657bc810bcad3ee0ee20726af2a1fae7f60",
+    "pyrite-preservation": "581438418e1391d0042452e68612537d49eb5624937df5384f70674653ecc715",
+    "concretion-challenge": "845f3b2030bf74c061b52cb7f7fc75c6a92bd747b54223748702a966520ed346",
+    "tomography-and-compaction": "6e70454b07a0c472b93153adcfa2e37649d5186dfd05712464fba37994d92f31",
+    "sulfur-chemistry": "cbb3b20bc9565704f079f2c379e043684e77a3e5f7cbb5a95d0be50596715156",
+    "paiste2024": "da3fc29cd3ba57872a7fa490dbb033ed15ee90deaac4e79c15d99683289bc44a",
+    "new-pyrite-evidence": "beba4d04d025c757b816750fa5f869d91ee8c5ea5537add3641ae99dd0c7fd62",
+    "arsenic-2025": "8982f5fd1e48d55e94afc7b88e82d846039c5a0bbd775c4980d1029b31be810f",
+    "metal-evidence": "7a721a5d11ebe3fcdc993437c49433b4501ca79a855b68f2dd8016690bd184e3",
+    "microbial-mats": "6865627343d7a6787798eb793ca187bb15ec5ed012d061d185582f414234b03c",
+    "movement-claim": "a713758ac9098477236503d94d0615fc64377e95f5caafc4daa6a0bbab962d82",
+    "local-environment": "7b06724b98267af6b23e81cf1601ebd0db0c5659ad6b70560fa040e0769caa4e",
+    "salinity-and-restriction": "d083732ccfa11f93938895a8eecc34ac4fc6ac774f0546b8416050d899f498ae",
+    "phosphorus-window": "bf219988f0cfd9a3a5559d4a863ec7a02323b1d869595355107bc1b48cfa83df",
+    "nutrient-comparison-2026": "15b6abcb00af0ccd5be91c40c5441917cef6053b978333ef40d8e3e887fdf288",
+    "scientific-independence": "e30661f65796b1bcfa4a33ed56d4e5778d69a735cc979ea9bd09ca5307dba9dc",
+    "evolutionary-significance": "e054f451565a9c6c3db812a1d879e839473b8d1cc63c664bd1115c8a485a3da5",
+    "oklo-and-next": "15c508b8b3d77f8bb3b1d0f2f964979c6e9eb21e3d16b7d8f3cb4febe2506786"
+  },
+  "context": {}
+}

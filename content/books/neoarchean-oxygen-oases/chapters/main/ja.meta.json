@@ -1,0 +1,32 @@
+{
+  "source": {
+    "opening": "ac1f1d4a096faca3e54a4be80f3261000c70ff64f542bf5af53749b8819e2ad9",
+    "witwatersrand-rivers": "2360632c932b667e03710f6acf069a8b7e70c85aa03213a8daab596a8854bae7",
+    "detrital-minerals": "7b5b0f96dd36f86be5f3d5a4d8736b2743576c18127dbc9db95dfdf9c60c2ad6",
+    "sulfur-in-air": "5f117e0c56b8cddefbb517b5576b62d6d8256061bbd6807b90516c26e8bae83c",
+    "atmospheric-threshold": "6ffccb21f4547b90dcc04f76e48fcfd86a80c0c1c051b19d0c85f9707d71c516",
+    "photosynthesis-water": "4cb62084e8bcd8e2062c84ab9e277cfbaea004c70806103d179004b86d0f96da",
+    "tumbiana-lake": "fa5ada1aed2c4fddf6391746329d4af1e3b64e9ac7eb9a0e4ed26aab11c1db81",
+    "tumbiana-body-fossils": "6c864d394d83e1edff19e35dcf34e60c36015a2cddfa0f150fa7c3d8037a162a",
+    "molecular-clock": "c5a1d9304f5be9d8bb44179ffcf011a7417f16411926a4c73b2b25372fe9542f",
+    "oxygen-oasis-physics": "3796ec49e79eda1b8ec0b54a2f37ec61f1aa066d658af08f2b4e6f486e040fab",
+    "banded-iron": "13f00b88baba5dea3b7f2f0211cc415b35162f0c349c78d10f007e2fb75bcaf1",
+    "iron-alternative": "7651894f18013add0b372faf3edc8f94d65807a68150eb615ada75853a6af284",
+    "iron-bands": "9a0951b8f4f727a16a6fd7d6415144942b0469cbc216302082d91696f38c630e",
+    "oxygenated-shelf": "764aa48654734b30c0d1b97a2ab0e518670236e35de8fe360ec81d9260814738",
+    "nitrogen-oscillation": "af559b80739079e79ffd26b8fdee4e720d5063fe7eae611defa36da5afd7409b",
+    "benthic-oxygen": "69ce81e600bf85b3f4044eae844d360e27b3588ea17b97b1cf3d188f5e1d1866",
+    "phosphorus-pulses": "ec4fd69a9c88c311e51bb90f5f2a2bd1620103620f5a0617861031886810eaeb",
+    "mcrae-whiff": "8606953c52cce5e8bd7ab7a803b3c0ce10857667c0b008e99653ee83df38a105",
+    "mcrae-reassessment": "1323951da53c38f9ea125ceceefd86131a970b6973e8c11ca6d2ccedc835cd15",
+    "mcrae-debate": "93c03480e1a972df14026e2e6e900f3e0d76fb8f5fafc115cfe319e32c05a9de",
+    "volcanic-feedback": "aa5a2fad4016bc1c7f686d0ad57830e556a014f32591c81ef2bf731d44e80058",
+    "steranes-reassessment": "ff45f9ee6740b402ba0e789d4ed62f780a853f9c476c9208961e3f098309ca88",
+    "oxygen-budget": "43e5c5fff11e040014be64271b7a67b7f365bfefb8f107ea1ccf5e4012defcca",
+    "oxygen-sinks": "0eb08a126d6373d70dbe52ac58f7497f9515ad6086d5b59ce96e0ba60b5066ab",
+    "continents-redox": "37b6b3b17835e7e917d5cab2e861fc6284d481b9fca4dc0eddbf52c900f89a1b",
+    "atmospheric-feedback": "6f155ac7916fe0517aae1275a7846fd41813f062b0e53072297794b2d03b49f6",
+    "next-oxidation": "16d1c6edea302efbb572264cad465e694ea9e0996ad10f1a22c87341d896501f"
+  },
+  "context": {}
+}

@@ -1,0 +1,24 @@
+{
+  "source": {
+    "opening": "34168b7fb555cdcb96a0de073f10970e7beef1b2710f9ffe438f0be18b6c47f4",
+    "village-world": "1967345f09b68384163d7f74f899a4f36f637878ec11efce8cafc24e9eb573e0",
+    "language": "bc3c634e478bde8c796b6978502ec2bd18a8f6ee4628f312cdd72d2c64a91f8f",
+    "early-politics": "59de255e8e1c4f4a1f8561695af30d1947810f9830fd5bcbb6d48ec719345dfa",
+    "roads": "47f66dd5ef14473856c0de2b3df615978f4ad85652d3229316598df2b6867cdf",
+    "railways": "ab7572f0f2e5717e7184c63b2e10d185f5e6d28a1d43a10cfb54bf980b130cf5",
+    "migration": "a80f65d3d9255f7f0b310f3457ee9dcea82b12dd4f7157c0555f98ae6c0ef627",
+    "schools": "423901f3b785c1aef651f1fe57f641c466da566594d2348da0b2a5ba7797fe8f",
+    "teacher": "f9656316fed68c7f2774c0250f7dc10b7e375d47894206918604ebc04e5ec10e",
+    "little-homelands": "dcc8899d57d9be0d299ae4e49751753f191cb310a6022d6a2d3e28b4eb0fcf8c",
+    "municipality": "0eb9a50c41eb76e907febd6ab0fc65d04e704f3209a2941e86b8e8c8cdfe6376",
+    "conscription": "2a8f0cc8a23b76bbbadf92b6954620efba07f91ee9b4ee492d1b7a839b0bd19b",
+    "anti-militarism": "0fa333e35f1ff108d89b538dc614276ba9abe4dd5e964f3d160c113113400474",
+    "regional-conflicts": "bc59ba7b580495b951ef29d84643310810e03418ec4ef9338e4a97d9039ac8fa",
+    "gender": "73fab365dc0d9baa8631c88d470962820d492114becd71916e9b73af92ff1740",
+    "war": "1c22669aa3ccb31fb1cc3afc7c65e620bc07ac2138251819df905e0e22aeea4d",
+    "empire": "dc27afd1eb94ac9bca9248617a2e6cc962becd46ed3cd1a0cb27b12593bb19e4",
+    "historiography": "c7d8a9aed51c953f1cb61f699ab98ef24eb068de51acebe48cb8179e7743085b",
+    "conclusion": "d158a57e762a880ad13ec0c2437807236cbaaa31ca687d7e75bfd1491a7eeb4e"
+  },
+  "context": {}
+}

@@ -1,0 +1,23 @@
+{
+  "source": {
+    "opening": "2c7e7be29db80fd3957bb7288d9a4b5d7ab0426832bf60fd26df015a5e1235fb",
+    "mass-spectrum": "56b97b6524ef323d0594647abf3c74a9b636f508d160a87e7f1313ac4304405a",
+    "discovery-chain": "37e34bd866072e16767a9f7b34fcebb64d45a6e1d74c04526fedb916eb388633",
+    "kuroda-prediction": "f74ed89c84948fa7361ae55ebafa236517bb8886c5ac1d61b2e93946d3af81d2",
+    "geological-setting": "ff8ddfdc5ab04c15ee82c4bfdb0ebea94c973dcd7a8876c4674025b68fa34581",
+    "oklo-geology": "54623d6952e83a1e0559d544302ea9f46380b05eb8ca8b9d84da3a47e12ed2d8",
+    "uranium-chemistry": "7563136bd129af86f9cfcf9a278d0d6f7aa28b7f983740fb879d2b61d5c84d7d",
+    "uranium-isotopes": "a2db1486b80586a5dc9263db296526116175cfa761b07a4d13d042a300ab43cf",
+    "fission-energy": "30201534ee1dfaa12bf96b77592d6f5372419d06f868a6e330436dfdb3d31907",
+    "water-moderation": "230f72a7b1d33077112d8283dc39e8a26761b706390922b6abb774ba192111fe",
+    "xenon-clock": "206e2c583c74aa3b22851b375cb161f6878960196a0a496cfd97a8c5034c20c0",
+    "reactor-cycle": "bf9fe56f99f83ebbda32d895cb094a6a33ff4cf9cedcb054e0c6825203d9c4dd",
+    "basin-constraints": "6c10f86256615d7187c21f4e3bb7aa1bfec8e7644536a0c07e99254ae033d9b3",
+    "product-retention": "18b32a0686fc2cbf43def8a63d069d2c67a013bb237f7bf0a3c15aa0e2c5602c",
+    "cesium-barium-clock": "3172204af3b26e1651c791b3adf46aeb361ac0c4c8a160af52abc5282077f949",
+    "waste-analogue": "a423b30836a58559189bfa16f115334dd65c4e9dc79c8a5eff0924bc94d5a951",
+    "fundamental-constants": "193e5d53562dfb890a40317cf5dce28a83ca42af0c957830f287dbcd0cfbf181",
+    "conclusion": "a015f173618fa0a6d72af12fb59d7aea2b6d16acc14e7390a2900baf41223521"
+  },
+  "context": {}
+}

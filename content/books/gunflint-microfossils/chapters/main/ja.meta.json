@@ -1,0 +1,30 @@
+{
+  "source": {
+    "opening": "f73b3e8cbc5bc350606d7ab811f9f00534c4d53207d09235127d80527c7ea601",
+    "place-and-age": "1c727dc9088d91484b6dc778fcc6b4297640f2b8181f74c7b272b439c4cf2605",
+    "discovery": "957227e8d029eea06ff01b56388111bf9c4f71c7c3b6955fb7e36e2b4fe2186e",
+    "fossil-forms": "e27e26ac95c6951479baea86dd1163b5bb2a62a8217d10233a35d691eccc65f0",
+    "stromatolites": "8772fa9270615b21a5ae37dd9878747dfcbf4f3d560cd48f29cfcbcb80d9ae65",
+    "preservation": "dbb5ccfb77ac0d64f0d8eb8f7151ff951f0b0235caddc47c919247b1dc402ae3",
+    "molecular-remains": "c22529c3b37d16d796b331f533a8ff71f4d7b8250e932e9ca951124440c0b885",
+    "decomposition": "27ec903b720dc0620276a0a987a0cfe92aad363ee784a44bb2806bb1c6ed4b37",
+    "redox-ocean": "76576be6d821307daea816b1bc2d50f9effd5fdfb92f0e962e5ac15141bf293e",
+    "metabolic-pathways": "7a8230c117ba5c6e720c6943660aae0e0d77c406dcfdd1e554f2066708a9cf31",
+    "intracellular-iron": "36e04d03f579f669673c8ea235324ab394320774b6bfdd687e3694ab31fc03a7",
+    "gibraltar-comparison": "a19720aec22047c765ea7dd605d7b6cfe7e8969ffb253bcd35ad6d964ddcf4a6",
+    "eukaryote-boundary": "5b461b7fbb3898c573e301b909b5bfe873c37e2ac9b283c3222f321b3679afe9",
+    "mitochondria": "5f3bfc554f0bb6c2adcb255deb127d56c3b2023983d3a2d27ca348d9cf671d94",
+    "asgard-discovery": "9fbb50d0163990ef43a4b48034f8af1ea36143d61f90b9b56752f337c313d102",
+    "asgard-cultures": "c58f98ee76fe147b1cc26d8bb532b24251f603f80cd88de0f664269aeb397d3d",
+    "heimdall-2026": "f1e7476441795ea4b000ca2e2dacaf7ef0f62f8414d233681b4cc62b96e706ce",
+    "gene-clock": "fcb116c6b9a43b414ff9f356089d479c0aeac3b9fa7446bb90068b9a2fe7f3de",
+    "mitochondrial-order": "697d07ff0a9f8c1c57177f3dadf21a0afde75798493efc66a779ae39d43940bd",
+    "energetic-debate": "aeff0fb1e3d3b623491a3275ec1ac6d7c4247830968218461f6af8a5c8183588",
+    "oxygen-and-origin": "7f58af1d964bc863ed823a2f4d4132cab428863de25ba26fad3103dc177037d7",
+    "eukaryote-timeline": "b14e1159bcf0821f24e7664be0c6a69158f938923f35d9e178fa8a37cd263cb7",
+    "protosterols": "3bdd3ce360538e6fd7ba6aa8209d5f1c0154a09671137d5ad21e7bd75cc26dc1",
+    "multicellularity": "cbdcbacbd191c6d7d568bfb11235f666606b58ac4eba70458a014f25a37acbab",
+    "what-gunflint-shows": "ae86ea20825640b72e8861d48853c15c05d8e553d84095675a21f86da1778d99"
+  },
+  "context": {}
+}

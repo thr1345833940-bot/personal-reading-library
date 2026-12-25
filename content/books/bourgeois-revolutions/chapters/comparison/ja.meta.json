@@ -1,0 +1,10 @@
+{
+  "source": {
+    "compare": "a6104e9012959d4ad909950a06741c497d14c9aa552c0b434420341ff0ac7ec2",
+    "tests": "17bfbcfc69403752101f8b4936914280331c8eb11ccb09b222afdf118986bc7b",
+    "economic-effects": "f9f12d12130532811f3872456c24e28399f46a6e2e655a8f24448ea4a9c7d6e5",
+    "method": "387dec711a4c66953c237a7245e33339ba427b6e0cf35785ab902fdee154a815",
+    "conclusion": "e22d36e5d8cf336d32f29aee793377345e52ec4eac87073c1dbbb6008fde9db7"
+  },
+  "context": {}
+}

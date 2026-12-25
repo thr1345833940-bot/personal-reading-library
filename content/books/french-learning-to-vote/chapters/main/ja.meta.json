@@ -1,0 +1,21 @@
+{
+  "source": {
+    "village-walk": "b8e7f455b25c892ca521871d911092a36f75636fe4585dde03461d09ab18f20d",
+    "expansion": "ae7553da0a6dc4b0c750967232b00c6be80e919f472f20cfc6347e5f35690f67",
+    "visual-revolution": "362239cf20538154b6a825f2bd178075cde32244c4d32f4d9a63707cda2f1e21",
+    "election-1848": "81e1de63ed61b7989da5e23b099ffb444a7600b289704f5fa87963acc102f2b4",
+    "restriction-1850": "7604940545ad4ecadc46b4bfa5580017c1d8f3fbf334aefa22263e2b66e6857c",
+    "official-candidates": "0727d3d679927b506c31746386e305b30b56432b1133932d1fb41fae8a16617d",
+    "plebiscite": "7816d33b2608558e327ecafc1a2a6793de3b622abb40a0b52b65319ad098179c",
+    "press-and-candidates": "1de422778197390613aa1f90f1965a621bf7ea4a2155c362f27eebbfcda5418d",
+    "commune-and-nation": "6a612656c20866b2648f490bc0ab01233c989e3b3d9dafd4ef761779fbbc4b24",
+    "local-democracy": "59edb9811df9658876d3c8ac89f9bb99f201125f9762b3f3b4b539f6b96cd907",
+    "public-sphere": "0b2725b2978d41fc798fcf20f7e526ae3ba8e8750a7b133976c01a8899512259",
+    "secret-in-law": "82d08a609bd7abdb603e42f99b40ca4774069eedf2a3a54d67e30c2c0355b4a2",
+    "debate-privacy": "f0936c399e5484d4570baa9d7a500c8f4d4d36403da6447ee57be2a1f2827941",
+    "booth-1913": "a4a13086bde835e6f6ebddaad28a8bd67bb3adddeb032bae0f8b921998d93656",
+    "exclusion": "9352e5ddf3cddcf2ec39188d5b5122fdcb8d3776ef0014eb6630791868929d27",
+    "learning-results": "ebda3c1ba4a8c3db63a872c0e4178305e13fcd5755fb4050e1197cb304b35c17"
+  },
+  "context": {}
+}

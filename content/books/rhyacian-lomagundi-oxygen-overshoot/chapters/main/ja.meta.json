@@ -1,0 +1,25 @@
+{
+  "source": {
+    "after-the-great-oxidation": "e11895ae58befb3ecab40e38d92060556d221d013541946b2a6e0bbf4d9708e9",
+    "reading-carbon-isotopes": "6f43089b50809d04431979cf2ae8c5cab30077f3ed60cc6677f6ed2022065132",
+    "organic-carbon-burial": "65905704d87f84b019678eaec8e3907f4838120dfe6f01d841c053ca5489281f",
+    "stock-and-flux": "aa022a8bd15fcd6b0aa8365613a717ee4a2e1eeb6336866065476e1bec55d130",
+    "ages-and-global-record": "23787a4d772595cad11a24562cde37566f419e9d769f3bdd0b560898d6a075ea",
+    "timeline-figure": "1c0d81743e55351bc58d2206a8edff24b632fd4797ddf003ec4a5a9fc313ced0",
+    "facies-and-correlation": "22e8155cc632ce18d82e492d4e311eac56b1aa057da5cc4af58a5f6f9cd4e9a0",
+    "franceville-facies": "da904f09c8c3a99ac97c6d6aeec849bba1611fe9554e6a46419aab737baaf19e",
+    "stromatolite-evidence": "9546120611c8da401a6fd1f5deedee433d3660aa084f3ff0ebe9bac6eb184482",
+    "methane-model": "facf3dc8108027494adf19b74cb9c482003011201c4f8f7778221b3d5bf37b62",
+    "volcanic-model": "90f59d71c4d95994caa0079be74859d27bd97de41aa2d2875ce8b9056c33355a",
+    "local-outgassing": "bebc2ad48a1ba85feff843515c37bf451f772a9fb43b737be8b5ac7af9841b8a",
+    "model-comparison": "cbd514e4403cf50e6c9f5d401d05a165ff5ebad1e93a27bf82a8d4fe5a49bc7e",
+    "oxygen-overshoot": "3fd1d6d2935ab34ffe31432d9e6ed2ca9a48461a065382b450d7dfa1e490817a",
+    "iron-and-manganese": "b4664101315da8db77fa740291cde2683dc5730cbadf168f906ed8700c04526b",
+    "phosphorus-feedback": "ce9b3d8d1668378977aeb845aa2ac0f337ceb6f438fa343b7e21f6b43299a552",
+    "productivity-collapse": "136c8ee2bf0ab0550d0cce2f3c460efa48646ed4904fec1874b31e0a8e120059",
+    "aftermath": "8d2b3efd1db887844d3de21aadbd06c16667e87d033be1b7dcf90bc752a95404",
+    "climate-and-ecology": "15b5b47ac2c3aa9477f9ec6cc624e993607b0b2ef1bcfd72134cf886900d1450",
+    "synthesis": "7f12014187ac8c615251b27a1a0a040f99c4aeaaa6c4ca15775143fbe4a666c8"
+  },
+  "context": {}
+}

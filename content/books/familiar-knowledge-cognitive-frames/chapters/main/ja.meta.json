@@ -1,0 +1,18 @@
+{
+  "source": {
+    "opening": "bd3243e5d461bd4a8322a6f42c9589b9919dc05c8314b7d0c8bc6dfe723f097d",
+    "repetition": "9b5c4bd62a53135234df449f5505857cce97a70bd413eef196cb35a3f826b8ff",
+    "evidence": "14ba6a80e5f0fbcbc1fde498d8ece8324ccb0c343fda7e2a29c3201364df1690",
+    "meaning": "d16dea641377d19757ae014342825eca109e4906ff14f250ca18dc2dc6c3709c",
+    "depth": "f341a2d5a451d045f44959cb1628628c22d7c133bbe9fce39ee170e7d4242cd0",
+    "transfer": "0205ae33f3e542a16f34b63ac8f3224e178a6aa83ee9ffa34acc1c650f08752a",
+    "history-case": "3764de553f79f45514dfa82f3319ca6d7e3e36b4991d641d07c9627f11fdb860",
+    "curriculum": "f40607cd145af96be23b3eee348884c7fd68f5c2d66da21e48a39839a6c378de",
+    "expertise": "438e6e2efaf20abdcbe783972179a91b0819c39e56c0c2bd78b84a6d9abdaf06",
+    "counterexamples": "e3bf0ab53d4f36a071b96b09ca3ba9ba5b27c83448b11aa3274c71aa0e1174a5",
+    "correction": "bb3b85d048a503ed958a692b34c768fede444cc7ee1cbf39874994bc5cd9ebc8",
+    "practice": "9d13e27d5f6cfe95a7b40ee0900bb81f43db892520bd863098b6ef840476e33a",
+    "open-question": "ba2dca93dab297caf0c082b72f51e3452aebdaf637700345d2affa5cc6138708"
+  },
+  "context": {}
+}

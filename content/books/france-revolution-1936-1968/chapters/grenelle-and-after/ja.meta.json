@@ -1,0 +1,11 @@
+{
+  "source": {
+    "grenelle": "c410043d315b6b71c54ad11d317747709a2ef4c9e1092814afe55e9846a40b2d",
+    "power-vacuum": "7841f3cadc507fa0e15ec1e3707b6809496f55c624f8b082812845fc107ec0a0",
+    "elections": "bd612a164796a1c632f2a4a2e1a402662507f91318d2ac8a9454b64050c2de3b",
+    "after-the-election": "207b779812bd311643c0125b2044808f0674d485807e8ca549e52dd8578a0687",
+    "compare": "c485bb3299fd3283c81b313c08e09a5a531f3713eeaf964d0b6fff16c92a0141",
+    "limits": "7aec1b71e24c4bc023694cd3081510d1366deb3e7ff23eaa8e6cccd07aef556b"
+  },
+  "context": {}
+}

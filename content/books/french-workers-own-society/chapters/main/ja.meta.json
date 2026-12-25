@@ -1,0 +1,21 @@
+{
+  "source": {
+    "opening": "370ca343d994a0eb40a93a21cf748d8b2d0ea4bb76c25b6f0533f0bc00270b4a",
+    "daily-risk": "07e086446566982f897fe0e6d8ee679f70eabb979c96b753f726e469ab932eb2",
+    "mutual-origins": "ba55096206b92bc0b32e301e70f62f5cb6d3464bdaaac1743bf8cd587f84364e",
+    "mutual-limits": "190a5ef43b44e2361fbde687ee4454ba4946b002c23566937772f54d5bef6357",
+    "cooperative-shop": "3a14428d47090ddc6891e6590a8a658413b93536c2d4a8f15504a51dccca30af",
+    "cooperative-cultural": "68f2da167032450fdd6480e36e2e53b65639f6f9d6cd82b4ed5b1587f284c504",
+    "bourse-origin": "b894eee99221c322777e23d5981218019632ced732eb75bbef19009c0c990975",
+    "pelloutier": "699d0f3195ce68a378c50690bd37bdc7115fe4e20e3da59123c520ea663daa04",
+    "placement": "8f72ca3bfa5260868a6166434b403d296efd378ac7386a01a88335a719927b1f",
+    "viaticum": "03007df3f84c20c8d0a70c24f5eb21226606f686e9b3a5c5be0872c472792a78",
+    "education": "0116a5e9a71c35c495b7503dff43801514d11a7efa9d848fdfbf17d11ff25509",
+    "popular-universities": "20bad044900ae8fada32ff38a05baf397ce45b3d9b9f3bf1275b5aabee8bc79d",
+    "women": "0a263feeed53ece9e09748a3216aafc1b0a504dc8bf81acb61d64ccddb7c1a51",
+    "municipality": "953e6440fdaefda5ac8db6c883f5878a9eb6d7e9b1f6a1a6546df3fe8e2bbd1a",
+    "amiens": "6f2920b0f079317254673859289103e91b8ebff2f463f96360eda6a6f5e592ca",
+    "limits-and-legacy": "0c5c89dce1eb06d677815089d5230086c404513bd07de4f33fcc44ff4213188b"
+  },
+  "context": {}
+}

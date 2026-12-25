@@ -1,0 +1,23 @@
+{
+  "source": {
+    "opening": "d6650ce595e83af088635d7ba78aad8f48b44bb00d82a2e6045ad6ec63f5c500",
+    "genres": "0b99274a7a30b69317f1fcdb3efa7e97ad4a51dc5a073658bdbba3c2e8cd5b99",
+    "suffrage": "84d01c217dcdd129cf7c9fb6c8057b1cf6365ff38d52a93729a05151f16c4c6f",
+    "representation": "ffba3455ae069dc830fa5bca504fb83d20bf8c3676e3f9a892565ab3b6ae90d4",
+    "coup": "b5dbe6539b4b3ee3e2587dd0c2c2d526e5b53d97486c04f0d7daeb8bd49e4ec5",
+    "peasants": "62b31c925bc2ee0d846199bae533804b3c733990ffdd4fbd3b5d9cb7a42ccbc3",
+    "language": "0a03eee7cb365512c3d57e0eb219f134459bfbec6dbf1054be2a17892297e285",
+    "bourgeoisie": "914cb2a5381976234525e32b92b11ab34bad64a88521cd6b3ade48e9b9806132",
+    "commune": "6f0ed7352a0918ed54a544cc3f22607742eed3afdce4e8d94e52820ac701193b",
+    "commune-evidence": "30abe0d86ff67ede86524599363588977e4b622f32dcbed82af829d23bab31f1",
+    "gotha": "8afce799c00f3e277339862e269bfdb5a5349d42c3421fc1cf47012187a7a244",
+    "equal-rights": "9db18fd2d92e761994b1450d1a82592a2d9ea35cee8332fcc4a1b68ec5692abd",
+    "state": "b2da8ad70786f1425c513fc04d574603879a879fe9fa753772894b5815b505d8",
+    "zasulich": "cd66ff1f235a4f876af25a501f88237955cae0200d024c812edbe7bce598f177",
+    "change": "c211504fd348b59f26c130554796e28efad19d2c8dfd4c7eb672ccc5028cd18a",
+    "method": "1d450fd73a09e653e0e24522a69d1500f42a68646548c7cbe31a7a7f7a6eaee9",
+    "textbooks": "b8920444a708e8fdae2a8f3aaa21e8ecfdeb576b03c679b861504aa7bdbed15f",
+    "conclusion": "f98473e6dd495a09aac684058f9000ebac27b64a8d39b8def3daef5afa102c03"
+  },
+  "context": {}
+}

@@ -1,0 +1,29 @@
+{
+  "source": {
+    "opening": "bbb66462a631aaf34abba6b9738816159b090b933f216453f17572106b5ab4c3",
+    "barberton-belt": "62914fa3fab7041b4e44c663651b750161b2d5d358c150a974d405326cb32029",
+    "komatiite-discovery": "1720fa949d7c952f0fa025bb7fe818337bf20a573966361afd1943eee9d9490b",
+    "spinifex": "26fa84d799c54dffa51448e9d615f855f32dbb6082036592cfb853c0dc6a0b32",
+    "magma-heat": "284560cc05a0ab70791c80c1397df8745a6b94136afa2be58f19cc8d49252513",
+    "potential-temperature": "bd1ec89c4207a5dda3dcb634cd8f38b79642d5a6e421b1710fd37a1afd148c68",
+    "melting-residue": "9fbc8e7c417e44bf5073d822acd1b980ddfb9ce3a60e55d1bfd40909c6f76bdb",
+    "mantle-recycling": "37150f605c68b5792d333a49fb2bb45e3ec19ab2bb53ac043ba86039067c625a",
+    "pilbara-land": "3ce07e84e57bc46e5f1cf9ccd31650fc8068dfc101f9ab2b9ffd4e70e500f43f",
+    "dresser-springs": "eb69d4e6df1b56e8a5549be1f3c4226b3df3a416f6f6c6afb27e2428c6d49343",
+    "strelley-pool": "3bc73304b646bc9e2ba47037598c95f157828e7c9725cdb2c6ee19f1991e95b8",
+    "land-sea-cycle": "7dc4c6cda3550a4f1cbae881d1064fbf788585e500447c9604430006d85e6044",
+    "faint-sun": "723030e94b9749d5de296152b0f81cabf4dc66f220b47a542e6d75d4a47f310e",
+    "greenhouse": "164851d1143608f0b22ce8fed58769e757e70e205a00cb30d1e8044a9eb575ad",
+    "ocean-temperature": "fb961c638380e2e245921b255521f9fb096633cf8be5b190bf52b4df2d7924f3",
+    "spherules-impact": "9216d26eed6457aae730a5df1535dc507c24c96689ff2aae1adab6181cd33f85",
+    "s2-event": "af64ad71a694f625f1e94b6527356b48c70c3caf516b04d47541353ea7452f35",
+    "impact-age-debate": "150e44be047bd2aad8936254bd2e9a5b204f9e361888236eca467aad28057deb",
+    "continents-moving": "3328a41aa4fa2bcc53d89e090fc25d7b9f2e2f589d16d250910f25337409f6f5",
+    "ttg-experiments": "b3f30a2f94b13d69aaf95143e7c2d775b4b8d2a8152bff6a2e64bc123acf17b5",
+    "paleomagnetic-motion": "0d44c976b93e0d69fda6ca0ee4b258c32a74f4226eda3856625121f31321cc7f",
+    "relative-motion-2026": "2176009d5216f5d4088cc468a35274640a08166c10abc0768a79b8918e884dff",
+    "preservation": "35e5d9a2efbd8cd531f57a31886413f257ddca5d5fafddd2eb6ac507a8c79eb7",
+    "next-world": "615e38e41bdc0ad6d010c194768d5e36bbe690300ac31cacbdd5832c78d5c170"
+  },
+  "context": {}
+}
